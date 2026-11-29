@@ -2182,5 +2182,29 @@ window.ATLAS_EVENTS = [
         "url": "https://www.taiwan66.com.tw/panoramas/detail/600"
       }
     ]
-  }
+  },
+{
+  "id": "keelung-baimiweng-magic-rice",
+  "title": "白米甕・洞中湧米傳說",
+  "category": "folklore",
+  "date": null,
+  "year": null,
+  "city": "基隆市",
+  "place": "中山區・白米甕砲台",
+  "lat": 25.155617,
+  "lng": 121.742847,
+  "precision": "文化資產調查報告第二砲座座標，非傳說洞穴位置",
+  "summary": "避難居民缺糧時，傳說洞中竟出現白米。",
+  "body": "基隆白米甕流傳一則奇異的糧食傳說。相傳昔日戰亂之際，一群居民為躲避戰火而藏身山洞，隨著糧食逐漸耗盡，眾人開始擔憂無米可炊。就在大家為生計發愁之時，洞穴深處竟出現白米，讓原本缺乏食物的人們有了度過困境的希望。這個故事以山洞出米的奇蹟解釋地方名稱，也寄託居民對平安與溫飽的期盼，屬於民間傳說，並非砲台建造史的紀錄。",
+  "sources": [
+    {
+      "name": "親子天下樂樂TV・台灣神話故事EP9",
+      "url": "https://www.youtube.com/watch?v=TF0TzSTIq1s"
+    },
+    {
+      "name": "文化資產局・白米甕砲台補遺調查研究成果報告（座標）",
+      "url": "https://data.boch.gov.tw/upload/file/2020-09-28/d037b379-006d-428e-9f0c-2d5cef174a9e/%E7%99%BD%E7%B1%B3%E7%94%95%E7%A0%B2%E5%8F%B0%E8%A3%9C%E9%81%BA%E8%AA%BF%E6%9F%A5%E7%A0%94%E7%A9%B6%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
+    }
+  ]
+}
 ];
