@@ -2018,26 +2018,49 @@ window.ATLAS_EVENTS = [
         "url": "https://trfc.tw/temples/YunlinCounty/szhu/0918013-HQG"
       }
     ]
+  },
+  {
+    "id": "houshuitou-lion-turn",
+    "title": "后水頭風獅爺・石獅自行轉身",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "金門縣",
+    "place": "金沙鎮・后水頭汶源宮旁",
+    "lat": 24.49,
+    "lng": 118.41,
+    "precision": "金沙鎮后水頭周邊概略示意，非石像精確座標",
+    "summary": "石獅轉身化煞，兼顧鄰村神明與村境安寧。",
+    "body": "相傳金門后水頭村附近的汶鳳殿建在虎穴之上，香火鼎盛，每到夜晚，廟窗透出的光芒彷彿利刃，直指后水頭聚落。村民為了化解煞氣，請工匠雕造一尊高大的風獅爺，安置於村中。據說石獅鎮住煞氣後，又顧及鄰村田都元帥的威儀，竟自行轉動身軀，將原先朝東北的面向改為正北。如此既守護村民，也避免冒犯鄰村神明，留下石獅通靈的地方傳說。",
+    "sources": [
+      {
+        "name": "金門縣政府觀光旅遊網・后水頭風獅爺",
+        "url": "https://www.kinmen.travel/zh-tw/travel/attraction/598"
+      }
+    ]
+  },
+  {
+    "id": "jinshan-candle-islets",
+    "title": "金山燭臺雙嶼・夫妻化石",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "新北市",
+    "place": "金山區・燭臺雙嶼",
+    "lat": 25.23273,
+    "lng": 121.654742,
+    "precision": "雙嶼地理位置示意",
+    "summary": "等待出海丈夫的妻子化為岩石，歸來的丈夫也化石相伴。",
+    "body": "相傳金山海邊有一對夫妻，丈夫出海行船，久久沒有音訊。妻子始終相信他會歸來，日日走到岸邊眺望，卻在漫長的等待中化作岩石。後來丈夫終於返鄉，才知道妻子已不再是活人。他守在岩石旁悲傷哭泣，最後也化為另一座石柱，從此與妻子相依。兩座岩石並立於海上，形似一對燭臺，地方遂流傳夫妻石的故事，寄託對離別與團聚的想像。",
+    "sources": [
+      {
+        "name": "北海岸及觀音山國家風景區管理處・燭臺雙嶼",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_a15011000h_000031"
+      },
+      {
+        "name": "維基百科・燭臺雙嶼（地理座標）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%87%AD%E8%87%BA%E9%9B%99%E5%B6%BC"
+      }
+    ]
   }
-,
-{
-  "id": "houshuitou-lion-turn",
-  "title": "后水頭風獅爺・石獅自行轉身",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "金門縣",
-  "place": "金沙鎮・后水頭汶源宮旁",
-  "lat": 24.49,
-  "lng": 118.41,
-  "precision": "金沙鎮后水頭周邊概略示意，非石像精確座標",
-  "summary": "石獅轉身化煞，兼顧鄰村神明與村境安寧。",
-  "body": "相傳金門后水頭村附近的汶鳳殿建在虎穴之上，香火鼎盛，每到夜晚，廟窗透出的光芒彷彿利刃，直指后水頭聚落。村民為了化解煞氣，請工匠雕造一尊高大的風獅爺，安置於村中。據說石獅鎮住煞氣後，又顧及鄰村田都元帥的威儀，竟自行轉動身軀，將原先朝東北的面向改為正北。如此既守護村民，也避免冒犯鄰村神明，留下石獅通靈的地方傳說。",
-  "sources": [
-    {
-      "name": "金門縣政府觀光旅遊網・后水頭風獅爺",
-      "url": "https://www.kinmen.travel/zh-tw/travel/attraction/598"
-    }
-  ]
-}
 ];
