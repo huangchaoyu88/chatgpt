@@ -2206,5 +2206,29 @@ window.ATLAS_EVENTS = [
       "url": "https://data.boch.gov.tw/upload/file/2020-09-28/d037b379-006d-428e-9f0c-2d5cef174a9e/%E7%99%BD%E7%B1%B3%E7%94%95%E7%A0%B2%E5%8F%B0%E8%A3%9C%E9%81%BA%E8%AA%BF%E6%9F%A5%E7%A0%94%E7%A9%B6%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
     }
   ]
+},
+{
+  "id": "chiayi-chenghuang-three-gods-rain",
+  "title": "嘉義城隍廟・三神祈雨",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義市",
+  "place": "東區・嘉義城隍廟",
+  "lat": 23.478389,
+  "lng": 120.454,
+  "precision": "嘉義城隍廟公開座標，非歷史祭壇確切位置",
+  "summary": "諸羅縣令迎請城隍、媽祖與龍王祈雨，相傳翌日降雨。",
+  "body": "據嘉義城隍廟流傳的祈雨故事，昔日諸羅縣令為求甘霖，特地迎請嘉義城隍、北港媽祖及東門龍王三位神明，共同舉行祈雨儀式。相傳祭祀過後，隔日果然降下雨水，這場祈雨遂被信眾視為三神顯靈的事蹟。二〇二四年，廟方在城隍夜巡活動中再次邀集三尊神明於祭天臺相會，重現昔日祈雨的宗教意象，寄託地方平安的願望。",
+  "sources": [
+    {
+      "name": "嘉義城隍廟官方影片・2024諸羅城隍中元祭",
+      "url": "https://www.youtube.com/watch?v=Vv0KUDRQ-DQ"
+    },
+    {
+      "name": "嘉義城隍廟公開座標",
+      "url": "https://en.wikipedia.org/wiki/Chiayi_Cheng_Huang_Temple"
+    }
+  ]
 }
 ];
