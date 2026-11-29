@@ -2158,5 +2158,29 @@ window.ATLAS_EVENTS = [
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_a15010200h_000049"
       }
     ]
+  },
+  {
+    "id": "liuqiu-biyun-guanyin-dream",
+    "title": "小琉球碧雲寺・牧羊人夢見觀音",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "屏東縣",
+    "place": "琉球鄉・碧雲寺",
+    "lat": 22.33803,
+    "lng": 120.369882,
+    "precision": "碧雲寺現址，非早期草廟精確位置",
+    "summary": "牧羊人田深相傳夢見觀音，捐地建亭，後來發展為島上信仰中心。",
+    "body": "相傳清朝雍正年間，田深從打狗移居小琉球，在島上搭建茅屋牧羊。某夜，他夢見來自普陀山的觀音菩薩，指示他在此建廟，讓島民有所依歸。田深醒後將夢境告訴居民，並願意捐出土地，眾人合力於乾隆元年搭建草廟，雕造神像奉祀，稱為觀音亭。後因地勢低窪而遷往山頂，歷經重建成為今日碧雲寺。島民相信觀音庇佑，逐漸形成地方信仰中心。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・田野調查",
+        "url": "https://trfc.tw/temple/TWN004314"
+      },
+      {
+        "name": "臺灣蹓蹓・碧雲寺沿革及座標",
+        "url": "https://www.taiwan66.com.tw/panoramas/detail/600"
+      }
+    ]
   }
 ];
