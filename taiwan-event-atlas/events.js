@@ -2062,5 +2062,25 @@ window.ATLAS_EVENTS = [
         "url": "https://zh.wikipedia.org/wiki/%E7%87%AD%E8%87%BA%E9%9B%99%E5%B6%BC"
       }
     ]
+  },
+  {
+    "id": "xinfeng-stone-giant",
+    "title": "新豐石和宮・吐霧石巨人",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "新竹縣",
+    "place": "新豐鄉・埔和村石和宮",
+    "lat": 24.934457,
+    "lng": 120.998024,
+    "precision": "石和宮位置，非傳說中巨石原址",
+    "summary": "石人埔的巨石據說能吐霧，後遭雷擊分裂。",
+    "body": "相傳新豐後湖與埔和村交界的坡地，昔日有一塊形似巨人的石頭。牛車經過陡坡時曾折斷車軸，村民便懷疑是石人作怪。老人描述石人面目依稀可辨，胸前還有如肋骨般的紋路，敲擊時會發出響聲，每逢雨前更會冒出煙霧。後來一場雷雨將石人劈成三段，頭部落向紅毛港一帶，身軀留在後湖附近，雙腳則不知去向。這便是石人埔流傳的奇石故事。",
+    "sources": [
+      {
+        "name": "維基百科・石和宮（地方傳說及座標）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E5%92%8C%E5%AE%AE"
+      }
+    ]
   }
 ];
