@@ -2134,5 +2134,29 @@ window.ATLAS_EVENTS = [
         "url": "https://god.novice.tw/temple/%E7%A2%A7%E5%B1%B1%E5%B7%96%E9%96%8B%E6%BC%B3%E8%81%96%E7%8E%8B%E5%BB%9F-%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80"
       }
     ]
+  },
+  {
+    "id": "zhuwan-dayi-guan-gong",
+    "title": "竹灣大義宮・關公踢砲護村",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "澎湖縣",
+    "place": "西嶼鄉・竹灣大義宮",
+    "lat": 23.632889,
+    "lng": 119.521433,
+    "precision": "大義宮廟址，非傳說事件精確位置",
+    "summary": "關公相傳顯靈護村，故事年代與廟宇沿革存在落差。",
+    "body": "相傳一八八五年清法戰爭波及澎湖時，竹篙灣居民面臨戰火威脅。民間故事說，關聖帝君為了護佑地方，顯現神威，將飛向村落的砲彈踢開，使居民免於戰火侵擾。這段傳說後來與竹灣大義宮的關公信仰相連，成為地方祈求平安的故事。不過依廟宇沿革碑記，當時村廟主祀溫府王爺，直到一九二二年才改祀關公，因此這則故事宜視為後世流傳的神蹟傳說。",
+    "sources": [
+      {
+        "name": "維基百科・竹灣大義宮軼聞、碑記及座標",
+        "url": "https://zh.wikipedia.org/wiki/%E7%AB%B9%E7%81%A3%E5%A4%A7%E7%BE%A9%E5%AE%AE"
+      },
+      {
+        "name": "交通部觀光署澎湖國家風景區管理處・大義宮",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_a15010200h_000049"
+      }
+    ]
   }
 ];
