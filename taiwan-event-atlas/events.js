@@ -2230,5 +2230,33 @@ window.ATLAS_EVENTS = [
       "url": "https://en.wikipedia.org/wiki/Chiayi_Cheng_Huang_Temple"
     }
   ]
+},
+{
+  "id": "beigan-longjiaofeng-incense-light",
+  "title": "龍角峰五靈公廟・香火異光",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "北竿鄉・芹壁龍角峰五靈公廟",
+  "lat": 26.223475,
+  "lng": 119.984489,
+  "precision": "公開廟址座標，非傳說發生的大坵島舊居",
+  "summary": "大坵漁民家中香火袋相傳發出異光，後來分爐奉祀五靈公。",
+  "body": "相傳民國初年，北竿大坵島漁民林木蘭家中，一名補網師傅留下油紙傘及五靈公的香火袋。林家發現存放香火之處時有異光，林母奉祀後，使用草藥為人治病也被認為格外靈驗。家人於是前往福建長樂尋訪祖廟，迎回香火供奉，並讓鄉親一同祭拜。這段神異傳說與後來芹壁龍角峰五靈公廟的信仰相連，當地至今仍有祈夢習俗。",
+  "sources": [
+    {
+      "name": "東蛙池塘・龍角峰伍位靈公廟沿革",
+      "url": "https://dongwa.tw/longjiaofeng/"
+    },
+    {
+      "name": "馬祖日報・尋訪龍角峰",
+      "url": "https://www.matsu-news.gov.tw/news/article/113778"
+    },
+    {
+      "name": "台灣寺廟與教會地圖・公開座標",
+      "url": "https://temple-map.chuimouplus.com/temple/龍角峰五靈公廟連江縣寺廟探索/"
+    }
+  ]
 }
 ];
