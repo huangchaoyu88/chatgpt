@@ -2082,5 +2082,33 @@ window.ATLAS_EVENTS = [
         "url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E5%92%8C%E5%AE%AE"
       }
     ]
+  },
+  {
+    "id": "nanfangao-jade-mazu",
+    "title": "南方澳南天宮・媽祖託夢造玉身",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "宜蘭縣",
+    "place": "蘇澳鎮・南方澳南天宮",
+    "lat": 24.5818,
+    "lng": 121.8648,
+    "precision": "南天宮廟址（神像供奉地）",
+    "summary": "南天宮主任委員夢見媽祖指示雕製玉身，廟方迎來玉石並完成神像。",
+    "body": "相傳南方澳南天宮的主任委員曾在夢中見到天上聖母，得到雕製玉身神像的指示。廟方依照夢中神意籌備造像，恰逢媽祖誕辰迎來玉石，信眾視此為難得的因緣。其後邀請花蓮雕刻師劉萬枝與葉雙寶合作，將巨型玉料琢成媽祖神像，於二〇〇〇年安座。如今玉媽祖供奉於南天宮二樓，這段託夢造像的故事也成為漁港媽祖信仰的一部分。",
+    "sources": [
+      {
+        "name": "宜蘭縣政府旅遊網",
+        "url": "https://travel.yilan.gov.tw/zh-tw/attraction/5/"
+      },
+      {
+        "name": "民報・南天宮媽祖廟與進安宮媽祖廟",
+        "url": "https://www.peoplemedia.tw/news/54aa0d19-bb61-4458-bb94-f45379fcdc21"
+      },
+      {
+        "name": "維基百科・南天宮座標",
+        "url": "https://en.wikipedia.org/wiki/Nantian_Temple"
+      }
+    ]
   }
 ];
