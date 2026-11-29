@@ -2110,5 +2110,29 @@ window.ATLAS_EVENTS = [
         "url": "https://en.wikipedia.org/wiki/Nantian_Temple"
       }
     ]
+  },
+  {
+    "id": "bishanyan-three-sacred-stones",
+    "title": "碧山巖・神石裂三護山",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺北市",
+    "place": "內湖區・碧山巖開漳聖王廟",
+    "lat": 25.097074,
+    "lng": 121.5877104,
+    "precision": "碧山巖廟址概略標記",
+    "summary": "漳州移民留下香火，神石相傳裂為三塊，護佑山下居民。",
+    "body": "相傳清代漳州移民黃某攜家人來臺開墾，走到內湖碧山頂，聽見石洞傳出蜂鳴，認為是適合奉神的吉地，便留下開漳聖王香火。後來山下居民苦於盜匪侵擾，一七五一年，匪徒欲上山時，忽見山巔放光，又聞鼓聲。供奉香火的巨石裂成三塊，碎石滾下山坡，嚇退匪徒。居民相信三塊石頭分別代表聖王及李、馬將軍，遂建石室奉祀，成為碧山巖的信仰起源。",
+    "sources": [
+      {
+        "name": "臺北市政府・碧山巖開漳聖王廟",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000067"
+      },
+      {
+        "name": "萬神錄・廟址座標",
+        "url": "https://god.novice.tw/temple/%E7%A2%A7%E5%B1%B1%E5%B7%96%E9%96%8B%E6%BC%B3%E8%81%96%E7%8E%8B%E5%BB%9F-%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80"
+      }
+    ]
   }
 ];
