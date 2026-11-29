@@ -1978,5 +1978,45 @@ window.ATLAS_EVENTS = [
         "url": "https://www.tshs.ntpc.gov.tw/files/file_pool/1/0K091416262552535770/%E6%B8%85%E6%B3%95%E6%88%B0%E7%88%AD%E6%BB%AC%E5%B0%BE%E4%B9%8B%E5%BD%B9%E8%AA%BF%E6%9F%A5%E7%A0%94%E7%A9%B6%E8%A8%88%E7%95%AB%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%8D%E5%9C%B0%E7%90%86%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%28GIS%29%E5%85%88%E6%9C%9F%E8%AA%BF%E6%9F%A5%E7%A0%94%E7%A9%B6%20%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
       }
     ]
+  },
+  {
+    "id": "mamingshan-wang-boat",
+    "title": "馬鳴山鎮安宮・王船漂海迎神",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "雲林縣",
+    "place": "褒忠鄉・馬鳴山鎮安宮",
+    "lat": 23.69,
+    "lng": 120.3,
+    "precision": "褒忠鄉區域示意",
+    "summary": "老朱王爺指示村民迎接海上漂來的五年千歲王船。",
+    "body": "相傳清初馬鳴山居民奉祀的老朱王爺降示神意，告知西方草港將有天神到來，囑咐眾人前去迎接。村民依照指示走向海邊，果然發現一艘隨浪漂來的王船，船上覆著紅色綢布，寫有代天巡狩及五年千歲的字樣。馬鳴山居民遂邀集附近村庄共同迎請神明，將王船所代表的神祇迎回聚落，選地搭建草壇奉祀，成為後來鎮安宮的起源。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・馬鳴山鎮安宮",
+        "url": "https://trfc.tw/temple/TWN007575"
+      }
+    ]
+  },
+  {
+    "id": "santiaolun-bao-dream",
+    "title": "三條崙海清宮・黑髯老人託夢",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "雲林縣",
+    "place": "四湖鄉・三條崙海清宮",
+    "lat": 23.63,
+    "lng": 120.16,
+    "precision": "三條崙沿海聚落概略位置",
+    "summary": "村民依夢中老人指示迎來閻羅天子神像。",
+    "body": "相傳乾隆年間，三條崙居民吳稽夢見一位持金杖的黑髯老人，告知兩日後將有天神從村西南方海上降臨，須召集村民迎接。吳稽醒後將夢境告訴鄉親，眾人依約前往海岸等候。忽見海面風浪大作，隨後又恢復平靜，一艘小船漂至岸邊，載有閻羅天子的神牌及神像。村民認為夢兆應驗，便商議在沙丘建廟奉祀，後來發展為海清宮。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・三條崙海清宮",
+        "url": "https://trfc.tw/temples/YunlinCounty/szhu/0918013-HQG"
+      }
+    ]
   }
 ];
