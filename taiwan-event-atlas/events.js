@@ -1938,5 +1938,45 @@ window.ATLAS_EVENTS = [
         "url": "https://tm.ncl.edu.tw/article?u=014_002_0000007708"
       }
     ]
+  },
+  {
+    "id": "jiabaolang-fairy-egg",
+    "title": "加匏朗仙姑祖・仙蛋降世",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "屏東縣",
+    "place": "萬巒鄉・加匏朗仙姑祖廟",
+    "lat": 22.57,
+    "lng": 120.57,
+    "precision": "萬巒鄉區域示意",
+    "summary": "仙蛋中出現的少女留下法寶，成為地方祭祀的仙姑祖。",
+    "body": "相傳屏東加匏朗有人發現一枚異常巨大的蛋，從中得到一名女嬰，便將她收養。女孩長大後有個奇異之處，即使遇雨也不會淋濕。到了十六歲，她向養家透露自己原是因罪下凡的仙女，如今須返回天界。臨別時，她留下龍頭釵與龍布等寶物，囑咐家人日後若遇困難，可取出寶物向她求助。地方遂奉她為仙姑祖，並傳承正月十五的夜祭趒戲習俗。",
+    "sources": [
+      {
+        "name": "文化部國家文化資產網・加匏朗夜祭趒戲",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/folklore/20110124000001"
+      }
+    ]
+  },
+  {
+    "id": "tamsui-qingshui-guardian",
+    "title": "淡水清水巖・祖師護滬尾",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新北市",
+    "place": "淡水區・清水巖",
+    "lat": 25.17,
+    "lng": 121.44,
+    "precision": "淡水老街區域示意",
+    "summary": "安溪移民奉來的祖師神像，相傳曾護佑滬尾。",
+    "body": "清代有安溪僧人奉清水祖師神像渡海來臺，神像起初由淡水翁姓人家供奉，成為當地安溪移民的信仰寄託。後來清法戰爭波及滬尾，民間相傳祖師也出力守護地方，使法軍未能攻下淡水。戰事結束後，朝廷以功資拯濟匾額表彰其功。隨著信眾增加，地方人士集資興建清水巖，神像終有專屬廟宇奉祀。這段神明助戰的傳說至今仍與淡水地方信仰相連。",
+    "sources": [
+      {
+        "name": "新北市立淡水古蹟博物館・滬尾之役調查研究成果",
+        "url": "https://www.tshs.ntpc.gov.tw/files/file_pool/1/0K091416262552535770/%E6%B8%85%E6%B3%95%E6%88%B0%E7%88%AD%E6%BB%AC%E5%B0%BE%E4%B9%8B%E5%BD%B9%E8%AA%BF%E6%9F%A5%E7%A0%94%E7%A9%B6%E8%A8%88%E7%95%AB%E7%AC%AC%E4%BA%8C%E6%9C%9F%EF%BC%8D%E5%9C%B0%E7%90%86%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%28GIS%29%E5%85%88%E6%9C%9F%E8%AA%BF%E6%9F%A5%E7%A0%94%E7%A9%B6%20%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
+      }
+    ]
   }
 ];
