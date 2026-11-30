@@ -2342,5 +2342,37 @@ window.ATLAS_EVENTS = [
         "url": "https://www.hlepb.gov.tw/commission/wpegt108/story/環抱美世界-生命之河美崙溪.pdf"
       }
     ]
+  },
+  {
+    "id": "miaoli-baishatun-divine-route",
+    "title": "白沙屯媽祖・神轎指路",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "通霄鎮・白沙屯拱天宮",
+    "lat": 24.57147,
+    "lng": 120.7091,
+    "precision": "觀光署公布的拱天宮座標，非進香沿途神蹟位置",
+    "summary": "轎夫依信仰中的神意決定進香方向，形成不固定路線的傳統。",
+    "body": "白沙屯居民早年為求出海平安，迎請媽祖神像供奉，後來形成徒步前往北港進香的傳統。每逢進香，轎夫抬著媽祖神轎出發，卻沒有預先排定完整路線。依信眾的說法，轎夫能感受媽祖指示，決定轉向或停駕，香燈腳便隨轎前行，直至抵達北港，再返回白沙屯。這種由神意引路的信仰敘事代代相傳，成為當地進香民俗的特色。",
+    "sources": [
+      {
+        "name": "苗栗縣山邊媽祖宮・拱天宮沿革",
+        "url": "https://shenbianma.tw/place/detail/6"
+      },
+      {
+        "name": "文化資產局・重要民俗指定公告",
+        "url": "https://data.boch.gov.tw/upload/documents/2021-08-19/56762b35-2dcc-4d64-8087-64f96318dd14/大甲媽祖遶境進香、口湖牽水車藏、白沙屯媽祖進香、北港朝天宮迎媽祖、東港迎王平安祭典.pdf"
+      },
+      {
+        "name": "交通部觀光署・白沙屯拱天宮",
+        "url": "https://www.tad.gov.tw/m1.aspx?id=A12-00649&sNo=0001016"
+      },
+      {
+        "name": "白沙屯媽祖進香・轎夫信仰說法",
+        "url": "https://en.wikipedia.org/wiki/Baishatun_Mazu_Pilgrimage"
+      }
+    ]
   }
 ];
