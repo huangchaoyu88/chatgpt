@@ -2634,5 +2634,25 @@ window.ATLAS_EVENTS = [
         "url": "https://www.1968services.tw/travel/C1_A15010800H_000096"
       }
     ]
+  },
+  {
+    "id": "zhunan-longshan-sacred-well",
+    "title": "竹南龍山宮・王爺指示鑿井",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "竹南鎮・龍山宮",
+    "lat": 24.69,
+    "lng": 120.88,
+    "precision": "竹南鎮區域概略示意，非神井精確座標",
+    "summary": "相傳王爺指示廟前鑿井，井水歷經乾旱仍不枯竭。",
+    "body": "據內政部寺廟調查資料所載，苗栗竹南龍山宮創建之初，相傳王爺指示信眾在廟前開鑿水井，並囑咐村民取水飲用，以祈求減少病痛與疫病。地方信眾將這口井視為王爺庇佑的象徵，據廟方所述，即使歷經多次乾旱，井水也未曾枯竭，因此被奉為神蹟。這則傳說反映昔日居民對水源與健康的重視，井水能治病的說法屬宗教信仰，並非醫學證實。",
+    "sources": [
+      {
+        "name": "內政部全國寺院宮廟基本資料調查表・苗栗縣，第7-23頁",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/07%E8%8B%97%E6%A0%97%E7%B8%A3.pdf"
+      }
+    ]
   }
 ];
