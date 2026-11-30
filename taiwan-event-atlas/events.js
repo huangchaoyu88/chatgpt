@@ -2654,5 +2654,33 @@ window.ATLAS_EVENTS = [
         "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/07%E8%8B%97%E6%A0%97%E7%B8%A3.pdf"
       }
     ]
+  },
+  {
+    "id": "liugui-huang-immortal-canal",
+    "title": "六龜仙人圳・黃仙人引水",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "六龜區・水圳恩公亭",
+    "lat": 22.9298,
+    "lng": 120.6434,
+    "precision": "恩公亭公開景點座標，非傳說事件精確位置",
+    "summary": "黃姓老人帶領居民開圳，完工後消失，地方建祠紀念。",
+    "body": "據六龜鄉土教材所錄傳說，新威庄因地勢較高，農田缺水，收成不佳。一位善於治病的黃姓老人提議開圳，村民雖懷疑水能否流到高處，仍帶著農具跟隨他。他讓眾人投石入潭，再沿山腳指引開挖方向。水圳一路延伸至新威國小附近，老人卻忽然消失。後來水圳供應地方農田灌溉，居民為感念他的恩德，稱之為仙人圳，並在圳道兩端建廟紀念。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・新興水圳伯公（六龜國小鄉土教材）",
+        "url": "https://trfc.tw/temple/TWN000999"
+      },
+      {
+        "name": "茂林國家風景區管理處・水圳恩公祠",
+        "url": "https://www.maolin-nsa.gov.tw/zh-tw/attraction/44/"
+      },
+      {
+        "name": "恩公亭公開景點座標",
+        "url": "https://yingtingshih.com/kaohsiung-liugui-huang-xianren-engong-pavilion/"
+      }
+    ]
   }
 ];
