@@ -11,7 +11,7 @@ const safe=(s)=>String(s??"").replace(/[&<>"']/g,(c)=>({"&":"&amp;","<":"&lt;","
 const pretty=(r)=>r.date?r.date.replace(/-/g," / "):"流傳年代不詳";
 const isLegend=()=>true;
 const status=()=>"傳說／未經客觀證實";
-const hue=(c)=>({religion:"#e7b765",paranormal:"#af9cdb",mystery:"#4fb5ba",folklore:"#79bb96",myth:"#e58080"})[c];
+const hue=(c)=>({religion:"#a65f4c",paranormal:"#647d91",mystery:"#9a824b",folklore:"#647e61",myth:"#897496"})[c];
 function filtered(){
  let a=records.filter(r=>(state.category==="all"||r.category===state.category)&&(state.region==="all"||r.city===state.region)&&(!r.year||r.year<=state.year));
  if(state.query){const s=state.query.toLocaleLowerCase("zh-Hant");a=a.filter(r=>[r.title,r.place,r.city,r.summary,r.body].some(t=>t.toLocaleLowerCase("zh-Hant").includes(s)));}
@@ -56,12 +56,12 @@ function openRecord(id,fly){
  r.sources.forEach(s=>{const a=document.createElement("a");a.href=s.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=s.name+" ↗";byId("sourceLinks").appendChild(a)});
  els.detail.classList.add("open");els.detail.setAttribute("aria-hidden","false");
  layers.forEach((m,k)=>{const el=m.getElement();if(el){const pin=el.querySelector(".pin");if(pin)pin.classList.toggle("selected",k===id)}});
- if(map&&fly)map.flyTo([r.lat,r.lng],Math.max(map.getZoom(),10),{duration:.8});
+ if(map){map.invalidateSize({pan:false});if(fly)map.flyTo([r.lat,r.lng],Math.max(map.getZoom(),10),{duration:.5});}
  const url=new URL(location.href);url.searchParams.set("id",id);history.replaceState(null,"",url);
  renderList(filtered());
 }
 function closeDetail(){
- state.selected=null;els.detail.classList.remove("open");els.detail.setAttribute("aria-hidden","true");
+ state.selected=null;els.detail.classList.remove("open");els.detail.setAttribute("aria-hidden","true");if(map)map.invalidateSize({pan:false});
  layers.forEach(m=>{const el=m.getElement();if(el){const pin=el.querySelector(".pin");if(pin)pin.classList.remove("selected")}});
  const url=new URL(location.href);url.searchParams.delete("id");history.replaceState(null,"",url);
  renderList(filtered());
