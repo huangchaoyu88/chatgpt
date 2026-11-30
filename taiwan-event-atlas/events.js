@@ -2183,110 +2183,110 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "keelung-baimiweng-magic-rice",
-  "title": "白米甕・洞中湧米傳說",
-  "category": "folklore",
-  "date": null,
-  "year": null,
-  "city": "基隆市",
-  "place": "中山區・白米甕砲台",
-  "lat": 25.155617,
-  "lng": 121.742847,
-  "precision": "文化資產調查報告第二砲座座標，非傳說洞穴位置",
-  "summary": "避難居民缺糧時，傳說洞中竟出現白米。",
-  "body": "基隆白米甕流傳一則奇異的糧食傳說。相傳昔日戰亂之際，一群居民為躲避戰火而藏身山洞，隨著糧食逐漸耗盡，眾人開始擔憂無米可炊。就在大家為生計發愁之時，洞穴深處竟出現白米，讓原本缺乏食物的人們有了度過困境的希望。這個故事以山洞出米的奇蹟解釋地方名稱，也寄託居民對平安與溫飽的期盼，屬於民間傳說，並非砲台建造史的紀錄。",
-  "sources": [
-    {
-      "name": "親子天下樂樂TV・台灣神話故事EP9",
-      "url": "https://www.youtube.com/watch?v=TF0TzSTIq1s"
-    },
-    {
-      "name": "文化資產局・白米甕砲台補遺調查研究成果報告（座標）",
-      "url": "https://data.boch.gov.tw/upload/file/2020-09-28/d037b379-006d-428e-9f0c-2d5cef174a9e/%E7%99%BD%E7%B1%B3%E7%94%95%E7%A0%B2%E5%8F%B0%E8%A3%9C%E9%81%BA%E8%AA%BF%E6%9F%A5%E7%A0%94%E7%A9%B6%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
-    }
-  ]
-},
-{
-  "id": "chiayi-chenghuang-three-gods-rain",
-  "title": "嘉義城隍廟・三神祈雨",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "嘉義市",
-  "place": "東區・嘉義城隍廟",
-  "lat": 23.478389,
-  "lng": 120.454,
-  "precision": "嘉義城隍廟公開座標，非歷史祭壇確切位置",
-  "summary": "諸羅縣令迎請城隍、媽祖與龍王祈雨，相傳翌日降雨。",
-  "body": "據嘉義城隍廟流傳的祈雨故事，昔日諸羅縣令為求甘霖，特地迎請嘉義城隍、北港媽祖及東門龍王三位神明，共同舉行祈雨儀式。相傳祭祀過後，隔日果然降下雨水，這場祈雨遂被信眾視為三神顯靈的事蹟。二〇二四年，廟方在城隍夜巡活動中再次邀集三尊神明於祭天臺相會，重現昔日祈雨的宗教意象，寄託地方平安的願望。",
-  "sources": [
-    {
-      "name": "嘉義城隍廟官方影片・2024諸羅城隍中元祭",
-      "url": "https://www.youtube.com/watch?v=Vv0KUDRQ-DQ"
-    },
-    {
-      "name": "嘉義城隍廟公開座標",
-      "url": "https://en.wikipedia.org/wiki/Chiayi_Cheng_Huang_Temple"
-    }
-  ]
-},
-{
-  "id": "beigan-longjiaofeng-incense-light",
-  "title": "龍角峰五靈公廟・香火異光",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "連江縣",
-  "place": "北竿鄉・芹壁龍角峰五靈公廟",
-  "lat": 26.223475,
-  "lng": 119.984489,
-  "precision": "公開廟址座標，非傳說發生的大坵島舊居",
-  "summary": "大坵漁民家中香火袋相傳發出異光，後來分爐奉祀五靈公。",
-  "body": "相傳民國初年，北竿大坵島漁民林木蘭家中，一名補網師傅留下油紙傘及五靈公的香火袋。林家發現存放香火之處時有異光，林母奉祀後，使用草藥為人治病也被認為格外靈驗。家人於是前往福建長樂尋訪祖廟，迎回香火供奉，並讓鄉親一同祭拜。這段神異傳說與後來芹壁龍角峰五靈公廟的信仰相連，當地至今仍有祈夢習俗。",
-  "sources": [
-    {
-      "name": "東蛙池塘・龍角峰伍位靈公廟沿革",
-      "url": "https://dongwa.tw/longjiaofeng/"
-    },
-    {
-      "name": "馬祖日報・尋訪龍角峰",
-      "url": "https://www.matsu-news.gov.tw/news/article/113778"
-    },
-    {
-      "name": "台灣寺廟與教會地圖・公開座標",
-      "url": "https://temple-map.chuimouplus.com/temple/龍角峰五靈公廟連江縣寺廟探索/"
-    }
-  ]
-},
-{
-  "id": "hualien-shengan-mother-goddess",
-  "title": "花蓮勝安宮・茅屋王母降世",
-  "category": "religion",
-  "date": null,
-  "year": 1949,
-  "city": "花蓮縣",
-  "place": "吉安鄉・勝安宮",
-  "lat": 23.9777298,
-  "lng": 121.5867004,
-  "precision": "公開廟址座標",
-  "summary": "牽亡儀式中蘇烈東相傳受王母娘娘降身，開啟地方母娘信仰。",
-  "body": "相傳一九四九年，花蓮吉安居民林金枝因丈夫過世，請來熟悉民間法術的友人舉行牽亡儀式，希望探知亡夫近況。房客蘇烈東也在場參與，期間忽然喃喃自語，眾人一時不知如何處理。後經林再添協助，蘇烈東開口傳達神諭，被信眾認為是王母娘娘降身顯聖。此後求助者漸多，翌年信徒分別建立勝安宮與慈惠堂，成為臺灣母娘信仰的重要源頭。",
-  "sources": [
-    {
-      "name": "花蓮縣文化局・花蓮勝安宮王母娘娘遶境活動",
-      "url": "https://www.hccc.gov.tw/zh-tw/CulturalHeritage/Detail/148"
-    },
-    {
-      "name": "花蓮勝安宮沿革與儀式過程",
-      "url": "https://zh.wikipedia.org/wiki/花蓮勝安宮"
-    },
-    {
-      "name": "神酷・勝安宮公開座標",
-      "url": "https://folk.tw/temples/moi_4504_%E5%8B%9D%E5%AE%89%E5%AE%AE/"
-    }
-  ]
-},
+  {
+    "id": "keelung-baimiweng-magic-rice",
+    "title": "白米甕・洞中湧米傳說",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "中山區・白米甕砲台",
+    "lat": 25.155617,
+    "lng": 121.742847,
+    "precision": "文化資產調查報告第二砲座座標，非傳說洞穴位置",
+    "summary": "避難居民缺糧時，傳說洞中竟出現白米。",
+    "body": "基隆白米甕流傳一則奇異的糧食傳說。相傳昔日戰亂之際，一群居民為躲避戰火而藏身山洞，隨著糧食逐漸耗盡，眾人開始擔憂無米可炊。就在大家為生計發愁之時，洞穴深處竟出現白米，讓原本缺乏食物的人們有了度過困境的希望。這個故事以山洞出米的奇蹟解釋地方名稱，也寄託居民對平安與溫飽的期盼，屬於民間傳說，並非砲台建造史的紀錄。",
+    "sources": [
+      {
+        "name": "親子天下樂樂TV・台灣神話故事EP9",
+        "url": "https://www.youtube.com/watch?v=TF0TzSTIq1s"
+      },
+      {
+        "name": "文化資產局・白米甕砲台補遺調查研究成果報告（座標）",
+        "url": "https://data.boch.gov.tw/upload/file/2020-09-28/d037b379-006d-428e-9f0c-2d5cef174a9e/%E7%99%BD%E7%B1%B3%E7%94%95%E7%A0%B2%E5%8F%B0%E8%A3%9C%E9%81%BA%E8%AA%BF%E6%9F%A5%E7%A0%94%E7%A9%B6%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf"
+      }
+    ]
+  },
+  {
+    "id": "chiayi-chenghuang-three-gods-rain",
+    "title": "嘉義城隍廟・三神祈雨",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義市",
+    "place": "東區・嘉義城隍廟",
+    "lat": 23.478389,
+    "lng": 120.454,
+    "precision": "嘉義城隍廟公開座標，非歷史祭壇確切位置",
+    "summary": "諸羅縣令迎請城隍、媽祖與龍王祈雨，相傳翌日降雨。",
+    "body": "據嘉義城隍廟流傳的祈雨故事，昔日諸羅縣令為求甘霖，特地迎請嘉義城隍、北港媽祖及東門龍王三位神明，共同舉行祈雨儀式。相傳祭祀過後，隔日果然降下雨水，這場祈雨遂被信眾視為三神顯靈的事蹟。二〇二四年，廟方在城隍夜巡活動中再次邀集三尊神明於祭天臺相會，重現昔日祈雨的宗教意象，寄託地方平安的願望。",
+    "sources": [
+      {
+        "name": "嘉義城隍廟官方影片・2024諸羅城隍中元祭",
+        "url": "https://www.youtube.com/watch?v=Vv0KUDRQ-DQ"
+      },
+      {
+        "name": "嘉義城隍廟公開座標",
+        "url": "https://en.wikipedia.org/wiki/Chiayi_Cheng_Huang_Temple"
+      }
+    ]
+  },
+  {
+    "id": "beigan-longjiaofeng-incense-light",
+    "title": "龍角峰五靈公廟・香火異光",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "連江縣",
+    "place": "北竿鄉・芹壁龍角峰五靈公廟",
+    "lat": 26.223475,
+    "lng": 119.984489,
+    "precision": "公開廟址座標，非傳說發生的大坵島舊居",
+    "summary": "大坵漁民家中香火袋相傳發出異光，後來分爐奉祀五靈公。",
+    "body": "相傳民國初年，北竿大坵島漁民林木蘭家中，一名補網師傅留下油紙傘及五靈公的香火袋。林家發現存放香火之處時有異光，林母奉祀後，使用草藥為人治病也被認為格外靈驗。家人於是前往福建長樂尋訪祖廟，迎回香火供奉，並讓鄉親一同祭拜。這段神異傳說與後來芹壁龍角峰五靈公廟的信仰相連，當地至今仍有祈夢習俗。",
+    "sources": [
+      {
+        "name": "東蛙池塘・龍角峰伍位靈公廟沿革",
+        "url": "https://dongwa.tw/longjiaofeng/"
+      },
+      {
+        "name": "馬祖日報・尋訪龍角峰",
+        "url": "https://www.matsu-news.gov.tw/news/article/113778"
+      },
+      {
+        "name": "台灣寺廟與教會地圖・公開座標",
+        "url": "https://temple-map.chuimouplus.com/temple/龍角峰五靈公廟連江縣寺廟探索/"
+      }
+    ]
+  },
+  {
+    "id": "hualien-shengan-mother-goddess",
+    "title": "花蓮勝安宮・茅屋王母降世",
+    "category": "religion",
+    "date": null,
+    "year": 1949,
+    "city": "花蓮縣",
+    "place": "吉安鄉・勝安宮",
+    "lat": 23.9777298,
+    "lng": 121.5867004,
+    "precision": "公開廟址座標",
+    "summary": "牽亡儀式中蘇烈東相傳受王母娘娘降身，開啟地方母娘信仰。",
+    "body": "相傳一九四九年，花蓮吉安居民林金枝因丈夫過世，請來熟悉民間法術的友人舉行牽亡儀式，希望探知亡夫近況。房客蘇烈東也在場參與，期間忽然喃喃自語，眾人一時不知如何處理。後經林再添協助，蘇烈東開口傳達神諭，被信眾認為是王母娘娘降身顯聖。此後求助者漸多，翌年信徒分別建立勝安宮與慈惠堂，成為臺灣母娘信仰的重要源頭。",
+    "sources": [
+      {
+        "name": "花蓮縣文化局・花蓮勝安宮王母娘娘遶境活動",
+        "url": "https://www.hccc.gov.tw/zh-tw/CulturalHeritage/Detail/148"
+      },
+      {
+        "name": "花蓮勝安宮沿革與儀式過程",
+        "url": "https://zh.wikipedia.org/wiki/花蓮勝安宮"
+      },
+      {
+        "name": "神酷・勝安宮公開座標",
+        "url": "https://folk.tw/temples/moi_4504_%E5%8B%9D%E5%AE%89%E5%AE%AE/"
+      }
+    ]
+  },
   {
     "id": "hsinchu-xiangshan-wealth-oracle",
     "title": "香山財神廟・母娘降示迎財神",
@@ -2399,62 +2399,62 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "kaohsiung-banping-immortal-dumplings",
-  "title": "半屏山・仙人賣湯圓",
-  "category": "folklore",
-  "date": null,
-  "year": null,
-  "city": "高雄市",
-  "place": "左營區・半屏山",
-  "lat": 22.691317,
-  "lng": 120.302848,
-  "precision": "公開登山紀錄所列翠華路南步道口座標，傳說地點區域示意",
-  "summary": "仙人以免費湯圓試探人心，收知足青年為徒。",
-  "body": "相傳古時有位仙人來到高雄左營，想尋找不貪心的徒弟，便取半屏山的土石，混合蓮池潭水做成湯圓。他設攤賣湯圓，買一顆付一文錢，兩顆付兩文錢，吃三顆反而免費。許多人都選擇免費的三顆，唯獨一名青年天天買兩顆，照價付錢。仙人認為青年懂得知足，遂收他為徒，帶他升天。被眾人吃掉的土石則不再復原，這便是民間解釋半屏山缺去半邊的傳說。",
-  "sources": [
-    {
-      "name": "左營考古趣・半屏山自然公園傳說",
-      "url": "https://kstown.chukps.kh.edu.tw/route/ni/junine.aspx"
-    },
-    {
-      "name": "高雄旅遊網・半屏山自然公園",
-      "url": "https://khh.travel/zh-tw/attractions/detail/158/"
-    },
-    {
-      "name": "半屏山健行紀錄・南步道口座標",
-      "url": "https://impoca.com/banpingshan/"
-    }
-  ]
-},
-{
-  "id": "taoyuan-ganquan-stone-guanyin",
-  "title": "觀音甘泉寺・石佛與靈泉",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "桃園市",
-  "place": "觀音區・甘泉寺",
-  "lat": 25.03707,
-  "lng": 121.081593,
-  "precision": "公開廟址座標，非傳說拾石位置",
-  "summary": "農夫拾得天然石佛，居民相傳泉水顯靈，形成甘泉寺信仰。",
-  "body": "相傳清代桃園觀音溪畔，一名黃姓農夫耕作返家時，拾得一塊形似觀音菩薩的天然石頭。附近居民視為祥瑞，搭建草庵奉祀，稱為石觀音。後來有居民自稱得到神明指示，說拾石處的泉水具有神效。恰逢一名庄民重病，飲泉後據說逐漸康復，消息傳開，信眾紛紛前來祈求平安。廟宇後來改稱甘泉寺，石觀音也成為地方名稱的由來。",
-  "sources": [
-    {
-      "name": "桃園在地化課程・甘泉寺",
-      "url": "https://tlc.tyc.edu.tw/temples/ganquan-temple/"
-    },
-    {
-      "name": "甘泉寺官方網站",
-      "url": "https://www.ganquan-temple.org.tw/"
-    },
-    {
-      "name": "甘泉寺公開座標",
-      "url": "https://infokontak.com/zh/%E7%94%98%E6%B3%89%E5%AF%BA_%28%E6%A1%83%E5%9C%92%E5%B8%82%29"
-    }
-  ]
-},
+  {
+    "id": "kaohsiung-banping-immortal-dumplings",
+    "title": "半屏山・仙人賣湯圓",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "左營區・半屏山",
+    "lat": 22.691317,
+    "lng": 120.302848,
+    "precision": "公開登山紀錄所列翠華路南步道口座標，傳說地點區域示意",
+    "summary": "仙人以免費湯圓試探人心，收知足青年為徒。",
+    "body": "相傳古時有位仙人來到高雄左營，想尋找不貪心的徒弟，便取半屏山的土石，混合蓮池潭水做成湯圓。他設攤賣湯圓，買一顆付一文錢，兩顆付兩文錢，吃三顆反而免費。許多人都選擇免費的三顆，唯獨一名青年天天買兩顆，照價付錢。仙人認為青年懂得知足，遂收他為徒，帶他升天。被眾人吃掉的土石則不再復原，這便是民間解釋半屏山缺去半邊的傳說。",
+    "sources": [
+      {
+        "name": "左營考古趣・半屏山自然公園傳說",
+        "url": "https://kstown.chukps.kh.edu.tw/route/ni/junine.aspx"
+      },
+      {
+        "name": "高雄旅遊網・半屏山自然公園",
+        "url": "https://khh.travel/zh-tw/attractions/detail/158/"
+      },
+      {
+        "name": "半屏山健行紀錄・南步道口座標",
+        "url": "https://impoca.com/banpingshan/"
+      }
+    ]
+  },
+  {
+    "id": "taoyuan-ganquan-stone-guanyin",
+    "title": "觀音甘泉寺・石佛與靈泉",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "桃園市",
+    "place": "觀音區・甘泉寺",
+    "lat": 25.03707,
+    "lng": 121.081593,
+    "precision": "公開廟址座標，非傳說拾石位置",
+    "summary": "農夫拾得天然石佛，居民相傳泉水顯靈，形成甘泉寺信仰。",
+    "body": "相傳清代桃園觀音溪畔，一名黃姓農夫耕作返家時，拾得一塊形似觀音菩薩的天然石頭。附近居民視為祥瑞，搭建草庵奉祀，稱為石觀音。後來有居民自稱得到神明指示，說拾石處的泉水具有神效。恰逢一名庄民重病，飲泉後據說逐漸康復，消息傳開，信眾紛紛前來祈求平安。廟宇後來改稱甘泉寺，石觀音也成為地方名稱的由來。",
+    "sources": [
+      {
+        "name": "桃園在地化課程・甘泉寺",
+        "url": "https://tlc.tyc.edu.tw/temples/ganquan-temple/"
+      },
+      {
+        "name": "甘泉寺官方網站",
+        "url": "https://www.ganquan-temple.org.tw/"
+      },
+      {
+        "name": "甘泉寺公開座標",
+        "url": "https://infokontak.com/zh/%E7%94%98%E6%B3%89%E5%AF%BA_%28%E6%A1%83%E5%9C%92%E5%B8%82%29"
+      }
+    ]
+  },
   {
     "id": "taichung-dajia-mazu-lin",
     "title": "大甲鎮瀾宮・林家媽祖顯靈",
@@ -2504,6 +2504,34 @@ window.ATLAS_EVENTS = [
       {
         "name": "臺灣蹓蹓・廟址座標",
         "url": "https://www.taiwan66.com.tw/panoramas/detail/712"
+      }
+    ]
+  },
+  {
+    "id": "fengshan-longshan-incense",
+    "title": "鳳山龍山寺・石榴樹香火發光",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "鳳山區・龍山寺",
+    "lat": 22.620778,
+    "lng": 120.362028,
+    "precision": "龍山寺公共地標座標，非古井精確位置",
+    "summary": "先民遺落的觀音香火袋據傳夜間發光，居民遂迎奉香火並雕刻開基神像。",
+    "body": "相傳清代康熙年間，一名福建移民攜帶安海龍山寺的觀音香火渡臺，途經鳳山一口古井，為了取水解渴，暫將香火袋掛在井邊石榴樹上，離開時卻忘了取回。入夜後，附近居民發現樹上香火袋竟然發出光芒，認為是觀音菩薩顯靈，於是迎奉香火，又取石榴樹枝雕成兩尊觀音像，建寺祭祀。兩尊開基神像據載仍保存於寺中，這段建寺傳說並非確證史實。",
+    "sources": [
+      {
+        "name": "台灣好廟網・鳳山龍山寺沿革",
+        "url": "https://temples.tw/t/fd1b4ef"
+      },
+      {
+        "name": "高雄市政府觀光局・鳳山龍山寺",
+        "url": "https://khh.travel/zh-tw/attractions/detail/153/"
+      },
+      {
+        "name": "英文維基百科・廟址座標",
+        "url": "https://en.wikipedia.org/wiki/Fengshan_Longshan_Temple"
       }
     ]
   }
