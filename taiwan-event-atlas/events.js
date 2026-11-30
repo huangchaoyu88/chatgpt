@@ -2398,5 +2398,33 @@ window.ATLAS_EVENTS = [
         "url": "https://www.taiwan66.com.tw/panoramas/detail/667"
       }
     ]
-  }
+  },
+{
+  "id": "kaohsiung-banping-immortal-dumplings",
+  "title": "半屏山・仙人賣湯圓",
+  "category": "folklore",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "左營區・半屏山",
+  "lat": 22.691317,
+  "lng": 120.302848,
+  "precision": "公開登山紀錄所列翠華路南步道口座標，傳說地點區域示意",
+  "summary": "仙人以免費湯圓試探人心，收知足青年為徒。",
+  "body": "相傳古時有位仙人來到高雄左營，想尋找不貪心的徒弟，便取半屏山的土石，混合蓮池潭水做成湯圓。他設攤賣湯圓，買一顆付一文錢，兩顆付兩文錢，吃三顆反而免費。許多人都選擇免費的三顆，唯獨一名青年天天買兩顆，照價付錢。仙人認為青年懂得知足，遂收他為徒，帶他升天。被眾人吃掉的土石則不再復原，這便是民間解釋半屏山缺去半邊的傳說。",
+  "sources": [
+    {
+      "name": "左營考古趣・半屏山自然公園傳說",
+      "url": "https://kstown.chukps.kh.edu.tw/route/ni/junine.aspx"
+    },
+    {
+      "name": "高雄旅遊網・半屏山自然公園",
+      "url": "https://khh.travel/zh-tw/attractions/detail/158/"
+    },
+    {
+      "name": "半屏山健行紀錄・南步道口座標",
+      "url": "https://impoca.com/banpingshan/"
+    }
+  ]
+}
 ];
