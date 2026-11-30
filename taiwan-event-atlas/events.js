@@ -2374,5 +2374,29 @@ window.ATLAS_EVENTS = [
         "url": "https://en.wikipedia.org/wiki/Baishatun_Mazu_Pilgrimage"
       }
     ]
+  },
+  {
+    "id": "chiayi-xingang-boat-mazu",
+    "title": "新港奉天宮・船仔媽神示留駐",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "新港鄉・奉天宮",
+    "lat": 23.556531,
+    "lng": 120.347864,
+    "precision": "臺灣蹓蹓公開廟址座標，非昔日笨港降示位置",
+    "summary": "船戶迎請媽祖渡海，相傳神明指示留駐笨港。",
+    "body": "相傳明朝年間，船戶劉定國為求渡海平安，從湄洲迎請媽祖神像隨船來臺。船行至笨港時，媽祖降示願意留在當地，居民便輪流供奉這尊隨船而來的神像，稱為船仔媽。後來居民集資建廟，將神像安奉其中。隨著聚落遷移，僧人景端護送神像及文物前往蔴園寮，地方人士再捐地興建奉天宮。這段神示留駐的傳說，成為新港開臺媽祖信仰的由來。",
+    "sources": [
+      {
+        "name": "國家文化資產網・新港奉天宮天上聖母元宵遶境",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/folklore/20100823000002"
+      },
+      {
+        "name": "臺灣蹓蹓・新港奉天宮",
+        "url": "https://www.taiwan66.com.tw/panoramas/detail/667"
+      }
+    ]
   }
 ];
