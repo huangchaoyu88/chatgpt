@@ -2314,5 +2314,33 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/8ade9af2-6af0-404a-afac-5d32335a3a9e/index.html"
       }
     ]
+  },
+  {
+    "id": "hualien-meilun-alikakay",
+    "title": "美崙山阿里嘎該・海神授法",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "花蓮縣",
+    "place": "花蓮市・美崙山",
+    "lat": 23.99,
+    "lng": 121.61,
+    "precision": "美崙山所在花蓮市北段區域概略示意，非神話事件精確位置",
+    "summary": "巨人騷擾部落，長者夢得海神指點，傳說與漁祭起源相連。",
+    "body": "阿美族與撒奇萊雅族流傳，美崙山昔日住著善於變化的巨人阿里嘎該，常以法術騷擾部落。族人數度抵抗仍無法取勝，長者卡讓遂到海邊思索對策，夢中得到海神卡蜜德指點，改用祭儀中的箭形法器迎敵。巨人終於求饒，卡讓答應放過他們。相傳巨人離開陸地前，允諾族人若依約祭祀，便能得到豐富漁獲。這是解釋部分阿美族漁祭由來的神話版本。",
+    "sources": [
+      {
+        "name": "花蓮縣文化局・阿里嘎該特展",
+        "url": "https://document.hccc.gov.tw/enews/201807/files/assets/common/downloads/publication.pdf"
+      },
+      {
+        "name": "阿里嘎蓋・卡蜜德版本",
+        "url": "https://zh.wikipedia.org/wiki/阿里嘎蓋"
+      },
+      {
+        "name": "花蓮縣環保局・環抱美世界生命之河美崙溪",
+        "url": "https://www.hlepb.gov.tw/commission/wpegt108/story/環抱美世界-生命之河美崙溪.pdf"
+      }
+    ]
   }
 ];
