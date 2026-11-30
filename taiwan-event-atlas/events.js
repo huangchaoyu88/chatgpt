@@ -2606,5 +2606,33 @@ window.ATLAS_EVENTS = [
         "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19850819000093"
       }
     ]
+  },
+  {
+    "id": "chiayi-bantian-ziyun-guanyin-dream",
+    "title": "半天岩紫雲寺・三媽託夢選址",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "番路鄉・半天岩紫雲寺",
+    "lat": 23.4623,
+    "lng": 120.5953,
+    "precision": "依高速公路資訊網公開景點座標，為現今寺廟位置，非傳說草寮確切位置",
+    "summary": "相傳老僧攜觀音像渡臺，經神明託夢指引，在半天岩搭草寮奉祀，逐漸形成寺院。",
+    "body": "相傳一位老和尚攜帶被稱為三媽的觀音像渡海來臺，想尋覓供奉的地方。他先後經過火山與赤山，卻屢次夢見三媽示意不可停留。直到來到半天岩歇息，才獲神明指示在此安居。和尚便搭起草寮供奉觀音，附近村民得知後，遇到孩子身體不適便前來祈求，據說十分靈驗。隨著信眾增加，村民以竹材擴建，又添置瓦頂，逐漸形成寺院。此為廟方記載的創寺傳說。",
+    "sources": [
+      {
+        "name": "半天岩紫雲寺・創寺傳說",
+        "url": "https://www.ziyunsi.org.tw/about.html"
+      },
+      {
+        "name": "文化部國家文化資產網・半天巖紫雲寺",
+        "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/19851127000039"
+      },
+      {
+        "name": "高速公路資訊網・景點座標",
+        "url": "https://www.1968services.tw/travel/C1_A15010800H_000096"
+      }
+    ]
   }
 ];
