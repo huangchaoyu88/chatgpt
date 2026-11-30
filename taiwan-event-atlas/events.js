@@ -2755,5 +2755,33 @@ window.ATLAS_EVENTS = [
         "url": "https://matsumemory.tw/articles/28493"
       }
     ]
+  },
+  {
+    "id": "taitung-green-island-sleeping-beauty",
+    "title": "綠島睡美人岩・情侶化石",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "臺東縣",
+    "place": "綠島鄉・海參坪",
+    "lat": 22.65502,
+    "lng": 121.50952,
+    "precision": "觀光署開放資料景點座標",
+    "summary": "旅遊文獻記載一對戀人觸怒神仙而化為海岸奇岩的傳說。",
+    "body": "綠島海參坪有兩座形似女子與小狗的奇岩。旅遊文獻記載一種傳說，兩者原是一對相愛的戀人，因冒犯神仙而遭受懲罰，雙雙化成岩石，從此留在島上，無法恢復原來的模樣。另有版本說女子受到女巫施咒而長眠，小狗則一直守候在她身旁。兩種說法皆無確切年代，屬景觀傳說；實際岩形則與火山活動及海岸侵蝕有關。",
+    "sources": [
+      {
+        "name": "台灣觀光協會旅遊刊物，第28頁",
+        "url": "https://www.tva.org.tw/Upload/202509251041268453120.pdf#page=28"
+      },
+      {
+        "name": "觀光署東部海岸國家風景區管理處景點開放資料",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_a15010100h_000098"
+      },
+      {
+        "name": "臺東縣政府交通及觀光發展處・睡美人岩",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376540000a_001292"
+      }
+    ]
   }
 ];
