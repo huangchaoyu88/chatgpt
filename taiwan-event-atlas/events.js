@@ -2534,5 +2534,29 @@ window.ATLAS_EVENTS = [
         "url": "https://en.wikipedia.org/wiki/Fengshan_Longshan_Temple"
       }
     ]
+  },
+  {
+    "id": "qinbi-iron-frog",
+    "title": "芹壁鐵甲元帥・蛙神掌雨",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "連江縣",
+    "place": "北竿鄉・芹壁境天后宮",
+    "lat": 26.22,
+    "lng": 119.98,
+    "precision": "馬祖記憶庫所列約略座標",
+    "summary": "古閩越蛙神信仰相傳源於蛙鳴預告降雨，後尊為鐵甲元帥，成為芹壁守護神。",
+    "body": "相傳古閩越居民耕作時，發現青蛙鳴叫往往預告雷雨將至，而雨水能滋養田間稻秧，於是相信蛙神具有掌管風雨與收成的神力。由於蛙與甲在福州話中讀音相近，加上蛙身呈鐵黑色，遂尊稱祂為鐵甲將軍。民間又傳玉皇大帝授予神階，將其封為鐵甲元帥。這項信仰流傳至馬祖北竿芹壁，村民在天后宮奉祀蛙神，並於農曆二月二十二日慶祝其聖誕。",
+    "sources": [
+      {
+        "name": "馬祖記憶庫・北竿芹壁境天后宮",
+        "url": "https://matsumemory.tw/articles/20434"
+      },
+      {
+        "name": "馬祖日報・芹壁守護神鐵甲元帥",
+        "url": "https://www.matsu-news.gov.tw/news/article/236447"
+      }
+    ]
   }
 ];
