@@ -2258,5 +2258,33 @@ window.ATLAS_EVENTS = [
       "url": "https://temple-map.chuimouplus.com/temple/龍角峰五靈公廟連江縣寺廟探索/"
     }
   ]
+},
+{
+  "id": "hualien-shengan-mother-goddess",
+  "title": "花蓮勝安宮・茅屋王母降世",
+  "category": "religion",
+  "date": null,
+  "year": 1949,
+  "city": "花蓮縣",
+  "place": "吉安鄉・勝安宮",
+  "lat": 23.9777298,
+  "lng": 121.5867004,
+  "precision": "公開廟址座標",
+  "summary": "牽亡儀式中蘇烈東相傳受王母娘娘降身，開啟地方母娘信仰。",
+  "body": "相傳一九四九年，花蓮吉安居民林金枝因丈夫過世，請來熟悉民間法術的友人舉行牽亡儀式，希望探知亡夫近況。房客蘇烈東也在場參與，期間忽然喃喃自語，眾人一時不知如何處理。後經林再添協助，蘇烈東開口傳達神諭，被信眾認為是王母娘娘降身顯聖。此後求助者漸多，翌年信徒分別建立勝安宮與慈惠堂，成為臺灣母娘信仰的重要源頭。",
+  "sources": [
+    {
+      "name": "花蓮縣文化局・花蓮勝安宮王母娘娘遶境活動",
+      "url": "https://www.hccc.gov.tw/zh-tw/CulturalHeritage/Detail/148"
+    },
+    {
+      "name": "花蓮勝安宮沿革與儀式過程",
+      "url": "https://zh.wikipedia.org/wiki/花蓮勝安宮"
+    },
+    {
+      "name": "神酷・勝安宮公開座標",
+      "url": "https://folk.tw/temples/moi_4504_%E5%8B%9D%E5%AE%89%E5%AE%AE/"
+    }
+  ]
 }
 ];
