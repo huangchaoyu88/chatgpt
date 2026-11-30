@@ -2682,5 +2682,29 @@ window.ATLAS_EVENTS = [
         "url": "https://yingtingshih.com/kaohsiung-liugui-huang-xianren-engong-pavilion/"
       }
     ]
+  },
+  {
+    "id": "tongliang-floating-banyan",
+    "title": "通梁古榕・漂海神木",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "澎湖縣",
+    "place": "白沙鄉・通梁保安宮",
+    "lat": 23.65778,
+    "lng": 119.55528,
+    "precision": "通梁古榕景點位置",
+    "summary": "相傳漂抵通梁的一株樹苗，由村民栽植成今日的古榕。",
+    "body": "據澎湖國家風景區記載，相傳清康熙年間，一株樹苗自遇難商船漂流至通梁海岸，村民拾得後將它栽在保安宮前。小樹逐漸長大，枝條垂下氣根，向四周延伸，終成覆蓋廟埕的巨大樹冠，供居民與旅人歇息。今日看似成林的榕樹，其實源於同一株樹。另有廟成後才植樹的說法，因此漂海而來的身世及確切樹齡仍屬地方傳說，尚無定論。",
+    "sources": [
+      {
+        "name": "澎湖國家風景區・通梁古榕",
+        "url": "https://www.penghu-nsa.gov.tw/TravelInformationSceneryDetailC001200.aspx?Cond=46d40746-2dc0-4bf5-9d41-736200364654&Language=1028"
+      },
+      {
+        "name": "通梁古榕・位置資料",
+        "url": "https://zh.wikipedia.org/wiki/通梁古榕"
+      }
+    ]
   }
 ];
