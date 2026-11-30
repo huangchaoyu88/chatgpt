@@ -2454,5 +2454,33 @@ window.ATLAS_EVENTS = [
       "url": "https://infokontak.com/zh/%E7%94%98%E6%B3%89%E5%AF%BA_%28%E6%A1%83%E5%9C%92%E5%B8%82%29"
     }
   ]
-}
+},
+  {
+    "id": "taichung-dajia-mazu-lin",
+    "title": "大甲鎮瀾宮・林家媽祖顯靈",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺中市",
+    "place": "大甲區・鎮瀾宮",
+    "lat": 24.345341,
+    "lng": 120.623596,
+    "precision": "公開宗教場所座標，非早期林家位置",
+    "summary": "林永興迎奉湄洲媽祖，地方信眾因相信神像靈驗而合力建祠。",
+    "body": "相傳清代雍正年間，湄洲人林永興移居臺灣，從故鄉迎來媽祖神像，經大安港抵達大甲，在家中奉祀。地方居民聽聞神像靈驗，陸續前往參拜，香火日漸興盛。士紳取得林永興同意後，合力興建祠宇，讓鄉民共同敬拜。其後祠宇逐步擴建，曾稱天后宮，後以媽祖護佑海上平安的信仰改稱鎮瀾宮，成為大甲地方重要的信仰中心。",
+    "sources": [
+      {
+        "name": "臺中市大甲區公所・鎮瀾宮沿革",
+        "url": "https://dajiaart.taichung.gov.tw/1974920/1974938/1977397/1977415/2059706"
+      },
+      {
+        "name": "臺灣宗教與民俗文化平臺",
+        "url": "https://trfc.tw/temple/TWN005975"
+      },
+      {
+        "name": "台灣宗教場所資料站・座標",
+        "url": "https://religion.olc.tw/%E8%87%BA%E4%B8%AD%E5%B8%82/88728daa-31b4-4ce5-ab8d-5d12f52755f1/index.html"
+      }
+    ]
+  }
 ];
