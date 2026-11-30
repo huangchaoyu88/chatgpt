@@ -2482,5 +2482,29 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E8%87%BA%E4%B8%AD%E5%B8%82/88728daa-31b4-4ce5-ab8d-5d12f52755f1/index.html"
       }
     ]
+  },
+  {
+    "id": "nantou-zinan-guardian-snakes",
+    "title": "竹山紫南宮・雙蛇護廟",
+    "category": "religion",
+    "date": null,
+    "year": 1981,
+    "city": "南投縣",
+    "place": "竹山鎮・紫南宮",
+    "lat": 23.8171664,
+    "lng": 120.7226577,
+    "precision": "公開廟址景點座標，非蛇穴精確位置",
+    "summary": "重建廟宇時發現雙蛇，信眾視為土地公護將。",
+    "body": "相傳民國七十年，竹山紫南宮因廟舍老舊而重建，拆屋工人林昇輝發現樑柱中爬出兩條大蛇，驚慌之下打暈其中一條。村民認為牠們是土地公的護衛，趕緊阻止，並將受傷的蛇移到神座後方，後來兩蛇皆不見蹤影。據廟方傳說，工人翌日病倒，妻子聽從居民建議，備禮向土地公致歉，他才逐漸康復並返回工地。此事被信眾視為雙蛇護廟的神蹟。",
+    "sources": [
+      {
+        "name": "竹山紫南宮官方網站・蛇穴的故事",
+        "url": "https://www.xn--6kry7q182a.tw/about/about03.htm"
+      },
+      {
+        "name": "臺灣蹓蹓・廟址座標",
+        "url": "https://www.taiwan66.com.tw/panoramas/detail/712"
+      }
+    ]
   }
 ];
