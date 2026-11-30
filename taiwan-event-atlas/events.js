@@ -2426,5 +2426,33 @@ window.ATLAS_EVENTS = [
       "url": "https://impoca.com/banpingshan/"
     }
   ]
+},
+{
+  "id": "taoyuan-ganquan-stone-guanyin",
+  "title": "觀音甘泉寺・石佛與靈泉",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "觀音區・甘泉寺",
+  "lat": 25.03707,
+  "lng": 121.081593,
+  "precision": "公開廟址座標，非傳說拾石位置",
+  "summary": "農夫拾得天然石佛，居民相傳泉水顯靈，形成甘泉寺信仰。",
+  "body": "相傳清代桃園觀音溪畔，一名黃姓農夫耕作返家時，拾得一塊形似觀音菩薩的天然石頭。附近居民視為祥瑞，搭建草庵奉祀，稱為石觀音。後來有居民自稱得到神明指示，說拾石處的泉水具有神效。恰逢一名庄民重病，飲泉後據說逐漸康復，消息傳開，信眾紛紛前來祈求平安。廟宇後來改稱甘泉寺，石觀音也成為地方名稱的由來。",
+  "sources": [
+    {
+      "name": "桃園在地化課程・甘泉寺",
+      "url": "https://tlc.tyc.edu.tw/temples/ganquan-temple/"
+    },
+    {
+      "name": "甘泉寺官方網站",
+      "url": "https://www.ganquan-temple.org.tw/"
+    },
+    {
+      "name": "甘泉寺公開座標",
+      "url": "https://infokontak.com/zh/%E7%94%98%E6%B3%89%E5%AF%BA_%28%E6%A1%83%E5%9C%92%E5%B8%82%29"
+    }
+  ]
 }
 ];
