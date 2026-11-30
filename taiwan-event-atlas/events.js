@@ -2286,5 +2286,33 @@ window.ATLAS_EVENTS = [
       "url": "https://folk.tw/temples/moi_4504_%E5%8B%9D%E5%AE%89%E5%AE%AE/"
     }
   ]
-}
+},
+  {
+    "id": "hsinchu-xiangshan-wealth-oracle",
+    "title": "香山財神廟・母娘降示迎財神",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹市",
+    "place": "香山區・香山財神廟",
+    "lat": 24.766451,
+    "lng": 120.916298,
+    "precision": "公開宗教場所座標",
+    "summary": "母聖宮整修時相傳母娘降示迎請武財神鎮守財穴。",
+    "body": "據香山財神廟的信仰沿革，昔日此地原為母聖宮，因廟宇老舊，信眾準備整修，遂向主祀的母娘請示。相傳母娘降示，指出廟地位於聚財寶穴，時機已到，應迎請掌管財帛的武財神前來鎮守。信眾依照神諭奉祀趙公明，原先的母娘則移至左殿，繼續接受香火。此後廟宇以五路財神信仰聞名，這段神諭傳說也成為地方解釋主神更替的故事。",
+    "sources": [
+      {
+        "name": "玩全台灣旅遊網・香山財神廟沿革",
+        "url": "https://hc.okgo.tw/scenic/602.html"
+      },
+      {
+        "name": "香山財神廟官方網站",
+        "url": "https://www.xswt.org.tw/"
+      },
+      {
+        "name": "台灣宗教場所資料站・香山財神廟",
+        "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/8ade9af2-6af0-404a-afac-5d32335a3a9e/index.html"
+      }
+    ]
+  }
 ];
