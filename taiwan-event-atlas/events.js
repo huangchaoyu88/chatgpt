@@ -2558,5 +2558,29 @@ window.ATLAS_EVENTS = [
         "url": "https://www.matsu-news.gov.tw/news/article/236447"
       }
     ]
+  },
+  {
+    "id": "taitung-carp-hill-eyes",
+    "title": "臺東鯉魚山・寶眼失落",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "臺東縣",
+    "place": "臺東市・鯉魚山",
+    "lat": 22.75,
+    "lng": 121.14,
+    "precision": "臺東市鯉魚山所在市區概略示意，依市公所及林業保育署地標描述，非傳說事件精確位置",
+    "summary": "相傳能夠移動的鯉魚失去藏有寶物的雙眼，從此化為臺東市的山丘。",
+    "body": "據臺東市公所記載，民間相傳市區的鯉魚山原是一尾能夠行走的鯉魚，牠的眼睛所在之處藏有寶物。後來荷蘭人將眼部的寶藏挖走，鯉魚失去了雙眼，從此不能再移動，只得留在原地，成為今日的鯉魚山。這段故事以失去寶眼解釋山丘的形成。現今山上設有依魚形地勢命名的鯉首、鯉眼與鯉尾觀景平台；寶藏與鯉魚化山的情節則屬地方傳說，並非確證史實。",
+    "sources": [
+      {
+        "name": "臺東市公所・鯉魚山、舊鐵道路廊",
+        "url": "https://www.taitungcity.gov.tw/article/%E9%AF%89%E9%AD%9A%E5%B1%B1%E3%80%81%E8%88%8A%E9%90%B5%E9%81%93%E8%B7%AF%E5%BB%8A"
+      },
+      {
+        "name": "林業保育署・鯉魚山步道",
+        "url": "https://www.forest.gov.tw/0000351"
+      }
+    ]
   }
 ];
