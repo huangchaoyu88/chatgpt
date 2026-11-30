@@ -2706,5 +2706,29 @@ window.ATLAS_EVENTS = [
         "url": "https://zh.wikipedia.org/wiki/通梁古榕"
       }
     ]
+  },
+  {
+    "id": "yunlin-five-shares-koxinga-relic",
+    "title": "五股開臺尊王・神像藏指骨",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "雲林縣",
+    "place": "虎尾鎮・下湳仔震天宮（輪祀聚落之一）",
+    "lat": 23.71,
+    "lng": 120.43,
+    "precision": "虎尾鎮區域示意，非神像固定所在地；依內政部寺廟調查所載輪祀聚落標記",
+    "summary": "相傳鄭氏後人將祖先遺骨藏入神像，後由五房輪流奉祀。",
+    "body": "相傳鄭成功去世後，孫子鄭克塽將祖父遺骨遷回福建安葬，卻有一節指骨留在臺灣。鄭氏後人拾得後，把它安置在國姓公神像內，視為格外靈驗的祖先神。後來家族五房分居各地，約定輪流迎奉神像，並以農曆正月十六日為交接之日。隨著祭祀逐漸擴及各聚落，形成五股開臺尊王過爐民俗。神像內藏指骨的說法屬地方信仰傳說，並非經考證的史實。",
+    "sources": [
+      {
+        "name": "國家文化資產網・五股開臺尊王過爐",
+        "url": "https://nchdb.boch.gov.tw/city/Yunlin/assets/overview/folklore/20180606000003/"
+      },
+      {
+        "name": "內政部全國寺院宮廟基本資料調查表・震天宮",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/12.%E9%9B%B2%E6%9E%97%E7%B8%A3.pdf#page=77"
+      }
+    ]
   }
 ];
