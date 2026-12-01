@@ -2824,5 +2824,33 @@ window.ATLAS_EVENTS = [
       "url": "https://nchdb.boch.gov.tw/assets/overview/folklore/20220902000001"
     }
   ]
+},
+{
+  "id": "jiuzantou-midwife-spirit",
+  "title": "九讚頭靈感堂・產婆託夢建廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹縣",
+  "place": "橫山鄉・九讚頭靈感堂",
+  "lat": 24.716125,
+  "lng": 121.143252,
+  "precision": "依九讚頭靈感堂公開條目座標",
+  "summary": "相傳地方產婆去世後託夢請居民建廟，成為守護孩童的覡婆娘娘。",
+  "body": "相傳早年有位孤身來到九讚頭的產婆，名叫馮瑞花，平日替婦女接生，也為孩童收驚治病，深受居民敬重。她去世後，據地方居民所述，曾在夢中向鄉民表達建廟的願望，於是眾人立祠奉祀，尊稱她為覡婆娘娘。家中孩子若體弱難養，父母便祈求娘娘收為契子，盼能平安長大。每逢農曆八月初一，信眾備供祭拜，延續這段地方信仰傳說。",
+  "sources": [
+    {
+      "name": "開放博物館・橫山九讚頭靈感堂（地方文化協會解說牌紀錄）",
+      "url": "https://plaza.openmuseum.tw/muse/digi_object/06b26e4ccd6f2d253e5f1d0c7753398b"
+    },
+    {
+      "name": "玩全台灣旅遊網・九讚頭覡婆廟",
+      "url": "https://hc.okgo.tw/scenic/4031.html"
+    },
+    {
+      "name": "維基百科・九讚頭靈感堂（居民訪談轉述及座標）",
+      "url": "https://zh.wikipedia.org/wiki/九讚頭靈感堂"
+    }
+  ]
 }
 ];
