@@ -3105,5 +3105,29 @@ window.ATLAS_EVENTS = [
       "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000053"
     }
   ]
+},
+{
+  "id": "taoyuan-haihu-cat-spirit",
+  "title": "蘆竹海湖・玄天上帝收貓妖",
+  "category": "religion",
+  "date": null,
+  "year": 1981,
+  "city": "桃園市",
+  "place": "蘆竹區海湖一帶",
+  "lat": 25.1049375,
+  "lng": 121.2710887,
+  "precision": "以海湖地區公開廟宇樂天宮座標示意，非傳說發生地或玄靈宮位置",
+  "summary": "玄靈宮神蹟紀事記載海湖居民求助玄天上帝收服貓妖的傳說。",
+  "body": "據蘆竹玄靈宮的神蹟紀事，相傳一九八一年間，海湖地方出現貓妖作怪的傳聞，居民認為有孩童受到貓靈附身，因而感到不安。為了平息異象，信眾向玄天上帝求助。故事說，上帝藉乩士降駕，前往海湖處理此事，終於收服作亂的貓妖，居民也重新過上安穩的生活。廟方將此事記為神明護佑鄉里的事蹟，屬宗教信仰傳說，並非經證實的超自然事件。",
+  "sources": [
+    {
+      "name": "蘆竹玄靈宮・神蹟紀事",
+      "url": "https://www.twslg.com/"
+    },
+    {
+      "name": "萬神錄・桃園樂天宮（海湖區域座標參考）",
+      "url": "https://god.novice.tw/temple/%E6%A1%83%E5%9C%92%E6%A8%82%E5%A4%A9%E5%AE%AE-%E6%A1%83%E5%9C%92%E5%B8%82%E8%98%86%E7%AB%B9%E5%8D%80"
+    }
+  ]
 }
 ];
