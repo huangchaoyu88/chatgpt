@@ -2876,5 +2876,33 @@ window.ATLAS_EVENTS = [
       "url": "https://www.taoismmedia.com/南投松柏嶺受天宮神威顯赫-全臺玄天上帝進香中心/"
     }
   ]
-}
+},
+  {
+    "id": "penghu-wanjun-well-matsu",
+    "title": "馬公萬軍井・施琅祈神湧泉",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "澎湖縣",
+    "place": "馬公市・施公祠前萬軍井",
+    "lat": 23.5646,
+    "lng": 119.562,
+    "precision": "依施公祠公開座標，鄰近井址示意",
+    "summary": "相傳施琅向媽祖祈水而得甘泉，惟井址與傳說的關聯有文史爭議。",
+    "body": "相傳清代水師提督施琅率軍來到澎湖，因官兵飲水不足，便向天上聖母祈求協助。據地方流傳的故事，祈禱後井中湧出甘泉，水量足以供應大批軍士，因而留下萬軍井的名稱。如今馬公施公祠前的小井仍以此名為人所知，並列為文化資產。然而文史研究者指出，真正的師泉井可能位於福建平海，澎湖井址與故事的關聯仍有爭議，故此處記錄的是地方信仰傳說。",
+    "sources": [
+      {
+        "name": "交通部觀光署・萬軍井",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_a15010200h_000086"
+      },
+      {
+        "name": "澎湖時空旅人軍事體驗・萬軍井文史辨析",
+        "url": "https://penghu-warstory.com/DigitalCollection/Detail/113"
+      },
+      {
+        "name": "施公祠公開座標",
+        "url": "https://en.wikipedia.org/wiki/Shigong_Temple"
+      }
+    ]
+  }
 ];
