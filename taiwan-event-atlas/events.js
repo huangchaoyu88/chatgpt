@@ -2973,5 +2973,33 @@ window.ATLAS_EVENTS = [
       "url": "https://folk.tw/temples/moi_1678_%E5%A4%A9%E7%8E%8B%E5%AE%AE/"
     }
   ]
-}
+},
+  {
+    "id": "taitung-tianhou-prayer",
+    "title": "臺東天后宮・媽祖觀音護軍傳說",
+    "category": "religion",
+    "date": null,
+    "year": 1888,
+    "city": "臺東縣",
+    "place": "臺東市・臺東天后宮",
+    "lat": 22.75724,
+    "lng": 121.154999,
+    "precision": "公開宗教場所座標，標記現址而非傳說發生地",
+    "summary": "清代官兵將脫困歸功於媽祖與觀音庇佑，張兆連因而倡建天后宮。",
+    "body": "據臺東天后宮的文化資產沿革，一八八八年，清軍在埤南陷入困境，官兵向媽祖與觀音祈求庇護。約半個月後援軍抵達，困局解除。提督張兆連等人相信兩位神明曾施以援助，翌年捐出俸銀倡議建廟，至一八九一年完成，並獲光緒皇帝賜匾。昔日廟址位於今日東禪寺一帶，後來才遷至中華路。神明護佑之說屬建廟信仰傳說。",
+    "sources": [
+      {
+        "name": "國家文化資產網・臺東天后宮",
+        "url": "https://nchdb.boch.gov.tw/city/taitung/assets/overview/historicalBuilding/20031231000003/"
+      },
+      {
+        "name": "臺東縣政府・臺東天后宮",
+        "url": "https://culture.taitung.gov.tw/voice/tccattt"
+      },
+      {
+        "name": "台灣宗教場所資料站・座標",
+        "url": "https://religion.olc.tw/%E8%87%BA%E6%9D%B1%E7%B8%A3/ec5a4761-bc1f-4456-968f-495d7022ba43/index.html"
+      }
+    ]
+  }
 ];
