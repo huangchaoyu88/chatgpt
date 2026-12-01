@@ -2929,5 +2929,25 @@ window.ATLAS_EVENTS = [
       "url": "https://yingtingshih.com/2020-07-10-2796/"
     }
   ]
+},
+{
+  "id": "beigan-tangqi-tian-du-fire-qilin",
+  "title": "北竿信德堂・火麒麟與不焚神像",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "北竿鄉・塘岐信德堂探花府",
+  "lat": 26.22,
+  "lng": 120,
+  "precision": "馬祖記憶庫公布之概略座標",
+  "summary": "塘岐相傳火麒麟現身預示火厄，田都元帥神像卻在火中保存。",
+  "body": "相傳清末民初，福建少年徐德興因敬慕田都元帥，將戲班供奉的神像帶回，後轉交袁姓姊夫家。袁家遷居北竿塘岐時，也迎神渡海奉祀。二十世紀六十年代某夜，村民據說看見通體火紅的神獸掠過天空，認為是預示火厄的火麒麟。三日後袁宅遭火焚毀，元帥神像卻僅被燻黑，未受損壞。重建後地方另塑神像奉祀，此為塘岐信仰傳說。",
+  "sources": [
+    {
+      "name": "馬祖記憶庫・北竿塘岐境信德堂探花府",
+      "url": "https://matsumemory.tw/articles/20423"
+    }
+  ]
 }
 ];
