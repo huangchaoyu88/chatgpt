@@ -2949,5 +2949,29 @@ window.ATLAS_EVENTS = [
       "url": "https://matsumemory.tw/articles/20423"
     }
   ]
+},
+{
+  "id": "keelung-tianwang-stone-face",
+  "title": "基隆天王宮・石壁托塔神人",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "基隆市",
+  "place": "仁愛區・天王宮",
+  "lat": 25.124443,
+  "lng": 121.751587,
+  "precision": "公開宗教場所資料座標，標記廟宇而非顯靈位置",
+  "summary": "山壁天然人面受到居民奉祀，後因婦人見到托塔神人的傳說而定名天王宮。",
+  "body": "據天王宮沿革，一九六七年基隆居民發現山腰岩壁形似人面，因有人祈求後自述靈驗，便尊稱石頭公。信徒開闢山路，在岩壁前搭建木屋供人祭拜。數年後，相傳一名婦人清晨望向岩壁，見到身穿甲冑、手持寶塔的神人發光現身，隨後消失。居民請教佛教人士並查閱典籍，再向石頭公求問，認定是托塔天王李靖，遂將廟宇定名天王宮。此為廟方信仰傳說。",
+  "sources": [
+    {
+      "name": "內政部・基隆市99年寺院宮廟基本資料調查表",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/01.%E5%9F%BA%E9%9A%86%E5%B8%82-99%E5%B9%B4%E8%AA%BF%E6%9F%A5%E5%AF%BA%E9%99%A2%E5%AE%AE%E5%BB%9F%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99.pdf#page=51"
+    },
+    {
+      "name": "神酷・基隆天王宮沿革與座標",
+      "url": "https://folk.tw/temples/moi_1678_%E5%A4%A9%E7%8E%8B%E5%AE%AE/"
+    }
+  ]
 }
 ];
