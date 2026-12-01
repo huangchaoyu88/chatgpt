@@ -3029,5 +3029,25 @@ window.ATLAS_EVENTS = [
         "url": "https://aed.knowhou.com/6658/"
       }
     ]
+  },
+  {
+    "id": "hsinchu-chenghuang-rain-plaque",
+    "title": "新竹都城隍・祈雨與金門保障御匾",
+    "category": "religion",
+    "date": null,
+    "year": 1887,
+    "city": "新竹市",
+    "place": "北區・新竹都城隍廟",
+    "lat": 24.80449,
+    "lng": 120.96588,
+    "precision": "內政部宗教文化地圖公布之廟宇座標",
+    "summary": "知縣方祖蔭向三位神明祈雨，據信應驗後奏請朝廷賜匾。",
+    "body": "清光緒十三年，新竹久旱不雨，知縣方祖蔭為求甘霖，向城隍廟的城隍、龍王廟的龍王及竹蓮寺的觀音祈禱。據內政部宗教文化資料記載，祈雨後果然降雨，方祖蔭認為神明顯靈，遂請巡撫劉銘傳向朝廷奏報。翌年光緒皇帝頒賜金門保障匾額，至今仍懸於城隍廟正殿。這段祈雨靈驗的故事反映清代地方官員與民間共同敬神的信仰傳統。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・新竹都城隍廟（祈雨沿革及座標）",
+        "url": "https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=9"
+      }
+    ]
   }
 ];
