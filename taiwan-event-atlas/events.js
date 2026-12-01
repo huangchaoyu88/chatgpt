@@ -3049,5 +3049,33 @@ window.ATLAS_EVENTS = [
         "url": "https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=9"
       }
     ]
+  },
+  {
+    "id": "changhua-wende-hanlin",
+    "title": "白沙坑文德宮・殿試白髮老翁",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "花壇鄉・白沙坑文德宮",
+    "lat": 24.0429504,
+    "lng": 120.5474399,
+    "precision": "萬神錄公開廟宇座標，非傳說發生地",
+    "summary": "相傳曾維楨赴京應試，土地公化為老翁護佑，因而獲賜官帽。",
+    "body": "相傳清道光年間，彰化白沙坑士子曾維楨赴京應試，為求平安，隨身攜帶家鄉土地公的香火。皇帝召見新科翰林時，忽見曾維楨身後有一白髮老人，轉眼卻不見蹤影。皇帝詢問緣故，曾維楨說明自己並未帶人入殿，只帶了神明香火。皇帝遂相信土地公顯靈，傳說因此賜予神明翰林官階及烏紗帽。文德宮至今仍供奉戴官帽的土地公，此為地方信仰傳說。",
+    "sources": [
+      {
+        "name": "彰化縣白沙國小・彰化遶GO讚課程教材",
+        "url": "https://bsps.chc.edu.tw/laravel-filemanager/files/1/%E5%BD%B0%E5%8C%96%E9%81%8AGO%E8%AE%9A%21%E4%B8%80%E5%B9%B4%E7%B4%9A%E6%95%99%E5%AD%B8%E8%A8%88%E7%95%AB%28%E4%B8%8A%E4%B8%8B%E5%AD%B8%E6%9C%9F%29.pdf#page=25"
+      },
+      {
+        "name": "彰化縣政府觀光開放資料",
+        "url": "https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_376470000a_000399"
+      },
+      {
+        "name": "萬神錄・文德宮座標",
+        "url": "https://god.novice.tw/temple/%E5%BD%B0%E5%8C%96%E8%8A%B1%E5%A3%87%E7%99%BD%E6%B2%99%E5%9D%91%E6%96%87%E5%BE%B7%E5%AE%AE-%E5%BD%B0%E5%8C%96%E7%B8%A3%E8%8A%B1%E5%A3%87%E9%84%89"
+      }
+    ]
   }
 ];
