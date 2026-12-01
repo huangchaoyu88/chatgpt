@@ -2852,5 +2852,29 @@ window.ATLAS_EVENTS = [
       "url": "https://zh.wikipedia.org/wiki/九讚頭靈感堂"
     }
   ]
+},
+{
+  "id": "songboling-shoutian-elder",
+  "title": "松柏嶺受天宮・白鬚老翁訂神像",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "南投縣",
+  "place": "名間鄉・松柏嶺受天宮",
+  "lat": 23.831803,
+  "lng": 120.6309216,
+  "precision": "依公開地圖受天宮位置",
+  "summary": "相傳玄天上帝化為老翁訂製神像，指示居民迎回奉祀。",
+  "body": "相傳福建移民來到松柏坑開墾，將玄天上帝香火供奉於草寮。移民遷走後，附近居民夜間常見寮中發光，便集資立祠。清乾隆年間，玄天上帝又藉乩童指示建廟吉地，後來化作白鬚老翁，親赴雕刻店訂製三尊神像，再指示鄉民迎回。居民感念神恩，商議擴建廟宇，依神示取名受天宮。這段神像來歷屬地方宗教傳說，並非可證實的神蹟。",
+  "sources": [
+    {
+      "name": "參山國家風景區管理處・受天宮",
+      "url": "https://www.trimt-nsa.gov.tw/zh-tw/attraction/109/"
+    },
+    {
+      "name": "中華道教傳媒・受天宮沿革",
+      "url": "https://www.taoismmedia.com/南投松柏嶺受天宮神威顯赫-全臺玄天上帝進香中心/"
+    }
+  ]
 }
 ];
