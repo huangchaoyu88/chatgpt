@@ -3001,5 +3001,33 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E8%87%BA%E6%9D%B1%E7%B8%A3/ec5a4761-bc1f-4456-968f-495d7022ba43/index.html"
       }
     ]
+  },
+  {
+    "id": "kinmen-li-guangqian-double-temple",
+    "title": "西浦頭李光前將軍廟・託夢另建新廟",
+    "category": "religion",
+    "date": null,
+    "year": 2004,
+    "city": "金門縣",
+    "place": "金寧鄉・李光前將軍廟",
+    "lat": 24.468459,
+    "lng": 118.316832,
+    "precision": "公開AED場所座標，標記廟宇而非託夢地點",
+    "summary": "地方傳說將軍託夢表示廟內空間不足，居民因而另建廟宇。",
+    "body": "金門西浦頭居民奉祀李光前將軍，視其為地方守護神。相傳二〇〇四年普渡法會結束後，一名村民夢見將軍，得知廟內聚集許多受祭祀的英靈，已無足夠空間。後來又有將軍藉乩童表達無處安身的說法，居民遂在原廟對面另建廟宇，形成兩廟隔路相望的景象。地方每年仍舉行祭典，紀念將軍與其他英靈。此為民間信仰傳說。",
+    "sources": [
+      {
+        "name": "NOWnews保庇網・將軍廟託夢傳說（引金門國家公園資料）",
+        "url": "https://www.nownews.com/amp/news/5622971"
+      },
+      {
+        "name": "臺灣宗教與民俗文化平臺・李光前將軍廟",
+        "url": "https://trfc.tw/temple/TWN012571"
+      },
+      {
+        "name": "全台AED位置查詢網・廟宇座標",
+        "url": "https://aed.knowhou.com/6658/"
+      }
+    ]
   }
 ];
