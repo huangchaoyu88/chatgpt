@@ -2804,5 +2804,25 @@ window.ATLAS_EVENTS = [
       "url": "https://cabkc.kinmen.gov.tw/uploads/cabkc/files/201812/882f2606-5376-4011-a742-41570dc15277.pdf#page=54"
     }
   ]
+},
+{
+  "id": "donggang-gongming-five-deities",
+  "title": "東港共明堂・井中魂魄受封五毒大神",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "東港鎮・共明堂",
+  "lat": 22.464,
+  "lng": 120.45,
+  "precision": "沿用東港迎王條目之區域座標，非共明堂精確廟址",
+  "summary": "相傳五福大帝留在井中的魂魄由劉部宣靈公收回天庭，受封為五毒大神。",
+  "body": "民間相傳，五福大帝得道升天後，各有一縷魂魄留在井中。玉皇上帝擔心這些魂魄擾亂人間，便命修習道法的劉部宣靈公下凡，將它們帶回天庭，再冊封為五毒大神，掌管驅除疫病之事。地方舉行平安祭典時，信眾須請劉部宣靈公代為向天庭請旨，迎請諸神下凡。東港共明堂亦傳承五毒大神信仰，並以藝陣呈現相關神祇，此為民俗傳說。",
+  "sources": [
+    {
+      "name": "文化部國家文化資產網・東港共明堂欽點五毒大神",
+      "url": "https://nchdb.boch.gov.tw/assets/overview/folklore/20220902000001"
+    }
+  ]
 }
 ];
