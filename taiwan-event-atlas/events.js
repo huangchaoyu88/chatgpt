@@ -3077,5 +3077,33 @@ window.ATLAS_EVENTS = [
         "url": "https://god.novice.tw/temple/%E5%BD%B0%E5%8C%96%E8%8A%B1%E5%A3%87%E7%99%BD%E6%B2%99%E5%9D%91%E6%96%87%E5%BE%B7%E5%AE%AE-%E5%BD%B0%E5%8C%96%E7%B8%A3%E8%8A%B1%E5%A3%87%E9%84%89"
       }
     ]
-  }
+  },
+{
+  "id": "chiayi-fuan-king-couplet",
+  "title": "嘉義福安舘・王爺借農夫題聯",
+  "category": "religion",
+  "date": null,
+  "year": 1820,
+  "city": "嘉義市",
+  "place": "諸羅城舊城區",
+  "lat": 23.478389,
+  "lng": 120.454,
+  "precision": "以既有嘉義城隍廟座標示意諸羅舊城區，非爭道確切地點或福安舘現址",
+  "summary": "相傳李府大王借農夫降乩題聯，令縣令讓道，成為王爺祭典故。",
+  "body": "相傳清嘉慶二十五年，南鯤鯓李府大王出巡諸羅城，途中遇上縣令的轎隊，雙方因誰應讓路而僵持。王爺遂借一名不識字的農夫降乩，以鋤頭在地面題出對聯。縣令無法接出下聯，對農夫忽然展現的才學感到折服，便下轎讓路，恭送神轎入城。嘉義福安舘後來以這段典故舉辦王爺祭，迎請祖廟神尊重返諸羅，延續徒步進香傳統。此為地方信仰傳說。",
+  "sources": [
+    {
+      "name": "焦點時報・福安舘王爺祭典故",
+      "url": "https://focus.586.com.tw/2019/09/16/p92952/"
+    },
+    {
+      "name": "代天巡府福安舘・歷史沿革",
+      "url": "https://www.cyfuan.com/fuan-history"
+    },
+    {
+      "name": "嘉義市政府・國定古蹟嘉義城隍廟",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000053"
+    }
+  ]
+}
 ];
