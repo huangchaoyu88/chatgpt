@@ -3221,5 +3221,29 @@ window.ATLAS_EVENTS = [
         "url": "https://temple-map.chuimouplus.com/temple/%E5%8A%89%E4%BB%99%E5%A7%91%E5%BB%9F%E9%9B%B2%E6%9E%97%E7%B8%A3%E5%AF%BA%E5%BB%9F%E6%8E%A2%E7%B4%A2-2/"
       }
     ]
+  },
+  {
+    "id": "zhushan-lianxing-black-mazu",
+    "title": "竹山連興宮・黑面媽祖不願回駕",
+    "category": "religion",
+    "date": null,
+    "year": 1912,
+    "city": "南投縣",
+    "place": "竹山鎮・連興宮",
+    "lat": 23.756058,
+    "lng": 120.684776,
+    "precision": "現存廟宇位置（台灣宗教場所資料站）",
+    "summary": "社寮黑面媽祖因修廟暫駐連興宮，傳說不願回駕，形成回娘家習俗。",
+    "body": "據南投縣文化資產資料，相傳一九一二年，竹山社寮的媽祖宮因整修，信眾將一尊黑面媽祖暫時迎往竹山連興宮奉祀。待原廟工程完竣，這尊媽祖卻被認為不願返回，於是留在連興宮。地方後來形成每年媽祖誕辰前十天，以神轎迎請媽祖返回社寮娘家的習俗。這尊神像的四肢關節可以活動，並保留纏足與繡鞋造型。此為地方宗教傳說。",
+    "sources": [
+      {
+        "name": "國家文化資產網・竹山連興宮",
+        "url": "https://nchdb.boch.gov.tw/city/nthcc/assets/overview/monument/20190426000002/"
+      },
+      {
+        "name": "台灣宗教場所資料站・座標",
+        "url": "https://religion.olc.tw/%E5%8D%97%E6%8A%95%E7%B8%A3/ca181cea-9d23-4f0f-9f05-87048864fa94/index.html"
+      }
+    ]
   }
 ];
