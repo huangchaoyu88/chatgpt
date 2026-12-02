@@ -3197,5 +3197,29 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/基隆市/741a7c20-9783-418e-90ee-00eddebb539b/index.html"
       }
     ]
+  },
+  {
+    "id": "dounan-liu-immortal-sand",
+    "title": "斗南劉仙姑廟・沙盤顯影",
+    "category": "religion",
+    "date": null,
+    "year": 1987,
+    "city": "雲林縣",
+    "place": "斗南鎮・劉仙姑廟",
+    "lat": 23.6752872467041,
+    "lng": 120.477546691895,
+    "precision": "現存廟宇位置（台灣寺廟與教會地圖）",
+    "summary": "據廟方口述，榕樹下沙盤出現仙姑形象，信眾遂雕像建廟。",
+    "body": "據斗南劉仙姑廟住持接受田野調查時的口述，早年糖廠在魚池附近種植榕樹，供人乘涼，居民後來傳說樹旁出現異象。當時民間盛行大家樂，遂有人在樹下設置沙盤求牌。一九八七年二月，信眾聲稱沙盤浮現劉仙姑的形象，現場恰有攝影人員拍攝。此後有人自稱求牌中獎，信眾便依所見形象雕塑神像，在榕樹旁建廟答謝。此為地方宗教傳說。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・田野調查",
+        "url": "https://trfc.tw/temple/TWN006970"
+      },
+      {
+        "name": "台灣寺廟與教會地圖・座標",
+        "url": "https://temple-map.chuimouplus.com/temple/%E5%8A%89%E4%BB%99%E5%A7%91%E5%BB%9F%E9%9B%B2%E6%9E%97%E7%B8%A3%E5%AF%BA%E5%BB%9F%E6%8E%A2%E7%B4%A2-2/"
+      }
+    ]
   }
 ];
