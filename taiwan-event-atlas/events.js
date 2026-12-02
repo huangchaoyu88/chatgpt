@@ -3522,5 +3522,37 @@ window.ATLAS_EVENTS = [
         "url": "https://folk.tw/temples/moi_4079_%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E4%BA%8C%E7%B5%90%E7%8E%8B%E5%85%AC/"
       }
     ]
+  },
+  {
+    "id": "newtaipei-jinshan-mazu-within-mazu",
+    "title": "金包里慈護宮・媽祖腹中藏媽祖",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新北市",
+    "place": "金山區・金包里慈護宮",
+    "lat": 25.2208004,
+    "lng": 121.6402969,
+    "precision": "神酷公開廟宇座標，代表祭祀地",
+    "summary": "野柳漂來的媽祖相傳神示建廟，後來形成像中藏像的特殊信仰。",
+    "body": "相傳清嘉慶年間，一名村婦在野柳海邊岩洞發現漂來的媽祖像，迎回奉祀。據廟史傳說，媽祖護佑漁民，並指示在金包里建廟。地方士紳募款，迎請原有大媽與野柳二媽同祀。後來重建廟宇時，因兩尊神像大小不同，居民另雕大尊二媽，將原來的小像藏入其中。地方流傳媽祖腹中另有媽祖，近代文資調查以Ｘ光檢測證實確有小像。",
+    "sources": [
+      {
+        "name": "文化部國家文化資產網・金包里慈護宮",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/historicalBuilding/20190807000004"
+      },
+      {
+        "name": "台灣好廟網・慈護宮沿革",
+        "url": "https://temples.tw/t/70859a8"
+      },
+      {
+        "name": "文化部國家文化資產網・開基金面二媽神像",
+        "url": "https://nchdb.boch.gov.tw/embed/assets/overview/antiquity/20201224000002"
+      },
+      {
+        "name": "神酷・座標及古物登錄資料",
+        "url": "https://folk.tw/temples/moi_10044_%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E6%96%B0%E5%8C%97%E5%B8%82%E9%87%91/"
+      }
+    ]
   }
 ];
