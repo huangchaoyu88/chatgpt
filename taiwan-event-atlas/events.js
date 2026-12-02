@@ -3297,5 +3297,33 @@ window.ATLAS_EVENTS = [
       "url": "https://www.taichung.gov.tw/media/433649/%E4%BE%86%E5%8E%BB%E6%8B%8D%E5%8F%B0%E4%B8%AD-%E7%9B%AE%E9%8C%84%E8%87%B3%E7%AC%AC%E4%BA%94%E5%96%AE%E5%85%83.pdf#page=32"
     }
   ]
+},
+{
+  "id": "hsinchu-changhe-mazu-hair",
+  "title": "新竹長和宮・三媽真髮傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "北區・長和宮",
+  "lat": 24.80854,
+  "lng": 120.9649,
+  "precision": "現存長和宮位置（內政部臺灣宗教文化地圖）",
+  "summary": "相傳湄洲三媽神像保存林默娘遺髮，後由竹塹船商迎請來臺。",
+  "body": "相傳媽祖林默娘仙逝後，留下的頭髮被分為三束，分別裝入三尊軟身神像。清乾隆年間，竹塹船商因往來臺灣與福建經商，希望得到海神護佑，遂自湄洲迎請其中的三媽神像來臺，奉祀於北門外的長和宮。其餘兩尊據傳一尊毀於文化大革命，另一尊流落南洋，去向不明。長和宮因此以保存媽祖真髮的信仰傳說聞名，成為地方商旅的信仰中心。",
+  "sources": [
+    {
+      "name": "新竹市政府民政處資料・Newtalk報導",
+      "url": "https://newtalk.tw/news/view/2023-01-20/854319"
+    },
+    {
+      "name": "微笑台灣・長和宮真髮傳說",
+      "url": "https://smiletaiwan.cw.com.tw/article/1596"
+    },
+    {
+      "name": "內政部臺灣宗教文化地圖・新竹長和宮",
+      "url": "https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=31"
+    }
+  ]
 }
 ];
