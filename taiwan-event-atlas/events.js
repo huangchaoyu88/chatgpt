@@ -3269,5 +3269,33 @@ window.ATLAS_EVENTS = [
         "url": "https://temple-map.chuimouplus.com/temple/%E9%BE%8D%E5%BE%B7%E5%AE%AE%E5%98%89%E7%BE%A9%E7%B8%A3%E5%AF%BA%E5%BB%9F%E6%8E%A2%E7%B4%A2-2/"
       }
     ]
-  }
+  },
+{
+  "id": "taichung-wanhe-second-mazu",
+  "title": "南屯萬和宮・老二媽神像落淚",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺中市",
+  "place": "南屯區・萬和宮",
+  "lat": 24.137806,
+  "lng": 120.639278,
+  "precision": "現存萬和宮位置（臺中市政府景點GPS）",
+  "summary": "廖品娘附靈老二媽的傳說，成為西屯省親遶境的由來。",
+  "body": "相傳清嘉慶年間，南屯萬和宮為便利信眾祭拜而增塑媽祖神像。開光當日，一名小販遇見西屯少女廖品娘，她託他告知父母桂花樹下藏有兩枚銀元，請雙親勿悲傷。小販抵達廖家，才知少女已離世。母親趕赴萬和宮，見新塑神像面頰有淚，便相信女兒已附靈成神。廖氏族人從此尊稱老二媽為姑婆，逐漸形成三年一次的省親遶境。此為地方信仰傳說。",
+  "sources": [
+    {
+      "name": "臺中市政府・老二媽省親遶境傳說",
+      "url": "https://www.taichung.gov.tw/961306/post"
+    },
+    {
+      "name": "西屯區公所・老二媽西屯省親遶境",
+      "url": "https://www.xitun.taichung.gov.tw/831932/831997/1513668/1689777"
+    },
+    {
+      "name": "臺中市政府・景點GPS",
+      "url": "https://www.taichung.gov.tw/media/433649/%E4%BE%86%E5%8E%BB%E6%8B%8D%E5%8F%B0%E4%B8%AD-%E7%9B%AE%E9%8C%84%E8%87%B3%E7%AC%AC%E4%BA%94%E5%96%AE%E5%85%83.pdf#page=32"
+    }
+  ]
+}
 ];
