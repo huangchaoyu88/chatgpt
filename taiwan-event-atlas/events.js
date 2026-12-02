@@ -3165,5 +3165,37 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/嘉義市/1ac2fc20-d487-47c1-8166-e7f3e433b76b/index.html"
     }
   ]
-}
+},
+  {
+    "id": "keelung-tonghuai-butterflies",
+    "title": "基隆通淮宮・關帝化蝶渡海",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "中山區・通淮宮",
+    "lat": 25.134609,
+    "lng": 121.735497,
+    "precision": "現存廟宇位置（台灣宗教場所資料站）",
+    "summary": "山巖神像引來蝶群，信眾奉神示迎取泉州香火，形成蝶仔公廟傳說。",
+    "body": "相傳基隆中山區早年有孩童在山谷發現神像，居民便開鑿山巖奉祀。小廟建成後，洞前屢見大小不一的蝴蝶聚集，久久不散。據宮廟調查資料，神明曾藉降乩表明自己來自泉州，化蝶渡海尋覓安身之地，信眾遂赴福建通淮關岳廟迎取香火。地方因蝶群異象而稱此處為蝶仔公廟，一九六四年正式登記為通淮宮。此為地方宗教傳說。",
+    "sources": [
+      {
+        "name": "內政部全國寺院宮廟基本資料調查表・基隆市第111頁",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/01.%E5%9F%BA%E9%9A%86%E5%B8%82-99%E5%B9%B4%E8%AA%BF%E6%9F%A5%E5%AF%BA%E9%99%A2%E5%AE%AE%E5%BB%9F%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99.pdf#page=111"
+      },
+      {
+        "name": "基隆市中山區公所・西華里",
+        "url": "https://www.kljs.klcg.gov.tw/tw/kljs/748-94849.html"
+      },
+      {
+        "name": "通淮宮沿革",
+        "url": "https://zh.wikipedia.org/wiki/通淮宮"
+      },
+      {
+        "name": "台灣宗教場所資料站・座標",
+        "url": "https://religion.olc.tw/基隆市/741a7c20-9783-418e-90ee-00eddebb539b/index.html"
+      }
+    ]
+  }
 ];
