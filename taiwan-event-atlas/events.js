@@ -3462,5 +3462,37 @@ window.ATLAS_EVENTS = [
       "url": "https://data.bluezz.tw/c.php?id=30826"
     }
   ]
-}
+},
+  {
+    "id": "pingtung-chaozhou-fuan-sacred-banyan",
+    "title": "潮州福安宮・群蛇護榕",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "屏東縣",
+    "place": "潮州鎮・福安宮",
+    "lat": 22.54908312836525,
+    "lng": 120.54084353927388,
+    "precision": "寶島神很大公開廟宇座標，代表現今祭祀地",
+    "summary": "玄天上帝指示植榕奉祀土地公，相傳群蛇阻止砍樹。",
+    "body": "相傳日治時期，潮州南門的玄天上帝指示乩童邱祥，在中秋午時種下一棵榕樹，並於樹下置石奉祀土地公。後來潮州國小的日籍校長想移除這棵樹，地方傳說樹上忽然聚集許多蛇，使砍樹之事無法進行，榕樹因而得以保留。居民繼續在樹下祭拜，老樹枯萎後又補植新樹，逐漸形成福安宮的信仰傳統。此為地方神樹傳說。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・福安宮",
+        "url": "https://trfc.tw/temple.html/TWN004429"
+      },
+      {
+        "name": "神酷・潮州福安宮（引潮州鎮公所）",
+        "url": "https://folk.tw/temples/moi_5666_%E6%BD%AE%E5%B7%9E%E7%A6%8F%E5%AE%89%E5%AE%AE/"
+      },
+      {
+        "name": "潮州福安宮・引潮州鎮誌榕樹傳說",
+        "url": "https://zh.wikipedia.org/wiki/潮州福安宮"
+      },
+      {
+        "name": "寶島神很大・潮聖之旅",
+        "url": "https://www.youtube.com/watch?v=wl7ZPDeF29Q"
+      }
+    ]
+  }
 ];
