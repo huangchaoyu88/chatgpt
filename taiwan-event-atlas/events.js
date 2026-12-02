@@ -3357,5 +3357,25 @@ window.ATLAS_EVENTS = [
       "url": "https://en.wikipedia.org/wiki/Museum_of_Saisiyat_Folklore"
     }
   ]
+},
+{
+  "id": "changhua-shengang-fuan-incense-wood",
+  "title": "伸港福安宮・海上香木與十二聖筊",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "伸港鄉・福安宮",
+  "lat": 24.162501,
+  "lng": 120.488765,
+  "precision": "公開廟宇座標，代表信仰傳承地",
+  "summary": "船主拾得香木，雕成三尊媽祖，三媽據傳連得十二聖筊而分香來臺。",
+  "body": "相傳昔日塗葛堀港有位泉州船主蔡天慶，航海時拾得一段長逾五尺的香木，後來因與此木相關的神異傳聞，決定將它雕成媽祖神像。他邀集柯天祿、柯錫勳與黃天保等人前往湄洲，以香木製成三尊神像，再擲筊請示何者願意分香來臺。據說三媽接連得到十二個聖筊，於是眾人迎請三媽渡海奉祀，成為伸港福安宮的建廟傳說。",
+  "sources": [
+    {
+      "name": "伸港福安宮・通行建廟傳說及公開座標",
+      "url": "https://zh.wikipedia.org/wiki/伸港福安宮"
+    }
+  ]
 }
 ];
