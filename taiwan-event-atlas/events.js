@@ -3434,4 +3434,33 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "pingtung-jiuru-king-bride",
+  "title": "九如三山國王廟・金釵神婚",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "九如鄉・三山國王廟",
+  "lat": 22.73081,
+  "lng": 120.48459,
+  "precision": "臺灣觀光資訊資料庫轉載之廟宇座標，代表祭祀地",
+  "summary": "麟洛女子拾得金釵後被奉為王爺奶奶，衍生跨庄迎神習俗。",
+  "body": "相傳清嘉慶年間，麟洛客家女子徐秀桃在溪邊洗衣，恰逢九如三山國王出巡。她看見一名騎白馬的俊美男子，旁人卻未能看見。其後溪水漂來木盒，內藏金釵，女子拾得後不久離世。地方居民認為大王爺迎娶她為妻，遂奉她為王爺奶奶。此後麟洛居民每逢新春迎請神明回娘家，九如居民再迎回廟中，形成兩地互訪的民俗傳統。此為地方神婚傳說。",
+  "sources": [
+    {
+      "name": "教育部・咱來學臺灣台語：屏東九如的三山國王廟",
+      "url": "https://language.moe.gov.tw/upload/download/jts/04%E6%96%87%E7%AB%A02-book.pdf#page=32"
+    },
+    {
+      "name": "九如三山國王廟・通行神婚傳說",
+      "url": "https://zh.wikipedia.org/wiki/九如三山國王廟"
+    },
+    {
+      "name": "臺灣觀光資訊資料庫轉載・九如三山國王廟",
+      "url": "https://data.bluezz.tw/c.php?id=30826"
+    }
+  ]
+}
 ];
