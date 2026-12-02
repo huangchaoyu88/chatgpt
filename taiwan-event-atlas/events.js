@@ -3325,5 +3325,37 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=31"
     }
   ]
+},
+{
+  "id": "miaoli-saisiyat-pastaay-origin",
+  "title": "賽夏族巴斯達隘・矮靈祭起源傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "南庄鄉・向天湖",
+  "lat": 24.58333,
+  "lng": 121.03389,
+  "precision": "賽夏族民俗文物館公開位置，代表傳承地而非傳說發生點",
+  "summary": "相傳矮人傳授農耕與祭儀，雙方失和後，賽夏族以祭典延續與矮靈的關係。",
+  "body": "賽夏族相傳，祖先曾與矮人比鄰而居，矮人帶來陸稻種子，教導族人耕作及祭祀。後來雙方因相處摩擦而失和，族人設計殺害矮人，遂有祭祀矮靈的傳統。另據部落耆老分享的傳說，矮人曾將祭儀分工交給不同姓氏家族，其中朱姓因擅長祭歌而承擔主祭職責。今日南庄向天湖與五峰大隘仍傳承巴斯達隘祭典，兩年一小祭、十年一大祭。此為族群信仰傳說。",
+  "sources": [
+    {
+      "name": "原視・部落耆老潘秋榮與宗教學者簡鴻模談巴斯達隘",
+      "url": "https://www.youtube.com/watch?v=rWcW5hvACH0"
+    },
+    {
+      "name": "文化部文化資產局・重要民俗公告",
+      "url": "https://data.boch.gov.tw/upload/documents/2024-08-16/d8b4a490-1078-4426-a607-a62678397a0f/%E9%87%8D%E8%A6%81%E6%B0%91%E4%BF%97%28%E5%8E%9F%29%E6%9B%B4%E5%90%8D%E5%85%AC%E5%91%8A.pdf"
+    },
+    {
+      "name": "賽夏族・矮靈祭通行傳說",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B3%BD%E5%A4%8F%E6%97%8F"
+    },
+    {
+      "name": "賽夏族民俗文物館・公開座標",
+      "url": "https://en.wikipedia.org/wiki/Museum_of_Saisiyat_Folklore"
+    }
+  ]
 }
 ];
