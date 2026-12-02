@@ -3377,5 +3377,29 @@ window.ATLAS_EVENTS = [
       "url": "https://zh.wikipedia.org/wiki/伸港福安宮"
     }
   ]
-}
+},
+  {
+    "id": "hsinchu-zhubei-lianhua-net-fish",
+    "title": "竹北蓮華寺・網穴與鯉魚穴",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹縣",
+    "place": "竹北市・犁頭山蓮華寺",
+    "lat": 24.827117,
+    "lng": 121.036271,
+    "precision": "公開古蹟座標，代表傳說中的建寺地",
+    "summary": "地方傳說以犁頭山網穴制衡竹塹城鯉魚穴，解釋蓮華寺選址。",
+    "body": "相傳李慎彝途經犁頭山，眺望竹塹城，認為此地具有靈氣，便勸地方仕紳興建寺廟。另一種地方風水傳說則將犁頭山視為漁網形的地穴，而竹塹城是一尾鯉魚：關帝廟位於魚首，城隍廟居於魚腹中央，長和宮所在街區則構成魚尾。據說客家居民選擇在網穴建寺，意在制衡平原的魚穴。後來地方仕紳創建蓮華寺，成為周邊聚落的信仰中心。此為民間堪輿傳說。",
+    "sources": [
+      {
+        "name": "竹北蓮華寺・風水傳說與座標（引述中國時報地方報導）",
+        "url": "https://zh.wikipedia.org/wiki/竹北蓮華寺"
+      },
+      {
+        "name": "文化部國家文化資產網・蓮華寺",
+        "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/20060725000002"
+      }
+    ]
+  }
 ];
