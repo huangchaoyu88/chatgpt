@@ -3245,5 +3245,29 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E5%8D%97%E6%8A%95%E7%B8%A3/ca181cea-9d23-4f0f-9f05-87048864fa94/index.html"
       }
     ]
+  },
+  {
+    "id": "shuishang-longde-divine-marriage",
+    "title": "水上龍德宮・開漳聖王神婚",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "水上鄉・龍德宮",
+    "lat": 23.4257202148438,
+    "lng": 120.389999389648,
+    "precision": "現存龍德宮位置，非傳說洗衣地點",
+    "summary": "查某厝姑娘與開漳聖王的神婚傳說，衍生三年一科迎姑丈的習俗。",
+    "body": "據水上鄉公所介紹，相傳龍德村舊稱查某厝，昔日有位姑娘在水邊洗衣，從水中望見一名俊美男子，從此心生愛慕，日夜思念，後來因情愁而離世。地方人士向神明請示，才得知傳說中的男子竟是有意迎娶她的開漳聖王。村民因此以姑丈稱呼聖王，每隔三年舉行謝冬祭典時，便從嘉義城隍廟迎請聖王到龍德宮作客。此為地方神婚信仰傳說。",
+    "sources": [
+      {
+        "name": "好報・水上鄉公所香火祭說明（2024）",
+        "url": "https://tw.news.yahoo.com/news/%E6%B0%B4%E4%B8%8A%E9%A6%99%E7%81%AB%E7%A5%AD-%E9%9B%A8%E7%A5%9E%E5%90%8C%E8%A1%8C-6%E5%A4%A7%E6%B4%BB%E5%8B%95%E6%8E%A8%E5%BB%A3%E6%96%87%E5%8C%96%E8%B3%87%E7%94%A2%E5%82%B3%E6%89%BF-094124660.html"
+      },
+      {
+        "name": "台灣寺廟與教會地圖・龍德宮座標",
+        "url": "https://temple-map.chuimouplus.com/temple/%E9%BE%8D%E5%BE%B7%E5%AE%AE%E5%98%89%E7%BE%A9%E7%B8%A3%E5%AF%BA%E5%BB%9F%E6%8E%A2%E7%B4%A2-2/"
+      }
+    ]
   }
 ];
