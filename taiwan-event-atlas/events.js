@@ -3133,5 +3133,37 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/%E6%A1%83%E5%9C%92%E6%A8%82%E5%A4%A9%E5%AE%AE-%E6%A1%83%E5%9C%92%E5%B8%82%E8%98%86%E7%AB%B9%E5%8D%80"
     }
   ]
+},
+{
+  "id": "chiayi-nineteen-gods-stay",
+  "title": "忠義十九公廟・擲筊神示留址",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義市",
+  "place": "東區・忠義十九公廟",
+  "lat": 23.4802,
+  "lng": 120.4571,
+  "precision": "現存廟宇位置（宗教場所資料站）",
+  "summary": "廟宇因道路拓寬面臨遷址，廟方據擲筊神意決定留在原地重建。",
+  "body": "嘉義東門忠義十九公廟原是地方祭祀義民與義犬的場所。二〇〇六年，因公明路拓寬，廟宇拆除後僅餘狹小土地，管理人員一度打算另覓廟址。據廟宇沿革所載，廟方以擲筊請示十九公，得到留在舊址的神意，遂改為籌款購地，在原地附近重建。經地方人士與信眾協力，新廟於二〇一三年十一月二十日安座。此為地方神示信仰紀事。",
+  "sources": [
+    {
+      "name": "忠義十九公廟沿革・神示留址",
+      "url": "https://zh.wikipedia.org/wiki/忠義十九公廟"
+    },
+    {
+      "name": "臺灣宗教與民俗文化平臺",
+      "url": "https://trfc.tw/temple/TWN013607"
+    },
+    {
+      "name": "人間通訊社・2013年安座報導",
+      "url": "https://www.lnanews.com/news/9/65148"
+    },
+    {
+      "name": "台灣宗教場所資料站・座標",
+      "url": "https://religion.olc.tw/嘉義市/1ac2fc20-d487-47c1-8166-e7f3e433b76b/index.html"
+    }
+  ]
 }
 ];
