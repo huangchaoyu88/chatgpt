@@ -3494,5 +3494,33 @@ window.ATLAS_EVENTS = [
         "url": "https://www.youtube.com/watch?v=wl7ZPDeF29Q"
       }
     ]
+  },
+  {
+    "id": "yilan-erjie-three-kings-protection",
+    "title": "二結王公廟・三王顯靈護墾民",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "宜蘭縣",
+    "place": "五結鄉・二結王公廟",
+    "lat": 24.7072200775146,
+    "lng": 121.767601013184,
+    "precision": "神酷公開廟宇座標，代表祭祀地",
+    "summary": "廖地迎奉古公三王來臺，相傳王公顯靈解厄，居民合力建廟。",
+    "body": "相傳清代乾隆年間，先民廖地自福建漳浦迎奉古公三王神像渡海，定居蘭陽溪南岸的二結庄。當時開墾不易，居民遇到疾病與種種困厄，便向廖地奉祀的王公祈求庇護。據地方信仰傳說，三王各具醫藥、堪輿及降妖的本領，屢次顯靈為鄉民解厄。居民感念神恩，合力搭建茅屋供奉神像，後來香火漸盛，形成今日二結王公廟的信仰傳統。",
+    "sources": [
+      {
+        "name": "文化部國家文化資產網・二結王公過火",
+        "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/folklore/20110209000001"
+      },
+      {
+        "name": "台灣好廟網・二結王公廟沿革",
+        "url": "https://temples.tw/t/985486c"
+      },
+      {
+        "name": "神酷・二結王公廟座標",
+        "url": "https://folk.tw/temples/moi_4079_%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E4%BA%8C%E7%B5%90%E7%8E%8B%E5%85%AC/"
+      }
+    ]
   }
 ];
