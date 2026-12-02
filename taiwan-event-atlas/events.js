@@ -3401,5 +3401,37 @@ window.ATLAS_EVENTS = [
         "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/20060725000002"
       }
     ]
-  }
+  },
+{
+  "id": "pingtung-daluguan-stone-lion-dream",
+  "title": "大路關石獅公・託夢重見天日",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "高樹鄉・廣福順天宮",
+  "lat": 22.7604643,
+  "lng": 120.6143807,
+  "precision": "順天宮公開地圖座標，代表石獅安座地，非原埋藏位置",
+  "summary": "地方傳說石獅公藉夢境提醒築橋承包商，促成開基石獅重見天日。",
+  "body": "相傳大路關先民為抵禦山谷吹來的強風，依媽祖指示雕造石獅，祈求農作豐收。後來開基石獅沉入泥沙，長久不見蹤影。據地方傳說，一九八四年廣福大橋的承包商夢見有人提醒他移走河床機具，翌日照辦，果然避過水流造成的損失。他向居民打聽地下神明的來歷，村民遂合力挖出石獅，修復後安奉於順天宮旁，延續石獅公信仰。",
+  "sources": [
+    {
+      "name": "教育部臺灣客語辭典・邱坤玉〈大路關石獅公〉",
+      "url": "https://hakkadict.moe.edu.tw/static/resource/%E4%BF%A1%E4%BB%B0/109_016_%E5%A4%A7%E8%B7%AF%E9%97%9C%E7%9F%B3%E7%8D%85%E5%85%AC.pdf"
+    },
+    {
+      "name": "大路關石獅公・地方託夢傳說",
+      "url": "https://zh.wikipedia.org/wiki/大路關石獅公"
+    },
+    {
+      "name": "中央氣象署・大路關石獅公信仰",
+      "url": "https://south.cwa.gov.tw/inner/XyXI1671176624scsA"
+    },
+    {
+      "name": "萬神錄・廣福順天宮公開座標",
+      "url": "https://god.novice.tw/temple/高樹廣福大路關順天宮-屏東縣高樹鄉"
+    }
+  ]
+}
 ];
