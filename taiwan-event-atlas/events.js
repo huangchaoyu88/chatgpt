@@ -3854,5 +3854,25 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=181038&indexCode=Culture_Place"
       }
     ]
+  },
+  {
+    "id": "kaohsiung-daitian-divine-site",
+    "title": "高雄代天宮・吳府千歲指地建廟",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "鼓山區・高雄代天宮",
+    "lat": 22.62255,
+    "lng": 120.2711,
+    "precision": "國家文化記憶庫文化資產頁面地圖參數，廟址約略位置",
+    "summary": "哈瑪星移民迎奉故鄉神明，相傳吳府千歲降駕選定廟地。",
+    "body": "一九三〇年，臺南北門蚵寮的居民移居高雄哈瑪星，從故鄉保安宮迎來清水祖師，由鄉親輪流供奉。到了一九四九年，信眾商議建立共同祭祀的場所，請來南鯤鯓吳府千歲與蚵寮池府千歲主持建廟。據廟宇沿革所載，吳府千歲降駕選定廟地，並為新廟命名。信眾依神示籌建，於一九五一年創立高雄代天宮。選址神示屬地方信仰傳說。",
+    "sources": [
+      {
+        "name": "國家文化資產網・國家文化記憶庫：高雄代天宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=20201127000002&indexCode=BOCH_CountryCulture_12&latlon=22.62255%2C120.2711%2C1%2C30659"
+      }
+    ]
   }
 ];
