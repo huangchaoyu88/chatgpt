@@ -3778,5 +3778,33 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/雲林縣/8ea445c0-49fa-4d36-b19f-c7ce9d6ed028/index.html"
       }
     ]
+  },
+  {
+    "id": "xinpu-wenchang-chen-dream",
+    "title": "新埔文昌祠・文昌星託夢許科名",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹縣",
+    "place": "新埔鎮・文昌祠",
+    "lat": 24.82922,
+    "lng": 121.07498,
+    "precision": "OpenStreetMap 廟宇建築約略中心",
+    "summary": "相傳陳學光夢見文昌星，考中舉人後倡建文昌祠。",
+    "body": "相傳清代陳學光在新埔設館教書時，曾於小憩中夢見一名身穿古服的人，自稱文昌星，表示若能為其建廟，便會助他取得科名。陳學光當時只當作夢境，隨口答應，不料後來果真考中舉人。他因此更加敬奉文昌，邀集志同道合的人籌建祠宇。新埔文昌祠於一八四三年創建，這段夢中約定與應驗的經過，則是地方流傳的建廟故事。",
+    "sources": [
+      {
+        "name": "新竹縣政府文化局・國家文化記憶庫：新埔文昌祠",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=595661&indexCode=Culture_Object"
+      },
+      {
+        "name": "客家委員會研究資料：文昌祠沿革",
+        "url": "https://cloud.hakka.gov.tw/Attachment/1/112191140771.pdf#page=76"
+      },
+      {
+        "name": "Mapcarta／OpenStreetMap：文昌祠座標",
+        "url": "https://mapcarta.com/W1191732293"
+      }
+    ]
   }
 ];
