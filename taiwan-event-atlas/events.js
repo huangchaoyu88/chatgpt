@@ -3834,5 +3834,25 @@ window.ATLAS_EVENTS = [
       "url": "https://www.iot-sky.com/iot/scenicspot?sel_city=%E5%BD%B0%E5%8C%96%E7%B8%A3"
     }
   ]
-}
+},
+  {
+    "id": "chiayi-yuhuang-dragon-vein",
+    "title": "嘉義玉皇宮・城隍夫人指示龍脈",
+    "category": "religion",
+    "date": null,
+    "year": 1992,
+    "city": "嘉義市",
+    "place": "東區・玉皇宮",
+    "lat": 23.477912,
+    "lng": 120.458295,
+    "precision": "國家文化記憶庫公開廟址座標，祭祀地位置",
+    "summary": "據地方信仰記載，城隍夫人指示龍脈所在，宜建天、地、人三聖廟。",
+    "body": "嘉義市安和街的玉皇宮，早在一九四九年便已草創，旁邊另有清代建立的城隍夫人祠。據地方廟宇信仰記載，一九九二年，城隍夫人降示此地有龍脈經過，適合設立分別代表天、地與人的三座聖廟。信眾依此神示營建廟宇，其中玉皇宮象徵天界，殿內以三層神龕供奉玉皇大帝、三清道祖及無極至尊。龍脈與神示之說屬地方宗教傳說。",
+    "sources": [
+      {
+        "name": "嘉義市政府文化局・國立嘉義大學台灣文化研究中心：玉皇宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=181038&indexCode=Culture_Place"
+      }
+    ]
+  }
 ];
