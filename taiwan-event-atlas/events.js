@@ -3622,5 +3622,33 @@ window.ATLAS_EVENTS = [
         "url": "https://zh.wikipedia.org/wiki/風櫃流水亨通三官廟"
       }
     ]
-  }
+  },
+{
+  "id": "keelung-city-god-bao-rong",
+  "title": "基隆護國城隍廟・包容死後封神",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "基隆市",
+  "place": "仁愛區・基隆護國城隍廟",
+  "lat": 25.130819,
+  "lng": 121.740601,
+  "precision": "公開宗教場所資料座標，代表祭祀地",
+  "summary": "地方相傳清代通判包容因勤政愛民，死後受地方官民奉為城隍。",
+  "body": "據基隆地方傳說，清代基隆廳第七任海防通判包容，任官期間廉潔自持，關懷百姓，卻因長期操勞而病逝任上。地方官員與居民感念他的德行，於是塑造泥像奉祀，尊他為護國城隍，讓生前治理地方的官員在死後成為守護鄉里的神明。這段由人而神的故事見於林衡道的史蹟採訪記錄，今日基隆護國城隍廟仍延續此一信仰，封神情節屬地方傳說。",
+  "sources": [
+    {
+      "name": "基隆市政府協拍小組・城隍廟（引林衡道史蹟採訪）",
+      "url": "https://camera.klcg.gov.tw/node/695"
+    },
+    {
+      "name": "交通部觀光署・城隍廟",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376570000a_000445"
+    },
+    {
+      "name": "台灣宗教場所資料站・基隆護國城隍廟",
+      "url": "https://religion.olc.tw/基隆市/dfa1135c-eb3e-4209-b64e-245c2a7174cd/index.html"
+    }
+  ]
+}
 ];
