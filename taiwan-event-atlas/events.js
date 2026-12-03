@@ -3674,5 +3674,25 @@ window.ATLAS_EVENTS = [
         "url": "https://www.westtemple.org.tw/p/"
       }
     ]
-  }
+  },
+{
+  "id": "jian-fuxing-earth-god-dream",
+  "title": "吉安福興福德祠・伯公託夢修容",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "吉安鄉・福興福德祠",
+  "lat": 23.96904797811875,
+  "lng": 121.5623892964033,
+  "precision": "花蓮縣文化局國家文化記憶庫公開祭祀地座標",
+  "summary": "伯公神像受損後，相傳託夢居民要求重新彩繪。",
+  "body": "花蓮吉安福興村的福德祠供奉石雕伯公。據地方採集記錄，曾有醉酒者鬧事，損傷神像的臉部。後來一名居民據說夢見伯公，得知神明希望除去舊漆，重新裝飾面容，於是神像經彩繪與貼金，形成今日所見的樣貌。村民另建鎮福宮供奉天公與媽祖，曾請示伯公是否一同遷入，據說未獲允許，因此兩廟至今並立。託夢與神示均屬地方信仰傳說。",
+  "sources": [
+    {
+      "name": "花蓮縣文化局・國家文化記憶庫：伯公現夢境剃面彩繪貼金",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=714174&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
