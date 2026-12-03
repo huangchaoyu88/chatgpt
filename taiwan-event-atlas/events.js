@@ -3734,5 +3734,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=329523&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "linnei-fengtian-stone-marshals",
+  "title": "林內奉天宮・石元帥重見天日",
+  "category": "religion",
+  "date": null,
+  "year": 1947,
+  "city": "雲林縣",
+  "place": "林內鄉林南村・奉天宮",
+  "lat": 23.758762,
+  "lng": 120.617632,
+  "precision": "國家文化記憶庫公開祭祀地座標",
+  "summary": "相傳建廟時挖出石元帥舊祠，臨水夫人神示兩廟共存。",
+  "body": "雲林林內耆老相傳，清代地方曾設糖廍，先民取廢棄的製糖石輪建造小祠，奉祀形似男女面容的兩塊石頭，尊為石元帥。小祠後來埋沒於沙土中，直到一九四七年居民籌建奉天宮，開挖地基時才發現舊祠。居民向臨水夫人請示如何安置，據說神明允許兩座廟並存，於是將石祠保留在新廟中庭，形成今日廟內另有小廟的景象。此為地方信仰傳說。",
+  "sources": [
+    {
+      "name": "雲林縣政府文化觀光處・國家文化記憶庫：林內奉天宮（廟中廟）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=147704&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
