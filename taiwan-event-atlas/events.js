@@ -3554,5 +3554,29 @@ window.ATLAS_EVENTS = [
         "url": "https://folk.tw/temples/moi_10044_%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E6%96%B0%E5%8C%97%E5%B8%82%E9%87%91/"
       }
     ]
-  }
+  },
+{
+  "id": "matsu-tianao-mazu-dream",
+  "title": "西莒田澳境天后宮・漂海神像託夢",
+  "category": "religion",
+  "date": null,
+  "year": 1961,
+  "city": "連江縣",
+  "place": "莒光鄉・田澳境天后宮",
+  "lat": 25.98,
+  "lng": 119.94,
+  "precision": "馬祖記憶庫公開座標，僅至小數二位，代表廟宇所在區域",
+  "summary": "孩童拾得漂來神像，駐軍排長相傳夢見神明請求安身。",
+  "body": "相傳一九六一年，西莒菜浦澳海邊有一尊神像隨海水漂來，孩童發現後將它安放在岩石上。當夜駐軍排長夢見神明請求尋覓安身之處，醒來便將夢境告知田澳居民。村民迎回神像，暫時奉祀於洪將軍廟，後經乩童辨認為媽祖，遂延續祭祀。地方另有洪大王才是漂來神像的異說，兩種版本皆見於民俗研究，並非經證實的神蹟。",
+  "sources": [
+    {
+      "name": "馬祖記憶庫・莒光田澳境天后宮",
+      "url": "https://matsumemory.tw/articles/20462"
+    },
+    {
+      "name": "馬祖列島的浮屍立廟研究",
+      "url": "https://cnr.nutn.edu.tw/userfiles/%E9%A6%AC%E7%A5%96%E5%88%97%E5%B3%B6%E7%9A%84%E6%B5%AE%E5%B1%8D%E7%AB%8B%E5%BB%9F%E7%A0%94%E7%A9%B6.pdf#page=18"
+    }
+  ]
+}
 ];
