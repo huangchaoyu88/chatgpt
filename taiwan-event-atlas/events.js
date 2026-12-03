@@ -3650,5 +3650,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/基隆市/dfa1135c-eb3e-4209-b64e-245c2a7174cd/index.html"
     }
   ]
-}
+},
+  {
+    "id": "taoyuan-west-temple-guanyin-dream",
+    "title": "桃園西廟・觀音託夢建廟",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "桃園市",
+    "place": "桃園區・西廟",
+    "lat": 24.993088,
+    "lng": 121.307608,
+    "precision": "西廟官方網站WGS84座標，代表祭祀地",
+    "summary": "林氏先民迎請觀音神像，據地方傳說因神明託夢而建廟。",
+    "body": "桃園西廟的建廟傳說有兩種版本。其一說林氏先民林心元從浙江普陀山迎來觀音神像，起初在家奉祀，後因神明入夢，便在宅旁建廟。另一說是清嘉慶年間，總理姚蓋友築城時發現無主墳墓，擔心驚擾亡魂，遂倡議由十五街庄合資建廟安奉。廟因位於城西而得名，後又迎入城隍同祀。託夢情節屬地方信仰傳說，並非確證史實。",
+    "sources": [
+      {
+        "name": "桃園區公所・傳統特色建築西廟",
+        "url": "https://www.tao.tycg.gov.tw/News_Content.aspx?n=6277&s=648455&sms=11347"
+      },
+      {
+        "name": "桃園西廟官方網站・沿革與座標",
+        "url": "https://www.westtemple.org.tw/p/"
+      }
+    ]
+  }
 ];
