@@ -3623,34 +3623,34 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "keelung-city-god-bao-rong",
-  "title": "基隆護國城隍廟・包容死後封神",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "基隆市",
-  "place": "仁愛區・基隆護國城隍廟",
-  "lat": 25.130819,
-  "lng": 121.740601,
-  "precision": "公開宗教場所資料座標，代表祭祀地",
-  "summary": "地方相傳清代通判包容因勤政愛民，死後受地方官民奉為城隍。",
-  "body": "據基隆地方傳說，清代基隆廳第七任海防通判包容，任官期間廉潔自持，關懷百姓，卻因長期操勞而病逝任上。地方官員與居民感念他的德行，於是塑造泥像奉祀，尊他為護國城隍，讓生前治理地方的官員在死後成為守護鄉里的神明。這段由人而神的故事見於林衡道的史蹟採訪記錄，今日基隆護國城隍廟仍延續此一信仰，封神情節屬地方傳說。",
-  "sources": [
-    {
-      "name": "基隆市政府協拍小組・城隍廟（引林衡道史蹟採訪）",
-      "url": "https://camera.klcg.gov.tw/node/695"
-    },
-    {
-      "name": "交通部觀光署・城隍廟",
-      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376570000a_000445"
-    },
-    {
-      "name": "台灣宗教場所資料站・基隆護國城隍廟",
-      "url": "https://religion.olc.tw/基隆市/dfa1135c-eb3e-4209-b64e-245c2a7174cd/index.html"
-    }
-  ]
-},
+  {
+    "id": "keelung-city-god-bao-rong",
+    "title": "基隆護國城隍廟・包容死後封神",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "仁愛區・基隆護國城隍廟",
+    "lat": 25.130819,
+    "lng": 121.740601,
+    "precision": "公開宗教場所資料座標，代表祭祀地",
+    "summary": "地方相傳清代通判包容因勤政愛民，死後受地方官民奉為城隍。",
+    "body": "據基隆地方傳說，清代基隆廳第七任海防通判包容，任官期間廉潔自持，關懷百姓，卻因長期操勞而病逝任上。地方官員與居民感念他的德行，於是塑造泥像奉祀，尊他為護國城隍，讓生前治理地方的官員在死後成為守護鄉里的神明。這段由人而神的故事見於林衡道的史蹟採訪記錄，今日基隆護國城隍廟仍延續此一信仰，封神情節屬地方傳說。",
+    "sources": [
+      {
+        "name": "基隆市政府協拍小組・城隍廟（引林衡道史蹟採訪）",
+        "url": "https://camera.klcg.gov.tw/node/695"
+      },
+      {
+        "name": "交通部觀光署・城隍廟",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376570000a_000445"
+      },
+      {
+        "name": "台灣宗教場所資料站・基隆護國城隍廟",
+        "url": "https://religion.olc.tw/基隆市/dfa1135c-eb3e-4209-b64e-245c2a7174cd/index.html"
+      }
+    ]
+  },
   {
     "id": "taoyuan-west-temple-guanyin-dream",
     "title": "桃園西廟・觀音託夢建廟",
@@ -3675,86 +3675,86 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "jian-fuxing-earth-god-dream",
-  "title": "吉安福興福德祠・伯公託夢修容",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "花蓮縣",
-  "place": "吉安鄉・福興福德祠",
-  "lat": 23.96904797811875,
-  "lng": 121.5623892964033,
-  "precision": "花蓮縣文化局國家文化記憶庫公開祭祀地座標",
-  "summary": "伯公神像受損後，相傳託夢居民要求重新彩繪。",
-  "body": "花蓮吉安福興村的福德祠供奉石雕伯公。據地方採集記錄，曾有醉酒者鬧事，損傷神像的臉部。後來一名居民據說夢見伯公，得知神明希望除去舊漆，重新裝飾面容，於是神像經彩繪與貼金，形成今日所見的樣貌。村民另建鎮福宮供奉天公與媽祖，曾請示伯公是否一同遷入，據說未獲允許，因此兩廟至今並立。託夢與神示均屬地方信仰傳說。",
-  "sources": [
-    {
-      "name": "花蓮縣文化局・國家文化記憶庫：伯公現夢境剃面彩繪貼金",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=714174&indexCode=Culture_Place"
-    }
-  ]
-},
-{
-  "id": "gongguan-qinggang-oak-earth-god",
-  "title": "公館青剛櫟樹伯公・託夢扶正神祠",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "苗栗縣",
-  "place": "公館鄉北河村・青剛櫟樹伯公",
-  "lat": 24.53707,
-  "lng": 120.85671,
-  "precision": "國家文化記憶庫公開伯公祠座標",
-  "summary": "樹根頂斜伯公祠，相傳神明託夢居民促成修建。",
-  "body": "苗栗公館北河村的青剛櫟樹伯公，據居民黃冬妹口述，祠後原有三株青剛櫟，分屬劉屋三房，其中一株後來被賣掉。隨著樹根生長，伯公祠的基座逐漸傾斜。相傳伯公入夢向居民晚輩表示自己坐得不安穩，眾人於是請村長出面籌辦修建。二〇一七年十一月工程完成，整修地基與拜埕，並增設石母祠座台及屋頂。託夢情節屬地方口述信仰傳說。",
-  "sources": [
-    {
-      "name": "苗栗縣政府文化觀光局・國家文化記憶庫：青剛櫟樹伯公",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=329514&indexCode=Culture_Place"
-    }
-  ]
-},
-{
-  "id": "gongguan-huangjie-earth-god",
-  "title": "公館黃結福德宮・醫者成神",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "苗栗縣",
-  "place": "公館鄉館南村・黃結福德宮",
-  "lat": 24.50381,
-  "lng": 120.82156,
-  "precision": "國家文化記憶庫公開祭祀地座標",
-  "summary": "地方為紀念廣東籍醫者黃結而建祠，相傳求醫膜拜者多有痊癒。",
-  "body": "苗栗公館館南村相傳，早年有一位來自廣東的醫者黃結，地方為紀念他而建立石板小祠，將他奉為伯公。居民生病時前往祈求，據說不少人康復，於是香火漸盛，求醫者相繼而來。後來小祠歷經改建，二〇一〇年拆除重建，仍將舊祠的部分石雕嵌入新祠神龕與供桌，延續對黃結的祭祀。醫者成神及祈求痊癒的說法屬地方信仰傳說。",
-  "sources": [
-    {
-      "name": "苗栗縣政府文化觀光局・國家文化記憶庫：黃結福德宫伯公",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=329523&indexCode=Culture_Place"
-    }
-  ]
-},
-{
-  "id": "linnei-fengtian-stone-marshals",
-  "title": "林內奉天宮・石元帥重見天日",
-  "category": "religion",
-  "date": null,
-  "year": 1947,
-  "city": "雲林縣",
-  "place": "林內鄉林南村・奉天宮",
-  "lat": 23.758762,
-  "lng": 120.617632,
-  "precision": "國家文化記憶庫公開祭祀地座標",
-  "summary": "相傳建廟時挖出石元帥舊祠，臨水夫人神示兩廟共存。",
-  "body": "雲林林內耆老相傳，清代地方曾設糖廍，先民取廢棄的製糖石輪建造小祠，奉祀形似男女面容的兩塊石頭，尊為石元帥。小祠後來埋沒於沙土中，直到一九四七年居民籌建奉天宮，開挖地基時才發現舊祠。居民向臨水夫人請示如何安置，據說神明允許兩座廟並存，於是將石祠保留在新廟中庭，形成今日廟內另有小廟的景象。此為地方信仰傳說。",
-  "sources": [
-    {
-      "name": "雲林縣政府文化觀光處・國家文化記憶庫：林內奉天宮（廟中廟）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=147704&indexCode=Culture_Place"
-    }
-  ]
-},
+  {
+    "id": "jian-fuxing-earth-god-dream",
+    "title": "吉安福興福德祠・伯公託夢修容",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "花蓮縣",
+    "place": "吉安鄉・福興福德祠",
+    "lat": 23.96904797811875,
+    "lng": 121.5623892964033,
+    "precision": "花蓮縣文化局國家文化記憶庫公開祭祀地座標",
+    "summary": "伯公神像受損後，相傳託夢居民要求重新彩繪。",
+    "body": "花蓮吉安福興村的福德祠供奉石雕伯公。據地方採集記錄，曾有醉酒者鬧事，損傷神像的臉部。後來一名居民據說夢見伯公，得知神明希望除去舊漆，重新裝飾面容，於是神像經彩繪與貼金，形成今日所見的樣貌。村民另建鎮福宮供奉天公與媽祖，曾請示伯公是否一同遷入，據說未獲允許，因此兩廟至今並立。託夢與神示均屬地方信仰傳說。",
+    "sources": [
+      {
+        "name": "花蓮縣文化局・國家文化記憶庫：伯公現夢境剃面彩繪貼金",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=714174&indexCode=Culture_Place"
+      }
+    ]
+  },
+  {
+    "id": "gongguan-qinggang-oak-earth-god",
+    "title": "公館青剛櫟樹伯公・託夢扶正神祠",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "公館鄉北河村・青剛櫟樹伯公",
+    "lat": 24.53707,
+    "lng": 120.85671,
+    "precision": "國家文化記憶庫公開伯公祠座標",
+    "summary": "樹根頂斜伯公祠，相傳神明託夢居民促成修建。",
+    "body": "苗栗公館北河村的青剛櫟樹伯公，據居民黃冬妹口述，祠後原有三株青剛櫟，分屬劉屋三房，其中一株後來被賣掉。隨著樹根生長，伯公祠的基座逐漸傾斜。相傳伯公入夢向居民晚輩表示自己坐得不安穩，眾人於是請村長出面籌辦修建。二〇一七年十一月工程完成，整修地基與拜埕，並增設石母祠座台及屋頂。託夢情節屬地方口述信仰傳說。",
+    "sources": [
+      {
+        "name": "苗栗縣政府文化觀光局・國家文化記憶庫：青剛櫟樹伯公",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=329514&indexCode=Culture_Place"
+      }
+    ]
+  },
+  {
+    "id": "gongguan-huangjie-earth-god",
+    "title": "公館黃結福德宮・醫者成神",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "公館鄉館南村・黃結福德宮",
+    "lat": 24.50381,
+    "lng": 120.82156,
+    "precision": "國家文化記憶庫公開祭祀地座標",
+    "summary": "地方為紀念廣東籍醫者黃結而建祠，相傳求醫膜拜者多有痊癒。",
+    "body": "苗栗公館館南村相傳，早年有一位來自廣東的醫者黃結，地方為紀念他而建立石板小祠，將他奉為伯公。居民生病時前往祈求，據說不少人康復，於是香火漸盛，求醫者相繼而來。後來小祠歷經改建，二〇一〇年拆除重建，仍將舊祠的部分石雕嵌入新祠神龕與供桌，延續對黃結的祭祀。醫者成神及祈求痊癒的說法屬地方信仰傳說。",
+    "sources": [
+      {
+        "name": "苗栗縣政府文化觀光局・國家文化記憶庫：黃結福德宫伯公",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=329523&indexCode=Culture_Place"
+      }
+    ]
+  },
+  {
+    "id": "linnei-fengtian-stone-marshals",
+    "title": "林內奉天宮・石元帥重見天日",
+    "category": "religion",
+    "date": null,
+    "year": 1947,
+    "city": "雲林縣",
+    "place": "林內鄉林南村・奉天宮",
+    "lat": 23.758762,
+    "lng": 120.617632,
+    "precision": "國家文化記憶庫公開祭祀地座標",
+    "summary": "相傳建廟時挖出石元帥舊祠，臨水夫人神示兩廟共存。",
+    "body": "雲林林內耆老相傳，清代地方曾設糖廍，先民取廢棄的製糖石輪建造小祠，奉祀形似男女面容的兩塊石頭，尊為石元帥。小祠後來埋沒於沙土中，直到一九四七年居民籌建奉天宮，開挖地基時才發現舊祠。居民向臨水夫人請示如何安置，據說神明允許兩座廟並存，於是將石祠保留在新廟中庭，形成今日廟內另有小廟的景象。此為地方信仰傳說。",
+    "sources": [
+      {
+        "name": "雲林縣政府文化觀光處・國家文化記憶庫：林內奉天宮（廟中廟）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=147704&indexCode=Culture_Place"
+      }
+    ]
+  },
   {
     "id": "xiluo-gongxiao-zhongkui-puppet",
     "title": "西螺弓孝宮・布袋戲偶化身伏魔大帝",
@@ -3807,34 +3807,34 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "ershui-lin-water-legend",
-  "title": "二水林先生廟・神秘老翁授圖引水",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "彰化縣",
-  "place": "二水鄉・林先生廟",
-  "lat": 23.799449,
-  "lng": 120.644883,
-  "precision": "觀光景點公開座標，祭祀地約略位置（文化記憶庫另列轄區座標）",
-  "summary": "相傳神秘林姓老翁指點施世榜引水，功成不受酬，後人建廟紀念。",
-  "body": "清代施世榜召集人力開鑿八堡圳，卻因濁水溪水流變化，始終難以將水導入圳道。相傳一位不知來歷的老翁主動前來，交給施世榜水利圖說，指點他改用另一種引水方法。施世榜依照指示重新施工，終於使溪水流入農田。工程完成後，老翁不肯收取報酬，只留下林先生的稱呼。地方居民感念他的幫助，在二水建廟奉祀。此為八堡圳地方傳說。",
-  "sources": [
-    {
-      "name": "彰化縣文化局・國家文化記憶庫：彰化二水林先生廟",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=334057&indexCode=Culture_Place"
-    },
-    {
-      "name": "彰化縣政府：林先生廟",
-      "url": "https://tourism.chcg.gov.tw/AttractionsContent.aspx?chk=b47f9036-40ce-4b29-85f1-30ef27f5e514&id=328&l=TW"
-    },
-    {
-      "name": "觀光局景點資料轉載（座標）",
-      "url": "https://www.iot-sky.com/iot/scenicspot?sel_city=%E5%BD%B0%E5%8C%96%E7%B8%A3"
-    }
-  ]
-},
+  {
+    "id": "ershui-lin-water-legend",
+    "title": "二水林先生廟・神秘老翁授圖引水",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "二水鄉・林先生廟",
+    "lat": 23.799449,
+    "lng": 120.644883,
+    "precision": "觀光景點公開座標，祭祀地約略位置（文化記憶庫另列轄區座標）",
+    "summary": "相傳神秘林姓老翁指點施世榜引水，功成不受酬，後人建廟紀念。",
+    "body": "清代施世榜召集人力開鑿八堡圳，卻因濁水溪水流變化，始終難以將水導入圳道。相傳一位不知來歷的老翁主動前來，交給施世榜水利圖說，指點他改用另一種引水方法。施世榜依照指示重新施工，終於使溪水流入農田。工程完成後，老翁不肯收取報酬，只留下林先生的稱呼。地方居民感念他的幫助，在二水建廟奉祀。此為八堡圳地方傳說。",
+    "sources": [
+      {
+        "name": "彰化縣文化局・國家文化記憶庫：彰化二水林先生廟",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=334057&indexCode=Culture_Place"
+      },
+      {
+        "name": "彰化縣政府：林先生廟",
+        "url": "https://tourism.chcg.gov.tw/AttractionsContent.aspx?chk=b47f9036-40ce-4b29-85f1-30ef27f5e514&id=328&l=TW"
+      },
+      {
+        "name": "觀光局景點資料轉載（座標）",
+        "url": "https://www.iot-sky.com/iot/scenicspot?sel_city=%E5%BD%B0%E5%8C%96%E7%B8%A3"
+      }
+    ]
+  },
   {
     "id": "chiayi-yuhuang-dragon-vein",
     "title": "嘉義玉皇宮・城隍夫人指示龍脈",
@@ -3872,6 +3872,34 @@ window.ATLAS_EVENTS = [
       {
         "name": "國家文化資產網・國家文化記憶庫：高雄代天宮",
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=20201127000002&indexCode=BOCH_CountryCulture_12&latlon=22.62255%2C120.2711%2C1%2C30659"
+      }
+    ]
+  },
+  {
+    "id": "shalu-fuli-temple-swap",
+    "title": "沙鹿福利宮・三山國王換廟鎮水",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺中市",
+    "place": "沙鹿區・福利宮",
+    "lat": 24.235937,
+    "lng": 120.560364,
+    "precision": "台灣宗教場所資料站公開廟址座標，約略祭祀地",
+    "summary": "相傳三山國王與土地公交換廟址，以神力鎮水。",
+    "body": "清代乾隆、嘉慶年間，沙鹿溪畔的土地公廟附近經常淹水。相傳居民認為土地公難以抵擋水神，三山國王便透過乩童表示願意交換廟址。於是居民將原在老街中心的三山國王迎往溪畔，土地公則遷入原本的國王廟。據說換廟之後，溪畔水患逐漸平息，兩座廟也各自在新址延續香火。今日福利宮與保安宮的易地故事，屬地方宗教傳說。",
+    "sources": [
+      {
+        "name": "臺中市政府文化局・國家文化記憶庫：福利宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=660525&indexCode=Culture_Object"
+      },
+      {
+        "name": "沙鹿區公所：漢人之移住",
+        "url": "https://www.shalu.taichung.gov.tw/981075/981104/1364463/1364469/1364804"
+      },
+      {
+        "name": "台灣宗教場所資料站：福利宮",
+        "url": "https://religion.olc.tw/%E8%87%BA%E4%B8%AD%E5%B8%82/9a3980b1-3ba5-4289-8fb9-b68fa6da7a2b/index.html"
       }
     ]
   }
