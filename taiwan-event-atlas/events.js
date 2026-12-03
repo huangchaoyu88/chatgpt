@@ -3578,5 +3578,25 @@ window.ATLAS_EVENTS = [
       "url": "https://cnr.nutn.edu.tw/userfiles/%E9%A6%AC%E7%A5%96%E5%88%97%E5%B3%B6%E7%9A%84%E6%B5%AE%E5%B1%8D%E7%AB%8B%E5%BB%9F%E7%A0%94%E7%A9%B6.pdf#page=18"
     }
   ]
+},
+{
+  "id": "matsu-dongyin-anning-incense-cloud",
+  "title": "東引安寧廟・三炷香化火雲",
+  "category": "religion",
+  "date": null,
+  "year": 1993,
+  "city": "連江縣",
+  "place": "東引鄉・南澳安寧廟",
+  "lat": 26.368968,
+  "lng": 120.485914,
+  "precision": "馬祖記憶庫公開廟址座標，代表祭祀地",
+  "summary": "白馬尊王廟相傳出現香火異象，居民問卜後合建安寧廟。",
+  "body": "相傳一九九三年除夕至初一，東引白馬尊王廟兩度出現宛如火焰和彩雲的異象，近看卻只有三炷香。鄉中長輩因而扶乩問卜，據說得知島上原有三座神廟，因年久荒廢，神明已多年未受祭祀。居民發現舊址皆在難以抵達的峭壁，遂商議集資，將老鼠沙大王、燕秀迦南大王及梯下四大將軍合祀於南澳安寧廟。此為地方建廟靈異傳說。",
+  "sources": [
+    {
+      "name": "馬祖記憶庫・東引南澳安寧廟（引國立臺灣師範大學2021年戰地文化景觀研究）",
+      "url": "https://matsumemory.tw/articles/28491"
+    }
+  ]
 }
 ];
