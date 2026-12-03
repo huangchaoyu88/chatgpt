@@ -3902,5 +3902,33 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E8%87%BA%E4%B8%AD%E5%B8%82/9a3980b1-3ba5-4289-8fb9-b68fa6da7a2b/index.html"
       }
     ]
-  }
+  },
+{
+  "id": "dadu-wanxing-flying-mazu",
+  "title": "大肚萬興宮・老三媽飛返故廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺中市",
+  "place": "大肚區・萬興宮",
+  "lat": 24.159353,
+  "lng": 120.545143,
+  "precision": "維基百科公開廟址座標，約略祭祀地",
+  "summary": "相傳失蹤的老三媽神像在宜蘭被尋獲，一夜飛返大肚。",
+  "body": "清代道光年間，大肚萬興宮的老三媽常被信徒迎請外出祈福，後來神像竟失去下落。相傳一名大肚商人前往宜蘭做生意時，意外發現失蹤的媽祖神像，便向神明默默祈求返回故廟。據地方文史記載，當天夜裡，神像竟與轎夫及神轎一同飛回大肚。這段跨越山海、一夜返鄉的故事，使萬興宮媽祖有了飛媽的稱號，至今仍為地方信仰傳說。",
+  "sources": [
+    {
+      "name": "臺中市政府文化局・國家文化記憶庫",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=662111&indexCode=Culture_Object"
+    },
+    {
+      "name": "大肚區公所・萬興宮",
+      "url": "https://www.dadu.taichung.gov.tw/980667/980668/980670/980676/984001"
+    },
+    {
+      "name": "維基百科・大肚萬興宮座標",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%82%9A%E8%90%AC%E8%88%88%E5%AE%AE"
+    }
+  ]
+}
 ];
