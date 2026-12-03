@@ -3806,5 +3806,33 @@ window.ATLAS_EVENTS = [
         "url": "https://mapcarta.com/W1191732293"
       }
     ]
-  }
+  },
+{
+  "id": "ershui-lin-water-legend",
+  "title": "二水林先生廟・神秘老翁授圖引水",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "二水鄉・林先生廟",
+  "lat": 23.799449,
+  "lng": 120.644883,
+  "precision": "觀光景點公開座標，祭祀地約略位置（文化記憶庫另列轄區座標）",
+  "summary": "相傳神秘林姓老翁指點施世榜引水，功成不受酬，後人建廟紀念。",
+  "body": "清代施世榜召集人力開鑿八堡圳，卻因濁水溪水流變化，始終難以將水導入圳道。相傳一位不知來歷的老翁主動前來，交給施世榜水利圖說，指點他改用另一種引水方法。施世榜依照指示重新施工，終於使溪水流入農田。工程完成後，老翁不肯收取報酬，只留下林先生的稱呼。地方居民感念他的幫助，在二水建廟奉祀。此為八堡圳地方傳說。",
+  "sources": [
+    {
+      "name": "彰化縣文化局・國家文化記憶庫：彰化二水林先生廟",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=334057&indexCode=Culture_Place"
+    },
+    {
+      "name": "彰化縣政府：林先生廟",
+      "url": "https://tourism.chcg.gov.tw/AttractionsContent.aspx?chk=b47f9036-40ce-4b29-85f1-30ef27f5e514&id=328&l=TW"
+    },
+    {
+      "name": "觀光局景點資料轉載（座標）",
+      "url": "https://www.iot-sky.com/iot/scenicspot?sel_city=%E5%BD%B0%E5%8C%96%E7%B8%A3"
+    }
+  ]
+}
 ];
