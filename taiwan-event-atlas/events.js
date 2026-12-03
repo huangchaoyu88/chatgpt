@@ -3714,5 +3714,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=329514&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "gongguan-huangjie-earth-god",
+  "title": "公館黃結福德宮・醫者成神",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "公館鄉館南村・黃結福德宮",
+  "lat": 24.50381,
+  "lng": 120.82156,
+  "precision": "國家文化記憶庫公開祭祀地座標",
+  "summary": "地方為紀念廣東籍醫者黃結而建祠，相傳求醫膜拜者多有痊癒。",
+  "body": "苗栗公館館南村相傳，早年有一位來自廣東的醫者黃結，地方為紀念他而建立石板小祠，將他奉為伯公。居民生病時前往祈求，據說不少人康復，於是香火漸盛，求醫者相繼而來。後來小祠歷經改建，二〇一〇年拆除重建，仍將舊祠的部分石雕嵌入新祠神龕與供桌，延續對黃結的祭祀。醫者成神及祈求痊癒的說法屬地方信仰傳說。",
+  "sources": [
+    {
+      "name": "苗栗縣政府文化觀光局・國家文化記憶庫：黃結福德宫伯公",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=329523&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
