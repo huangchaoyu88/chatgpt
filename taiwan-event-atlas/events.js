@@ -3694,5 +3694,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=714174&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "gongguan-qinggang-oak-earth-god",
+  "title": "公館青剛櫟樹伯公・託夢扶正神祠",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "公館鄉北河村・青剛櫟樹伯公",
+  "lat": 24.53707,
+  "lng": 120.85671,
+  "precision": "國家文化記憶庫公開伯公祠座標",
+  "summary": "樹根頂斜伯公祠，相傳神明託夢居民促成修建。",
+  "body": "苗栗公館北河村的青剛櫟樹伯公，據居民黃冬妹口述，祠後原有三株青剛櫟，分屬劉屋三房，其中一株後來被賣掉。隨著樹根生長，伯公祠的基座逐漸傾斜。相傳伯公入夢向居民晚輩表示自己坐得不安穩，眾人於是請村長出面籌辦修建。二〇一七年十一月工程完成，整修地基與拜埕，並增設石母祠座台及屋頂。託夢情節屬地方口述信仰傳說。",
+  "sources": [
+    {
+      "name": "苗栗縣政府文化觀光局・國家文化記憶庫：青剛櫟樹伯公",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=329514&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
