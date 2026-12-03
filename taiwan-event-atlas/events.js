@@ -3594,5 +3594,33 @@ window.ATLAS_EVENTS = [
         "url": "https://matsumemory.tw/articles/28491"
       }
     ]
+  },
+  {
+    "id": "penghu-fenggui-wood-turtle",
+    "title": "風櫃三官廟・神龜救漁人",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "澎湖縣",
+    "place": "馬公市・風櫃三官廟",
+    "lat": 23.539871,
+    "lng": 119.541969,
+    "precision": "維基百科公開廟址座標，代表祭祀地",
+    "summary": "地方相傳大龜救起落海漁人，居民雕木龜奉祀紀念。",
+    "body": "澎湖風櫃地方相傳，昔日有漁人出海捕魚，不慎落入海中，幸得一隻大龜救援。為紀念這段救命傳說，地方雕刻木龜奉祀。民俗採訪者陳英豪曾向當地老婦人記錄此一說法，清末《澎湖廳志》亦載有大龜救人的民間信念。如今木神龜安奉於風櫃三官廟右側神龕，與土地公同祀，龜背呈綠色並帶紅色火紋。救人情節屬口述傳說，並非確證史實。",
+    "sources": [
+      {
+        "name": "澎湖知識服務平台・木神龜（許玉河、陳英豪）",
+        "url": "https://penghu.info/OBEEB48D3F10C19ED87A"
+      },
+      {
+        "name": "澎湖知識服務平台・三官廟",
+        "url": "https://penghu.info/OBCE4410990E9BB5F082"
+      },
+      {
+        "name": "維基百科・風櫃流水亨通三官廟座標",
+        "url": "https://zh.wikipedia.org/wiki/風櫃流水亨通三官廟"
+      }
+    ]
   }
 ];
