@@ -3754,5 +3754,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=147704&indexCode=Culture_Place"
     }
   ]
-}
+},
+  {
+    "id": "xiluo-gongxiao-zhongkui-puppet",
+    "title": "西螺弓孝宮・布袋戲偶化身伏魔大帝",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "雲林縣",
+    "place": "西螺鎮九隆里・弓孝宮",
+    "lat": 23.74942,
+    "lng": 120.437202,
+    "precision": "公開宗教場所座標（各來源略有差異，祭祀地約略位置）",
+    "summary": "相傳村民依媽祖神示迎請鍾馗戲偶奉祀，化解烘爐穴之厄。",
+    "body": "西螺新厝庄相傳，百餘年前村民屢遇家屋失火，便迎請廣福宮媽祖問事。據說媽祖指出村落位於烘爐穴，必須請鍾馗坐鎮才能消除妖邪。恰巧布袋戲師傅正在鄰近的九塊厝演出，村民便向戲班商購鍾馗戲偶，迎回庄內當作神像奉祀。相傳自此村落不再遭遇火患，戲偶也成為當地伏魔大帝信仰的起源。此為弓孝宮地方傳說。",
+    "sources": [
+      {
+        "name": "雲林縣政府文化觀光處・國家文化記憶庫：西螺弓孝宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=147580&indexCode=Culture_Place"
+      },
+      {
+        "name": "台灣宗教場所資料站：弓孝宮（座標）",
+        "url": "https://religion.olc.tw/雲林縣/8ea445c0-49fa-4d36-b19f-c7ce9d6ed028/index.html"
+      }
+    ]
+  }
 ];
