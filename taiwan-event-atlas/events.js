@@ -4167,4 +4167,25 @@ window.ATLAS_EVENTS = [
       }
     ]
   }
+,
+{
+  "id": "taitung-sanxiantai-amis-sea-dragon",
+  "title": "三仙台阿美族・海龍悲鳴傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺東縣",
+  "place": "成功鎮・三仙台",
+  "lat": 23.12316,
+  "lng": 121.40662,
+  "precision": "內政部宗教文化地圖景點座標，非海龍洞穴位置",
+  "summary": "阿美族相傳海龍守護漁場，因海螺遭過度採捕而悲鳴消逝。",
+  "body": "阿美族相傳三仙台海域住著守護神及發烏安，是一條守護漁場的海龍。族人原本重視漁獲節制，部落對濫捕者設有罰牛的規矩。後來商人收購海螺製作紀念品，引來眾人爭相採集大型海螺。海龍見漁場遭到過度採捕，發出悲鳴，聲音震動海域，據說最後因憤怒而死，從此不再現身。這則阿美族地方傳說，反映族人對海洋資源與採捕節制的重視。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・臺東三仙台",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=60"
+    }
+  ]
+}
 ];
