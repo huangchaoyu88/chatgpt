@@ -3990,5 +3990,29 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=19831228000006&indexCode=BOCH_CountryCulture_11"
       }
     ]
-  }
+  },
+{
+  "id": "hsinchu-jingfu-divine-speech",
+  "title": "樹林頭境福宮・境主公借口定廟向",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "北區・樹林頭境福宮",
+  "lat": 24.820259,
+  "lng": 120.959198,
+  "precision": "台灣宗教場所資料站公開廟址座標（約略祭祀地）",
+  "summary": "相傳境主公借一名原本不能言語的男子開口，化解庄民對建廟方位的爭議。",
+  "body": "清代新竹樹林頭庄的居民商議興建境福宮，卻因廟宇的方位與格局各有主張，遲遲無法動工。相傳有一天，一名原本不能言語的男子突然開口，自稱境主公附身，感念鄉民建廟的心意，並指示廟宇應採取的方位。居民因此取得共識，終於完成建廟。男子後來又恢復原先不能言語的狀態，庄民認為是神明顯靈。此為境福宮廟誌所載的地方信仰傳說。",
+  "sources": [
+    {
+      "name": "國立政治大學文學院論文・引境福宮廟誌",
+      "url": "https://nccur.lib.nccu.edu.tw/retrieve/81715/601101.pdf#page=81"
+    },
+    {
+      "name": "台灣宗教場所資料站・境福宮",
+      "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/36ab91e0-dd83-499f-80e2-923d50e92f9e/index.html"
+    }
+  ]
+}
 ];
