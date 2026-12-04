@@ -3943,30 +3943,30 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "minxiong-dashi-ghost-king",
-  "title": "民雄大士爺廟・觀音降伏鬼王",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "嘉義縣",
-  "place": "民雄鄉・大士爺廟",
-  "lat": 23.55613,
-  "lng": 120.42957,
-  "precision": "內政部宗教文化地圖廟址座標（傳說流傳地）",
-  "summary": "相傳觀音降伏鬼王，使大士爺成為普度期間管理群鬼的神祇。",
-  "body": "相傳大士爺原是群鬼的首領，經常帶領手下擾亂人間，使百姓不得安寧。觀音菩薩為了制止群鬼作亂，出面降伏這位鬼王。大士爺自此改邪歸正，轉而負責約束眾鬼。嘉義民雄的大士爺廟延續這種信仰，每逢農曆七月便製作紙糊神像，迎請大士爺主持普度期間的鬼魂秩序，讓信眾安心祭祀。鬼王受降而成為護法的情節，屬於地方宗教信仰傳說。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・民雄大士爺廟五虎將軍廟特寫",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=142158&indexCode=Culture_Object"
-    },
-    {
-      "name": "內政部臺灣宗教文化地圖・大士爺廟",
-      "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=70"
-    }
-  ]
-},
+  {
+    "id": "minxiong-dashi-ghost-king",
+    "title": "民雄大士爺廟・觀音降伏鬼王",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "民雄鄉・大士爺廟",
+    "lat": 23.55613,
+    "lng": 120.42957,
+    "precision": "內政部宗教文化地圖廟址座標（傳說流傳地）",
+    "summary": "相傳觀音降伏鬼王，使大士爺成為普度期間管理群鬼的神祇。",
+    "body": "相傳大士爺原是群鬼的首領，經常帶領手下擾亂人間，使百姓不得安寧。觀音菩薩為了制止群鬼作亂，出面降伏這位鬼王。大士爺自此改邪歸正，轉而負責約束眾鬼。嘉義民雄的大士爺廟延續這種信仰，每逢農曆七月便製作紙糊神像，迎請大士爺主持普度期間的鬼魂秩序，讓信眾安心祭祀。鬼王受降而成為護法的情節，屬於地方宗教信仰傳說。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・民雄大士爺廟五虎將軍廟特寫",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=142158&indexCode=Culture_Object"
+      },
+      {
+        "name": "內政部臺灣宗教文化地圖・大士爺廟",
+        "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=70"
+      }
+    ]
+  },
   {
     "id": "liujiao-wang-tomb-stone-spirits",
     "title": "六腳王得祿墓・石像夜間化妖",
@@ -3991,30 +3991,30 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "hsinchu-jingfu-divine-speech",
-  "title": "樹林頭境福宮・境主公借口定廟向",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "新竹市",
-  "place": "北區・樹林頭境福宮",
-  "lat": 24.820259,
-  "lng": 120.959198,
-  "precision": "台灣宗教場所資料站公開廟址座標（約略祭祀地）",
-  "summary": "相傳境主公借一名原本不能言語的男子開口，化解庄民對建廟方位的爭議。",
-  "body": "清代新竹樹林頭庄的居民商議興建境福宮，卻因廟宇的方位與格局各有主張，遲遲無法動工。相傳有一天，一名原本不能言語的男子突然開口，自稱境主公附身，感念鄉民建廟的心意，並指示廟宇應採取的方位。居民因此取得共識，終於完成建廟。男子後來又恢復原先不能言語的狀態，庄民認為是神明顯靈。此為境福宮廟誌所載的地方信仰傳說。",
-  "sources": [
-    {
-      "name": "國立政治大學文學院論文・引境福宮廟誌",
-      "url": "https://nccur.lib.nccu.edu.tw/retrieve/81715/601101.pdf#page=81"
-    },
-    {
-      "name": "台灣宗教場所資料站・境福宮",
-      "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/36ab91e0-dd83-499f-80e2-923d50e92f9e/index.html"
-    }
-  ]
-},
+  {
+    "id": "hsinchu-jingfu-divine-speech",
+    "title": "樹林頭境福宮・境主公借口定廟向",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹市",
+    "place": "北區・樹林頭境福宮",
+    "lat": 24.820259,
+    "lng": 120.959198,
+    "precision": "台灣宗教場所資料站公開廟址座標（約略祭祀地）",
+    "summary": "相傳境主公借一名原本不能言語的男子開口，化解庄民對建廟方位的爭議。",
+    "body": "清代新竹樹林頭庄的居民商議興建境福宮，卻因廟宇的方位與格局各有主張，遲遲無法動工。相傳有一天，一名原本不能言語的男子突然開口，自稱境主公附身，感念鄉民建廟的心意，並指示廟宇應採取的方位。居民因此取得共識，終於完成建廟。男子後來又恢復原先不能言語的狀態，庄民認為是神明顯靈。此為境福宮廟誌所載的地方信仰傳說。",
+    "sources": [
+      {
+        "name": "國立政治大學文學院論文・引境福宮廟誌",
+        "url": "https://nccur.lib.nccu.edu.tw/retrieve/81715/601101.pdf#page=81"
+      },
+      {
+        "name": "台灣宗教場所資料站・境福宮",
+        "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/36ab91e0-dd83-499f-80e2-923d50e92f9e/index.html"
+      }
+    ]
+  },
   {
     "id": "hengshan-shakeng-camphor-fire",
     "title": "沙坑樟樹伯公・火光護庄",
@@ -4139,28 +4139,32 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "kinmen-beishan-wind-lion-ear",
-  "title": "古寧頭北山風獅爺・斷耳缺牙傳說",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "金門縣",
-  "place": "金寧鄉・古寧頭雙鯉湖畔",
-  "lat": 24.46523,
-  "lng": 118.2974,
-  "precision": "金門國家公園調查所列雙鯉湖濕地自然中心座標，湖畔區域示意，非石獅精確位置",
-  "summary": "林厝居民相傳因風獅爺朝向村落而受沖煞，遂破壞其耳牙。",
-  "body": "金門古寧頭北山村的風獅爺立於雙鯉湖畔。相傳這尊石獅張口朝著鄰近的林厝，林厝居民認為村中接連發生的不安寧之事，正是受到獅口沖煞所致。為了化解煞氣，他們趁夜破壞石獅的左耳與門牙。後來石獅經過修補，至今仍可辨認受損部位的痕跡。這段地方信仰傳說反映聚落對風水的不同理解，並非石獅具有神力的證明。",
-  "sources": [
-    {
-      "name": "內政部臺灣宗教文化地圖・金門風獅爺",
-      "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=100"
-    },
-    {
-      "name": "金門國家公園資源調查・雙鯉湖座標",
-      "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=NS5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9LTU5QL3Jlc291cmNlL2NvbnNlcnZpY2F0aW9uLzUucGRm#page=49"
-    }
-  ]
-}
+  {
+    "id": "kinmen-beishan-wind-lion-ear",
+    "title": "古寧頭北山風獅爺・斷耳缺牙傳說",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "金門縣",
+    "place": "金寧鄉・古寧頭雙鯉湖畔",
+    "lat": 24.46523,
+    "lng": 118.2974,
+    "precision": "金門國家公園調查所列雙鯉湖濕地自然中心座標，湖畔區域示意，非石獅精確位置",
+    "summary": "林厝居民相傳因風獅爺朝向村落而受沖煞，遂破壞其耳牙。",
+    "body": "金門古寧頭北山村的風獅爺立於雙鯉湖畔。相傳石獅開口朝向林厝，居民認為村中不寧與此有關，遂於夜間損壞其耳牙。金門國家公園另載一種異說，稱北山立獅後，西浦頭忽然陰雲密布，雞犬失聲，乩童指為石獅所致。西浦頭人趁守衛離開時敲壞左耳，據說天色隨即放晴。兩種地方傳說對破壞者的身分記載不同，不宜混為史實。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・金門風獅爺",
+        "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=100"
+      },
+      {
+        "name": "金門國家公園資源調查・雙鯉湖座標",
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=NS5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9LTU5QL3Jlc291cmNlL2NvbnNlcnZpY2F0aW9uLzUucGRm#page=49"
+      },
+      {
+        "name": "金門國家公園・找尋金門風獅爺的落腳處（北山異說）",
+        "url": "https://www.kmnp.gov.tw/ch/sglarticle/searching-for-the-wind-lion-god"
+      }
+    ]
+  }
 ];
