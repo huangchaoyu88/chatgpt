@@ -4070,5 +4070,29 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/1c692837-5fd4-4978-9399-07001e63f422/index.html"
       }
     ]
+  },
+  {
+    "id": "keelung-waimushan-black-mazu",
+    "title": "外木山協安宮・黑面媽祖海漂奇緣",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "中山區・外木山協安宮",
+    "lat": 25.157866,
+    "lng": 121.732461,
+    "precision": "國家文化記憶庫公開廟址座標，為祭祀地而非海上發現位置",
+    "summary": "漁民捕撈小管時發現漂流木雕，經神意確認為媽祖而迎回供奉。",
+    "body": "基隆外木山協安宮流傳一段黑面媽祖的海上奇緣。據市府刊物記載，四十多年前，一名漁民在彭佳嶼附近捕撈小管，意外發現海面漂著一尊黑色木雕神像。他將神像迎回，經請示神意，認定是媽祖。另據地方文史記錄，漁民為神像裝上金身，適逢協安宮整修，遂安奉於廟中三樓。這段迎神經過成為當地海洋信仰傳說，確切發現日期未詳。",
+    "sources": [
+      {
+        "name": "基隆市政府刊物・王爺祭護漁民，頁32–33",
+        "url": "https://www.klcg.gov.tw/wSite/public/Attachment/01709/f1786067234402.pdf#page=18"
+      },
+      {
+        "name": "基隆市政府文化局・國家文化記憶庫外木山協安宮（含座標）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=302500&indexCode=Culture_Place"
+      }
+    ]
   }
 ];
