@@ -4239,5 +4239,25 @@ window.ATLAS_EVENTS = [
       "url": "https://folk.tw/temples/moi_5162_%E8%8A%B1%E8%93%AE%E7%A6%8F%E5%A2%83%E5%AE%AE/"
     }
   ]
+},
+{
+  "id": "taoyuan-laojie-stone-spirit",
+  "title": "老街溪石靈公・救命神石",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "中壢區・老街溪石靈公",
+  "lat": 24.961488,
+  "lng": 121.218564,
+  "precision": "國家文化記憶庫公開祭祀地座標",
+  "summary": "母子感念溪中巨石救命，逐漸形成石靈公信仰。",
+  "body": "桃園中壢老街溪相傳有一塊救人的靈石。信乾與母親到溪畔垂釣，好不容易等到魚上鉤，他卻跌入急流。母親在岸上焦急呼救，信乾攀住溪中的巨石，待水勢消退才脫險。母子感念石頭救命，自此每逢農曆七月初七便備供祭謝。鄰庄居民聽聞此事，也陸續前來祭拜。後因河床淤積，居民將石頭安奉並建廟，形成石靈公的地方信仰傳說。",
+  "sources": [
+    {
+      "name": "桃園市政府・國家文化記憶庫・老街溪石靈公",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=178576&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
