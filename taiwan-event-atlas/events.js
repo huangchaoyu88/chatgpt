@@ -4262,7 +4262,7 @@ window.ATLAS_EVENTS = [
 },
   {
     "id": "chiayi-beian-jiaqing-guide",
-    "title": "嘉義北安宮・白髮老翁引路",
+    "title": "嘉義北安宮・老翁引路",
     "category": "religion",
     "date": null,
     "year": null,
