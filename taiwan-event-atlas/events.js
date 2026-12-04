@@ -4259,5 +4259,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=178576&indexCode=Culture_Place"
     }
   ]
-}
+},
+  {
+    "id": "chiayi-beian-jiaqing-guide",
+    "title": "嘉義北安宮・白髮老翁引路",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義市",
+    "place": "東區・北安宮",
+    "lat": 23.485029,
+    "lng": 120.452003,
+    "precision": "公開宗教場所資料座標，現址非古城門位置",
+    "summary": "相傳嘉慶君夜至諸羅城，獲土地公化身老翁指引住宿。",
+    "body": "嘉義北安宮流傳一則嘉慶君遊臺的故事。相傳嘉慶君尚為太子時，帶著隨從李勇、王發微服來到諸羅城，抵達時已入夜，城門關閉，眾人無處投宿。正當一行人在城外焦急徘徊，一位老人走來，告知北門外有土地公廟可以歇息，指路後便不見蹤影。眾人依言在廟中過夜，平安等到天亮入城，認為老人是土地公化身。此為地方民間傳說，並非嘉慶帝來臺的史實。",
+    "sources": [
+      {
+        "name": "嘉義市文獻第19期・北安宮的傳說與故事（頁48）",
+        "url": "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1463695968323&format=pdf&xmlId=1849500#page=50"
+      },
+      {
+        "name": "台灣宗教場所資料站・北安宮座標",
+        "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/3d07ae5e-eeae-4fc4-b8ab-9c027eeb3637/index.html"
+      }
+    ]
+  }
 ];
