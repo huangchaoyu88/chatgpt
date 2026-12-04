@@ -4042,5 +4042,33 @@ window.ATLAS_EVENTS = [
         "url": "https://mapcarta.com/W402897721"
       }
     ]
+  },
+  {
+    "id": "keelung-waimushan-xiean-wangboat",
+    "title": "外木山協安宮・王船鑼鼓與神示",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "中山區・外木山協安宮",
+    "lat": 25.158409,
+    "lng": 121.732803,
+    "precision": "台灣宗教場所資料站公開廟址座標（約略祭祀地，非王船漂流位置）",
+    "summary": "相傳王船伴鑼鼓聲漂至外木山，王爺顯靈指示搭草寮供奉。",
+    "body": "相傳日治大正年間，基隆外木山居民聽見海上傳來鑼鼓聲，循聲發現一艘隨季風漂來的王船，便迎上岸供奉。當時漁村生活困苦，船身日漸腐朽。據廟史記載，王爺顯靈告知居民，若要留下王船，須先搭草寮奉祀，否則將前往澎佳嶼。庄民依照神示重造王船，後來於一九六六年正式建成協安宮。這是外木山王爺信仰的建廟傳說。",
+    "sources": [
+      {
+        "name": "基隆市政府文化局・國家文化記憶庫外木山協安宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=302500&indexCode=Culture_Place"
+      },
+      {
+        "name": "臺灣宗教與民俗文化平臺・協安宮廟史",
+        "url": "https://trfc.tw/temple/TWN013050"
+      },
+      {
+        "name": "台灣宗教場所資料站・協安宮座標",
+        "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/1c692837-5fd4-4978-9399-07001e63f422/index.html"
+      }
+    ]
   }
 ];
