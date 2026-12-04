@@ -4138,5 +4138,29 @@ window.ATLAS_EVENTS = [
         "url": "https://cloud.hakka.gov.tw/Details?p=64686&pid=279510"
       }
     ]
-  }
+  },
+{
+  "id": "kinmen-beishan-wind-lion-ear",
+  "title": "古寧頭北山風獅爺・斷耳缺牙傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "金寧鄉・古寧頭雙鯉湖畔",
+  "lat": 24.46523,
+  "lng": 118.2974,
+  "precision": "金門國家公園調查所列雙鯉湖濕地自然中心座標，湖畔區域示意，非石獅精確位置",
+  "summary": "林厝居民相傳因風獅爺朝向村落而受沖煞，遂破壞其耳牙。",
+  "body": "金門古寧頭北山村的風獅爺立於雙鯉湖畔。相傳這尊石獅張口朝著鄰近的林厝，林厝居民認為村中接連發生的不安寧之事，正是受到獅口沖煞所致。為了化解煞氣，他們趁夜破壞石獅的左耳與門牙。後來石獅經過修補，至今仍可辨認受損部位的痕跡。這段地方信仰傳說反映聚落對風水的不同理解，並非石獅具有神力的證明。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・金門風獅爺",
+      "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=100"
+    },
+    {
+      "name": "金門國家公園資源調查・雙鯉湖座標",
+      "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=NS5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9LTU5QL3Jlc291cmNlL2NvbnNlcnZpY2F0aW9uLzUucGRm#page=49"
+    }
+  ]
+}
 ];
