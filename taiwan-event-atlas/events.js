@@ -4283,5 +4283,25 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/3d07ae5e-eeae-4fc4-b8ab-9c027eeb3637/index.html"
       }
     ]
+  },
+  {
+    "id": "kaohsiung-qishan-mazu-incense",
+    "title": "旗山天后宮・福德祠旁媽祖顯靈",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "旗山區・旗山天后宮",
+    "lat": 22.88657,
+    "lng": 120.48227,
+    "precision": "內政部宗教文化資產公開廟址座標，非早期供奉處",
+    "summary": "相傳開墾先民迎來媽祖，地方信眾因感念靈驗而募建天后宮。",
+    "body": "相傳早年開墾蕃薯寮的先民為求平安，從湄洲迎請媽祖來臺，將神像安奉在當地福德祠旁。地方居民前往參拜，認為媽祖庇佑靈驗，遂有興建專廟的意願。嘉慶十年，知縣薛志亮與內門歲貢生游化等人帶頭捐資，經多年籌募，至嘉慶二十二年動工，道光四年建成天后宮。廟內留有建廟碑記，而早期迎神與靈驗之說則屬地方信仰傳說。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・旗山天后宮",
+        "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=144"
+      }
+    ]
   }
 ];
