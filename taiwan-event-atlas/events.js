@@ -4094,5 +4094,29 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=302500&indexCode=Culture_Place"
       }
     ]
+  },
+  {
+    "id": "hsinchu-kanglang-bogong-dream",
+    "title": "槺榔福德宮・白髮老人夢中示警",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹市",
+    "place": "東區・仙水里槺榔福德宮",
+    "lat": 24.77917,
+    "lng": 121.01822,
+    "precision": "OpenStreetMap公開廟址，為祭祀地而非夢境發生位置",
+    "summary": "相傳守隘者夢見白髮老人示警，避過夜襲，遂立伯公祠答謝。",
+    "body": "清代新竹仙水里一帶曾設隘寮，守隘者負責警戒，當時移墾者與原住民族之間存在土地競爭。相傳一次夜間突襲將至，守隘者在睡夢中遇見白髮老人，老人提醒他危險即將來臨，使他得以避過一劫。守隘者為感謝這位夢中恩人，便設立伯公祠祭拜，隘寮伯公也因此得名。這是地方文史所載的信仰傳說，並非族群衝突的完整史實。",
+    "sources": [
+      {
+        "name": "歷史臺灣第21期・桃園、新竹地區的原客族群互動與伯公信仰傳說，頁48",
+        "url": "https://file.moc.gov.tw/Download.ashx?n=MDM1X%2Bahg%2BWckuOAgeaWsOerueWcsOWNgOeahOWOn%2BWuouaXj%2Be%2BpOS6kuWLleiIh%2BS8r%2BWFrOS%2FoeS7sOWCs%2BiqqiDiipnmooHlu7fmr5MucGRm&u=LzAwMS9VcGxvYWQvNTI4L3JlbGZpbGUvMTQ3MDkvMjA1Mzg1L2EwZmMwYjNlLTliZTItNDQ0OC04NzlkLWVlOTg5ODg1YmZkNy5wZGY%3D#page=14"
+      },
+      {
+        "name": "Mapcarta／OpenStreetMap 槺榔福德宮座標",
+        "url": "https://mapcarta.com/W1230260794"
+      }
+    ]
   }
 ];
