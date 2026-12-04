@@ -3966,5 +3966,29 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=70"
     }
   ]
-}
+},
+  {
+    "id": "liujiao-wang-tomb-stone-spirits",
+    "title": "六腳王得祿墓・石像夜間化妖",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "六腳鄉・王得祿墓",
+    "lat": 23.521818,
+    "lng": 120.307365,
+    "precision": "文化部國定古蹟公開座標（墓園位置）",
+    "summary": "相傳墓前石人石獸夜間化妖擾民，村民趁白日破壞石像雙腿以制止作怪。",
+    "body": "嘉義六腳鄉的王得祿墓建於一八四四年，墓前排列著石人與石獸。相傳這些雕像到了夜晚便會化成妖精，石馬、石羊與石虎四處偷吃田間作物和家禽，石人也會騷擾婦女。村民為了阻止怪事繼續發生，趁白天雕像不能活動時，將其雙腿打壞，使它們無法再外出作怪。這段故事流傳於六腳地方，為古墓石雕增添了神怪色彩，並非古蹟受損原因的史實證明。",
+    "sources": [
+      {
+        "name": "嘉義縣本土語言教材・侯忠烈〈六腳鄉〉",
+        "url": "https://natlang.cyc.edu.tw/upfile/natlang/res_files/15812394042995502.pdf#page=38"
+      },
+      {
+        "name": "國家文化記憶庫・王得祿墓",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=19831228000006&indexCode=BOCH_CountryCulture_11"
+      }
+    ]
+  }
 ];
