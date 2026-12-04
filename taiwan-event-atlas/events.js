@@ -4014,5 +4014,33 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/36ab91e0-dd83-499f-80e2-923d50e92f9e/index.html"
     }
   ]
-}
+},
+  {
+    "id": "hengshan-shakeng-camphor-fire",
+    "title": "沙坑樟樹伯公・火光護庄",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹縣",
+    "place": "橫山鄉・沙坑村",
+    "lat": 24.739,
+    "lng": 121.162,
+    "precision": "以沙坑國小公開地圖座標取三位小數作聚落示意，非廟址或事件位置",
+    "summary": "相傳樟樹伯公以火光護庄，為地方墾民口述的神靈故事。",
+    "body": "新竹縣橫山鄉沙坑村的居民奉老樟樹為開庄伯公。相傳早年拓墾者與原住民族因土地發生衝突，村民擔憂夜間遭到襲擊。一次對方接近村莊時，伯公忽然顯現大片火光，使來者誤以為庄內聚集許多人，於是退去。居民相信伯公保住了村莊。日治時期老樹遭砍伐，後來祭祀轉為廟祠形式。此為研究者採錄的墾民口述傳說，不代表族群衝突的完整史實。",
+    "sources": [
+      {
+        "name": "國立臺灣歷史博物館館刊第21期，頁50",
+        "url": "https://file.moc.gov.tw/Download.ashx?n=MDM1X%2Bahg%2BWckuOAgeaWsOerueWcsOWNgOeahOWOn%2BWuouaXj%2Be%2BpOS6kuWLleiIh%2BS8r%2BWFrOS%2FoeS7sOWCs%2BiqqiDiipnmooHlu7fmr5MucGRm&u=LzAwMS9VcGxvYWQvNTI4L3JlbGZpbGUvMTQ3MDkvMjA1Mzg1L2EwZmMwYjNlLTliZTItNDQ0OC04NzlkLWVlOTg5ODg1YmZkNy5wZGY%3D#page=16"
+      },
+      {
+        "name": "教育部橫山數位機會中心・樟樹伯公",
+        "url": "https://itaiwan.moe.gov.tw/doc/local_info.php?doc=294&id=369"
+      },
+      {
+        "name": "Mapcarta・沙坑國小公開座標（聚落示意）",
+        "url": "https://mapcarta.com/W402897721"
+      }
+    ]
+  }
 ];
