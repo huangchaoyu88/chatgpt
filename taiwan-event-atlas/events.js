@@ -3942,5 +3942,29 @@ window.ATLAS_EVENTS = [
         "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%82%9A%E8%90%AC%E8%88%88%E5%AE%AE"
       }
     ]
-  }
+  },
+{
+  "id": "minxiong-dashi-ghost-king",
+  "title": "民雄大士爺廟・觀音降伏鬼王",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "嘉義縣",
+  "place": "民雄鄉・大士爺廟",
+  "lat": 23.55613,
+  "lng": 120.42957,
+  "precision": "內政部宗教文化地圖廟址座標（傳說流傳地）",
+  "summary": "相傳觀音降伏鬼王，使大士爺成為普度期間管理群鬼的神祇。",
+  "body": "相傳大士爺原是群鬼的首領，經常帶領手下擾亂人間，使百姓不得安寧。觀音菩薩為了制止群鬼作亂，出面降伏這位鬼王。大士爺自此改邪歸正，轉而負責約束眾鬼。嘉義民雄的大士爺廟延續這種信仰，每逢農曆七月便製作紙糊神像，迎請大士爺主持普度期間的鬼魂秩序，讓信眾安心祭祀。鬼王受降而成為護法的情節，屬於地方宗教信仰傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・民雄大士爺廟五虎將軍廟特寫",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=142158&indexCode=Culture_Object"
+    },
+    {
+      "name": "內政部臺灣宗教文化地圖・大士爺廟",
+      "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=70"
+    }
+  ]
+}
 ];
