@@ -4286,7 +4286,7 @@ window.ATLAS_EVENTS = [
   },
   {
     "id": "kaohsiung-qishan-mazu-incense",
-    "title": "旗山天后宮・福德祠旁媽祖顯靈",
+    "title": "旗山天后宮・媽祖靈驗與建廟傳說",
     "category": "religion",
     "date": null,
     "year": null,
