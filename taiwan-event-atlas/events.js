@@ -4187,5 +4187,29 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=60"
     }
   ]
+},
+{
+  "id": "nantou-caotun-cide-gourd-dream",
+  "title": "草屯慈德宮・夢示葫蘆廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "南投縣",
+  "place": "草屯鎮・虎山慈德宮",
+  "lat": 23.96832,
+  "lng": 120.694408,
+  "precision": "維基百科公開廟址座標，非夢境發生位置",
+  "summary": "果農相傳受神明夢示，捐出果園興建葫蘆形廟宇。",
+  "body": "南投草屯虎山的榕樹嶺原是張文杞的楊桃園。相傳他夢見神明指點，要他行善助人，另有夢中老人要求興建倒葫蘆形廟宇的說法。他因此捐出果園土地，向農會借款，委請建築師規劃廟宇。建成的慈德宮以橫臥葫蘆為主體，入口另設斗笠造型，成為地方特殊的信仰地標。內政部寺廟調查亦記載佛祖託夢建廟之說，夢示細節則有不同版本。",
+  "sources": [
+    {
+      "name": "內政部全國寺院宮廟基本資料調查表・南投縣第54頁",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/11.%E5%8D%97%E6%8A%95%E7%B8%A3.pdf#page=54"
+    },
+    {
+      "name": "草屯慈德宮・建廟異說與座標",
+      "url": "https://zh.wikipedia.org/wiki/草屯慈德宮"
+    }
+  ]
 }
 ];
