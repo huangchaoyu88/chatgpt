@@ -4211,5 +4211,33 @@ window.ATLAS_EVENTS = [
       "url": "https://zh.wikipedia.org/wiki/草屯慈德宮"
     }
   ]
+},
+{
+  "id": "hualien-beichang-fujing-relocation",
+  "title": "北昌福境宮・伯公阻拆神示",
+  "category": "religion",
+  "date": null,
+  "year": 1980,
+  "city": "花蓮縣",
+  "place": "吉安鄉・北昌福境宮",
+  "lat": 23.989939,
+  "lng": 121.590752,
+  "precision": "公開寺廟資料座標，現址非原祠位置",
+  "summary": "田頭伯公祠相傳阻止拆除工程，經請示後另址重建。",
+  "body": "花蓮吉安北昌原有一座田間伯公祠，居民以土地公為精神寄託。相傳一九八〇年辦理土地重劃時，小祠正好位於預定道路上，施工人員數度試圖拆除，機具卻接連發生故障。地方人士遂請縣長吳水雲出面向伯公擲筊，另覓廟地並安排重建，據說得到允筊後才順利遷移。新廟於一九八四年改稱福境宮。這是廟碑記載的遷廟神蹟傳說。",
+  "sources": [
+    {
+      "name": "吉安鄉公所客家事務所・北昌福境宮",
+      "url": "https://www.ji-an.gov.tw/hakka/data/4/55"
+    },
+    {
+      "name": "福境宮沿革碑文轉錄",
+      "url": "https://www.tipga.com/e/635881a13286fe066d0d699b"
+    },
+    {
+      "name": "神酷・公開廟址座標",
+      "url": "https://folk.tw/temples/moi_5162_%E8%8A%B1%E8%93%AE%E7%A6%8F%E5%A2%83%E5%AE%AE/"
+    }
+  ]
 }
 ];
