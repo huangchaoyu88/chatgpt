@@ -4599,5 +4599,25 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=290249&indexCode=Culture_Place"
       }
     ]
+  },
+  {
+    "id": "taoyuan-jingfu-rain",
+    "title": "桃園景福宮・恩煜設壇祈雨",
+    "category": "religion",
+    "date": null,
+    "year": 1857,
+    "city": "桃園市",
+    "place": "桃園區・景福宮",
+    "lat": 24.99468,
+    "lng": 121.311016,
+    "precision": "國家文化記憶庫公開廟址座標",
+    "summary": "相傳淡水同知恩煜在景福宮祈雨後降雨，聖王靈驗之名流傳地方。",
+    "body": "清代桃園景福宮奉祀開漳聖王，早年由墾首薛啟隆捐田倡建，後經地方信眾捐資擴建。相傳咸豐七年，桃園久旱不雨，淡水同知恩煜為求降雨，來到景福宮設壇祈求神明庇佑。據地方廟史記載，祈禱之後果真下起雨來，景福宮因而聲名漸廣，成為地方重要的信仰中心。這段祈雨應驗的故事由桃園市政府文化局收錄，屬開漳聖王的靈驗傳說。",
+    "sources": [
+      {
+        "name": "桃園市政府文化局（國家文化記憶庫）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=113616&indexCode=Culture_Place"
+      }
+    ]
   }
 ];
