@@ -4579,5 +4579,25 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=289703&indexCode=Culture_Place"
       }
     ]
+  },
+  {
+    "id": "aodi-renan-three-kings",
+    "title": "澳底仁安廟・三山感應正名",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新北市",
+    "place": "貢寮區・澳底仁安廟",
+    "lat": 25.0548894,
+    "lng": 121.9261781,
+    "precision": "國家文化記憶庫公開廟址座標",
+    "summary": "相傳周傳富望山感應，與工匠辨認神像的經歷共同確立三山國王信仰。",
+    "body": "相傳澳底仁安廟主事者周傳富為地方王公塑造三尊神像後，一日自海邊向巷內山遠望，忽然感應眼前三座山峰格外分明，因而將三尊王公稱為三山國王。後來信眾於一九五九年正式建廟，工匠在裝設神像金身時，也認出三山國王的形象。兩次感應相互呼應，地方遂確立三山國王信仰。這是廟史記載的神明正名傳說，另有託夢等不同版本。",
+    "sources": [
+      {
+        "name": "新北市政府文化局・吳杉榮（國家文化記憶庫）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=290249&indexCode=Culture_Place"
+      }
+    ]
   }
 ];
