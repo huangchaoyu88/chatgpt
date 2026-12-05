@@ -4379,5 +4379,29 @@ window.ATLAS_EVENTS = [
         "url": "https://deh.csie.ncku.edu.tw/poi_detail/6617"
       }
     ]
-  }
+  },
+{
+  "id": "tainan-luermen-mazu-tide",
+  "title": "鹿耳門媽祖・祈潮助登陸傳說",
+  "category": "religion",
+  "date": null,
+  "year": 1661,
+  "city": "臺南市",
+  "place": "安南區・正統鹿耳門聖母廟",
+  "lat": 23.06683,
+  "lng": 120.1273,
+  "precision": "內政部宗教文化地圖公開廟址，非登陸地點",
+  "summary": "相傳鄭成功祈求媽祖助漲潮水，船隊遂順利登陸。",
+  "body": "相傳一六六一年鄭成功率軍來臺，船隊抵達鹿耳門時，因水道淺窄而難以通行。鄭成功於是設案焚香，向媽祖祈求潮水上漲，傳說海水果然升高，使船隊得以順利登陸。地方信眾認為這是媽祖護佑的結果，並將鄭成功後來重建媽祖廟的說法與這段故事相連。今日正統鹿耳門聖母廟的沿革仍保存這種信仰記憶，神助漲潮之說屬民間傳說。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・正統鹿耳門聖母廟",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=76"
+    },
+    {
+      "name": "臺南市安南區公所・鹿耳門天后宮沿革（祈潮傳說）",
+      "url": "https://www.annan.gov.tw/cp.aspx?n=5815"
+    }
+  ]
+}
 ];
