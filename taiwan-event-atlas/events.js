@@ -4327,5 +4327,33 @@ window.ATLAS_EVENTS = [
         "url": "https://www.shiding.ntpc.gov.tw/home.jsp?id=5cdd719049445a80"
       }
     ]
-  }
+  },
+{
+  "id": "changhua-wende-helmsman",
+  "title": "白沙坑文德宮・土地公化身掌舵",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "花壇鄉・白沙坑文德宮",
+  "lat": 24.0429504,
+  "lng": 120.5474399,
+  "precision": "萬神錄公開廟宇座標，非傳說發生地",
+  "summary": "相傳李朝魁渡海時遇風浪，土地公化為老翁操舵，眾人平安抵臺後建廟。",
+  "body": "相傳清乾隆年間，李朝魁等人為赴臺開墾，攜帶家鄉的土地公神像，與即將赴任的彰化知縣同船出海。航行途中風浪驟起，船身搖晃，眾人眼見舟船將要翻覆，忽見船尾有位白髮老翁奮力操舵，終於平安渡海。乘客相信是隨船的土地公化身相救。知縣到任後便倡議鄉民建廟酬神，取名保安宮，即今日白沙坑文德宮的前身。此為地方建廟傳說。",
+  "sources": [
+    {
+      "name": "彰化縣文化局・國家文化記憶庫：彰化花壇文德宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=341986&indexCode=Culture_Place"
+    },
+    {
+      "name": "國史館臺灣文獻館・文德宮碑記拓本",
+      "url": "https://collections.culture.tw/Object?RNO=MTk3MjAwMTAwMTE%3D&SYSUID=107"
+    },
+    {
+      "name": "萬神錄・文德宮座標",
+      "url": "https://god.novice.tw/temple/%E5%BD%B0%E5%8C%96%E8%8A%B1%E5%A3%87%E7%99%BD%E6%B2%99%E5%9D%91%E6%96%87%E5%BE%B7%E5%AE%AE-%E5%BD%B0%E5%8C%96%E7%B8%A3%E8%8A%B1%E5%A3%87%E9%84%89"
+    }
+  ]
+}
 ];
