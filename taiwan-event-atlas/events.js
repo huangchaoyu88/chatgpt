@@ -4303,5 +4303,29 @@ window.ATLAS_EVENTS = [
         "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=144"
       }
     ]
+  },
+  {
+    "id": "newtaipei-shiding-guniang",
+    "title": "石碇姑娘廟・魏扁仙姑解腳疾",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新北市",
+    "place": "石碇區・石碇姑娘廟",
+    "lat": 25.0166146,
+    "lng": 121.6982557,
+    "precision": "新北市政府文化局國家文化記憶庫公開廟址座標",
+    "summary": "相傳曾桂依神諭安奉未婚亡女魏扁，腳疾隨後痊癒。",
+    "body": "石碇永定溪畔流傳著魏扁仙姑的故事。相傳曾桂忽然患了腳疾，四處求神問卜，才得知清代有名未婚而逝的女子魏扁，身後缺乏祭祀，希望他代為拾骨安奉。曾桂依照神諭，在一九一八年為她建廟，此後腳疾竟自行痊癒。消息傳開，鄉人逐漸前來祈求庇佑，後世信徒也以衣飾與梳妝用品敬奉仙姑。這段建廟靈驗傳說見於地方廟碑及文史記錄。",
+    "sources": [
+      {
+        "name": "新北市政府文化局・國家文化記憶庫：石碇姑娘廟",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=312966&indexCode=Culture_Place"
+      },
+      {
+        "name": "石碇區公所・石碇姑娘廟",
+        "url": "https://www.shiding.ntpc.gov.tw/home.jsp?id=5cdd719049445a80"
+      }
+    ]
   }
 ];
