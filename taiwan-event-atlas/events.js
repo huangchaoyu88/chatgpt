@@ -4663,5 +4663,29 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=179139&indexCode=Culture_Place"
       }
     ]
-  }
+  },
+{
+  "id": "keelung-xinxi-yingde-divination",
+  "title": "基隆應得祠・三筊留原地",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "基隆市",
+  "place": "安樂區・新西里",
+  "lat": 25.14,
+  "lng": 121.725,
+  "precision": "新西里行政區外接範圍中點概略示意，非祠址",
+  "summary": "地方口述相傳有應公以連續三次允筊表示願留原地，居民遂建祠奉祀。",
+  "body": "基隆新西里相傳早年居民建屋時掘出遺骨，將兩只骨甕安置於竹林。後來黃家婦人採筍時發現甕已破損，家人便請人重新收殮。原想將遺骨送往大竿林的有應公廟，卻屢次擲筊未獲同意；改問是否願意留在當地，據說接連得到三次允筊。黃家於是建造小祠安奉骨甕，後來形成應得祠，居民每年農曆七月初十祭祀。此為地方訪談保存的信仰傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・林家和／雨都漫步（2020年口述訪談）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=614211&indexCode=Culture_Event"
+    },
+    {
+      "name": "新西里行政區範圍資料（概略定位）",
+      "url": "https://gist.github.com/ronnywang/aa8011b9bd09d18faae398ef55991ee3"
+    }
+  ]
+}
 ];
