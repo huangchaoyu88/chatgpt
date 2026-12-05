@@ -4687,5 +4687,25 @@ window.ATLAS_EVENTS = [
       "url": "https://gist.github.com/ronnywang/aa8011b9bd09d18faae398ef55991ee3"
     }
   ]
+},
+{
+  "id": "yilan-zhuanger-xieshan-shenggong",
+  "title": "宜蘭壯二協善廟・神示建祠",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "宜蘭縣",
+  "place": "宜蘭市・壯二協善廟",
+  "lat": 24.733655,
+  "lng": 121.769098,
+  "precision": "國家文化記憶庫公布廟址座標",
+  "summary": "居民因神示與耆老所述往事而合力建祠，奉祀聖公、聖媽。",
+  "body": "相傳一九六〇年代，宜蘭壯二居民許聰明搬入新居後，家人身體不適，求醫未明病因。據說他求得神示，得知有亡魂希望受人奉祀，又向耆老打聽到昔日有無人認領的女童遺體葬於附近。許聰明遂邀集鄰里出資出力，築起小祠，奉祀聖公與聖媽，家中此後據稱平安。一九八七年廟宇重建，增設神像。此為寺廟文物普查所錄地方信仰傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・朱堯麟／宜蘭縣立蘭陽博物館寺廟文物普查",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=161492&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
