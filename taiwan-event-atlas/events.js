@@ -4466,5 +4466,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=594977&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "penghu-tongpan-fuhai-double-blades",
+  "title": "桶盤福海宮・李王雙刀定廟地",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "馬公市・桶盤福海宮",
+  "lat": 23.511777,
+  "lng": 119.517946,
+  "precision": "澎湖縣政府公開福海宮座標，非傳說中射刀山頭",
+  "summary": "相傳李王化為白衣男子，以雙刀選定溫王廟地。",
+  "body": "相傳澎湖桶盤居民原先在民宅共同祭奉溫府王爺，後來集資籌建廟宇。李府王爺為了協助溫王尋找合適的廟址，化作一名身穿白衣的男子，在島上尋覓地點，再由山頭射出兩把刀。村民以雙刀落處定為廟宇中心，李王也因此獲得長久奉祀的地位。據桶盤耆老口述，直到二〇一九年重建福海宮時，信徒仍沿用這個傳說中的中心位置。",
+  "sources": [
+    {
+      "name": "澎湖縣政府文化局・歐佩怡記錄桶盤耆老口述",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=304513&indexCode=Culture_Object"
+    },
+    {
+      "name": "澎湖縣政府・公開廟址座標",
+      "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit02%2F202412091820110.pdf&filedisplay=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E9%81%A9%E5%AE%9C%E5%81%9A%E7%82%BA%E9%A2%A8%E7%81%BD%E3%80%81%E6%B0%B4%E7%81%BD%E3%80%81%E9%9C%87%E7%81%BD%E3%80%81%E6%B5%B7%E5%98%AF%E9%81%BF%E9%9B%A3%E6%94%B6%E5%AE%B9%E8%99%95%E6%89%80%E4%B8%80%E8%A6%BD%E8%A1%A8-1131022.pdf&flag=doc#page=5"
+    }
+  ]
 }
 ];
