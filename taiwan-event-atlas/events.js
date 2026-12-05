@@ -4490,5 +4490,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit02%2F202412091820110.pdf&filedisplay=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E9%81%A9%E5%AE%9C%E5%81%9A%E7%82%BA%E9%A2%A8%E7%81%BD%E3%80%81%E6%B0%B4%E7%81%BD%E3%80%81%E9%9C%87%E7%81%BD%E3%80%81%E6%B5%B7%E5%98%AF%E9%81%BF%E9%9B%A3%E6%94%B6%E5%AE%B9%E8%99%95%E6%89%80%E4%B8%80%E8%A6%BD%E8%A1%A8-1131022.pdf&flag=doc#page=5"
     }
   ]
+},
+{
+  "id": "matsu-shanlong-two-immortals",
+  "title": "山隴邱元帥廟・雙仙姑附身傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "南竿鄉・山隴境邱元帥廟",
+  "lat": 26.154522,
+  "lng": 119.955263,
+  "precision": "國家文化記憶庫公開廟址座標，非原靈居位置",
+  "summary": "相傳高家打石建屋驚動雙仙姑，村民請示虎將軍後建廟安奉。",
+  "body": "相傳南竿山隴有位高姓居民打石建屋，無意間毀損春蘭與陳大姐兩位仙姑的居所，兩仙姑遂分別附在高家兩名妯娌身上。村中長者向白馬尊王廟的虎將軍求問，依指示在山坡建廟，並安奉同樣需要廟宇的邱元帥，事情才得以平息。此後村民遇到疑難，常向兩位仙姑求教，還有孩童認她們為義母，逐漸形成地方信仰。此為山隴建廟傳說。",
+  "sources": [
+    {
+      "name": "連江縣政府文化處・國家文化記憶庫",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=154638&indexCode=Culture_Place"
+    },
+    {
+      "name": "馬祖記憶庫・山隴境邱元帥廟",
+      "url": "https://matsumemory.tw/articles/20402"
+    }
+  ]
 }
 ];
