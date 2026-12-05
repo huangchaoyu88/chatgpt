@@ -4539,5 +4539,25 @@ window.ATLAS_EVENTS = [
       "url": "https://yingtingshih.com/2020-01-17-2043/"
     }
   ]
+},
+{
+  "id": "xiluo-wucuo-chaoxing-water",
+  "title": "西螺吳厝朝興宮・媽祖禁用池水",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "西螺鎮・吳厝朝興宮",
+  "lat": 23.745553,
+  "lng": 120.423395,
+  "precision": "國家文化記憶庫公開廟址座標",
+  "summary": "相傳建廟工人違背媽祖指示使用池水，事後赴壇懺悔。",
+  "body": "相傳西螺吳厝興建朝興宮時，廟地後方有一口供居民洗衣的魚池。媽祖透過乩童告誡工人，不可取池水拌製建廟材料，但兩名工人為求方便，仍違背神示。據說其中一人返家後腹痛難忍，另一人的耕牛則在搬運磚塊後突然跛足。兩人想到先前的禁令，連忙前往暫時奉祀媽祖的紅壇認錯，事情才告平息。此為地方田野調查所記的建廟信仰傳說。",
+  "sources": [
+    {
+      "name": "雲林縣政府文化觀光處・李漢鵬田野調查（國家文化記憶庫）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=147581&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
