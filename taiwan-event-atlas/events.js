@@ -4402,5 +4402,29 @@ window.ATLAS_EVENTS = [
         "url": "https://www.annan.gov.tw/cp.aspx?n=5815"
       }
     ]
+  },
+  {
+    "id": "yilan-cimin-dimu-dream",
+    "title": "宜蘭慈民宮・雙女夢見地母",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "宜蘭縣",
+    "place": "宜蘭市・慈民宮",
+    "lat": 24.762661,
+    "lng": 121.751429,
+    "precision": "國家文化記憶庫公開廟址座標，非夢境發生地",
+    "summary": "相傳兩位婦人同夜夢見地母，邀集女性信眾共同創建慈民宮。",
+    "body": "相傳日治時期，宜蘭婦人楊李阿錦因婚姻不順而持齋修行。某夜，她與好友陳番婆各自夢到地母，翌日談起夢境，便以擲筊求證，兩人相信受到神明感召。阿錦邀集女性友人出資製作神像，起初在家祭拜，後來借用西門佛祖廟安奉。信眾日漸增加，遂合力籌款購地建廟，形成今日慈民宮。雙人同夢的情節見於宜蘭地方文史，屬建廟信仰傳說。",
+    "sources": [
+      {
+        "name": "宜蘭縣政府文化局・宜蘭女性地景",
+        "url": "https://www.ilccb.gov.tw/cp.aspx?n=15022"
+      },
+      {
+        "name": "國家文化記憶庫・宜蘭市慈民宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=155066&indexCode=Culture_Place"
+      }
+    ]
   }
 ];
