@@ -4559,5 +4559,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=147581&indexCode=Culture_Place"
     }
   ]
-}
+},
+  {
+    "id": "ruisui-qingan-bogong-marriage",
+    "title": "瑞穗慶安宮・土地公託夢娶親",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "花蓮縣",
+    "place": "瑞穗鄉・富興村慶安宮",
+    "lat": 23.570436,
+    "lng": 121.400622,
+    "precision": "國家文化記憶庫公開廟址座標",
+    "summary": "相傳土地公託夢村民陳清仁，請他代為娶親，成為地方佳話。",
+    "body": "花蓮瑞穗富興村的慶安宮建於一九二〇年，由十三塊厚石板組成。廟中原先只有當地匠人雕刻的土地公，並未供奉土地婆。相傳土地公後來入夢向村民陳清仁提出娶親的心願，陳清仁便代神明安排婚事，使土地公有了伴侶。在當時民間對土地婆仍有負面看法的背景下，這樁神明主動求婚的故事格外少見，遂成為地方流傳的信仰佳話。",
+    "sources": [
+      {
+        "name": "花蓮縣文化局・鄭景元（國家文化記憶庫）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=289703&indexCode=Culture_Place"
+      }
+    ]
+  }
 ];
