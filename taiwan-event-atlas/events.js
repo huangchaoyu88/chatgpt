@@ -4166,100 +4166,99 @@ window.ATLAS_EVENTS = [
         "url": "https://www.kmnp.gov.tw/ch/sglarticle/searching-for-the-wind-lion-god"
       }
     ]
-  }
-,
-{
-  "id": "taitung-sanxiantai-amis-sea-dragon",
-  "title": "三仙台阿美族・海龍悲鳴傳說",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "臺東縣",
-  "place": "成功鎮・三仙台",
-  "lat": 23.12316,
-  "lng": 121.40662,
-  "precision": "內政部宗教文化地圖景點座標，非海龍洞穴位置",
-  "summary": "阿美族相傳海龍守護漁場，因海螺遭過度採捕而悲鳴消逝。",
-  "body": "阿美族相傳三仙台海域住著守護神及發烏安，是一條守護漁場的海龍。族人原本重視漁獲節制，部落對濫捕者設有罰牛的規矩。後來商人收購海螺製作紀念品，引來眾人爭相採集大型海螺。海龍見漁場遭到過度採捕，發出悲鳴，聲音震動海域，據說最後因憤怒而死，從此不再現身。這則阿美族地方傳說，反映族人對海洋資源與採捕節制的重視。",
-  "sources": [
-    {
-      "name": "內政部臺灣宗教文化地圖・臺東三仙台",
-      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=60"
-    }
-  ]
-},
-{
-  "id": "nantou-caotun-cide-gourd-dream",
-  "title": "草屯慈德宮・夢示葫蘆廟",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "南投縣",
-  "place": "草屯鎮・虎山慈德宮",
-  "lat": 23.96832,
-  "lng": 120.694408,
-  "precision": "維基百科公開廟址座標，非夢境發生位置",
-  "summary": "果農相傳受神明夢示，捐出果園興建葫蘆形廟宇。",
-  "body": "南投草屯虎山的榕樹嶺原是張文杞的楊桃園。相傳他夢見神明指點，要他行善助人，另有夢中老人要求興建倒葫蘆形廟宇的說法。他因此捐出果園土地，向農會借款，委請建築師規劃廟宇。建成的慈德宮以橫臥葫蘆為主體，入口另設斗笠造型，成為地方特殊的信仰地標。內政部寺廟調查亦記載佛祖託夢建廟之說，夢示細節則有不同版本。",
-  "sources": [
-    {
-      "name": "內政部全國寺院宮廟基本資料調查表・南投縣第54頁",
-      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/11.%E5%8D%97%E6%8A%95%E7%B8%A3.pdf#page=54"
-    },
-    {
-      "name": "草屯慈德宮・建廟異說與座標",
-      "url": "https://zh.wikipedia.org/wiki/草屯慈德宮"
-    }
-  ]
-},
-{
-  "id": "hualien-beichang-fujing-relocation",
-  "title": "北昌福境宮・伯公阻拆神示",
-  "category": "religion",
-  "date": null,
-  "year": 1980,
-  "city": "花蓮縣",
-  "place": "吉安鄉・北昌福境宮",
-  "lat": 23.989939,
-  "lng": 121.590752,
-  "precision": "公開寺廟資料座標，現址非原祠位置",
-  "summary": "田頭伯公祠相傳阻止拆除工程，經請示後另址重建。",
-  "body": "花蓮吉安北昌原有一座田間伯公祠，居民以土地公為精神寄託。相傳一九八〇年辦理土地重劃時，小祠正好位於預定道路上，施工人員數度試圖拆除，機具卻接連發生故障。地方人士遂請縣長吳水雲出面向伯公擲筊，另覓廟地並安排重建，據說得到允筊後才順利遷移。新廟於一九八四年改稱福境宮。這是廟碑記載的遷廟神蹟傳說。",
-  "sources": [
-    {
-      "name": "吉安鄉公所客家事務所・北昌福境宮",
-      "url": "https://www.ji-an.gov.tw/hakka/data/4/55"
-    },
-    {
-      "name": "福境宮沿革碑文轉錄",
-      "url": "https://www.tipga.com/e/635881a13286fe066d0d699b"
-    },
-    {
-      "name": "神酷・公開廟址座標",
-      "url": "https://folk.tw/temples/moi_5162_%E8%8A%B1%E8%93%AE%E7%A6%8F%E5%A2%83%E5%AE%AE/"
-    }
-  ]
-},
-{
-  "id": "taoyuan-laojie-stone-spirit",
-  "title": "老街溪石靈公・救命神石",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "桃園市",
-  "place": "中壢區・老街溪石靈公",
-  "lat": 24.961488,
-  "lng": 121.218564,
-  "precision": "國家文化記憶庫公開祭祀地座標",
-  "summary": "母子感念溪中巨石救命，逐漸形成石靈公信仰。",
-  "body": "桃園中壢老街溪相傳有一塊救人的靈石。信乾與母親到溪畔垂釣，好不容易等到魚上鉤，他卻跌入急流。母親在岸上焦急呼救，信乾攀住溪中的巨石，待水勢消退才脫險。母子感念石頭救命，自此每逢農曆七月初七便備供祭謝。鄰庄居民聽聞此事，也陸續前來祭拜。後因河床淤積，居民將石頭安奉並建廟，形成石靈公的地方信仰傳說。",
-  "sources": [
-    {
-      "name": "桃園市政府・國家文化記憶庫・老街溪石靈公",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=178576&indexCode=Culture_Place"
-    }
-  ]
-},
+  },
+  {
+    "id": "taitung-sanxiantai-amis-sea-dragon",
+    "title": "三仙台阿美族・海龍悲鳴傳說",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺東縣",
+    "place": "成功鎮・三仙台",
+    "lat": 23.12316,
+    "lng": 121.40662,
+    "precision": "內政部宗教文化地圖景點座標，非海龍洞穴位置",
+    "summary": "阿美族相傳海龍守護漁場，因海螺遭過度採捕而悲鳴消逝。",
+    "body": "阿美族相傳三仙台海域住著守護神及發烏安，是一條守護漁場的海龍。族人原本重視漁獲節制，部落對濫捕者設有罰牛的規矩。後來商人收購海螺製作紀念品，引來眾人爭相採集大型海螺。海龍見漁場遭到過度採捕，發出悲鳴，聲音震動海域，據說最後因憤怒而死，從此不再現身。這則阿美族地方傳說，反映族人對海洋資源與採捕節制的重視。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・臺東三仙台",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=60"
+      }
+    ]
+  },
+  {
+    "id": "nantou-caotun-cide-gourd-dream",
+    "title": "草屯慈德宮・夢示葫蘆廟",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "草屯鎮・虎山慈德宮",
+    "lat": 23.96832,
+    "lng": 120.694408,
+    "precision": "維基百科公開廟址座標，非夢境發生位置",
+    "summary": "果農相傳受神明夢示，捐出果園興建葫蘆形廟宇。",
+    "body": "南投草屯虎山的榕樹嶺原是張文杞的楊桃園。相傳他夢見神明指點，要他行善助人，另有夢中老人要求興建倒葫蘆形廟宇的說法。他因此捐出果園土地，向農會借款，委請建築師規劃廟宇。建成的慈德宮以橫臥葫蘆為主體，入口另設斗笠造型，成為地方特殊的信仰地標。內政部寺廟調查亦記載佛祖託夢建廟之說，夢示細節則有不同版本。",
+    "sources": [
+      {
+        "name": "內政部全國寺院宮廟基本資料調查表・南投縣第54頁",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/11.%E5%8D%97%E6%8A%95%E7%B8%A3.pdf#page=54"
+      },
+      {
+        "name": "草屯慈德宮・建廟異說與座標",
+        "url": "https://zh.wikipedia.org/wiki/草屯慈德宮"
+      }
+    ]
+  },
+  {
+    "id": "hualien-beichang-fujing-relocation",
+    "title": "北昌福境宮・伯公阻拆神示",
+    "category": "religion",
+    "date": null,
+    "year": 1980,
+    "city": "花蓮縣",
+    "place": "吉安鄉・北昌福境宮",
+    "lat": 23.989939,
+    "lng": 121.590752,
+    "precision": "公開寺廟資料座標，現址非原祠位置",
+    "summary": "田頭伯公祠相傳阻止拆除工程，經請示後另址重建。",
+    "body": "花蓮吉安北昌原有一座田間伯公祠，居民以土地公為精神寄託。相傳一九八〇年辦理土地重劃時，小祠正好位於預定道路上，施工人員數度試圖拆除，機具卻接連發生故障。地方人士遂請縣長吳水雲出面向伯公擲筊，另覓廟地並安排重建，據說得到允筊後才順利遷移。新廟於一九八四年改稱福境宮。這是廟碑記載的遷廟神蹟傳說。",
+    "sources": [
+      {
+        "name": "吉安鄉公所客家事務所・北昌福境宮",
+        "url": "https://www.ji-an.gov.tw/hakka/data/4/55"
+      },
+      {
+        "name": "福境宮沿革碑文轉錄",
+        "url": "https://www.tipga.com/e/635881a13286fe066d0d699b"
+      },
+      {
+        "name": "神酷・公開廟址座標",
+        "url": "https://folk.tw/temples/moi_5162_%E8%8A%B1%E8%93%AE%E7%A6%8F%E5%A2%83%E5%AE%AE/"
+      }
+    ]
+  },
+  {
+    "id": "taoyuan-laojie-stone-spirit",
+    "title": "老街溪石靈公・救命神石",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "桃園市",
+    "place": "中壢區・老街溪石靈公",
+    "lat": 24.961488,
+    "lng": 121.218564,
+    "precision": "國家文化記憶庫公開祭祀地座標",
+    "summary": "母子感念溪中巨石救命，逐漸形成石靈公信仰。",
+    "body": "桃園中壢老街溪相傳有一塊救人的靈石。信乾與母親到溪畔垂釣，好不容易等到魚上鉤，他卻跌入急流。母親在岸上焦急呼救，信乾攀住溪中的巨石，待水勢消退才脫險。母子感念石頭救命，自此每逢農曆七月初七便備供祭謝。鄰庄居民聽聞此事，也陸續前來祭拜。後因河床淤積，居民將石頭安奉並建廟，形成石靈公的地方信仰傳說。",
+    "sources": [
+      {
+        "name": "桃園市政府・國家文化記憶庫・老街溪石靈公",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=178576&indexCode=Culture_Place"
+      }
+    ]
+  },
   {
     "id": "chiayi-beian-jiaqing-guide",
     "title": "嘉義北安宮・老翁引路",
@@ -4328,34 +4327,34 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "changhua-wende-helmsman",
-  "title": "白沙坑文德宮・土地公化身掌舵",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "彰化縣",
-  "place": "花壇鄉・白沙坑文德宮",
-  "lat": 24.0429504,
-  "lng": 120.5474399,
-  "precision": "萬神錄公開廟宇座標，非傳說發生地",
-  "summary": "相傳李朝魁渡海時遇風浪，土地公化為老翁操舵，眾人平安抵臺後建廟。",
-  "body": "相傳清乾隆年間，李朝魁等人為赴臺開墾，攜帶家鄉的土地公神像，與即將赴任的彰化知縣同船出海。航行途中風浪驟起，船身搖晃，眾人眼見舟船將要翻覆，忽見船尾有位白髮老翁奮力操舵，終於平安渡海。乘客相信是隨船的土地公化身相救。知縣到任後便倡議鄉民建廟酬神，取名保安宮，即今日白沙坑文德宮的前身。此為地方建廟傳說。",
-  "sources": [
-    {
-      "name": "彰化縣文化局・國家文化記憶庫：彰化花壇文德宮",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=341986&indexCode=Culture_Place"
-    },
-    {
-      "name": "國史館臺灣文獻館・文德宮碑記拓本",
-      "url": "https://collections.culture.tw/Object?RNO=MTk3MjAwMTAwMTE%3D&SYSUID=107"
-    },
-    {
-      "name": "萬神錄・文德宮座標",
-      "url": "https://god.novice.tw/temple/%E5%BD%B0%E5%8C%96%E8%8A%B1%E5%A3%87%E7%99%BD%E6%B2%99%E5%9D%91%E6%96%87%E5%BE%B7%E5%AE%AE-%E5%BD%B0%E5%8C%96%E7%B8%A3%E8%8A%B1%E5%A3%87%E9%84%89"
-    }
-  ]
-},
+  {
+    "id": "changhua-wende-helmsman",
+    "title": "白沙坑文德宮・土地公化身掌舵",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "花壇鄉・白沙坑文德宮",
+    "lat": 24.0429504,
+    "lng": 120.5474399,
+    "precision": "萬神錄公開廟宇座標，非傳說發生地",
+    "summary": "相傳李朝魁渡海時遇風浪，土地公化為老翁操舵，眾人平安抵臺後建廟。",
+    "body": "相傳清乾隆年間，李朝魁等人為赴臺開墾，攜帶家鄉的土地公神像，與即將赴任的彰化知縣同船出海。航行途中風浪驟起，船身搖晃，眾人眼見舟船將要翻覆，忽見船尾有位白髮老翁奮力操舵，終於平安渡海。乘客相信是隨船的土地公化身相救。知縣到任後便倡議鄉民建廟酬神，取名保安宮，即今日白沙坑文德宮的前身。此為地方建廟傳說。",
+    "sources": [
+      {
+        "name": "彰化縣文化局・國家文化記憶庫：彰化花壇文德宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=341986&indexCode=Culture_Place"
+      },
+      {
+        "name": "國史館臺灣文獻館・文德宮碑記拓本",
+        "url": "https://collections.culture.tw/Object?RNO=MTk3MjAwMTAwMTE%3D&SYSUID=107"
+      },
+      {
+        "name": "萬神錄・文德宮座標",
+        "url": "https://god.novice.tw/temple/%E5%BD%B0%E5%8C%96%E8%8A%B1%E5%A3%87%E7%99%BD%E6%B2%99%E5%9D%91%E6%96%87%E5%BE%B7%E5%AE%AE-%E5%BD%B0%E5%8C%96%E7%B8%A3%E8%8A%B1%E5%A3%87%E9%84%89"
+      }
+    ]
+  },
   {
     "id": "kaohsiung-zuoying-yuandi-flag",
     "title": "左營元帝廟・黑令旗神示建北極亭",
@@ -4380,28 +4379,28 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "tainan-luermen-mazu-tide",
-  "title": "鹿耳門媽祖・祈潮助登陸傳說",
-  "category": "religion",
-  "date": null,
-  "year": 1661,
-  "city": "臺南市",
-  "place": "安南區・正統鹿耳門聖母廟",
-  "lat": 23.06683,
-  "lng": 120.1273,
-  "precision": "內政部宗教文化地圖公開廟址，非登陸地點",
-  "summary": "相傳鄭成功祈求媽祖助漲潮水，船隊遂順利登陸。",
-  "body": "相傳一六六一年鄭成功率軍來臺，船隊抵達鹿耳門時，因水道淺窄而難以通行。鄭成功於是設案焚香，向媽祖祈求潮水上漲，傳說海水果然升高，使船隊得以順利登陸。地方信眾認為這是媽祖護佑的結果，並將鄭成功後來重建媽祖廟的說法與這段故事相連。今日正統鹿耳門聖母廟的沿革仍保存這種信仰記憶，神助漲潮之說屬民間傳說。",
-  "sources": [
-    {
-      "name": "內政部臺灣宗教文化地圖・正統鹿耳門聖母廟",
-      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=76"
-    },
-    {
-      "name": "臺南市安南區公所・鹿耳門天后宮沿革（祈潮傳說）",
-      "url": "https://www.annan.gov.tw/cp.aspx?n=5815"
-    }
-  ]
-}
+  {
+    "id": "tainan-luermen-mazu-tide",
+    "title": "鹿耳門聖母廟・媽祖護佑與重建傳說",
+    "category": "religion",
+    "date": null,
+    "year": 1661,
+    "city": "臺南市",
+    "place": "安南區・正統鹿耳門聖母廟",
+    "lat": 23.06683,
+    "lng": 120.1273,
+    "precision": "內政部宗教文化地圖公開廟址，非登陸地點",
+    "summary": "相傳鄭成功登陸後感念媽祖護佑，撥款重建廟宇。",
+    "body": "相傳一六六一年鄭成功率軍由鹿耳門登陸，上岸後發現當地已有媽祖廟，便將順利登陸與其後驅逐荷蘭人的成果歸於媽祖護佑。為答謝神恩，傳說他撥款重建廟宇，並增祀隨軍渡海的媽祖神像，安排春秋祭祀。這是正統鹿耳門聖母廟沿革所載的信仰故事；至於祈求潮水上漲的情節，屬鹿耳門天后宮另一傳承，不宜混為一談。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・正統鹿耳門聖母廟",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=76"
+      },
+      {
+        "name": "臺南市安南區公所・鹿耳門天后宮沿革（祈潮傳說）（另一廟宇傳承，非本篇重建敘事依據）",
+        "url": "https://www.annan.gov.tw/cp.aspx?n=5815"
+      }
+    ]
+  }
 ];
