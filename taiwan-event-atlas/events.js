@@ -4426,5 +4426,25 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=155066&indexCode=Culture_Place"
       }
     ]
-  }
+  },
+{
+  "id": "taitung-taiyuan-dongan-dream",
+  "title": "泰源東安宮・池府千歲夢示合祀",
+  "category": "religion",
+  "date": null,
+  "year": 1961,
+  "city": "臺東縣",
+  "place": "東河鄉・泰源東安宮",
+  "lat": 23.0691722,
+  "lng": 121.2855249,
+  "precision": "國家文化記憶庫公開廟址座標，非夢境發生地",
+  "summary": "相傳池府千歲託夢吳主，促成與關聖帝君合祀。",
+  "body": "相傳嘉義人吳主移居臺東泰源後，從故鄉迎來池府千歲令旗，因村民也來參拜，後來又迎請神像，設立崑龍壇。另一位移居當地的商人蔡著則供奉關聖帝君。一九六一年，吳主據說夢見池府千歲，指示要與關帝共同濟世，村民於是將兩尊神明奉於同一壇中。隨著信眾增加，眾人集資建廟，後來改稱東安宮。這段神示合祀的傳說見於廟方沿革。",
+  "sources": [
+    {
+      "name": "臺東縣政府文化處・國家文化記憶庫（廟方沿革）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=604968&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
