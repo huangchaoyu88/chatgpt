@@ -4446,5 +4446,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=604968&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "taitung-andong-donation-dream",
+  "title": "臺東安東府・王爺託夢獻地",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺東縣",
+  "place": "臺東市・安東府",
+  "lat": 22.7486584,
+  "lng": 121.1563973,
+  "precision": "國家文化記憶庫公開廟址座標，非夢境發生地",
+  "summary": "相傳建廟購地未果，地主夢見神明後主動捐地。",
+  "body": "相傳臺東居民聽聞雲林五條港安西府的張、李、莫三府千歲靈驗，便推舉林茂榮等人前往迎請分靈。神像帶回臺東後，因沒有正式廟宇，只能暫借民宅供奉。林茂榮與信眾組織委員會籌措建廟經費，卻與地主談不攏。後來地主竟主動表示願意捐地，眾人詢問才知道他據說夢見神明指示。安東府終於在一九七三年落成，此為廟方口述的建廟傳說。",
+  "sources": [
+    {
+      "name": "臺東縣政府文化處・國家文化記憶庫（2020年廟公口述）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=594977&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
