@@ -4707,5 +4707,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=161492&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "kinmen-mumahou-painted-horses",
+  "title": "豐蓮山牧馬侯祠・壁畫戰馬嘶鳴",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "金城鎮・豐蓮山牧馬侯祠",
+  "lat": 24.42061,
+  "lng": 118.32238,
+  "precision": "文化部文化資產局公布古蹟座標",
+  "summary": "牧馬侯護島後託夢樵童，神像裂痕成為地方顯靈傳說。",
+  "body": "相傳元代金門遭海寇侵擾，島民向牧馬侯陳淵祈求庇護。廟中壁畫的馬匹忽然發出嘶鳴，翌日海寇船隻又遭風浪打散。陳淵隨後入夢告知一名樵童，自己率領神兵護島，神像因而受損，請居民修整廟宇並奉祀協助的諸神。樵童醒後到廟中查看，據說神像竟有裂痕並流血。消息傳至朝廷，陳淵遂獲封福佑聖侯。此為地方廟史所載的護島傳說。",
+  "sources": [
+    {
+      "name": "文化部文化資產局・國家文化記憶庫",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=19881111000007&indexCode=BOCH_CountryCulture_11"
+    }
+  ]
 }
 ];
