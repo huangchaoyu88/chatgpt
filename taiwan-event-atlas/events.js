@@ -4639,5 +4639,29 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=605229&indexCode=Culture_Media"
       }
     ]
+  },
+  {
+    "id": "keelung-qingan-mazu-warning",
+    "title": "基隆慶安宮・媽祖化身示警",
+    "category": "religion",
+    "date": null,
+    "year": 1884,
+    "city": "基隆市",
+    "place": "仁愛區・慶安宮",
+    "lat": 25.129628,
+    "lng": 121.740609,
+    "precision": "基隆市政府文化局公布廟址座標，非傳說中訪客出現地點",
+    "summary": "相傳清法戰爭期間媽祖化身女子，提醒信眾遷移神像避難。",
+    "body": "相傳一八八四年清法戰爭期間，基隆一名林姓居民夜裡遇見女子登門，自稱慶安宮媽祖，囑咐他與鄭姓居民合力將神像移往安全之處，隨即消失。兩人經過占卜，便帶著神像前往五堵停車場避難。據說翌日法軍果然占領基隆市區，信眾遂將這次示警視為媽祖顯靈。此事見於一九一五年岩瀨六藏的田野紀錄，屬地方宗教傳說。",
+    "sources": [
+      {
+        "name": "雞籠文史協進會・安嘉芳（國家文化記憶庫）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=650160&indexCode=Culture_Place"
+      },
+      {
+        "name": "基隆市政府文化局・慶安宮（國家文化記憶庫）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=179139&indexCode=Culture_Place"
+      }
+    ]
   }
 ];
