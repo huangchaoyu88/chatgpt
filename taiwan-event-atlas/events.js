@@ -4619,5 +4619,25 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=113616&indexCode=Culture_Place"
       }
     ]
+  },
+  {
+    "id": "xinyuan-gangxi-wu-light",
+    "title": "港西善良宮聖賢殿・吳府千歲燈火下凡",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "屏東縣",
+    "place": "新園鄉・港西村",
+    "lat": 22.4774001,
+    "lng": 120.442154,
+    "precision": "國家文化記憶庫採錄地點示意，非精確廟址",
+    "summary": "地方耆老相傳吳府千歲化為燈火下凡，與首任乩童輝仔結緣。",
+    "body": "屏東新園港西村相傳吳府千歲化作燈火降臨人間，與日後成為首任乩童的輝仔結下神緣。地方耆老方開湖回憶，輝仔出生與王爺下凡在傳說中皆被視為天意，後來輝仔經歷成乩與訓乩，村中逐漸形成王爺信仰。一九五六年信眾設立善良堂，三年後遷奉，一九六六年建成善良宮聖賢殿。這段神明化身燈火的故事由國立臺南生活美學館採錄，屬地方信仰傳說。",
+    "sources": [
+      {
+        "name": "國立臺南生活美學館・方開湖口述（國家文化記憶庫）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=605229&indexCode=Culture_Media"
+      }
+    ]
   }
 ];
