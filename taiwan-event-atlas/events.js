@@ -4355,5 +4355,29 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/%E5%BD%B0%E5%8C%96%E8%8A%B1%E5%A3%87%E7%99%BD%E6%B2%99%E5%9D%91%E6%96%87%E5%BE%B7%E5%AE%AE-%E5%BD%B0%E5%8C%96%E7%B8%A3%E8%8A%B1%E5%A3%87%E9%84%89"
     }
   ]
-}
+},
+  {
+    "id": "kaohsiung-zuoying-yuandi-flag",
+    "title": "左營元帝廟・黑令旗神示建北極亭",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "左營區・蓮池潭北極亭",
+    "lat": 22.6849828,
+    "lng": 120.2954343,
+    "precision": "成功大學文史脈流北極亭公開景點座標",
+    "summary": "相傳玄天上帝指示信眾在潭中安奉黑令旗，後因香爐異象而建北極亭。",
+    "body": "據左營元帝廟的信仰傳說，一九八二年，玄天上帝透過乩童傳達旨意，要信眾每逢農曆三月初三正午，把黑令旗安置在蓮池潭中央。信眾依照神示奉行，直到一九八九年，廟中內外兩殿的香爐竟同時發爐。廟方於是占卜請示，得到在安旗之處興建北極亭的指示，工程於一九九五年完成。今日潭中矗立的玄天上帝神像，便與這段地方宗教傳說相連。",
+    "sources": [
+      {
+        "name": "高雄市立歷史博物館・元帝廟前左營下路",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=116000001671&indexCode=MOCCOLLECTIONS"
+      },
+      {
+        "name": "成功大學文史脈流・北極亭玄天上帝",
+        "url": "https://deh.csie.ncku.edu.tw/poi_detail/6617"
+      }
+    ]
+  }
 ];
