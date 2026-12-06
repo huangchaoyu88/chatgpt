@@ -5164,5 +5164,29 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=482329&indexCode=Culture_Place"
       }
     ]
+  },
+  {
+    "id": "changhua-fuxing-shell-temple-dream",
+    "title": "福興貝殼廟・仙境老翁託夢",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "福興鄉・三清三元宮",
+    "lat": 24.038588,
+    "lng": 120.426286,
+    "precision": "維基百科公開廟址座標，概略定位",
+    "summary": "黃奇春據稱夢見老翁指示安置亡靈，又夢見貝殼廟，遂耗費多年建成三清三元宮。",
+    "body": "彰化福興養魚人黃奇春開墾土地後，據稱曾夢遊仙境，遇見持杖老翁，勸他保留地方安置亡靈。他於是決定利用魚塭剩餘土地建廟，後來又屢次夢見以貝殼和奇石築成的殿宇，認為是三清神明的指示。他四處蒐羅螺殼與石材，親手裝飾牆面、門窗和欄杆，歷經二十餘年逐步完成三清三元宮。此為福興鄉公所記錄的建廟託夢故事。",
+    "sources": [
+      {
+        "name": "彰化縣文化局・福興鄉公所：彰化三清三元宮貝殼廟",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=563585&indexCode=Culture_Place"
+      },
+      {
+        "name": "維基百科：三清三元宮貝殼廟（定位）",
+        "url": "https://zh.wikipedia.org/wiki/三清三元宮貝殼廟"
+      }
+    ]
   }
 ];
