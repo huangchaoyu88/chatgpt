@@ -4940,5 +4940,25 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=509932&indexCode=Culture_Place"
       }
     ]
-  }
+  },
+{
+  "id": "miaoli-shuixin-water-lady",
+  "title": "苗栗水心宮・水流娘不離故岸",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "苗栗市・水心宮周邊",
+  "lat": 24.56,
+  "lng": 120.82,
+  "precision": "國家文化記憶庫座標取至小數二位，區域示意，避免標示鄰近民宅",
+  "summary": "傳說女子數度漂回同一溪岸，居民招魂安葬，形成水流娘信仰。",
+  "body": "苗栗後龍溪畔相傳曾有一名身分不詳的女子，遺體隨溪水漂至岸邊。居民原想讓水流將她帶往別處，便數次把她送回溪中，然而每回過不久，她又出現在同一處岸邊。鄉親認為女子有意在此安息，遂請道士招魂，將她安葬並立碑，希望日後親人能循碑尋訪。多年未有人前來認領，地方逐漸形成水流娘信仰，奉祀於水心宮。此為地方民間傳說。",
+  "sources": [
+    {
+      "name": "苗栗縣政府文化觀光局・國家文化記憶庫：苗栗水心宮—水流娘傳說",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=618432&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
