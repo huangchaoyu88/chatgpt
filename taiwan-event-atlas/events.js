@@ -5060,5 +5060,29 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=217836&indexCode=Culture_Place"
       }
     ]
+  },
+  {
+    "id": "taichung-nanshi-qingan-dream",
+    "title": "南勢慶安宮・神明託夢選主委",
+    "category": "religion",
+    "date": null,
+    "year": 1993,
+    "city": "臺中市",
+    "place": "沙鹿區・南勢慶安宮",
+    "lat": 24.21604,
+    "lng": 120.5601,
+    "precision": "神酷寺廟資料公開座標，概略定位",
+    "summary": "相傳玄天上帝託夢指點重建委員會主任委員人選。",
+    "body": "臺中沙鹿南勢坑居民世代奉祀玄天上帝，早年移民將神像供在家中，至清咸豐年間才興建廟宇。相傳一九九三年地方準備重建慶安宮，需要組織委員會主持工程，卻須仰賴神明指示才能決定人選。據地方文化紀錄，神明以託夢方式指點，主任委員因而選定，重建工作得以展開，廟宇於一九九五年落成。這是南勢慶安宮流傳的建廟信仰故事。",
+    "sources": [
+      {
+        "name": "臺中市政府文化局・國家文化記憶庫：南勢慶安宮（蔡君逸）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=661573&indexCode=Culture_Object"
+      },
+      {
+        "name": "神酷・沙鹿南勢里慶安宮座標",
+        "url": "https://folk.tw/temples/moi_7859_%E6%85%B6%E5%AE%89%E5%AE%AE/"
+      }
+    ]
   }
 ];
