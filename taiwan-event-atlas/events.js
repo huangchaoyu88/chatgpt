@@ -4920,5 +4920,25 @@ window.ATLAS_EVENTS = [
       "url": "https://www.tchac.taichung.gov.tw/historybuilding?pid=259&uid=40"
     }
   ]
-}
+},
+  {
+    "id": "zhunan-shuixing-nezha-dream",
+    "title": "竹南水興宮・太子香火發爐託夢",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "竹南鎮・水興宮",
+    "lat": 24.7004137,
+    "lng": 120.8801095,
+    "precision": "國家文化記憶庫公開廟址座標",
+    "summary": "方媽得家中太子香火發爐，夢中得神示，迎奉金身入廟。",
+    "body": "相傳竹南營盤邊先民開墾時，帶來祖先牌位及土地公香火，後來建立永興宮，奉祀土地公與畢府王爺。庄民方媽得家中原有哪吒太子的香火袋，某日香火袋竟然發爐，當晚又夢見神明要求塑造金身。太子神像安奉入廟後，廟方依坐北朝南的方位取壬水之意，改稱水興宮，並以哪吒為主神，原有兩位神明仍受奉祀。此為廟方出版品所載的信仰傳說。",
+    "sources": [
+      {
+        "name": "國立彰化師範大學・國家文化記憶庫：營盤邊福德祠",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=509932&indexCode=Culture_Place"
+      }
+    ]
+  }
 ];
