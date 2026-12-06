@@ -4868,5 +4868,33 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=181038&indexCode=Culture_Place"
       }
     ]
-  }
+  },
+{
+  "id": "changhua-mingsheng-tiger-guardian",
+  "title": "彰化明聖廟・虎爺護城隍三百年",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "彰化市・明聖廟",
+  "lat": 24.0773244,
+  "lng": 120.5425811,
+  "precision": "彰化縣文化局採錄公開廟址座標",
+  "summary": "虎爺受張天師託付護衛城隍，完成使命後另立廟宇。",
+  "body": "相傳彰化明聖廟的虎爺原居江西三清山玉京峰，因張天師託付護衛城隍的使命，遂隨彰邑城隍來到半線。此後虎爺長年守護城隍，三百餘年不曾離開。直到辛巳年城隍晉封仁愛侯，虎爺據說也完成了使命，於二〇〇一年十二月三十一日另立明聖廟，繼續濟世。城隍廟並贈匾表彰虎爺的忠義。此為彰化縣文化局採錄的地方信仰傳說。",
+  "sources": [
+    {
+      "name": "彰化縣文化局・明聖廟虎頭人身虎爺神像",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=652795&indexCode=Culture_Object"
+    },
+    {
+      "name": "彰化縣文化局・明聖廟虎爺神龕",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=652798&indexCode=Culture_Object"
+    },
+    {
+      "name": "彰化縣文化局・明聖廟虎爺祭改（座標）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=652782&indexCode=Culture_Event"
+    }
+  ]
+}
 ];
