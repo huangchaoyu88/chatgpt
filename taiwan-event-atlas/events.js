@@ -5104,5 +5104,25 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=605274&indexCode=Culture_Media"
       }
     ]
-  }
+  },
+{
+  "id": "kinmen-old-city-lifu-taizi",
+  "title": "金門城禮府太子宮・顯靈護城",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "金城鎮・金門城西門附近",
+  "lat": 24.4,
+  "lng": 118.3,
+  "precision": "金門城聚落概略定位，非廟址精確座標",
+  "summary": "相傳禮府太子顯靈抵禦倭寇，居民感念護城之恩而建廟。",
+  "body": "金門舊城西門旁的太子宮，相傳源於明末一段護城神蹟。當時倭寇企圖攻打金門城，城內居民面臨侵擾之虞，禮府太子據說在此時顯靈，於城牆上奮勇抵禦來犯者，使倭寇退去，居民得以免受侵害。鄉人為感念太子護城之恩，特地在西門附近建廟奉祀，廟門朝向城內。這段神明退敵的故事見於金門城文化資產調查報告，屬地方信仰傳說。",
+  "sources": [
+    {
+      "name": "金門縣文化局・金門城舊址區域文化資產價值評估計畫",
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202004/af6454a2-1596-4584-aad7-6b4a3b89abf5.pdf#page=59"
+    }
+  ]
+}
 ];
