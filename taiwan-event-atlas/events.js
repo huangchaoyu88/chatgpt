@@ -4844,5 +4844,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/520717f7-1405-4bb1-aa3a-3ba4d7ddcfe1/index.html"
     }
   ]
-}
+},
+  {
+    "id": "chiayi-daxia-dream-healing",
+    "title": "龍山大廈宮・城隍夫人夢中施藥",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義市",
+    "place": "東區・龍山大廈宮",
+    "lat": 23.477912,
+    "lng": 120.458295,
+    "precision": "依既有玉皇宮條目所載相鄰城隍夫人祠位置作概略示意，非精確廟址",
+    "summary": "秀才夢見老婦施藥，返鄉後建祠奉祀城隍夫人。",
+    "body": "相傳清嘉慶年間，諸羅秀才郭耀海赴福州應試，在當地染病，家人得訊後便到中寮城隍廟祈求庇佑。郭耀海病中夢見一位老婦替他診治，並煎藥相贈，醒來後據說逐漸康復。返鄉得知家人曾向城隍祈願，他認為夢中老婦就是城隍夫人，遂出資建祠迎奉神像。舊祠後於一九四六年由居民募資重建，成為龍山大廈宮。此為廟史所載的信仰傳說。",
+    "sources": [
+      {
+        "name": "國家中醫藥研究所・嘉義龍山大廈宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=567480&indexCode=Culture_Place"
+      },
+      {
+        "name": "嘉義市政府文化局・玉皇宮（相鄰祠址定位依據）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=181038&indexCode=Culture_Place"
+      }
+    ]
+  }
 ];
