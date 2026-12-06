@@ -5188,5 +5188,25 @@ window.ATLAS_EVENTS = [
         "url": "https://zh.wikipedia.org/wiki/三清三元宮貝殼廟"
       }
     ]
-  }
+  },
+{
+  "id": "kaohsiung-xiaogang-shenghe-photo",
+  "title": "小港聖和宮・王爺照片顯神意",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "小港區・大坪頂聖和宮",
+  "lat": 22.5553185,
+  "lng": 120.3608455,
+  "precision": "國家文化記憶庫訪談拍攝地點，概略定位",
+  "summary": "楊文彥供奉五府千歲照片，據稱吳府千歲面容獨被香煙薰模糊，後成聖和宮主神。",
+  "body": "一九六九年，高雄小港人楊文彥從南鯤鯓請回五府千歲的照片，供奉於自己經營的報關行。據他日後受訪所述，供奉期間王爺屢有神蹟，而照片中唯獨吳府千歲的面容被香煙薰得模糊。他後來將此現象理解為王爺預示主神身分的徵兆。經過約四十年的努力，大坪頂聖和宮於二〇〇九年建成，奉吳府千歲為主神。此為地方信仰傳說。",
+  "sources": [
+    {
+      "name": "國立臺南生活美學館・楊家五府千歲顯靈（2020年訪談）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=605253&indexCode=Culture_Media"
+    }
+  ]
+}
 ];
