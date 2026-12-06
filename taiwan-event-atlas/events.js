@@ -5020,5 +5020,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=273299&indexCode=Culture_Object"
     }
   ]
+},
+{
+  "id": "hualien-yuli-guhuang-dream",
+  "title": "玉里崙敦古凰宮・觀音託夢改名",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "玉里鎮・崙敦古凰宮",
+  "lat": 23.3284989,
+  "lng": 121.3184175,
+  "precision": "國家文化記憶庫創作地點座標，廟宇概略定位",
+  "summary": "住持夢見觀音降旨，原奉王母娘娘的方堂因而改名。",
+  "body": "一九六三年，花蓮玉里設立一處奉祀天上王母娘娘的方堂，原隸屬花蓮勝安宮，稱為玉里勝化第三方堂。相傳住持王素鸞後來在夢中見到觀世音菩薩降旨，因而將方堂改稱崙敦古凰宮，並向花蓮縣辦理寺廟登記，取得寺總登字第一號。廟宇於一九七八年四月重建，信眾仍以王母娘娘為主神。此為地方廟史記載的託夢改名傳說。",
+  "sources": [
+    {
+      "name": "國立臺東生活美學館・國家文化記憶庫：崙敦古凰宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=273282&indexCode=Culture_Object"
+    }
+  ]
 }
 ];
