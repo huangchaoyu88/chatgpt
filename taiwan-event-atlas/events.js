@@ -5084,5 +5084,25 @@ window.ATLAS_EVENTS = [
         "url": "https://folk.tw/temples/moi_7859_%E6%85%B6%E5%AE%89%E5%AE%AE/"
       }
     ]
+  },
+  {
+    "id": "chiayi-xikou-tiansongma",
+    "title": "溪口天宋宮・無嗣女子受奉天宋媽",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "溪口鄉・游東村天宋宮",
+    "lat": 23.5925564,
+    "lng": 120.4011911,
+    "precision": "國家文化記憶庫訪談拍攝地點，概略定位",
+    "summary": "地方相傳無嗣女子因夫家祖先建廟而獲奉祀，成為天宋媽。",
+    "body": "嘉義溪口游東村相傳，附近庄落有一名女子嫁給名叫天宋的男子，膝下沒有子嗣。後來夫家祖先將要建廟，便把她迎來一同奉祀，使她也能長享香火。村民原以天宋姆或天宋姆婆稱呼她，建廟後改尊稱天宋媽。據天宋宮委員邱坤宗回憶，廟旁雖有無主骸骨，鄉親卻不畏懼，他幼時也常在附近放牛。這是地方訪談所載的信仰起源傳說。",
+    "sources": [
+      {
+        "name": "國立臺南生活美學館・國家文化記憶庫：溪口天宋媽神蹟傳說（邱坤宗，2020年訪談）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=605274&indexCode=Culture_Media"
+      }
+    ]
   }
 ];
