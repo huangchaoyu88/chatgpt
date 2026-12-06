@@ -5208,5 +5208,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=605253&indexCode=Culture_Media"
     }
   ]
+},
+{
+  "id": "newtaipei-aodi-renhe-mazu",
+  "title": "澳底仁和宮・岩隙媽祖顯靈",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新北市",
+  "place": "貢寮區・澳底仁和宮",
+  "lat": 25.0514923,
+  "lng": 121.9228651,
+  "precision": "新北市政府文化局公開廟址座標",
+  "summary": "潘古錄從海岸岩隙取出媽祖神像，後因孫子起乩傳達神意，神像轉奉土地公廟，地方終建仁和宮。",
+  "body": "清代貢寮澳底相傳，婦女結伴到林投坑海岸採集海菜與貝殼，有人發現岩縫藏著木偶，卻無法取出。平埔族婦女潘古錄上前低聲念禱，竟順利取出媽祖神像。她帶回家與祖先牌位一同供奉，某夜孫子忽然起乩，傳達神明不願與祖先同祀的意思。家人遂將神像送往丹裡土地公廟，地方士紳於一八五四年建成仁和宮。此為地方建廟傳說。",
+  "sources": [
+    {
+      "name": "新北市政府文化局・吳杉榮：貢寮澳底仁和宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=290248&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
