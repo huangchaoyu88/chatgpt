@@ -4779,5 +4779,25 @@ window.ATLAS_EVENTS = [
       "url": "https://zh.wikipedia.org/wiki/石泉朱王廟"
     }
   ]
+},
+{
+  "id": "nantou-lancheng-tianfu-oracle",
+  "title": "籃城天福宮・媽祖降旨迎土地公",
+  "category": "religion",
+  "date": null,
+  "year": 1885,
+  "city": "南投縣",
+  "place": "埔里鎮・籃城天福宮",
+  "lat": 23.981114,
+  "lng": 120.954834,
+  "precision": "國家文化記憶庫公開廟址座標",
+  "summary": "媽祖巡庄時據說藉居民傳旨，促成籃城土地公廟建立。",
+  "body": "相傳清光緒十一年，埔里籃城居民迎請彰化南瑤宮媽祖循水路巡庄，神轎行至村中一處時突然有了動靜。一名當地聾啞居民據說受到神靈附身，傳達媽祖旨意，請鄉親在水圳旁建廟，迎奉土地公以保佑農作豐收。居民當年合力築成小祠，取名天福宮，自此有了常駐村中的守護神。廟宇後經改建與遷移，這段建廟傳說由地方耆老賴克祥口述，亦見於廟誌。",
+  "sources": [
+    {
+      "name": "國立臺灣歷史博物館・南島之眼文化工作室訪談賴克祥（2021）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=731582&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
