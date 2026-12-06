@@ -5144,5 +5144,25 @@ window.ATLAS_EVENTS = [
         "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=291"
       }
     ]
+  },
+  {
+    "id": "hsinchu-qingshan-stop-procession",
+    "title": "新竹青山宮・尊王神示停繞境",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹市",
+    "place": "東區・青山宮",
+    "lat": 24.7997679,
+    "lng": 120.9728189,
+    "precision": "國家文化記憶庫公開廟址座標",
+    "summary": "相傳靈安尊王預先指示停辦繞境，廟方未囤積火藥，後來神像轉向火場，被視為護佑神蹟。",
+    "body": "新竹巡司埔居民奉祀靈安尊王，青山宮逐漸成為地方信仰中心。相傳有一年，尊王指示廟方暫停三年繞境，廟方遵照神意，沒有預先儲存祭典使用的鞭炮與火藥。後來廟中倉庫起火，因未囤放火藥而未釀成嚴重損毀，神明出巡的衣物也得以保存。居民清理現場時，發現神像竟朝向火場，遂將此事視為尊王預先示警的神蹟。此為地方信仰傳說。",
+    "sources": [
+      {
+        "name": "新竹市文化局・國家文化記憶庫：知名的傳奇─青山宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=482329&indexCode=Culture_Place"
+      }
+    ]
   }
 ];
