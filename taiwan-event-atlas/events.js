@@ -4820,5 +4820,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=568521&indexCode=Culture_Media"
     }
   ]
+},
+{
+  "id": "hsinchu-huayuan-fude-pair",
+  "title": "花園福地・漂流神像成雙",
+  "category": "religion",
+  "date": null,
+  "year": 1935,
+  "city": "新竹市",
+  "place": "東區・花園福地",
+  "lat": 24.8036,
+  "lng": 120.9767,
+  "precision": "台灣宗教場所資料站公開廟址概略座標",
+  "summary": "漂來的土地公像失蹤後，居民再度拾得時竟成了一對神像。",
+  "body": "相傳一九三五年，新竹公園里附近的水圳漂來一尊土地公神像，居民拾得後將它安奉在大樹下，供人祭拜。不料神像後來不知所蹤，居民再次拾得神像時，據說已由一尊變為兩尊，分別是土地公與土地婆。鄉親繼續奉祀這對神像，至一九五三年集資建廟，將兩尊神像迎入廟內，形成今日花園福地的信仰。此為《新竹市志》記載的地方傳說。",
+  "sources": [
+    {
+      "name": "新竹市政府《新竹市志》卷二住民志下，第848–849頁",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=170287&indexCode=Culture_Object"
+    },
+    {
+      "name": "台灣宗教場所資料站・花園福地座標",
+      "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/520717f7-1405-4bb1-aa3a-3ba4d7ddcfe1/index.html"
+    }
+  ]
 }
 ];
