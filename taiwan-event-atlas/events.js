@@ -4751,5 +4751,33 @@ window.ATLAS_EVENTS = [
       "url": "https://www.wikidata.org/wiki/Q85077351"
     }
   ]
+},
+{
+  "id": "penghu-shiquan-royal-boat-wife",
+  "title": "石泉朱王廟・王船奪妻與禁迎王",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "馬公市・石泉朱王廟",
+  "lat": 23.555298,
+  "lng": 119.593842,
+  "precision": "公開廟址座標（維基百科）",
+  "summary": "地方傳說以王船奪妻及告御狀的故事解釋石泉不迎客王的習俗。",
+  "body": "相傳清代澎湖石泉居民莊馬關的妻子早逝，他後來得知妻子據說被乘王船而來的王爺帶走，成了神明的妻室。馬關不甘心，便請村中秀才代寫訴狀，打算向玉皇大帝申冤。未料隔日兩人竟相繼猝死，村民因這段往事而不再迎接王船。石泉朱王廟雖奉祀朱府王爺，卻沒有迎送客王的習俗。此為廟方人士口述、民俗研究收錄的地方傳說。",
+  "sources": [
+    {
+      "name": "澎湖縣政府文化局・歐佩怡碩士論文口述資料",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=309634&indexCode=Culture_Object"
+    },
+    {
+      "name": "國家文化記憶庫・石泉朱王廟",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=302933&indexCode=Culture_Place"
+    },
+    {
+      "name": "維基百科・公開廟址座標",
+      "url": "https://zh.wikipedia.org/wiki/石泉朱王廟"
+    }
+  ]
 }
 ];
