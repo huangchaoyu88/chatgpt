@@ -4896,5 +4896,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=652782&indexCode=Culture_Event"
     }
   ]
+},
+{
+  "id": "taichung-lecheng-heavy-mazu",
+  "title": "旱溪樂成宮・樹下神像重如巨石",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺中市",
+  "place": "東區・樂成宮",
+  "lat": 24.14076,
+  "lng": 120.69802,
+  "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+  "summary": "林氏渡臺奉迎媽祖，神像在旱溪突然沉重，遂留當地奉祀。",
+  "body": "相傳清乾隆初年，林氏先人為求渡海平安，從福建湄洲迎請媽祖神像來臺，原打算前往太平奉祀。一行人經過旱溪，在大樹下休息，將神像放在石上。不料準備繼續趕路時，神像竟變得異常沉重，無法搬動。林氏認為媽祖有意留在此地，便先將神像安奉於附近民宅。後來信眾逐漸增加，地方居民集資建成樂成宮。此為旱溪媽祖的建廟傳說。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・臺中樂成宮",
+      "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=225"
+    },
+    {
+      "name": "臺中市文化資產處・樂成宮開基正二媽神像",
+      "url": "https://www.tchac.taichung.gov.tw/historybuilding?pid=259&uid=40"
+    }
+  ]
 }
 ];
