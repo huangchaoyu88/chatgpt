@@ -5000,5 +5000,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=618406&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "hualien-guangfu-fengtian-golden-fire",
+  "title": "光復奉天宮・金火與商人託夢",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "光復鄉・大全村奉天宮",
+  "lat": 23.6552553,
+  "lng": 121.410971,
+  "precision": "國家文化記憶庫創作地點座標，廟宇概略定位",
+  "summary": "廟地相傳出現金火，施姓商人受玄天上帝託夢協助建廟。",
+  "body": "花蓮光復鄉大全村相傳，日治時期奉天宮所在的土地曾出現金色火光，原先居住於此的居民因而心生畏懼，遷往別處。另有一說，彰化一位施姓商人夢中受到玄天上帝指示，遂前往花蓮協助籌建廟宇。地方人士捐地並組成籌建委員會，迎請南投松柏坑祖廟香火，於一九八四年安座。金火與託夢的情節均屬地方建廟傳說。",
+  "sources": [
+    {
+      "name": "國立臺東生活美學館・國家文化記憶庫：奉天宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=273299&indexCode=Culture_Object"
+    }
+  ]
 }
 ];
