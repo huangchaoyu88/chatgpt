@@ -4960,5 +4960,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=618432&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "taoyuan-bade-stone-mother",
+  "title": "八德石母娘娘祠・水源神石護幼",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "八德區・石母娘娘祠",
+  "lat": 24.929786,
+  "lng": 121.260798,
+  "precision": "桃園市政府文化記憶庫公開祠址",
+  "summary": "吳氏先民落腳水源附近，後代奉祀神石為孩童守護神。",
+  "body": "據霄裡客家民間信仰，清初吳氏開基祖來臺拓墾，在水源附近落腳，當地一塊石頭後來成為子孫奉祀的石母。昔日生活條件艱苦，居民為求孩子遠離災厄、平安長大，便向石母祈求庇護，視她如慈母般守護幼兒。後人延續祭祀，每逢農曆四月初八石母誕辰，地方居民便舉行祭典感念神恩，也藉此追念先祖。此為地方石母信仰的起源敘事。",
+  "sources": [
+    {
+      "name": "桃園市政府・國家文化記憶庫：石母娘娘祠",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=178577&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
