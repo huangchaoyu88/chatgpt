@@ -4800,4 +4800,25 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "chiayi-zhuqi-zhenwu-lions",
+  "title": "竹崎真武廟・石獅陰陽顛倒",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義縣",
+  "place": "竹崎鄉・真武廟",
+  "lat": 23.5049724,
+  "lng": 120.6084832,
+  "precision": "國家文化記憶庫採錄地點，非石獅精確位置",
+  "summary": "地方風水傳說以石獅陰陽對調解釋真武廟的地靈。",
+  "body": "竹崎地方相傳，玄天上帝在此建立信仰根基，與鄉境北部層疊的山勢及地理靈氣有關。民間認為神明若坐鎮風水寶地，便能藉地氣彰顯神威。真武廟因此有別於一般廟宇，門前石獅採取陰陽對調的配置，以順應寶穴的靈氣。廟宇後來成為各地香客祭拜與刈火的重要場所。這段風水傳說由曾任教師的簡茂宏口述，並非可驗證的超自然事件。",
+  "sources": [
+    {
+      "name": "國立臺南生活美學館・簡茂宏口述（2020）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=568521&indexCode=Culture_Media"
+    }
+  ]
+}
 ];
