@@ -4727,5 +4727,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=19881111000007&indexCode=BOCH_CountryCulture_11"
     }
   ]
+},
+{
+  "id": "penghu-anshan-wanshan-dream",
+  "title": "案山萬善廟・黑面神夢中催還願",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "馬公市・案山萬善廟",
+  "lat": 23.559902,
+  "lng": 119.577744,
+  "precision": "Wikidata公開廟址座標",
+  "summary": "退伍旅客創業後忘記還願，夢見黑面神而返回澎湖捐建金爐。",
+  "body": "相傳高雄人張忠虎退伍後到澎湖遊玩，途經案山漁港附近的萬善廟，便入內祈求返鄉創業順利，並許諾成功後答謝神明。數年過去，他事業有成，卻將昔日的承諾忘了。某夜他夢見一位面色黝黑的神祇，驚醒後想起許願之事，次日搭機返回澎湖，經友人辨認得知夢中神祇是萬善爺，遂捐款十餘萬元建造金爐還願。此為澎湖地方信仰傳說。",
+  "sources": [
+    {
+      "name": "澎湖縣政府文化局・國家文化記憶庫",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=303081&indexCode=Culture_Organization"
+    },
+    {
+      "name": "Wikidata・廟址座標",
+      "url": "https://www.wikidata.org/wiki/Q85077351"
+    }
+  ]
 }
 ];
