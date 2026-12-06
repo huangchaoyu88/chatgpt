@@ -5124,5 +5124,25 @@ window.ATLAS_EVENTS = [
       "url": "https://cabkc.kinmen.gov.tw/uploads/files/202004/af6454a2-1596-4584-aad7-6b4a3b89abf5.pdf#page=59"
     }
   ]
-}
+},
+  {
+    "id": "chiayi-shuangzhong-paper-horse",
+    "title": "嘉義雙忠廟・神馬夜食田禾",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義市",
+    "place": "東區・雙忠廟",
+    "lat": 23.4791,
+    "lng": 120.45451,
+    "precision": "內政部宗教文化地圖公開廟址座標",
+    "summary": "相傳廟中神馬跑到田間吃作物，農民循蹄印找到廟內，遂以柵欄圈住神馬。",
+    "body": "嘉義雙忠廟奉祀張巡與許遠兩位元帥，殿內另有供神明乘騎的神馬。相傳一九五〇年代，附近農民發現田裡的作物遭到啃食，循著馬蹄留下的痕跡追尋，竟一路找到雙忠廟。地方遂傳出廟中神馬會自行跑到田間覓食的故事。為免神馬再度外出，廟內設置高過馬身的柵欄，把牠圍在其中。信徒也會帶蔬菜前來供奉。此為內政部宗教文化地圖記載的地方傳說。",
+    "sources": [
+      {
+        "name": "內政部・臺灣宗教文化地圖：雙忠廟",
+        "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=291"
+      }
+    ]
+  }
 ];
