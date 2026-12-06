@@ -4980,5 +4980,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=178577&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "houlong-chenggong-casuarina",
+  "title": "後龍百齡木麻黃・異獸飛天",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "後龍鎮・成功國小",
+  "lat": 24.56,
+  "lng": 120.82,
+  "precision": "文化記憶庫所載地點概略座標，非樹木精確位置",
+  "summary": "村民相傳月夜見異獸自樹下飛天，遂奉老樹為地方守護神。",
+  "body": "相傳苗栗後龍海濱昔日風沙漫天，日治時期種下木麻黃抵擋海風。當地村民在月色明亮的夜晚，曾見樹下出現一頭似熊又似狗的異獸，身形由小逐漸變大，最後竟飛入夜空。居民認為老樹具有靈性，據說目睹異獸的漁民出海收穫豐富，農人也能獲得好收成。鄉親於是每逢農曆初一、十五前往祭拜，將木麻黃視為守護地方的神樹。此為地方口傳故事。",
+  "sources": [
+    {
+      "name": "苗栗縣政府文化觀光局・國家文化記憶庫：後龍成功國小—百齡木麻黃傳奇",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=618406&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
