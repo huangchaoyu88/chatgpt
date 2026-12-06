@@ -5040,5 +5040,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=273282&indexCode=Culture_Object"
     }
   ]
-}
+},
+  {
+    "id": "nantou-puli-kaxabu-ancestor-dream",
+    "title": "埔里平埔番祖廟・祖神託夢建廟",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "埔里鎮・蜈蚣社區平埔番祖廟",
+    "lat": 23.976677,
+    "lng": 120.99004,
+    "precision": "國家文化記憶庫公開廟址座標",
+    "summary": "噶哈巫族相傳祖神護佑遷徙族人，後又託夢促成建廟。",
+    "body": "相傳噶哈巫族人從臺中水底寮遷往埔里時，遭遇其他族群威脅，番太祖與三太子顯靈護佑，使族人得以脫險。族人因此奉祀番太祖，後因信仰變遷，改由信徒輪流迎回家中祭拜。神像其後移至社區活動中心，相傳祖神又在夢中向族人表達建廟意願，族人遂於二〇一四年動工，翌年完成平埔番祖廟。此為社區耆老訪談記載的信仰傳說。",
+    "sources": [
+      {
+        "name": "全國教師會・國家文化記憶庫：埔里蜈蚣社區平埔番祖廟（蘇彙伶，社區耆老訪談）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=217836&indexCode=Culture_Place"
+      }
+    ]
+  }
 ];
