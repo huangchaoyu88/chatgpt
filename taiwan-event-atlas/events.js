@@ -5256,5 +5256,25 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E6%96%B0%E5%8C%97%E5%B8%82/a7855be3-9c7d-41ce-9f2b-338293bfb36d/index.html"
     }
   ]
+},
+{
+  "id": "yilan-luodong-qingan-monkey-king",
+  "title": "羅東慶安宮・大聖爺託夢建廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "宜蘭縣",
+  "place": "羅東鎮・慶安宮",
+  "lat": 24.6720481,
+  "lng": 121.7702009,
+  "precision": "宜蘭縣政府文化局公開廟址座標",
+  "summary": "朱氏族人迎奉齊天大聖，相傳受夢中神示而建廟。",
+  "body": "羅東祇瑞壇朱氏族人早年從宜蘭七張紫雲寺迎回齊天大聖神像，原本只在家中奉祀。相傳大聖爺後來入夢示意，族人遂在今日慶安宮所在之處建廟，以大聖為主神。一九三六年廟宇重建，因日治時期宗教限制而改奉開台聖王居主位，但信眾仍傳述大聖顯靈之事，香火未絕。廟前的大聖塑像也成為信仰標誌。此為地方建廟傳說。",
+  "sources": [
+    {
+      "name": "宜蘭縣政府文化局・國家文化記憶庫：羅東慶安宮大聖爺像",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=282377&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
