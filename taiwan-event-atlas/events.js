@@ -5444,5 +5444,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=605218&indexCode=Culture_Media"
     }
   ]
+},
+{
+  "id": "kinmen-donglin-buddha-sea-statue",
+  "title": "烈嶼東林佛祖廟・礁縫神像附身",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "烈嶼鄉・東林佛祖廟",
+  "lat": 24.42628,
+  "lng": 118.25047,
+  "precision": "文化部文化資產局公布紀念建築座標，非拾像礁石位置",
+  "summary": "相傳林琴拾得海中神像，神明藉孫女表明身分，村民因而建廟。",
+  "body": "相傳一九三〇年代，烈嶼村民林琴在東崗海邊的礁縫中發現一尊約三尺高的神像，雖然冠服已有破損，仍將神像背回家奉祀。幾天後，孫女林氏娥據說受到神明附身，神明藉她表明自己是南海佛祖。村民因而在東林溪流支流旁建起水尾宮供奉。廟宇後因軍事工程拆除，居民於一九六八年重建。這段拾像顯靈故事見於地方田野訪談紀錄。",
+  "sources": [
+    {
+      "name": "文化部文化資產局・國家文化記憶庫：烈嶼東林佛祖廟",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=20191013000001&indexCode=BOCH_CountryCulture_14"
+    }
+  ]
 }
 ];
