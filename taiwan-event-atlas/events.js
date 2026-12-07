@@ -5682,5 +5682,33 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/7f90520b-2c6f-4b24-bc07-cb94f32e9353/index.html"
     }
   ]
+},
+{
+  "id": "kaohsiung-wenlong-turned-head",
+  "title": "哈瑪星文龍宮・歪頭朱王託夢",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "鼓山區・哈瑪星文龍宮",
+  "lat": 22.6193314,
+  "lng": 120.2715052,
+  "precision": "萬神錄公開廟址地圖座標，非夢境發生地",
+  "summary": "相傳朱府千歲入夢指示雕刻師製作轉頭金身，信眾解讀為思念安平故鄉。",
+  "body": "早年臺南安平居民移居高雄港工作，於一九五一年建立哈瑪星文龍宮，奉祀故鄉神明。相傳後來廟方請師傅雕刻朱府千歲的新金身，王爺竟在夜間入夢，指示師傅將神像頭部刻成轉向一側的姿態。師傅依照神示完成雕像，形成罕見的歪頭朱王。信眾有人認為王爺仍眷戀安平故鄉，也有人解讀為武將威儀。此為廟方流傳的神像傳說。",
+  "sources": [
+    {
+      "name": "高雄市政府文化局・國家文化記憶庫",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=259134&indexCode=Culture_Invisible"
+    },
+    {
+      "name": "三立新聞・廟方訪談",
+      "url": "https://www.mirrormedia.mg/external/setn_1502933"
+    },
+    {
+      "name": "萬神錄・文龍宮公開座標",
+      "url": "https://god.novice.tw/temple/高雄哈瑪星文龍宮-高雄市鼓山區"
+    }
+  ]
 }
 ];
