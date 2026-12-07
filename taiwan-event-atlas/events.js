@@ -5550,5 +5550,33 @@ window.ATLAS_EVENTS = [
       "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/22.%E8%87%BA%E6%9D%B1%E7%B8%A3.pdf#page=14"
     }
   ]
+},
+{
+  "id": "changhua-jiutian-dream",
+  "title": "福興九天寺・玄女夢中降臨",
+  "category": "religion",
+  "date": null,
+  "year": 1960,
+  "city": "彰化縣",
+  "place": "福興鄉・麥厝九天寺",
+  "lat": 24.02495,
+  "lng": 120.3992,
+  "precision": "宗教場所資料站公開廟址示意，其他地圖點位略有差異，非夢境發生地",
+  "summary": "許林完夢見天神降臨，依夢中形象雕塑神像，信眾後來集資興建九天寺。",
+  "body": "相傳一九六〇年夏夜，福興麥厝居民許林完夢見一位戴鳳冠的天神降臨，伴隨香氣與樂聲，指示在村中奉祀以渡化眾生。她醒後請鹿港雕刻師依夢中形貌製作九天玄女神像。後來信徒漸多，地方又傳出擲筊求得供果而病癒的故事，並由乩童與法師主持科儀。因原有祭祀空間不足，眾人集資建廟，一九八三年九天寺安座。此為地方宗教傳說。",
+  "sources": [
+    {
+      "name": "彰化縣文化局・福興鄉公所：彰化九天寺",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=563586&indexCode=Culture_Place"
+    },
+    {
+      "name": "臺灣宗教與民俗文化平臺・九天寺",
+      "url": "https://trfc.tw/temple/TWN008135"
+    },
+    {
+      "name": "台灣宗教場所資料站・九天寺座標",
+      "url": "https://religion.olc.tw/彰化縣/d36abdcb-67e1-42cf-8120-179a44b583b3/index.html"
+    }
+  ]
 }
 ];
