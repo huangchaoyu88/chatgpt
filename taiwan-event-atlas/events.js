@@ -5228,5 +5228,33 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=290248&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "newtaipei-luzhou-hutian-earth-mother",
+  "title": "蘆洲護天宮・水圳地母還願建廟",
+  "category": "religion",
+  "date": null,
+  "year": 1972,
+  "city": "新北市",
+  "place": "蘆洲區・護天宮",
+  "lat": 25.09112,
+  "lng": 121.4795,
+  "precision": "公開寺廟座標，指現址而非神像發現處",
+  "summary": "李清吉拾得地母神像，為長子祈福許願，後捐地建廟還願。",
+  "body": "一九七二年，蘆洲居民李清吉整理菜園時，在水圳附近拾得一尊來歷不明的神像。相傳因長子身體欠安，他將神像安奉於竹叢旁，每日祭拜，許願若兒子康復便興廟弘道。後經道教人士辨認，得知神像為地母娘娘。李清吉為感念神恩，捐出土地，與地方信眾於翌年建成護天宮，後來又遷址擴建。此為蘆洲市志記載的地母信仰傳說。",
+  "sources": [
+    {
+      "name": "蘆洲市志・宗教篇",
+      "url": "https://www.luzhou.ntpc.gov.tw/userfiles/3081300/files/lc21.pdf#page=30"
+    },
+    {
+      "name": "國家文化記憶庫・蘆洲神將－木吒太子",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=252367&indexCode=Culture_Object"
+    },
+    {
+      "name": "台灣宗教場所資料站・蘆洲護天宮",
+      "url": "https://religion.olc.tw/%E6%96%B0%E5%8C%97%E5%B8%82/a7855be3-9c7d-41ce-9f2b-338293bfb36d/index.html"
+    }
+  ]
 }
 ];
