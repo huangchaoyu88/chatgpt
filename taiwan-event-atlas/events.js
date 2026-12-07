@@ -5360,5 +5360,25 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=570102&indexCode=Culture_Place"
       }
     ]
-  }
+  },
+{
+  "id": "yunlin-douliu-xinxing-shennong",
+  "title": "斗六新興宮・溪畔拾得五穀王",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "斗六市・新興宮",
+  "lat": 23.708763,
+  "lng": 120.543882,
+  "precision": "國家文化記憶庫公開廟址座標，非拾像地點",
+  "summary": "相傳孩童在溪邊拾得神農大帝像，築泥廟奉祀，逐漸形成地方信仰中心。",
+  "body": "清代嘉慶年間，斗六新興宮附近據傳有一條溪流，一名孩童在岸邊發現神農大帝的神像，便以泥土築起小祠安奉五穀王。往來居民見了紛紛前來敬香，小祠逐漸有了信眾，後又迎入湄洲媽祖神像。道光年間沈長盛倡議修廟，日後地方人士多次重建，至一九一七年改以媽祖為主神。這段孩童拾像的故事，是新興宮的地方建廟傳說。",
+  "sources": [
+    {
+      "name": "雲林縣政府文化觀光處・國家文化記憶庫：斗六新興宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=147712&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
