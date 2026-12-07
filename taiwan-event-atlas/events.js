@@ -5380,5 +5380,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=147712&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "kinmen-shamei-sanzhong-spirits",
+  "title": "沙美萬安堂・三忠王收服精怪",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "金沙鎮・沙美萬安堂",
+  "lat": 24.49126,
+  "lng": 118.41179,
+  "precision": "內政部宗教文化資產公開廟址座標，非精怪出現地點",
+  "summary": "金門法師楊土金受訪時講述沙美三忠王收服精怪的地方傳說。",
+  "body": "金門法師楊土金受訪時提到，地方若傳出屋舍附近有精怪作祟，居民常向沙美萬安堂三忠王求助。相傳三忠王曾出面收服精怪，楊土金雖未參與追捕，卻曾參與迎神返回的儀式。他並解說當地民俗，認為精怪往往與埋骨有關，須經油鍋科儀及送水府才能平息。這段降妖傳說於二〇二〇年由國立臺南生活美學館採錄，並非經證實的超自然事件。",
+  "sources": [
+    {
+      "name": "國立臺南生活美學館・國家文化記憶庫：沙美三忠王抓精怪炸油鍋",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=605222&indexCode=Culture_Media"
+    },
+    {
+      "name": "內政部・金沙鎮沙美萬安堂",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=295"
+    }
+  ]
 }
 ];
