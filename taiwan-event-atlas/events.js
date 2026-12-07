@@ -5340,5 +5340,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=247228&indexCode=Culture_Place"
     }
   ]
-}
+},
+  {
+    "id": "taoyuan-bade-mintai-mazu-dream",
+    "title": "八德閩臺宮・馬祖媽祖託夢分靈",
+    "category": "religion",
+    "date": null,
+    "year": 1975,
+    "city": "桃園市",
+    "place": "八德區・大湳公園閩臺宮",
+    "lat": 24.962061409571813,
+    "lng": 121.2949851876274,
+    "precision": "國家文化記憶庫公開廟址座標，非託夢地點",
+    "summary": "馬祖移民曹亦蓮據傳夢見媽祖，迎請分靈後與鄉親募款建廟。",
+    "body": "一九七〇年代，馬祖南竿馬港居民陸續移居臺灣。相傳一九七五年，信徒曹亦蓮夢中得到媽祖指示，便從故鄉天后宮迎請分靈，在臺灣家中奉祀。後來信眾又據神示發起募款，集合旅臺鄉親的力量，在八德大湳公園旁築起小廟，翌年成立閩臺宮。廟宇後經整修，保留馬祖特色的封火山牆，延續移民的信仰與故鄉連結。此為地方建廟傳說。",
+    "sources": [
+      {
+        "name": "連江縣政府文化處・國家文化記憶庫：桃園八德閩臺宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=570102&indexCode=Culture_Place"
+      }
+    ]
+  }
 ];
