@@ -5424,5 +5424,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=605215&indexCode=Culture_Media"
     }
   ]
+},
+{
+  "id": "kinmen-lieyu-xikou-skull-tofu",
+  "title": "烈嶼西口・骷髏買豆腐",
+  "category": "paranormal",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "烈嶼鄉・西口地區傳說",
+  "lat": 24.4279737,
+  "lng": 118.2351192,
+  "precision": "國家文化記憶庫公開採錄座標，古厝位置不詳，非事件地點",
+  "summary": "林金樹轉述長輩所傳未葬骸骨化為精怪買豆腐的故事。",
+  "body": "烈嶼雙口人林金樹從長輩口中聽得一則西口古厝的奇聞。相傳一只盛放亡者骨骸的金斗甕遲遲未能下葬，日久吸取天地間的日月精華，竟使甕中骷髏化為精怪。這精怪仍眷戀人間飲食，甚至出現買豆腐的異事，成為地方流傳的怪談。古厝確切位置已不可考，故事於二〇二〇年由國立臺南生活美學館採錄，反映民間入土為安的觀念。",
+  "sources": [
+    {
+      "name": "國立臺南生活美學館・國家文化記憶庫：烈嶼西口古厝骷髏買豆腐",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=605218&indexCode=Culture_Media"
+    }
+  ]
 }
 ];
