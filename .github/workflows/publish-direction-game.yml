@@ -57,6 +57,8 @@ jobs:
           cp games/shape-counting-adventure/index.html _site/shape-counting-adventure/index.html
           cp giant-webgpu-3d/index.html _site/giant-webgpu-3d/index.html
           cp giant-webgpu-3d/engine.js _site/giant-webgpu-3d/engine.js
+          cp giant-webgpu-3d/v9.1.html _site/giant-webgpu-3d/v9.1.html
+          test -s _site/giant-webgpu-3d/v9.1.html
       - name: Add Taiwan Event Atlas
         run: |
           node --test taiwan-event-atlas/tests/validate.cjs
