@@ -5320,5 +5320,25 @@ window.ATLAS_EVENTS = [
         "url": "https://gist.github.com/ronnywang/aa8011b9bd09d18faae398ef55991ee3"
       }
     ]
-  }
+  },
+{
+  "id": "taichung-wufeng-fude-refuses-move",
+  "title": "霧峰福德祠・伯公不願遷廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺中市",
+  "place": "霧峰區・阿罩霧福德祠",
+  "lat": 24.065502,
+  "lng": 120.696496,
+  "precision": "國家文化記憶庫公開福德祠座標",
+  "summary": "信徒多次擲筊請示遷建，據傳土地公始終不允，連天公爐也不願更換。",
+  "body": "清代霧峰林氏族人感念神農大帝庇佑地方，於一八六四年春在土地公井旁分別建廟奉祀神農與土地公。後來信徒希望將福德祠遷往別處或擴建，便多次以擲筊請示伯公。相傳土地公始終不允，甚至連更換天公爐也未獲同意。信眾因而敬重神意，今日福德祠仍在四德路上，與警察機關相鄰。此為地方信仰傳說，見於文化記憶庫的廟宇紀錄。",
+  "sources": [
+    {
+      "name": "全國教師會・國家文化記憶庫：霧峰福德祠",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=247228&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
