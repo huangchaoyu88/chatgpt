@@ -5710,5 +5710,29 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/高雄哈瑪星文龍宮-高雄市鼓山區"
     }
   ]
-}
+},
+  {
+    "id": "kaohsiung-qianzhen-longfeng-bixia",
+    "title": "前鎮龍鳳宮・碧霞元君化身行醫",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "前鎮區・龍鳳宮",
+    "lat": 22.582161,
+    "lng": 120.319298,
+    "precision": "臺灣宗教場所資料站公開廟址座標，非傳說行醫地點",
+    "summary": "相傳碧霞元君化身女子行醫，後又託夢信徒推展信仰。",
+    "body": "據前鎮區公所記載的廟宇傳說，山東農人朱清虔敬泰山碧霞元君，相傳清康熙初年獲神明指示，遂雕造神像渡海來臺。神像後由陳本安迎至高雄，據說一九一四年元君曾化為女子，走訪街市為人診病，因而受到信眾敬仰。一九六〇年，元君又傳說入夢囑託朱鴻山推展信仰，後由信徒集資，於一九八一年建成前鎮龍鳳宮。",
+    "sources": [
+      {
+        "name": "高雄市前鎮區公所・龍鳳宮",
+        "url": "https://kccdo.kcg.gov.tw/cp.aspx?n=2969B20BE9AC2237"
+      },
+      {
+        "name": "臺灣宗教場所資料站・龍鳳宮",
+        "url": "https://religion.olc.tw/%E9%AB%98%E9%9B%84%E5%B8%82/276ab108-90e8-4bd9-a06d-36a896876fb6/index.html"
+      }
+    ]
+  }
 ];
