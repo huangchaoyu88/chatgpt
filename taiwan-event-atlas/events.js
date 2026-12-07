@@ -5526,5 +5526,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=315508&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "taitung-fengshun-dream-temple",
+  "title": "臺東奉順宮・蘇府王爺託夢建廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺東縣",
+  "place": "臺東市・奉順宮",
+  "lat": 22.7320717,
+  "lng": 121.1155172,
+  "precision": "臺東縣政府文化處公開廟址座標，非託夢地點",
+  "summary": "彰化移民迎王爺香火赴臺東，相傳爐主夢得建廟指示，信眾合力建奉順宮。",
+  "body": "戰後，彰化移民來到臺東豐里開墾，也將鹿港奉天宮的王爺信仰帶到東部。起初神明由值年爐主迎回奉祀，相傳蘇府王爺後來入夢，向爐主表達希望有固定廟宇的意思。信眾遂募集經費，在昔日旭村日本神社的舊址興建奉順宮，成為豐里與豐源居民共同的信仰中心。今日廟前仍有舊神社石燈籠，見證地方變遷。此為地方建廟傳說。",
+  "sources": [
+    {
+      "name": "臺東縣政府文化處・國家文化記憶庫：臺東奉順宮（陳志鵬田野調查）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=313542&indexCode=Culture_Place"
+    },
+    {
+      "name": "內政部全國寺院宮廟基本資料調查表・臺東縣",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/22.%E8%87%BA%E6%9D%B1%E7%B8%A3.pdf#page=14"
+    }
+  ]
 }
 ];
