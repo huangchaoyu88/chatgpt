@@ -5658,5 +5658,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/南投縣/9159945d-8a15-4904-bb7c-1c76bfc60b0c/index.html"
     }
   ]
+},
+{
+  "id": "hsinchu-yanshui-changxing-king-boat",
+  "title": "鹽水港長興宮・王船漂至顯靈",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "香山區・鹽水港長興宮",
+  "lat": 24.7456,
+  "lng": 120.904602,
+  "precision": "宗教場所資料站公開廟址，非王船登岸確切位置",
+  "summary": "相傳王船漂至鹽水港顯靈，漁民迎奉邱、吳、溫三府王爺。",
+  "body": "相傳明末清初，漳州與泉州往來的船隻停泊於新竹鹽水港，商旅仰賴王爺護佑航程。據地方傳說，一艘王船漂流到此地顯靈，漁民便迎取船上的神像奉祀，形成邱、吳、溫三府王爺信仰。後來廟宇歷經重建，於清道光年間遷至今日長興宮所在之處，一九六五年再度重建。這段王船顯靈的建廟傳說收錄於《新竹市志》。",
+  "sources": [
+    {
+      "name": "新竹市志卷二住民志下，頁816–817・國家文化記憶庫",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=170223&indexCode=Culture_Object"
+    },
+    {
+      "name": "台灣宗教場所資料站・長興宮",
+      "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/7f90520b-2c6f-4b24-bc07-cb94f32e9353/index.html"
+    }
+  ]
 }
 ];
