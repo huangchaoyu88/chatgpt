@@ -5296,5 +5296,29 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=155064&indexCode=Culture_Place"
       }
     ]
+  },
+  {
+    "id": "hsinchu-xinpu-neili-longde-bogong",
+    "title": "新埔龍德宮・伯公神示留址",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹縣",
+    "place": "新埔鎮・內立里龍德宮",
+    "lat": 24.8056,
+    "lng": 121.097,
+    "precision": "內立里公開行政區範圍中點示意，非廟址",
+    "summary": "伯公擲筊示意不願遷離，後據神示升格為龍德宮。",
+    "body": "新埔內立坑的客家居民早年以石頭象徵土地公，耕作時向伯公祈求豐收。後來地方將各處伯公集中奉祀於坑口的五福福德祠，唯獨其中一座伯公在擲筊時被認為不願遷離，因而留在原地。其旁日後興建授仙宮，據社區記載，負責人李師姊又接獲神明指示，將這座伯公提升為當地位階最高的龍德宮。此為地方信仰傳說。",
+    "sources": [
+      {
+        "name": "新竹縣政府文化局・國家文化記憶庫：龍德宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=677234&indexCode=Culture_Object"
+      },
+      {
+        "name": "公開村里範圍資料（概略定位）",
+        "url": "https://gist.github.com/ronnywang/aa8011b9bd09d18faae398ef55991ee3"
+      }
+    ]
   }
 ];
