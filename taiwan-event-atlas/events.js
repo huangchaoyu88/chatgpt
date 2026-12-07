@@ -5606,5 +5606,33 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=70"
     }
   ]
-}
+},
+  {
+    "id": "chiayi-bailian-underworld-deity",
+    "title": "嘉義白蓮宮・閻羅王三子降乩",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義市",
+    "place": "西區・白蓮宮",
+    "lat": 23.47596,
+    "lng": 120.430603,
+    "precision": "宗教場所資料站公開廟址，非早期工寮位置",
+    "summary": "羅周千歲移奉磚廠工寮，相傳降乩自述奉命救世，後由信眾集資建廟。",
+    "body": "早年蔡竹蓮從布袋新厝移居嘉義，帶來羅周千歲與金月女神像。鄉友蔡枝山請求將三頭六臂的羅周千歲移至磚廠工寮供奉。相傳神明在此降乩，自述是閻羅王第三子，奉命來到人間濟世。此後信眾日漸增多，地方人士為感念神恩而籌款建廟，一九六四年初建白蓮宮，廟名亦據說由降乩而定。這段故事見於廟方沿革及文獻館典藏紀錄。",
+    "sources": [
+      {
+        "name": "國史館臺灣文獻館・木雕伏魔尊者像",
+        "url": "https://collections.culture.tw/th_collectionsweb/collection.aspx?GID=MHMRMSMQMD"
+      },
+      {
+        "name": "臺灣宗教與民俗文化平臺・嘉義市白蓮宮",
+        "url": "https://trfc.tw/temple/TWN013740"
+      },
+      {
+        "name": "台灣宗教場所資料站・白蓮宮座標",
+        "url": "https://religion.olc.tw/嘉義市/e6c39260-ef27-4b08-a8b3-6d4869a99bd8/index.html"
+      }
+    ]
+  }
 ];
