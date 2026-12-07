@@ -5464,5 +5464,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=20191013000001&indexCode=BOCH_CountryCulture_14"
     }
   ]
+},
+{
+  "id": "taitung-shennong-driftwood",
+  "title": "臺東神農宮・夢示漂木雕金身",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺東縣",
+  "place": "臺東市・神農宮",
+  "lat": 22.759014,
+  "lng": 121.152365,
+  "precision": "臺東縣政府文化處公開廟址座標，非漂木出現地點",
+  "summary": "鸞生攜香火來臺東，相傳神農託夢指示以漂木雕像，後由信眾建廟。",
+  "body": "相傳一名綽號殺狗伯的嘉義大天宮鸞生，攜帶神農香火來到臺東，夢中獲神農指示，臺東大橋將有木柴隨水漂下，可取來雕成神像。此後信徒以擲筊選出爐主，每年輪流迎神回家奉祀。一九六四年，據說神農又藉乩童傳達救世之意。鸞生們合力籌建廟宇，一九七四年完成神農宮。這段漂木與夢示的故事為地方建廟傳說。",
+  "sources": [
+    {
+      "name": "臺東縣政府文化處・國家文化記憶庫：臺東神農宮（高逸豪）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=292972&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
