@@ -5506,4 +5506,25 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "taitung-tianguan-white-buddha",
+  "title": "臺東天官堂・白佛童奉旨降世",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺東縣",
+  "place": "臺東市・天官堂",
+  "lat": 22.7608748,
+  "lng": 121.1500837,
+  "precision": "臺東縣政府文化處公開廟址座標",
+  "summary": "地方民眾祈求安寧，相傳扶乩得知白佛童奉旨降世勸善，遂建天官堂奉祀。",
+  "body": "相傳日治初期，臺東居民因族群隔閡與利益紛爭而生活不安，於是向上蒼祈求化解困境。地方信仰故事稱，神明透過扶乩降下旨意，命西方白佛童帶領一文一武兩位助手來到人間，教化世人，勸止暴戾。居民感念其恩德，尊稱白佛童為白佛恩主公，建立天官堂供奉。因神像面容稚嫩，信眾亦稱其白雲童。此為地方宗教起源傳說。",
+  "sources": [
+    {
+      "name": "臺東縣政府文化處・國家文化記憶庫：臺東市天官堂（陳志鵬）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=315508&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
