@@ -5634,5 +5634,29 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/嘉義市/e6c39260-ef27-4b08-a8b3-6d4869a99bd8/index.html"
       }
     ]
-  }
+  },
+{
+  "id": "nantou-shuili-chenghuang-dream",
+  "title": "水里城隍廟・城隍託夢建廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "南投縣",
+  "place": "水里鄉・義民城隍廟",
+  "lat": 23.817419,
+  "lng": 120.848801,
+  "precision": "宗教場所資料站義民廟公開座標，非夢境發生地",
+  "summary": "地方人士相傳夢見城隍要求建廟，居民議定廟址並迎請新竹城隍分靈。",
+  "body": "相傳一九六〇年代初，南投水里一位地方人士夢見城隍爺，希望居民興建廟宇奉祀。適逢義民廟於一九六四年落成，鄉親商議後選定廟旁空地，組成委員會籌建城隍廟，一九六九年完工。當地新竹移民仍敬仰故鄉神明，兩廟委員會遂商定前往新竹迎請都城隍分靈，使城隍與義民信仰在水里並存。此為民俗研究記載的建廟託夢傳說。",
+  "sources": [
+    {
+      "name": "國史館臺灣文獻館・臺灣文獻64卷3期，頁86",
+      "url": "https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401064304.pdf#page=10"
+    },
+    {
+      "name": "台灣宗教場所資料站・義民廟",
+      "url": "https://religion.olc.tw/南投縣/9159945d-8a15-4904-bb7c-1c76bfc60b0c/index.html"
+    }
+  ]
+}
 ];
