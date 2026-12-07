@@ -5578,5 +5578,33 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/彰化縣/d36abdcb-67e1-42cf-8120-179a44b583b3/index.html"
     }
   ]
+},
+{
+  "id": "minxiong-dashi-war-protection",
+  "title": "民雄大士爺廟・觀音護佑留彈片",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "嘉義縣",
+  "place": "民雄鄉・大士爺廟",
+  "lat": 23.55613,
+  "lng": 120.42957,
+  "precision": "內政部宗教文化地圖公開廟址",
+  "summary": "相傳觀音大士顯靈護佑信眾，廟樑留有彈片。",
+  "body": "二次世界大戰期間，嘉義民雄遭遇空襲，相傳大士爺廟的觀音大士顯現神威，使飛來的炸彈碎片轉而嵌入廟內中樑，信眾因而免受傷害。後來廟方保留樑上的金屬碎片，並設置說明牌，將這段往事傳述給參拜者。二〇一九年文化記憶庫的文物紀錄亦拍攝了相關遺跡。這是地方護佑神蹟傳說，現存碎片並不能證實神力介入。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・民雄大士爺廟神明擋子彈遺跡",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=142149&indexCode=Culture_Object"
+    },
+    {
+      "name": "嘉義縣政府・大士爺廟",
+      "url": "https://chiayicamera.cyhg.gov.tw/scenes_content.aspx?sid=181"
+    },
+    {
+      "name": "內政部・大士爺廟",
+      "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=70"
+    }
+  ]
 }
 ];
