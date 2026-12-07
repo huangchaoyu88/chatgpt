@@ -5734,5 +5734,33 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E9%AB%98%E9%9B%84%E5%B8%82/276ab108-90e8-4bd9-a06d-36a896876fb6/index.html"
       }
     ]
-  }
+  },
+{
+  "id": "penghu-yinyang-white-guardian",
+  "title": "馬公陰陽堂・白衣吉神夢阻拆廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "馬公市・陰陽堂",
+  "lat": 23.564205,
+  "lng": 119.563516,
+  "precision": "公開廟址座標（維基百科），非夢境地點",
+  "summary": "相傳白衣吉神入夢警告欲拆廟的憲兵隊長，終使廟宇獲保留。",
+  "body": "相傳日治時期，馬公一名拾荒婦人在海灘拾得漂來的白衣吉神神像頭部，迎入小廟奉祀。日本憲兵隊長屢欲拆除該廟，卻夢見神明持羽扇前來責罰，妻子又患病難癒。隊長遂入廟祈禱，承諾不再拆廟，據說妻子隨後康復，小廟也得以保存，信眾日益增多。戰後信眾另迎陰陽公入祀，改稱陰陽堂。此為廟方沿革所載的護廟傳說。",
+  "sources": [
+    {
+      "name": "內政部全國寺院宮廟基本資料調查表・澎湖縣",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/23.%E6%BE%8E%E6%B9%96%E7%B8%A3.pdf#page=9"
+    },
+    {
+      "name": "國家文化記憶庫・馬公陰陽堂",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=303079&indexCode=Culture_Organization"
+    },
+    {
+      "name": "維基百科・陰陽堂公開座標",
+      "url": "https://zh.wikipedia.org/wiki/%E9%99%B0%E9%99%BD%E5%A0%82"
+    }
+  ]
+}
 ];
