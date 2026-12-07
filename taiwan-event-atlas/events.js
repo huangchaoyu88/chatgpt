@@ -5276,5 +5276,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=282377&indexCode=Culture_Place"
     }
   ]
-}
+},
+  {
+    "id": "yilan-yanping-kaixing-clay-deity",
+    "title": "延平開興廟・牧童泥塑神像顯靈",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "宜蘭縣",
+    "place": "宜蘭市・開興廟",
+    "lat": 24.754655,
+    "lng": 121.763177,
+    "precision": "國家文化記憶庫公開廟址座標",
+    "summary": "牧童捏泥成鄭成功神像，相傳顯靈後居民集資建廟。",
+    "body": "宜蘭延平里早年仍是田野，蔡清圳等牧童放牛時，以泥土捏成神像，在草棚內祭拜。一名過路長者詢問神像身分，孩子們答稱是鄭成功。相傳此後神像屢顯靈驗，前來祭拜的人逐漸增加，地方居民遂合資建起茅屋供奉國姓爺。後來廟宇歷經多次改建，成為今日的開興廟，也是宜蘭最早以鄭成功為主神的廟宇。此為廟方沿革碑所載的信仰傳說。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・宜蘭市延平開興廟（蘭陽博物館寺廟文物普查）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=155064&indexCode=Culture_Place"
+      }
+    ]
+  }
 ];
