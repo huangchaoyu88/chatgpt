@@ -5404,5 +5404,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=295"
     }
   ]
+},
+{
+  "id": "kinmen-lieyu-sanzhong-ghost",
+  "title": "烈嶼三忠王・黑令旗護信徒",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "烈嶼鄉・民俗採錄地區",
+  "lat": 24.4279737,
+  "lng": 118.2351192,
+  "precision": "國家文化記憶庫公開採訪地點座標，非事件地點；資料指涉地點欄另列金沙鎮，故僅作採錄地示意",
+  "summary": "林金樹口述三忠王文天祥勸離鬼魂並以黑令旗守護女信徒的傳說。",
+  "body": "烈嶼民俗傳承人林金樹講述，相傳一名女信徒受到鬼魂騷擾，三忠王中的文天祥出面相助，原欲以紙錢打發鬼魂離去，對方卻不肯接受，還與神明討價還價。文天祥遂警告要將其交由閻羅王處置，鬼魂才害怕跪服。為防鬼魂再次來犯，神明囑咐女信徒閉關三日，並在門前安置黑令旗守護。此為二〇二〇年民俗訪談採錄的地方信仰傳說。",
+  "sources": [
+    {
+      "name": "國立臺南生活美學館・國家文化記憶庫：烈嶼三忠王趕鬼魂救信徒（林金樹口述）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=605215&indexCode=Culture_Media"
+    }
+  ]
 }
 ];
