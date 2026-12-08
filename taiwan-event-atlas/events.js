@@ -5818,5 +5818,29 @@ window.ATLAS_EVENTS = [
       "url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%B4%81%E4%BA%8C%E8%88%88%E5%AE%AE"
     }
   ]
+},
+{
+  "id": "taipei-zhinan-seven-lamps-gold",
+  "title": "指南宮・七盞燈夢示金礦",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺北市",
+  "place": "文山區・指南宮",
+  "lat": 24.97986,
+  "lng": 121.58663,
+  "precision": "內政部臺灣宗教文化地圖公開廟址座標，非金礦位置",
+  "summary": "相傳九份採金信眾在指南宮夢見七盞燈，依指引找到金礦並還願興建七星池。",
+  "body": "相傳九份一名採金礦的信眾長久找不到礦脈，耗盡家財又欠下債務，經人指點前往木柵指南宮祈夢，許願若能尋得金礦，還清債務後便捐出餘款修建宮殿。當晚他夢見七盞燈，解夢者建議往原礦場後方山地開採。據說礦工吃到第七個便當時終於發現金礦，他也依約出資，在指南宮前山興建七星池。此為指南宮記載的祈夢靈驗傳說。",
+  "sources": [
+    {
+      "name": "指南宮官方網站・祈夢房",
+      "url": "https://www.chih-nan-temple.org/?act=menuinfo&ml_id=20221018013"
+    },
+    {
+      "name": "內政部臺灣宗教文化地圖・臺北指南宮",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=16"
+    }
+  ]
 }
 ];
