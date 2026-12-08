@@ -6070,5 +6070,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=290244&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "tamsui-tongshan-merchant",
+  "title": "淡水重建街同善公・富商贈珠寶",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新北市",
+  "place": "淡水區・重建街同善公",
+  "lat": 25.172,
+  "lng": 121.443,
+  "precision": "國家文化記憶庫重建街拍攝地點取近似座標，非祠址精確定位",
+  "summary": "相傳王實祿敬奉同善公，神明化作商人寄存珠寶，使他成為富商。",
+  "body": "淡水重建街流傳一則同善公報恩的故事。相傳地方人士王實祿平日悉心整理同善祠，虔誠祭拜。某年有位富商登門，將數箱物品寄放在他家，約好日後取回。然而期限過去許久，商人始終沒有現身，王實祿不得已打開箱子，竟發現其中藏著珍貴珠寶。他後來成為進順號商店的富有主人，鄉人相信那名商人正是同善公的化身。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・重建街同善公 漢人溫暖善舉（蔡以倫，新北市政府文化局）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=310831&indexCode=Culture_Object"
+    },
+    {
+      "name": "國家文化記憶庫・淡水昔日生活風情（僅供區域定位）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=331923&indexCode=Culture_Object"
+    }
+  ]
 }
 ];
