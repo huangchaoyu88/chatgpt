@@ -6166,5 +6166,25 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=161714&indexCode=Culture_Place"
       }
     ]
-  }
+  },
+{
+  "id": "tainan-anping-miaoshou-dream-pilgrimage",
+  "title": "安平妙壽宮・保生大帝託夢進香",
+  "category": "religion",
+  "date": null,
+  "year": 1989,
+  "city": "臺南市",
+  "place": "安平區・妙壽宮傳說",
+  "lat": 22.9934184,
+  "lng": 120.1647112,
+  "precision": "國家文化記憶庫公開訪談拍攝座標，非妙壽宮精確位置",
+  "summary": "李增南口述保生大帝入夢請託謁祖進香的傳說。",
+  "body": "據國立臺南生活美學館採錄，李增南在一九八九年曾夢見安平妙壽宮的保生大帝。當時地方經濟逐漸好轉，廟中有赴福建白礁慈濟宮謁祖的意願，相傳神明因此親自入夢，請這位在地方具有號召力的人協助進香事宜。李增南回憶，夢中神明的面容並不清楚，與父親早年自述遇見太白千歲的經驗相似。他後來接受訪談，留下這段宗教傳說。",
+  "sources": [
+    {
+      "name": "國立臺南生活美學館・安平妙壽宮保生大帝託夢進香",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=605227&indexCode=Culture_Media"
+    }
+  ]
+}
 ];
