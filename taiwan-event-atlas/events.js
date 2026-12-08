@@ -5951,5 +5951,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=553529&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "taoyuan-dayuan-renshou-healing",
+  "title": "大園仁壽宮・感天大帝治病傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "大園區・仁壽宮",
+  "lat": 25.065462,
+  "lng": 121.196451,
+  "precision": "國家文化記憶庫公開廟址座標",
+  "summary": "漳州移民迎奉感天大帝，地方相傳其治病靈驗，後建仁壽宮。",
+  "body": "據大園仁壽宮廟誌記載，清道光十八年，福建漳州人將感天大帝的香火迎來大園，起初安奉於民宅。相傳居民遇到疾病或災厄，便向大帝祈求庇佑，廟誌形容其治病十分靈驗，地方居民因此深懷感激。隨著信仰逐漸受到重視，清光緒十一年，居民終於在今日仁壽宮所在地建立廟宇。這段由私人奉祀發展為地方公廟的故事，屬於廟方記載的醫療信仰傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・桃園大園仁壽宮感天大帝（國家中醫藥研究所）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=508478&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
