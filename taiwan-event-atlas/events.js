@@ -5790,5 +5790,33 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/%E8%90%AC%E4%B8%B9%E8%90%AC%E6%83%A0%E5%AE%AE-%E5%B1%8F%E6%9D%B1%E7%B8%A3%E8%90%AC%E4%B8%B9%E9%84%89"
     }
   ]
+},
+{
+  "id": "penghu-erkan-erxing-refuse-king-boat",
+  "title": "二崁二興宮・邱王爺槓王傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "西嶼鄉・二崁二興宮",
+  "lat": 23.605904,
+  "lng": 119.520135,
+  "precision": "維基百科公開廟址座標，非王船所在海域",
+  "summary": "相傳邱王爺體恤村民無力迎王，指示舉行槓王儀式送走外來王船。",
+  "body": "相傳早年澎湖二崁附近海域有王船經過，船上王爺藉由降壇要求村民迎接奉祀。然而當時聚落人口稀少，居民無力負擔迎王所需，便向二興宮主神邱王爺求助。據說邱王爺體諒鄉民處境，指示他們舉行槓王儀式，請外來王爺轉往其他村落，並將王船送離岸邊。此後村民更加敬重邱王爺，這段傳說也成為二崁地方信仰的特殊記憶。",
+  "sources": [
+    {
+      "name": "澎湖時報宋國正報導（2006年7月13日）・二崁槓王傳奇",
+      "url": "https://xiyu.url.tw/1/06/06-100.htm"
+    },
+    {
+      "name": "澎湖知識服務平台・二興宮",
+      "url": "https://penghu.info/OBD77F7E0930A24AFBDB"
+    },
+    {
+      "name": "維基百科・二崁二興宮公開座標",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%B4%81%E4%BA%8C%E8%88%88%E5%AE%AE"
+    }
+  ]
 }
 ];
