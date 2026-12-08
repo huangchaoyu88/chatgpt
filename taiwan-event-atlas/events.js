@@ -6142,5 +6142,29 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/72083acb-fc5a-4139-9234-95b867a4cc24/index.html"
       }
     ]
+  },
+  {
+    "id": "yunlin-lunbei-kaishan-vindication",
+    "title": "崙背開山宮・大伯爺顯靈洗冤",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "雲林縣",
+    "place": "崙背鄉・新莊開山宮",
+    "lat": 23.787029,
+    "lng": 120.363618,
+    "precision": "國家文化記憶庫公開廟址座標，非傳說事發精確位置",
+    "summary": "相傳鍾姓舉人遭誣偷雞，開山聖侯顯靈助其洗清冤屈。",
+    "body": "相傳清代一位來自福建詔安的鍾姓舉人，攜帶介之推神像渡海來臺，途經崙背新莊時借宿一夜。附近人家恰巧遺失雞隻，竟將他當成竊賊，使他陷入危難。舉人向隨身奉祀的開山聖侯祈求援助，據說神明顯靈，使真正的竊賊被找到，舉人終於洗清冤屈。為答謝神恩，他搭起草寮供奉神像，後來逐漸成為地方信仰中心，即今日開山宮的起源傳說。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・崙背開山宮傳說",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=159761&indexCode=Culture_Invisible"
+      },
+      {
+        "name": "雲林縣政府文化觀光處・崙背新莊開山宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=161714&indexCode=Culture_Place"
+      }
+    ]
   }
 ];
