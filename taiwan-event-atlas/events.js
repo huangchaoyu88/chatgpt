@@ -6186,5 +6186,33 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=605227&indexCode=Culture_Media"
     }
   ]
+},
+{
+  "id": "changhua-xihu-fuan-snake-site",
+  "title": "溪湖福安宮・蛇穴與蛇年謁祖",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "溪湖鎮・福安宮",
+  "lat": 23.9639701843262,
+  "lng": 120.479400634766,
+  "precision": "公開寺廟登記座標，代表現今廟址",
+  "summary": "地方相傳建廟開挖發現蛇穴，並留下蛇年謁祖的信仰傳承。",
+  "body": "彰化溪湖的先民從鹿港天后宮迎來媽祖香火，建立地方信仰中心。據彰化縣文化局建檔資料，相傳居民開挖廟宇地基時，發現地下聚集許多蛇，因而認為此處是蛇穴。當時地方生活困苦，信眾決定每隔二十四年的蛇年才赴鹿港祖廟謁靈。這項傳承後來成為溪湖地方盛事，今日廟方仍以兔年、龍年及蛇年連續進香，延續週期性的建醮信仰。",
+  "sources": [
+    {
+      "name": "彰化縣文化局・彰化福安宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=652776&indexCode=Culture_Place"
+    },
+    {
+      "name": "彰化縣文化局・溪湖福安宮",
+      "url": "https://www.bocach.gov.tw/mazu/News_Photo_Content.aspx?n=7070&s=47444"
+    },
+    {
+      "name": "神酷・福安宮寺廟登記座標",
+      "url": "https://folk.tw/temples/moi_2592_%E7%A6%8F%E5%AE%89%E5%AE%AE/"
+    }
+  ]
 }
 ];
