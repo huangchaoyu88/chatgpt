@@ -6214,5 +6214,29 @@ window.ATLAS_EVENTS = [
       "url": "https://folk.tw/temples/moi_2592_%E7%A6%8F%E5%AE%89%E5%AE%AE/"
     }
   ]
+},
+{
+  "id": "miaoli-yuanli-liao-spirit-healer",
+  "title": "苑裡廖府先生廟・老翁化身救童",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "苑裡鎮・田寮廖府先生廟",
+  "lat": 24.420455,
+  "lng": 120.675485,
+  "precision": "公開廟址座標，代表現今祭祀地",
+  "summary": "富戶尋訪救治獨子的老翁，發現其為廖公神靈的地方傳說。",
+  "body": "據《苑裡鎮志》所載，相傳外地一戶富有人家的獨子罹患怪病，家人深夜恍惚間見一名老翁前來照料，孩子隨後逐漸康復。富戶想以厚禮答謝，老翁卻婉拒，只請他們在農曆八月初八前往苑裡田寮為廖公祝壽。家人依言尋訪，遍問當地居民，始終找不到廖姓人家，只發現大樹下草寮內的骨灰罈，遂相信救人的老翁是廖公神靈所化，因而建廟奉祀。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・苗栗苑裡田寮廖府先生廟（引苑裡鎮志）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=561253&indexCode=Culture_Place"
+    },
+    {
+      "name": "維基百科・廖府先生廟公開座標",
+      "url": "https://zh.wikipedia.org/wiki/廖府先生廟"
+    }
+  ]
 }
 ];
