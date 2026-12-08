@@ -6094,5 +6094,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=331923&indexCode=Culture_Object"
     }
   ]
+},
+{
+  "id": "hsinchu-qian-wangye-palanquin",
+  "title": "新竹祈安宮・王爺神轎停駐",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "北區・西門舊城一帶",
+  "lat": 24.80449,
+  "lng": 120.96588,
+  "precision": "以內政部宗教文化地圖新竹都城隍廟座標作舊城區域示意，非祈安宮或西門水關精確位置",
+  "summary": "相傳清府王爺巡遊至西門水關時神轎不動，信眾擲筊後集資建廟。",
+  "body": "據《新竹市志》記載，清乾隆初年，一名福建王姓信徒攜清府王爺神像渡海，在新竹油車港家中奉祀。相傳神明十分靈驗，附近四庄居民逐漸共同祭拜，並輪流舉辦王爺誕辰慶典。某年信眾迎請王爺入城巡遊，神轎到了西門水關竟停住不動。眾人擲筊請示，認為王爺有意留駐此地，遂合力籌款興建祈安宮，留下神轎擇地的地方傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・祈安宮（新竹市志767–768頁）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=170154&indexCode=Culture_Object"
+    },
+    {
+      "name": "內政部臺灣宗教文化地圖・新竹都城隍廟（僅供舊城區域定位）",
+      "url": "https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=9"
+    }
+  ]
 }
 ];
