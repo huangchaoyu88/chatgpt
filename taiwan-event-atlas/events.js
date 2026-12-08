@@ -5862,5 +5862,29 @@ window.ATLAS_EVENTS = [
       "url": "https://matsumemory.tw/articles/20461"
     }
   ]
-}
+},
+  {
+    "id": "matsu-meishi-gao-spirit-search",
+    "title": "梅石境高王爺廟・鑼鼓尋回失魂人",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "連江縣",
+    "place": "南竿鄉・梅石境高王爺廟",
+    "lat": 26.152986,
+    "lng": 119.938383,
+    "precision": "國家文化記憶庫公開廟址座標，非尋獲地點",
+    "summary": "相傳梅石居民遭鬼魅攝魂，高總管指示村民敲鑼打鼓尋人。",
+    "body": "相傳馬祖梅石一名居民夜間離開村落，鄉人遍尋不著，懷疑他被鬼魅攝去魂魄。焦急的村民前往高總管廟求助，據說神明指示眾人一路擊鼓鳴鑼，呼喚總管爺的名號。眾人依照神示尋找，終於在偏僻的海角發現失蹤者，只見他口中含泥，神情恍惚。村民將尋獲之事歸功於高總管的庇佑，這段神明尋人的傳說至今見於南竿鄉公所的廟宇介紹。",
+    "sources": [
+      {
+        "name": "南竿鄉公所・梅石境高王爺廟",
+        "url": "https://www.nankan.gov.tw/chhtml/Detail/2421?mcid=32892"
+      },
+      {
+        "name": "國家文化記憶庫・南竿梅石境高王爺廟",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=154676&indexCode=Culture_Place"
+      }
+    ]
+  }
 ];
