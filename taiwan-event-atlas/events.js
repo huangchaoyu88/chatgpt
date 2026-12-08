@@ -6006,5 +6006,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=478929&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "chiayi-zhuqi-shrimp-tomb",
+  "title": "竹崎雙墓牌・蝦子穴與老祖媽",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "嘉義縣",
+  "place": "竹崎鄉・雙墓牌傳說",
+  "lat": 23.5049724,
+  "lng": 120.6084832,
+  "precision": "國家文化記憶庫訪談拍攝地點，非墓址",
+  "summary": "相傳蝦形風水寶穴具有求子靈力，地方居民祭拜老祖媽。",
+  "body": "據竹崎真武廟服務者簡茂宏採錄傳說，當地先人獲得一處形似蝦子的風水寶穴，後來形成雙墓碑的特殊墓地。相傳先祖下葬時，不必使用棺木，遺體便自行蜷曲，呈現與墓穴相應的形態。地方居民又將蝦子尾部的形象與生育信仰相連，認為此穴具有助人求子的靈力，因此前往祭拜老祖媽。這段風水傳說至今仍見於地方口述紀錄。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・竹崎雙墓牌（簡茂宏口述，國立臺南生活美學館採錄）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=568525&indexCode=Culture_Media"
+    }
+  ]
 }
 ];
