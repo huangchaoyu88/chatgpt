@@ -6026,5 +6026,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=568525&indexCode=Culture_Media"
     }
   ]
+},
+{
+  "id": "hsinchu-jiuxuan-found-image",
+  "title": "新竹九玄宮・無名神像指示建廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "東區・高峰里九玄宮",
+  "lat": 24.78,
+  "lng": 120.98,
+  "precision": "高峰路區域示意，參照附近公開峯德宮座標取至小數第二位，非九玄宮精確廟址",
+  "summary": "莊氏兄弟姊妹為雙親建祠，發現神像後據稱獲神示擴建廟宇。",
+  "body": "據《新竹市志》記載，民國六十五年，莊宏文與兄弟姊妹為讓雙親靜修而興建祠堂。神廳落成時，他們發現一尊難以辨認面貌的神像，於是四處請教雕刻師傅，最後由臺北的佛像店辨認為九天玄女無極道母。家人將神像重新整修後迎回奉祀，相傳神明又指示希望建廟濟世，莊家遂將原本供雙親靜修的祠堂擴建為九玄宮，形成地方宗教信仰。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・九玄宮（新竹市志卷二，頁783–784）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=170172&indexCode=Culture_Object"
+    },
+    {
+      "name": "台灣宗教場所資料站・峯德宮（僅供高峰路區域定位）",
+      "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/7d7a9843-b178-40d4-91fa-0be8e2a01f60/index.html"
+    }
+  ]
 }
 ];
