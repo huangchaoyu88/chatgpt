@@ -5907,5 +5907,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=273358&indexCode=Culture_Object"
     }
   ]
-}
+},
+  {
+    "id": "keelung-fuqing-opera-elder",
+    "title": "八斗子福清宮・土地公化身邀戲班",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "中正區・八斗子福清宮",
+    "lat": 25.139678,
+    "lng": 121.795889,
+    "precision": "國家文化記憶庫公開廟址座標，非戲班受邀地點",
+    "summary": "相傳土地公化身長鬚老人，自行邀請戲班到廟前演出。",
+    "body": "相傳基隆八斗子福清宮的土地公喜愛觀賞戲曲，早年廟方在農曆正月十五並無安排戲班演出的慣例。某年元宵，卻有戲班自行來到廟裡，廟方人員並未出面邀約。地方傳說將這樁奇事歸於土地公，認為神明化作一位長鬚老者，親自邀來戲班，為自己安排演出。如今福清宮的節慶仍有戲曲酬神活動，這段故事也被基隆市文化局收錄於地方文史資料。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・八斗子福清宮（基隆市政府文化局建檔）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=302497&indexCode=Culture_Place"
+      }
+    ]
+  }
 ];
