@@ -6050,5 +6050,25 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/7d7a9843-b178-40d4-91fa-0be8e2a01f60/index.html"
     }
   ]
+},
+{
+  "id": "newtaipei-maoao-liyang-driftwood",
+  "title": "卯澳利洋宮・觀音預示漂木建廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新北市",
+  "place": "貢寮區・卯澳利洋宮",
+  "lat": 25.0118999,
+  "lng": 121.991309,
+  "precision": "國家文化記憶庫公開廟址座標，非神像拾獲地點",
+  "summary": "相傳魚籃觀音指示廟址與石材，並預告海灣將漂來建廟樟木。",
+  "body": "據卯澳地方文史記載，清道光年間，漁村居民賴利在海邊垂釣時拾得一尊魚籃觀音像，帶回家中供奉，鄰人也陸續前來祭拜。信眾漸多，地方人士遂倡議建廟。相傳光緒年間，觀音藉扶乩指明廟址，指定當地巨石作為建材，又預告海灣將漂來可供造廟的樟木。地方傳承將後來順利重建利洋宮的經過，歸於觀音的指引與庇佑。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・民國三Ｏ年代卯澳利洋宮（潘王村，新北市政府文化局）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=290244&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
