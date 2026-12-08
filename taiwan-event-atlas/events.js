@@ -5762,5 +5762,33 @@ window.ATLAS_EVENTS = [
       "url": "https://zh.wikipedia.org/wiki/%E9%99%B0%E9%99%BD%E5%A0%82"
     }
   ]
+},
+{
+  "id": "pingtung-wandan-wanhui-radiant-mazu",
+  "title": "萬丹萬惠宮・補鼎夫婦神像放光",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "萬丹鄉・萬惠宮",
+  "lat": 22.5838218,
+  "lng": 120.4891889,
+  "precision": "萬神錄所載公開廟址地圖點位，非夫婦原居所確切位置",
+  "summary": "相傳補鼎夫婦供奉的媽祖神像夜間放光，居民迎留神像共同奉祀。",
+  "body": "相傳清乾隆初年，一對從唐山渡海而來、以修補鍋鼎為生的夫婦，在屏東萬丹居住，並於家中奉祀媽祖。某夜，中街居民忽見夫婦住處透出耀眼光芒，便前往察看，據說光芒竟來自他們供奉的媽祖神像。居民因此敬仰神明，希望夫婦留下神像，讓地方百姓共同祭拜。後來當地形成天后宮信仰，成為萬惠宮的前身。此為廟宇沿革記載的建廟傳說。",
+  "sources": [
+    {
+      "name": "臺灣宗教與民俗文化平臺・萬惠宮",
+      "url": "https://trfc.tw/temple/TWN004352"
+    },
+    {
+      "name": "台灣媽祖聯誼會・萬丹萬惠宮",
+      "url": "https://www.taiwanmazu.org/products.php?func=p_detail&p_id=45&pc_parent=3"
+    },
+    {
+      "name": "萬神錄・萬惠宮公開座標",
+      "url": "https://god.novice.tw/temple/%E8%90%AC%E4%B8%B9%E8%90%AC%E6%83%A0%E5%AE%AE-%E5%B1%8F%E6%9D%B1%E7%B8%A3%E8%90%AC%E4%B8%B9%E9%84%89"
+    }
+  ]
 }
 ];
