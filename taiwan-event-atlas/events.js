@@ -5842,5 +5842,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=16"
     }
   ]
+},
+{
+  "id": "matsu-xiju-wen-king-dream",
+  "title": "西莒彣大王廟・白衣老者夜巡",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "莒光鄉・西路境彣大王廟",
+  "lat": 25.98,
+  "lng": 119.93,
+  "precision": "馬祖記憶庫公開座標至小數二位，區域示意",
+  "summary": "相傳西路大王託夢告知名號，並化為白衣老者夜巡護村。",
+  "body": "西莒西坵村早年有座小廟，旁邊巨岩形似白袍仙人，漁民以此辨認航向，稱為西路大王。據地方傳說，軍隊曾拆除廟宇，後因諸事不順而重建。一九八三年擴建時，村民陳好官夜宿廟內，夢見神明告知名號為彣大王，神媒亦獲指示增設左右將軍神龕。村民相傳曾在夜間看見白衣白髮老者巡行村境，認為是大王護佑鄉里，信仰因而更加興盛。",
+  "sources": [
+    {
+      "name": "馬祖記憶庫・莒光西路境彣大王廟",
+      "url": "https://matsumemory.tw/articles/20461"
+    }
+  ]
 }
 ];
