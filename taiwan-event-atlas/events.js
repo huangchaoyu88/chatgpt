@@ -5927,5 +5927,29 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=302497&indexCode=Culture_Place"
       }
     ]
-  }
+  },
+{
+  "id": "nantou-puli-hengji-standing-coin",
+  "title": "埔里恒吉宮・五十元立錢神蹟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "南投縣",
+  "place": "埔里鎮・恒吉宮",
+  "lat": 23.9653978,
+  "lng": 120.9623922,
+  "precision": "國家文化記憶庫公開廟址座標",
+  "summary": "信徒投入香油錢後硬幣直立，廟方視為罕見神蹟。",
+  "body": "據國家文化記憶庫記載，埔里恒吉宮曾有一名不知姓名的信徒參拜媽祖，離去前投入五十元香油錢。後來的香客發現，這枚硬幣竟在功德箱內直立，便通知廟方。管理人員查看監視影像，確認投錢者早已離開，遂以紅布條圍住功德箱。不料後來有人投入紙鈔，碰倒了硬幣。廟方將此事視為罕見神蹟，但硬幣直立的現象並不能證明神力存在。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・埔里恒吉宮媽祖廟─立錢神蹟",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=217233&indexCode=Culture_Place"
+    },
+    {
+      "name": "國家文化記憶庫・埔里媽祖廟恒吉宮（南投縣政府文化局）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=553529&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
