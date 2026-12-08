@@ -5887,4 +5887,25 @@ window.ATLAS_EVENTS = [
       }
     ]
   }
+,
+{
+  "id": "hualien-zhenxing-floating-marshal",
+  "title": "七星潭鎮星宮・海漂田都元帥",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "新城鄉・鎮星宮",
+  "lat": 24.0261061,
+  "lng": 121.6300043,
+  "precision": "國家文化記憶庫公開廟址座標，非神像撈獲地點",
+  "summary": "地方建廟傳承記載，居民自海中迎回田都元帥神像，後建公廟奉祀。",
+  "body": "據地方廟宇沿革記載，日治時期七星潭居民鄭德簾在海邊發現一尊漂浮於水面的田都元帥神像，便將它撈起，在岸旁搭建草寮供奉。臺灣光復前後，神像一度被迎入家中祭拜，後來又移至今日鎮星宮所在之處，建立公廟供附近居民祈福。田都元帥原為民間戲曲樂師敬奉的神祇，在此卻因海漂神像而形成地方信仰。此為建廟傳承敘事。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・鎮星宮（林子煜撰述）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=273358&indexCode=Culture_Object"
+    }
+  ]
+}
 ];
