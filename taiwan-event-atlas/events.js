@@ -6118,5 +6118,29 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=9"
     }
   ]
-}
+},
+  {
+    "id": "chiayi-xialutou-dragon-boat-swing",
+    "title": "嘉義下路頭・龍船穴鞦韆神示",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義市",
+    "place": "西區・武當山玄天上帝廟",
+    "lat": 23.460699,
+    "lng": 120.439972,
+    "precision": "臺灣宗教場所資料站公開廟址座標，代表現今祭祀地",
+    "summary": "相傳玄天上帝託夢指示架設船帆，衍生下路頭鞦韆賽會。",
+    "body": "相傳清代嘉義下路頭居民遭遇旱象與疾病，向奉祀的玄天上帝祈求平安。神明在夢中指點村民，說此地形如龍船，須立起船帆才能乘風前進。村民依照神示，用巨竹搭起象徵船帆的架子，傳說困厄隨後解除。為了感謝神恩，居民在神明誕辰時於竹架懸掛鞦韆，競相擺盪，象徵龍船順風而行，逐漸形成地方賽會。此為民俗起源傳說。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・下路頭鞦韆賽會",
+        "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=175"
+      },
+      {
+        "name": "臺灣宗教場所資料站・武當山玄天上帝廟",
+        "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/72083acb-fc5a-4139-9234-95b867a4cc24/index.html"
+      }
+    ]
+  }
 ];
