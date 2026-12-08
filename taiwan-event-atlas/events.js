@@ -5986,5 +5986,25 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=605946&indexCode=Culture_Object"
       }
     ]
-  }
+  },
+{
+  "id": "taichung-shicheng-stone-bogong",
+  "title": "東勢石城石頭伯公・山路人形神石",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺中市",
+  "place": "東勢區・石城石頭伯公廟",
+  "lat": 24.287293,
+  "lng": 120.791233,
+  "precision": "國家文化記憶庫公開祠址座標，非神石原出土地點",
+  "summary": "相傳開山先民掘得盤坐人形石，奉為守護山林與水源的伯公。",
+  "body": "相傳清代東勢石圍墻庄的先民開闢山路時，從土中掘出一塊形似人盤腿而坐的石頭。居民認為石頭宛如端坐的神明，便將它安置在山間道路旁，奉為土地公，祈求入山工作平安。後來鄉人又為神石建造小祠與亭子，使它不受風雨侵襲。由於附近有山林水圳，石頭伯公也被視為水源守護神，成為當地果農祈求豐收的信仰寄託。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・石城石頭伯公廟（林晏伊，臺中市大甲河聚落文化發展協會）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=478929&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
