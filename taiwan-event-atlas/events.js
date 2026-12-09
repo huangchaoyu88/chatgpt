@@ -6523,5 +6523,25 @@ window.ATLAS_EVENTS = [
       "url": "https://www.dbnsa.gov.tw/zh-tw/attraction/AttractionPage?a=181"
     }
   ]
+},
+{
+  "id": "tafalong-sawa-bamboo-leap",
+  "title": "太巴塱・莎娃與竹躍救妹傳說",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "光復鄉・太巴塱部落",
+  "lat": 23.66036,
+  "lng": 121.4544,
+  "precision": "國家文化記憶庫富田納骨碑座標，為傳說關聯地點",
+  "summary": "兄長苦練法術與竹竿跳躍，從遠方救回遭施法擄走的妹妹。",
+  "body": "花蓮太巴塱相傳，少女莎娃（Sawa）因美貌遠近聞名，被卑南族人施法帶走。她的兄弟為救妹妹，日夜練習法術與竹竿跳躍。某日藉法術看見遠方正在舉行祭典，便持長竹竿一路向南，趁莎娃盪鞦韆升至半空時將她救回部落。此事引起兩族爭端。莎娃後來成家生子，卻據說因身上的咒術未解而病逝。這是太巴塱流傳的神異故事之一。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・光復鄉北富村富田納骨碑（花蓮縣文化局）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=289680&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
