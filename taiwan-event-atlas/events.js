@@ -6499,5 +6499,29 @@ window.ATLAS_EVENTS = [
       "url": "https://dict.th.gov.tw/detailPage.aspx?ID=2687"
     }
   ]
+},
+{
+  "id": "donggang-donglong-driftwood",
+  "title": "東港東隆宮・溫王漂木建廟",
+  "category": "myth",
+  "date": null,
+  "year": 1706,
+  "city": "屏東縣",
+  "place": "東港鎮・東隆宮",
+  "lat": 22.464,
+  "lng": 120.45,
+  "precision": "沿用既有東隆宮周邊概略座標，非舊海灘位置",
+  "summary": "刻有東港溫記的漂木據傳是溫王爺指示建廟的神材。",
+  "body": "清代福建移民來到東港定居，奉祀據說能庇護海上船隻的溫府千歲。相傳康熙四十五年，崙仔頂海灘一夜之間出現許多從福建漂來的木材，上面寫著東港溫記四字。溫王爺顯靈，指示信徒在太監府舊址興建廟宇，並依木材尺寸分配用途。居民遵照神意建廟，又聘請工匠雕刻神像，安座奉祀，期盼地方興隆。這是東隆宮的建廟傳說。",
+  "sources": [
+    {
+      "name": "東隆宮官方沿革",
+      "url": "https://www.66.org.tw/m1/m.php?category=x&id=1&mid=1"
+    },
+    {
+      "name": "大鵬灣國家風景區・東隆宮",
+      "url": "https://www.dbnsa.gov.tw/zh-tw/attraction/AttractionPage?a=181"
+    }
+  ]
 }
 ];
