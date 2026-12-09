@@ -6238,5 +6238,29 @@ window.ATLAS_EVENTS = [
       "url": "https://zh.wikipedia.org/wiki/廖府先生廟"
     }
   ]
+},
+{
+  "id": "miaoli-shitan-xieyun-guanyin-dream",
+  "title": "獅潭協雲宮・清泉與觀音入夢",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "獅潭鄉・協雲宮",
+  "lat": 24.49636,
+  "lng": 120.87729,
+  "precision": "OpenStreetMap公開廟址，代表現今祭祀地",
+  "summary": "老婦以山泉洗腳後夢見觀音，地方相傳因此興建觀音亭。",
+  "body": "據獅潭鄉公所採錄的地方耆老傳說，八角崠山間有岩石滲出的泉水，長年匯聚成池。一位年長婦人路過山間，因口渴而飲用池水，又因腳上長了膿瘡，疼痛難忍，便以池水清洗患處。相傳當夜她夢見觀世音菩薩，隔天醒來竟發現腳傷已癒。消息傳遍附近聚落，吸引信眾前來，眾人商議搭建草堂奉祀觀音，成為後來協雲宮的前身。",
+  "sources": [
+    {
+      "name": "獅潭鄉公所・協雲宮",
+      "url": "https://www.stan.gov.tw/News_Content.aspx?n=3822&s=139335"
+    },
+    {
+      "name": "Mapcarta・OpenStreetMap協雲宮點位",
+      "url": "https://mapcarta.com/N2647661663"
+    }
+  ]
 }
 ];
