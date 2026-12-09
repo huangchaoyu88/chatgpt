@@ -6314,5 +6314,33 @@ window.ATLAS_EVENTS = [
       "url": "https://www.wikidata.org/wiki/Q97021996"
     }
   ]
+},
+{
+  "id": "miaoli-sanyi-carp-spirit",
+  "title": "三義鯉魚潭・關刀山降鯉魚精",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "三義鄉・鯉魚潭村一帶",
+  "lat": 24.343529,
+  "lng": 120.757159,
+  "precision": "鯉魚潭村行政區概略座標，非古潭確切位置",
+  "summary": "相傳村民藉關刀山與魚藤坪的地景象徵制服鯉魚精。",
+  "body": "苗栗三義相傳，昔日景山溪流經鯉魚潭村，形成數處深潭，其中一尾巨大的鯉魚修煉成精，時常侵擾附近居民。村民不堪其擾，於是求助風水師，借用東面山勢形似關刀的意象，配合魚藤坪的植物來鎮伏魚怪。傳說魚精終於被制服，村民重新過上安穩的生活。這段地方神話將關刀山、魚藤坪與鯉魚潭三處地名串聯起來，流傳至今。",
+  "sources": [
+    {
+      "name": "客家文化資產數位網・流傳在三義地區的神話與傳說",
+      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=1102&MenuID=6&SubID=24&pageNums=1"
+    },
+    {
+      "name": "國家文化記憶庫・魚藤坪村地名風水",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=235937&indexCode=Culture_Place"
+    },
+    {
+      "name": "Wikidata・鯉魚潭村行政區座標",
+      "url": "https://www.wikidata.org/wiki/Q97021996"
+    }
+  ]
 }
 ];
