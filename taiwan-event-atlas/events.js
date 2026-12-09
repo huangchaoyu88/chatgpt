@@ -6475,4 +6475,29 @@ window.ATLAS_EVENTS = [
       }
     ]
   }
+,
+{
+  "id": "yilan-chenghuang-achen-miracle",
+  "title": "宜蘭城隍廟・阿添師神蹟",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "宜蘭縣",
+  "place": "宜蘭市・城隍廟",
+  "lat": 24.758945,
+  "lng": 121.751066,
+  "precision": "國家文化記憶庫廟宇公開座標",
+  "summary": "年邁木匠據傳受城隍託付，重新行走並參與修廟。",
+  "body": "宜蘭城隍廟於一九八九年展開大規模修繕，聘請曾獲薪傳獎的大木匠師陳合元，人稱阿添師。據地方宗教文化資料記述，當時他已不能步行，卻在修廟期間奇蹟般恢復行動，自己走到城隍廟，甚至持起沉重的木工器具參與施工。這段經歷被解讀為城隍爺託付的使命，相傳他直到完成神明交代的工作才離世。此為修廟相關的神蹟傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・宜蘭市城隍廟（引蘭陽博物館寺廟文物普查）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=155036&indexCode=Culture_Place"
+    },
+    {
+      "name": "臺灣民俗文物辭典・陳合元",
+      "url": "https://dict.th.gov.tw/detailPage.aspx?ID=2687"
+    }
+  ]
+}
 ];
