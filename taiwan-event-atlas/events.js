@@ -6394,5 +6394,29 @@ window.ATLAS_EVENTS = [
       "url": "https://deh.csie.ncku.edu.tw/loi_detail/394"
     }
   ]
-}
+},
+  {
+    "id": "taipei-xianjiyan-toad-spirit",
+    "title": "景美仙跡岩・呂洞賓降蟾蜍精",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "臺北市",
+    "place": "文山區・仙跡岩",
+    "lat": 24.992611,
+    "lng": 121.548528,
+    "precision": "仙跡岩公開景點概略座標，非傳說事件確切位置",
+    "summary": "相傳呂洞賓在景美山降伏蟾蜍精，岩上足印因而被視為仙蹟。",
+    "body": "相傳昔日臺北居民前往文山堡，途經公館蟾蜍山時，常遇煙霧瀰漫，甚至有人就此失去蹤影。八仙之一的呂洞賓認為山中有妖物作祟，便來到景美山，立於巨岩之上，以垂釣之法捉住蟾蜍精。據說妖怪被降伏後，當地再無吞食行人的怪事。後人見岩面有形似足印的紋路，便認作呂洞賓留下的仙蹟，仙跡岩也因此得名。此為地方神仙傳說。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・仙跡岩的傳說",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=263508&indexCode=Culture_Place"
+      },
+      {
+        "name": "維基百科・仙跡岩公開座標",
+        "url": "https://zh.wikipedia.org/wiki/仙跡岩"
+      }
+    ]
+  }
 ];
