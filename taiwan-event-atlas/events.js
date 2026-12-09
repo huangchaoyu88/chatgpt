@@ -6342,5 +6342,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.wikidata.org/wiki/Q97021996"
     }
   ]
+},
+{
+  "id": "hsinchu-zhudong-shangping-stone-earth-god",
+  "title": "竹東上坪・石頭土地公護佑傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹縣",
+  "place": "竹東鎮・上坪里一帶",
+  "lat": 24.663,
+  "lng": 121.1199,
+  "precision": "以上坪聯庄廣惠宮公開座標作聚落概略定位，非石頭土地公廟址",
+  "summary": "相傳村民逃至石頭土地公所在之處避過危難，感恩奉祀。",
+  "body": "新竹縣政府文化局收錄的古金勝童年訪談中，提到竹東上坪流傳一則石頭土地公的故事。相傳早年山區族群關係緊張，一名村民遭人追趕，為了保命逃到後來供奉土地公的地方，竟得以避過危難。村民將這次脫險視為神明庇佑，因而設立福德正神祭祀，以表感恩。古金勝受訪時提及當地已有土地公小廟，這段故事屬地方信仰口述傳說。",
+  "sources": [
+    {
+      "name": "新竹縣政府文化局・竹東古金勝01 上坪的童年記憶",
+      "url": "https://emuseum.hchcc.gov.tw/Museum/VideoDetail?id=2c3d246e-09b2-43cb-93df-80681f2060c7"
+    },
+    {
+      "name": "萬神錄・上坪聯庄廣惠宮公開定位",
+      "url": "https://god.novice.tw/temple/%E8%81%AF%E5%BA%84%E5%BB%A3%E6%83%A0%E5%AE%AE-%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E6%9D%B1%E9%8E%AE"
+    }
+  ]
 }
 ];
