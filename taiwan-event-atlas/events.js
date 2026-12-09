@@ -6418,5 +6418,33 @@ window.ATLAS_EVENTS = [
         "url": "https://zh.wikipedia.org/wiki/仙跡岩"
       }
     ]
+  },
+  {
+    "id": "taipei-zhinan-couple-taboo",
+    "title": "木柵指南宮・情侶分手傳說",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "臺北市",
+    "place": "文山區・指南宮",
+    "lat": 24.97986,
+    "lng": 121.58663,
+    "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+    "summary": "相傳呂洞賓因情緣未遂而拆散同遊指南宮的戀人，廟方澄清為戲曲誤傳。",
+    "body": "木柵指南宮相傳有一則情侶禁忌：八仙中的呂洞賓曾傾心何仙姑，卻未能如願，於是對人間成雙成對的戀人心生妒意。據說未婚男女若一同上山參拜仙公，便可能被他拆散，這使一些戀人不敢結伴入廟。指南宮主委則指出，傳聞源於民間戲曲對兩位仙人關係的誤解，廟方反而鼓勵信眾祈求正緣。此為民間傳說，並非參拜會導致分手的證據。",
+    "sources": [
+      {
+        "name": "交通部觀光署・指南宮",
+        "url": "https://www.tad.gov.tw/m1.aspx?id=2171&sNo=0001016"
+      },
+      {
+        "name": "臺北市政府《台北畫刊》2023年8月號",
+        "url": "https://www.travel.taipei/file/34642/#page=39"
+      },
+      {
+        "name": "內政部臺灣宗教文化地圖・臺北指南宮",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=16"
+      }
+    ]
   }
 ];
