@@ -6286,5 +6286,33 @@ window.ATLAS_EVENTS = [
       "url": "https://www.wikidata.org/wiki/Q73363709"
     }
   ]
+},
+{
+  "id": "miaoli-sanyi-fenglong-guanyin",
+  "title": "三義鳳龍山觀音寺・三位白衣少女",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "三義鄉・鯉魚潭村鳳龍山",
+  "lat": 24.343529,
+  "lng": 120.757159,
+  "precision": "鯉魚潭村行政區概略座標，非寺址或顯靈山崖精確位置",
+  "summary": "居民相傳見三名白衣少女現身山崖，遂奉香建寺。",
+  "body": "據鳳龍山觀音寺碑記，相傳昔日三義鳳龍山仍是荒山時，居民在清晨或黃昏屢次看見三名披著白紗的少女出現在峭壁之間。眾人驚異不已，認為是觀音菩薩現身，便在山崖前設置三座香爐祭拜。後來又傳山泉具有療病之效，吸引遠近信徒前往。戰後地方人士籌組委員會募資建寺，將原有香爐迎入寺中，延續這段建寺傳說。",
+  "sources": [
+    {
+      "name": "法鼓文理學院・鳳龍山觀音寺碑記",
+      "url": "https://buddhistinformatics.dila.edu.tw/taiwanbudgis/searchRes.php?id=367A20"
+    },
+    {
+      "name": "國立臺灣大學・苗栗寺院資料",
+      "url": "https://dlbs.liberal.ntu.edu.tw/museum/formosa/temple/b/02taojhumiao03.htm"
+    },
+    {
+      "name": "Wikidata・鯉魚潭村行政區座標",
+      "url": "https://www.wikidata.org/wiki/Q97021996"
+    }
+  ]
 }
 ];
