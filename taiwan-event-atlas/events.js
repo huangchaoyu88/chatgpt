@@ -6370,5 +6370,29 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/%E8%81%AF%E5%BA%84%E5%BB%A3%E6%83%A0%E5%AE%AE-%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E6%9D%B1%E9%8E%AE"
     }
   ]
+},
+{
+  "id": "miaoli-jiasheng-golden-turtle-seal",
+  "title": "苗栗嘉盛・金龜背印",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "苗栗市・嘉盛一帶",
+  "lat": 24.5767,
+  "lng": 120.832988,
+  "precision": "以成大文史脈流網站所列嘉盛湯氏宗祠公開座標作聚落概略定位，非墓址或五穀宮精確位置",
+  "summary": "相傳嘉盛靈龜地穴因建廟形成金龜背印格局。",
+  "body": "苗栗嘉盛相傳有七座形似北斗的山墩，其中大墩宛如靈龜。清代彭家經地理師指點，將先人安葬於傳說中的龜眼龍穴，家族遂興盛。後來地方人士欲在墳後建五穀宮，彭家擔心破壞風水，地理師便解釋廟宇可形成金龜背印的新格局，彭家才稍退讓。據說族人仍怕鑼鼓驚動靈龜，曾反對廟中敲鑼演戲。這是地方流傳的風水民譚。",
+  "sources": [
+    {
+      "name": "客家文化資產數位網・黃鼎松 苗栗的靈龜傳奇",
+      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=1449&MenuID=1&SubID=24&pageNums=1"
+    },
+    {
+      "name": "文史脈流網站・山水風情話貓裏",
+      "url": "https://deh.csie.ncku.edu.tw/loi_detail/394"
+    }
+  ]
 }
 ];
