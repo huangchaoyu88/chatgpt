@@ -6446,5 +6446,33 @@ window.ATLAS_EVENTS = [
         "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=16"
       }
     ]
+  },
+  {
+    "id": "nantou-sbayan-atayal-origin",
+    "title": "瑞岩斯巴揚・泰雅裂石始祖傳說",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "仁愛鄉・Sbayan泰雅民族起源地",
+    "lat": 24.028640113947496,
+    "lng": 121.14441278633872,
+    "precision": "2025年文化資產登錄座標（文化景觀示意，非裂石確切位置；舊登錄座標不同）",
+    "summary": "聖石裂開走出始祖，後代由斯巴揚分散建立部落。",
+    "body": "泰雅族賽考列克群相傳，遠古混沌之時，瑞岩山間的聖石忽然裂開，走出兩男一女。其中一名男子覺得人間無趣，便返回石中；其餘兩人喜愛這個世界，決定留下生活，成為族人的始祖。後來子孫日益增多，領袖遂在斯巴揚台地宣布分散遷居，各支族人前往中北部山區建立部落。這則祖源神話至今仍是瑞岩族人尋根的重要依據。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・2016年Sbayan泰雅民族起源地",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=20160818000001&indexCode=BOCH_CountryCulture_31&p=2905"
+      },
+      {
+        "name": "國家文化記憶庫・2025年重要文化景觀登錄",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=20250725000003&indexCode=BOCH_CountryCulture_31"
+      },
+      {
+        "name": "原住民族文獻・泰雅族的發祥地與分散地",
+        "url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/129"
+      }
+    ]
   }
 ];
