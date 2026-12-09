@@ -6262,5 +6262,29 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/N2647661663"
     }
   ]
+},
+{
+  "id": "hsinchu-hengshan-fuxing-tree-bogong",
+  "title": "橫山大樹伯公・關刀神人護庄",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹縣",
+  "place": "橫山鄉・福興村馬福一帶",
+  "lat": 24.73208,
+  "lng": 121.18352,
+  "precision": "福興村行政區概略標記，非私人田地或祭祀點精確位置",
+  "summary": "地方口述相傳大樹伯公化為持關刀的高大神人，護佑聚落。",
+  "body": "據《歷史臺灣》刊載的田野訪談，新竹橫山福興村馬福一帶，早年客家墾民因山區族群衝突而擔憂聚落安危。當地相傳，每逢有人意圖襲擊村莊，大樹伯公便化為身材高大的神人，手持關刀現身，使來者畏懼退去，居民因而免於危難。受訪者表示，當地仍以三塊石頭疊置奉祀伯公。這是反映昔日墾民護庄信仰的口述傳說，並非經證實的歷史事件。",
+  "sources": [
+    {
+      "name": "國立臺灣歷史博物館《歷史臺灣》第21期・桃園、新竹地區的原客族群互動與伯公信仰傳說，頁50–51",
+      "url": "https://file.moc.gov.tw/Download.ashx?n=MDM1X%2Bahg%2BWckuOAgeaWsOerueWcsOWNgOeahOWOn%2BWuouaXj%2Be%2BpOS6kuWLleiIh%2BS8r%2BWFrOS%2FoeS7sOWCs%2BiqqiDiipnmooHlu7fmr5MucGRm&u=LzAwMS9VcGxvYWQvNTI4L3JlbGZpbGUvMTQ3MDkvMjA1Mzg1L2EwZmMwYjNlLTliZTItNDQ0OC04NzlkLWVlOTg5ODg1YmZkNy5wZGY%3D#page=17"
+    },
+    {
+      "name": "Wikidata・福興村行政區座標",
+      "url": "https://www.wikidata.org/wiki/Q73363709"
+    }
+  ]
 }
 ];
