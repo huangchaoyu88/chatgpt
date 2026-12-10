@@ -6786,5 +6786,33 @@
       "url": "https://religion.olc.tw/%E6%BE%8E%E6%B9%96%E7%B8%A3/a655f011-b4e3-49ea-b3ec-c7405155e0dc/index.html"
     }
   ]
-}
+},
+  {
+    "id": "matsu-fuao-huaguang-flying-censers",
+    "title": "福澳華光大帝廟・三道光芒化香爐",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "連江縣",
+    "place": "南竿鄉・福澳境華光大帝廟",
+    "lat": 26.1563246,
+    "lng": 119.9444207,
+    "precision": "國家文化記憶庫請神譜所載福沃村定位，非香爐落地確址",
+    "summary": "相傳村民割草時見三道光芒飛落，尋得三座香爐，遂奉祀建廟。",
+    "body": "據馬祖記憶庫記錄的地方長者傳說，清代某年，福澳村民到山上割草，忽見南方有三道亮光飛向山腳。眾人放下手中工具，趕往光芒落下之處，竟發現三座香爐。村民遂將香爐安置於山岩下祭拜，後來搭建草寮供奉，逐漸形成地方信仰。原有草寮於一九六一年改建為水泥廟宇，現今華光大帝廟仍延續這段香火起源傳說。",
+    "sources": [
+      {
+        "name": "馬祖記憶庫・南竿福澳境華光大地廟香爐飛來的傳說",
+        "url": "https://matsumemory.tw/articles/18451"
+      },
+      {
+        "name": "臺灣宗教與民俗文化平臺・福澳境華光大帝廟",
+        "url": "https://trfc.tw/temple/TWN014055"
+      },
+      {
+        "name": "國家文化記憶庫・福澳境華光大帝廟請神譜（定位）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=156925&indexCode=Culture_Object"
+      }
+    ]
+  }
 ];
