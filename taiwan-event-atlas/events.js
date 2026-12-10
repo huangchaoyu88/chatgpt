@@ -6635,5 +6635,33 @@ window.ATLAS_EVENTS = [
       "url": "https://trfc.tw/temple/TWN006474"
     }
   ]
-}
+},
+  {
+    "id": "keelung-daganlin-daitian-divine-site",
+    "title": "大竿林代天宮・仙公降旨尋廟地",
+    "category": "myth",
+    "date": null,
+    "year": 1931,
+    "city": "基隆市",
+    "place": "中山區・大竿林代天宮",
+    "lat": 25.14938,
+    "lng": 121.7183,
+    "precision": "臺灣宗教場所資料站公開廟址座標，非降旨確切位置",
+    "summary": "相傳孚佑帝君降旨指引呂瑞乾尋得臥虎山廟地。",
+    "body": "據基隆代天宮廟史，相傳呂瑞乾原在水湳洞採礦，後來主持鸞堂，遷居基隆後仍為信眾扶鸞問事。由於求問者日益增多，一九三一年，孚佑帝君據稱降旨，要他往基隆西方尋覓廟地。呂瑞乾邀地理師同行，在大竿林找到形似臥虎的山地，恰遇地主蕭發願意捐地。其後地方士紳許梓桑協助籌建，一九三三年迎神安座，成為當地仙公信仰中心。",
+    "sources": [
+      {
+        "name": "大竿林仙公廟代天宮・建廟三傑的傳奇故事",
+        "url": "https://www.tai-tien.org.tw/Temple_History/Temple_History_detail.asp?ID=232"
+      },
+      {
+        "name": "基隆市中山區公所・代天宮",
+        "url": "https://www.kljs.klcg.gov.tw/tw/kljs/750-98480.html"
+      },
+      {
+        "name": "台灣宗教場所資料站・代天宮",
+        "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/4c7cb0c4-0839-47f5-ab97-6f043591c970/index.html"
+      }
+    ]
+  }
 ];
