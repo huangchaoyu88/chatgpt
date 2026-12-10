@@ -6591,5 +6591,25 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/4a086215-4954-4234-9d28-ad5ee504991b/index.html"
       }
     ]
-  }
+  },
+{
+  "id": "taoyuan-xuantian-divine-instruction",
+  "title": "桃園玄天宮・病家迎帝與降旨建廟",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "桃園區・玄天宮",
+  "lat": 24.964422087154862,
+  "lng": 121.29144585225372,
+  "precision": "國家文化記憶庫公開宮廟座標，非早期私人奉祀地點",
+  "summary": "馬祖移民因同鄉家人患病而奉神示迎請玄天上帝，後再奉旨建廟。",
+  "body": "據桃園玄天宮沿革記載，一九八〇年，旅居臺灣的馬祖鄉親陳寶俤得知同鄉的妻子身患重病，相傳受到玄天上帝指示，遂將北竿橋仔境的神尊迎至桃園八德奉祀。二〇〇一年，信徒又據稱接獲神明旨意，陳寶俤與其他委員共同籌款尋找廟地，翌年完成安座開光。這段宗教傳說也見證馬祖移民在桃園延續故鄉信仰的歷程。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・桃園玄天宮（連江縣政府文化處）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=570073&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
