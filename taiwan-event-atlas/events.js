@@ -6563,5 +6563,33 @@ window.ATLAS_EVENTS = [
       "url": "https://archive.ncafroc.org.tw/upload/result/14662-A1001/14662-A1001_%E5%85%A7%E5%AE%B9%E6%91%98%E9%8C%84_%E9%AB%98%E9%9B%84%E5%9C%B0%E5%8D%80%E5%B9%B3%E5%9F%94%E6%97%8F%E4%BF%A1%E4%BB%B0%E9%81%BA%E8%B7%A1%E7%94%B0%E8%AA%BF%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8_%E6%88%90%E5%86%8A.pdf#page=89"
     }
   ]
-}
+},
+  {
+    "id": "yuanlin-xiangshan-guanyin-rescue",
+    "title": "員林香山寺・觀音顯靈護張氏",
+    "category": "myth",
+    "date": null,
+    "year": 1795,
+    "city": "彰化縣",
+    "place": "員林市・大饒香山寺",
+    "lat": 23.942619,
+    "lng": 120.579002,
+    "precision": "公開宗教場所資料站廟址座標，非追逐事件確切位置",
+    "summary": "觀音香座渡海後被張姓信徒帶走，相傳顯靈助其脫離追趕，落腳員林。",
+    "body": "相傳乾隆六十年，黃耀輝與許顯忠將福建烏石廟的觀音香座帶到臺灣。兩人抵達鹿港後，張姓信徒把香座放入竹籠帶走，黃、許一路追至今日鹿港廖厝里一帶。觀音為免張姓信徒遭難，據說顯靈助他脫離險境，使他輾轉定居員林大饒一帶，香座也從此留在當地受人奉祀。這段渡海與護佑的傳說，據廟碑記載，是一九六九年由神明降筆揭示的。",
+    "sources": [
+      {
+        "name": "員林市公所・香山寺（沿革碑文）",
+        "url": "https://www.chcg.gov.tw/TSO/yuanlin/07other/main.aspx?main_id=35546"
+      },
+      {
+        "name": "臺灣宗教與民俗文化平臺・員林香山寺",
+        "url": "https://trfc.tw/temple/TWN007791"
+      },
+      {
+        "name": "台灣宗教場所資料站・香山寺座標",
+        "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/4a086215-4954-4234-9d28-ad5ee504991b/index.html"
+      }
+    ]
+  }
 ];
