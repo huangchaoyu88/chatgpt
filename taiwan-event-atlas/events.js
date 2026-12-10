@@ -6611,5 +6611,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=570073&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "waipu-bride-spirit-shrine",
+  "title": "外埔新娘貞節祠・新娘媽顯靈",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "臺中市",
+  "place": "外埔區・新娘貞節祠",
+  "lat": 24.340905,
+  "lng": 120.654942,
+  "precision": "國家文化記憶庫公開祠廟座標，非傳說事件確切位置",
+  "summary": "地方相傳出嫁途中遇害的女子死後顯靈，受居民奉為新娘媽。",
+  "body": "臺中外埔馬鳴埔地方相傳，一名女子在出嫁途中遇害，死後卻屢有靈驗事蹟，居民遂將她奉為新娘媽，在祠中祭拜。祠宇原稱萬人祠，據土地申告文書記載，清代由東德旺捐地、庄民合力興建。後方另有小屋收存附近田地發現的無主遺骨。一九八二年，居民集資為新娘媽塑造金身。這是地方信仰傳說，具體顯靈經過並無詳細記載。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・萬人祠（國立彰化師範大學）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=326266&indexCode=Culture_Place"
+    },
+    {
+      "name": "臺灣宗教與民俗文化平臺・新娘貞節祠（臺中縣志住民志）",
+      "url": "https://trfc.tw/temple/TWN006474"
+    }
+  ]
 }
 ];
