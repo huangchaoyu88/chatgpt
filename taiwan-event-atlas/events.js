@@ -1,4 +1,4 @@
-window.ATLAS_EVENTS = [
+[
   {
     "id": "red-girl-1998",
     "title": "紅衣小女孩・大坑傳聞",
@@ -6762,5 +6762,29 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/7475afc3-8727-4892-a939-7389db6c1a37/index.html"
       }
     ]
-  }
+  },
+{
+  "id": "penghu-beichen-king-temple-site",
+  "title": "馬公北辰宮・帝公單腳踏廟地",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "馬公市・北甲北辰宮",
+  "lat": 23.56506,
+  "lng": 119.565102,
+  "precision": "台灣宗教場所資料站公開廟址座標",
+  "summary": "相傳朱府王爺請玄天上帝代尋廟地，乩童單腳跳至建廟位置。",
+  "body": "據余光弘《媽宮的寺廟》記載，馬公北甲居民早年組成神明會，由二十二戶輪流供奉朱府王爺，長久未有專廟。相傳王爺借東甲北極殿的乩童傳達神意，請玄天上帝代尋建廟之處。乩童隨即以一腳跳行，抵達今日北辰宮所在的位置，指示眾人在此興建廟宇。居民見此神異情景，更多人加入奉祀，合力籌措建廟經費，一八九九年開始建廟。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・北辰宮朱府王爺請帝公踏地尋廟地傳說（余光弘）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=309623&indexCode=Culture_Object"
+    },
+    {
+      "name": "台灣宗教場所資料站・北辰宮",
+      "url": "https://religion.olc.tw/%E6%BE%8E%E6%B9%96%E7%B8%A3/a655f011-b4e3-49ea-b3ec-c7405155e0dc/index.html"
+    }
+  ]
+}
 ];
