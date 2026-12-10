@@ -6814,5 +6814,33 @@
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=156925&indexCode=Culture_Object"
       }
     ]
+  },
+  {
+    "id": "matsu-jinsha-bird-general",
+    "title": "津沙境天后宮・鳥神二將軍護漁",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "連江縣",
+    "place": "南竿鄉・津沙境天后宮",
+    "lat": 26.145824,
+    "lng": 119.913637,
+    "precision": "馬祖記憶庫公開天后宮座標，非原海邊小廟確址",
+    "summary": "相傳二將軍香爐飛抵津沙，鳥神庇護出海漁民。",
+    "body": "相傳馬祖津沙的二將軍原是鳥神，香爐自福建筱澳飛抵村中，早年供奉於海邊小廟。當地居民以漁業維生，出海遇到船身進水的危急情況，便向二將軍呼救，據說能因此脫險。神明降乩時發出的聲音又像鳥鳴，難以辨識。漁民感念神恩，村中男子多認二將軍為義父，後來神像奉於津沙境天后宮，信眾至今仍在元宵及神誕時祭祀。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・南竿津沙境天后宮二將軍（連江縣政府文化處）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=156958&indexCode=Culture_Place"
+      },
+      {
+        "name": "交通部觀光署・津沙境天后宮",
+        "url": "https://www.tad.gov.tw/m1.aspx?id=A12-00592&sNo=0001016"
+      },
+      {
+        "name": "馬祖記憶庫・津沙境天后宮（定位）",
+        "url": "https://matsumemory.tw/articles/28424"
+      }
+    ]
   }
 ];
