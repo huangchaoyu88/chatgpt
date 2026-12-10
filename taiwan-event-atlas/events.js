@@ -6718,5 +6718,25 @@ window.ATLAS_EVENTS = [
         "url": "https://zh.wikisource.org/wiki/臺灣海防欽差大臣沈葆楨奏請加封嘉義城隍神摺"
       }
     ]
+  },
+  {
+    "id": "puli-xizhentang-monkey-king",
+    "title": "埔里西鎮堂・商人拾得大聖神像",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "埔里鎮・西鎮堂",
+    "lat": 23.976057,
+    "lng": 120.938839,
+    "precision": "國家文化記憶庫公開廟址座標，非拾像地點",
+    "summary": "相傳劉姓商人拾得大聖神像，奉祀後生意興旺，信眾遂集資建廟。",
+    "body": "埔里鐵山社區相傳，百餘年前有位劉姓商人，從鹿港販貨返家時，發現路旁遺落一尊齊天大聖像。他不忍神像遭受風雨侵襲，便迎回家中祭拜。據說此後劉家的買賣日漸興旺，附近居民也陸續前來奉祀。戰後信眾集資建廟，取大聖西行取經及鎮伏妖魔之意，命名為西鎮堂。廟內亦奉祀唐三藏、豬八戒、沙悟淨及白龍馬，延續這段地方信仰傳說。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・埔里西鎮堂（陳美珍，全國教師會建檔）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=185004&indexCode=Culture_Place"
+      }
+    ]
   }
 ];
