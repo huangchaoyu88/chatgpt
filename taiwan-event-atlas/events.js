@@ -6738,5 +6738,29 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=185004&indexCode=Culture_Place"
       }
     ]
+  },
+  {
+    "id": "chiayi-zhenantang-chi-ghost-pact",
+    "title": "嘉義振祐堂・池府王爺與鬼魂約定",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "嘉義市",
+    "place": "東區・過溝仔震安宮振祐堂",
+    "lat": 23.47649,
+    "lng": 120.450897,
+    "precision": "台灣宗教場所資料站公開震安宮座標，為家將堂信仰據點，非傳聞住宅位置",
+    "summary": "據家將堂成員口述，池府王爺與擾人的鬼魂達成約定。",
+    "body": "據嘉義振祐堂前堂主陳發財的口述，一名家將團成員租屋後，夜裡常聽見怪聲，難以安眠。相傳池府王爺率隊前往處理，隨行法師卻擔心驅鬼之後遭到報復，不敢應允王爺的要求。最後鬼魂答應不再侵擾一般住戶，又因無人願意砍除桃樹，王爺便率眾離開。這段神異故事由阮劇團訪談記錄，反映振祐堂成員對主帥池府千歲的敬畏。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・振祐堂八家將團主帥：池府千歲（劉祐誠，阮劇團）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=607320&indexCode=Culture_Invisible"
+      },
+      {
+        "name": "台灣宗教場所資料站・嘉邑震安宮",
+        "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/7475afc3-8727-4892-a939-7389db6c1a37/index.html"
+      }
+    ]
   }
 ];
