@@ -6842,5 +6842,29 @@
         "url": "https://matsumemory.tw/articles/28424"
       }
     ]
+  },
+  {
+    "id": "lukang-north-fude-two-wives",
+    "title": "鹿港北方福德祠・兩尊土地婆還願傳說",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "鹿港鎮・北方福德祠",
+    "lat": 24.0602,
+    "lng": 120.43015,
+    "precision": "文化部文化資產局公開歷史建築座標",
+    "summary": "相傳兩次求財求子還願，使北方福德祠形成一公兩婆的奉祀特色。",
+    "body": "據彰化縣文化局建檔的地方信仰記錄，鹿港北方福德祠早年並未奉祀土地婆。相傳有信眾向土地公祈求財運與子嗣，願望實現後，便雕塑土地婆神像奉入廟中還願。後來又有信徒認為土地婆十分靈驗，遂在還願時另獻一尊土地婆像，於是廟中形成一位土地公配兩位土地婆的特殊奉祀情形。祠內另有牽著孩童的土地公像，成為信眾求財求子的信仰寄託。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・彰化鹿港北方福德祠（鄭武郎，彰化縣文化局）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=667264&indexCode=Culture_Place"
+      },
+      {
+        "name": "國家文化記憶庫・鹿港北方福德祠（文化部文化資產局，定位）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=20210625000012&indexCode=BOCH_CountryCulture_12"
+      }
+    ]
   }
 ];
