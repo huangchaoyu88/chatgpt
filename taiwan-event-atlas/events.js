@@ -6691,5 +6691,33 @@ window.ATLAS_EVENTS = [
         "url": "https://www.iot-sky.com/iot/scenicspot?sel_city=%E5%98%89%E7%BE%A9%E7%B8%A3"
       }
     ]
+  },
+  {
+    "id": "chiayi-city-god-divine-lot-siege",
+    "title": "嘉義城隍廟・神籤安民與綏靖封號",
+    "category": "myth",
+    "date": null,
+    "year": 1862,
+    "city": "嘉義市",
+    "place": "東區・嘉義城隍廟",
+    "lat": 23.47838,
+    "lng": 120.45401,
+    "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+    "summary": "相傳嘉義城隍以籤詩安定受圍困的居民，後獲朝廷加封。",
+    "body": "清同治元年，嘉義城遭戴潮春勢力圍困，城內軍民憂心難以保全家園。據地方文獻記載，知縣白鷺卿與地方士紳前往城隍廟祈求指引，相傳城隍以籤詩預示眾人雖遇禍患，終能平安。消息傳開後，居民逐漸安定心神，合力守城，後來圍困終於解除。地方人士感念城隍庇佑，經沈葆楨奏請朝廷，光緒元年獲賜綏靖封號，成為嘉義城隍信仰的重要傳說。",
+    "sources": [
+      {
+        "name": "嘉義文獻・城隍廟的傳說與故事",
+        "url": "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1463695968323&format=pdf&xmlId=1849500#page=17"
+      },
+      {
+        "name": "內政部臺灣宗教文化地圖・嘉義城隍廟",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=58"
+      },
+      {
+        "name": "沈葆楨・請加封嘉義城隍神摺",
+        "url": "https://zh.wikisource.org/wiki/臺灣海防欽差大臣沈葆楨奏請加封嘉義城隍神摺"
+      }
+    ]
   }
 ];
