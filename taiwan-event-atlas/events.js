@@ -6866,5 +6866,29 @@
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=20210625000012&indexCode=BOCH_CountryCulture_12"
       }
     ]
-  }
+  },
+{
+  "id": "hsinchu-gangnan-stone-immortal",
+  "title": "港南順天宮・哀鳴裂石化仙祖",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "香山區・港南順天宮",
+  "lat": 24.818699,
+  "lng": 120.92762,
+  "precision": "宗教場所資料站公開廟址，非原神石發現位置",
+  "summary": "相傳放牛婦人搬動神石，石裂而顯露石明仙祖的身分。",
+  "body": "《新竹市志》記載港南地方相傳，早年陳姓婦人放牛時，總把牛拴在一塊大石旁，常見兩隻白鷺停在石上。某日她搬動石塊，忽聞悲鳴，放下後石頭竟分為兩片，斷面浮現如字般的紋路。婦人心生敬畏，將石移至土地公廟前奉拜，據說原有的身體不適也逐漸好轉。庄中李府王爺的乩童指稱此石乃石明公化身，居民遂建小廟供奉。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・港南順天宮（新竹市志，頁809–810）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=170211&indexCode=Culture_Object"
+    },
+    {
+      "name": "台灣宗教場所資料站・港南里順天宮（定位）",
+      "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/2adff85e-ed5d-4db8-8a89-8ef3a13117a1/index.html"
+    }
+  ]
+}
 ];
