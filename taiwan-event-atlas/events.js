@@ -6543,5 +6543,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=289680&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "qishan-beichen-glowing-stone",
+  "title": "旗山北辰宮・夜響與發光神石",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "旗山區・南勝湖北辰宮",
+  "lat": 22.805294444444446,
+  "lng": 120.45986111111111,
+  "precision": "田野調查報告廟址座標，經度方向依臺灣地理位置更正為東經",
+  "summary": "新廟地夜間傳出巨響，居民發現發光異石，建廟後奉為石頭公。",
+  "body": "高雄旗山南勝湖的北辰宮重建時，相傳新廟預定地在夜間突然傳出如山崩般的巨響。人們前往查看，竟發現一塊能夠發光的石頭，於是將這塊異石視為具有神靈的石頭公。新廟落成後，石頭公被安奉於正殿右側，與廟中神明一同接受祭拜。廟旁另有從舊廟移植而來的榕樹，稱為崧王公。這段建廟奇聞見於地方信仰田野調查紀錄。",
+  "sources": [
+    {
+      "name": "國藝會補助成果・高雄地區平埔族信仰遺跡田調研究報告書，南勝湖北辰宮",
+      "url": "https://archive.ncafroc.org.tw/upload/result/14662-A1001/14662-A1001_%E5%85%A7%E5%AE%B9%E6%91%98%E9%8C%84_%E9%AB%98%E9%9B%84%E5%9C%B0%E5%8D%80%E5%B9%B3%E5%9F%94%E6%97%8F%E4%BF%A1%E4%BB%B0%E9%81%BA%E8%B7%A1%E7%94%B0%E8%AA%BF%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8_%E6%88%90%E5%86%8A.pdf#page=89"
+    }
+  ]
 }
 ];
