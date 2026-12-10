@@ -6663,5 +6663,33 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/4c7cb0c4-0839-47f5-ab97-6f043591c970/index.html"
       }
     ]
+  },
+  {
+    "id": "chiayi-dongshi-xiantian-ghost-ship",
+    "title": "東石先天宮・捷泰利王船夜放神光",
+    "category": "myth",
+    "date": null,
+    "year": 1925,
+    "city": "嘉義縣",
+    "place": "東石鄉・東石先天宮",
+    "lat": 23.45708,
+    "lng": 120.14889,
+    "precision": "交通部觀光景點資料轉載之公開廟址座標，非王船漂抵位置",
+    "summary": "相傳漂抵外傘頂洲的王船夜間發光，諸王爺降乩指定東石先天宮奉祀。",
+    "body": "據東石先天宮沿革，相傳一九二五年，一艘名為捷泰利的王船漂抵外傘頂洲，船上桅舵已失，入夜卻有光芒與軍伍聲響。沿海各庄聞訊，紛紛前往祭拜，希望迎回王船庇護鄉里，商議以擲筊決定歸屬，卻未獲允准。翌日，朱、邢、李三位王爺據說透過扶鸞表明來自泉州富美宮，指定東石先天宮奉祀。當地後來以王船祭紀念這段神異傳說。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺（TRFC）・東石先天宮",
+        "url": "https://trfc.tw/temple/TWN009865"
+      },
+      {
+        "name": "雲嘉南濱海國家風景區・東石先天宮",
+        "url": "https://www.swcoast-nsa.gov.tw/zh-tw/attraction/details/247"
+      },
+      {
+        "name": "交通部觀光局景點資訊轉載",
+        "url": "https://www.iot-sky.com/iot/scenicspot?sel_city=%E5%98%89%E7%BE%A9%E7%B8%A3"
+      }
+    ]
   }
 ];
