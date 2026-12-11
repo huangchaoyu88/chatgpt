@@ -7227,5 +7227,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E6%96%B0%E5%8C%97%E5%B8%82/7c99a88e-dc5a-4a32-b75b-4f704ddca506/index.html"
     }
   ]
+},
+{
+  "id": "zhubei-dayi-lingshan",
+  "title": "竹北靈善祠・漁民拾骨與孤魂成神",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "新竹縣",
+  "place": "竹北市・大義里靈善祠",
+  "lat": 24.86246,
+  "lng": 120.97235,
+  "precision": "Wikidata 大義里行政區示意座標，非祠址",
+  "summary": "漁民撈得無主骨骸，擲筊合葬奉祀，地方相傳神靈應驗，逐漸形成靈善祠信仰。",
+  "body": "據客家文化資產數位網的田野調查，相傳竹北大義里曾有漁民在鳳山溪捕魚，意外撈起無主骨骸，因心生憐憫，決定另覓地方安葬。動土時又發現其他骨骸，居民便以擲筊請示，認為可以一同收埋奉祀，於是設立小祠。後來地方流傳祠中神靈有求必應的說法，信仰逐漸興盛，一九七六年改建祠宇，增設戲臺與金爐，形成今日靈善祠的信仰景觀。",
+  "sources": [
+    {
+      "name": "客家文化資產數位網・以香火結福緣，竹北地區民間無祀孤魂神格轉化之初探",
+      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=1307&MenuID=10&SubID=28&pageNums="
+    },
+    {
+      "name": "Wikidata・大義里行政區座標",
+      "url": "https://www.wikidata.org/wiki/Q73358027"
+    }
+  ]
 }
 ];
