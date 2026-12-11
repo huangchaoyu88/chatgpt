@@ -6963,5 +6963,29 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=71"
     }
   ]
+},
+{
+  "id": "huwei-tianhou-hundred-days",
+  "title": "虎尾天后宮・百日建草廟神示",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "虎尾鎮・天后宮",
+  "lat": 23.71281,
+  "lng": 120.42962,
+  "precision": "雲林縣政府公開現址座標，非早期草廟確址",
+  "summary": "相傳媽祖降乩選址，要求信眾百日內建成草廟。",
+  "body": "據虎尾天后宮舊廟建築小史記載，吳曾九家中原先奉祀媽祖，一日有人將神像請走，欲另建廟宇，吳家長輩因而落淚。孫子吳瑩陞得知後，立即尋回神像。相傳媽祖隨後降乩，表示若要留祂在此，須在百日內搭建一座足供奉祀的草屋，並親自指示廟地。信眾合力依照神示完成草廟，迎神安座，成為虎尾天后宮建廟沿革的一段傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・虎尾天后宮舊廟建築小史",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=334856&indexCode=Culture_Object"
+    },
+    {
+      "name": "雲林縣政府・慢遊雲林",
+      "url": "https://tour.yunlin.gov.tw/mainssl/modules/MySpace/BlogInfo.php?xmlid=1037428"
+    }
+  ]
 }
 ];
