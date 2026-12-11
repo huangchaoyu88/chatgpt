@@ -7015,5 +7015,33 @@ window.ATLAS_EVENTS = [
       "url": "https://www.chukuang.gov.tw/chhtml/Detail/2577?mcid=52374"
     }
   ]
+},
+{
+  "id": "ruisui-saoba-twins",
+  "title": "舞鶴掃叭石柱・雙生子化石傳說",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "瑞穗鄉・舞鶴掃叭石柱",
+  "lat": 23.47067,
+  "lng": 121.35961,
+  "precision": "花蓮縣戶外與海洋教育中心公開遺址座標，非傳說家屋確址",
+  "summary": "相傳頭目留下雙生子，兩名孩童化為石柱守候族人。",
+  "body": "《瑞穗鄉志》記載的布東傳說中，一位頭目的妻子生下膚色不同的雙胞胎。族人受當時的禁忌觀念影響，將此事視為不祥。頭目為了村落的安全，決定把兩名孩子留在家門前，將他們繫於木柱，並帶領全村遷離。相傳孩子最後化為兩根石柱，仍在原地等待族人歸來。這是舞鶴掃叭石柱的多種由來傳說之一，並非考古學對遺址形成的解釋。",
+  "sources": [
+    {
+      "name": "文史台灣學報第十七期・論二十一世紀初花蓮地方風物傳說采集成果的學術價值（引瑞穗鄉志382頁）",
+      "url": "https://taiwan.ntue.edu.tw/var/file/29/1029/img/692/233553871.pdf#page=25"
+    },
+    {
+      "name": "花蓮縣戶外與海洋教育中心・掃叭石柱",
+      "url": "https://omec.hlc.edu.tw/travel/localdata.asp?Page=10&search=&searchtype=2"
+    },
+    {
+      "name": "瑞穗鄉公所・舞鶴掃叭頂石柱",
+      "url": "https://www.juisui.gov.tw/cp.aspx?n=1690"
+    }
+  ]
 }
 ];
