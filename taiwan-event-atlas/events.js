@@ -7067,5 +7067,29 @@ window.ATLAS_EVENTS = [
       "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%9D%9E%E5%AF%AE%E7%8E%89%E5%B1%B1%E5%B2%A9"
     }
   ]
+},
+{
+  "id": "gaoshu-guangfu-immortal-well",
+  "title": "廣福仙人井・陌生人鑿井湧泉",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "高樹鄉・廣福村仙人井",
+  "lat": 22.758305,
+  "lng": 120.616798,
+  "precision": "廣福村公開聖中廟座標作聚落近似定位，非井址；文化記憶庫照片座標與村名有疑義",
+  "summary": "相傳陌生人協助缺水村民鑿井，泉水湧出後消失，村民遂稱此井為仙人井。",
+  "body": "據屏東縣政府文化處收錄鍾秀福的口述，早年大路關居民缺乏水源，遠赴河岸取水，合力挖井卻久久不見泉水。一名陌生人前來協助，將挖出的石塊砌成井口，並詢問居民希望舀水還是用桶汲水。村民表示能用水桶便已足夠，不久井中果然湧出清水。眾人欲向他道謝時，他已不知去向，遂相信有仙人相助，將古井命名為仙人井。",
+  "sources": [
+    {
+      "name": "屏東縣政府文化處・廣福村仙人井傳說（鍾秀福口述）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=601394&indexCode=Culture_Invisible"
+    },
+    {
+      "name": "廣福聖中廟・聚落定位參考",
+      "url": "https://religion.olc.tw/%E5%B1%8F%E6%9D%B1%E7%B8%A3/fd80c494-ae44-4004-a75f-c52630e6817b/index.html"
+    }
+  ]
 }
 ];
