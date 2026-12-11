@@ -7146,5 +7146,33 @@ window.ATLAS_EVENTS = [
         "url": "https://www.gaya.org.tw/journal/m60/60-main4.htm"
       }
     ]
-  }
+  },
+{
+  "id": "yangmei-dajingtou-bogong-consent",
+  "title": "富岡大井頭伯公・城隍廟請示遷座",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "楊梅區・大井頭福德祠",
+  "lat": 24.93594,
+  "lng": 121.08274,
+  "precision": "桃園市公車大井頭站公開座標，鄰近福德祠，非寺址精確定位",
+  "summary": "相傳居民為迎請伯公遷座，屢次擲筊未果，直到竹塹城隍廟請示才獲同意。",
+  "body": "據客家委員會收錄的地方研究，相傳楊梅富岡居民原在鐵路另一側祭拜開庄伯公，鐵路電氣化後，往返祭祀愈加不便，便商議在大井頭建廟迎神。不料居民多次擲筊，始終未能得到伯公允許，於是轉往新竹竹塹城隍廟請示。據說這次終於獲得神明同意，居民才迎請伯公到新廟鎮座。此一地方傳奇反映聚落發展與土地神信仰的關係。",
+  "sources": [
+    {
+      "name": "客家委員會・桃園縣楊梅伯公岡客家市街聚落的形成與發展研究（頁37、39）",
+      "url": "https://sign.hakka.gov.tw/File/Attach/36656/File_76060.pdf"
+    },
+    {
+      "name": "楊梅區公所・老伯公祠導覽",
+      "url": "https://www.yangmei.tycg.gov.tw/News_Content.aspx?n=6863&s=1026847"
+    },
+    {
+      "name": "桃園市公車L601站址表",
+      "url": "https://ebus.tycg.gov.tw/cms/api/route/36410/stop-address.pdf"
+    }
+  ]
+}
 ];
