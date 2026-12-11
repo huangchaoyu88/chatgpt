@@ -7203,4 +7203,29 @@ window.ATLAS_EVENTS = [
       }
     ]
   }
+,
+{
+  "id": "sanchong-xiandi-stays",
+  "title": "三重先帝宮・神農看戲不回駕",
+  "category": "myth",
+  "date": null,
+  "year": 1969,
+  "city": "新北市",
+  "place": "三重區・先帝宮",
+  "lat": 25.06085,
+  "lng": 121.499702,
+  "precision": "公開寺廟登記座標，非當年戲臺位置",
+  "summary": "居民迎請神農大帝觀戲，據傳神明以笑筊表示不願回駕，後來集資建廟。",
+  "body": "據內政部寺廟調查所載，相傳一九六九年農曆四月，三重居民陳炎等人為慶祝神農大帝誕辰，從先嗇宮迎請神像到社區觀賞歌仔戲。戲演完後，眾人準備送神回廟，擲筊卻得到笑筊，遂認為神明不願離去。他們於是暫將神像安奉在民居，數年後與鄰里商議集資，一九七五年開始興建廟宇，落成後稱為先帝宮，延續這段迎神留駐的信仰傳說。",
+  "sources": [
+    {
+      "name": "內政部・全國寺院宮廟基本資料調查表，第275頁",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/03.%E5%8F%B0%E5%8C%97%E7%B8%A3-99%E5%B9%B4%E8%AA%BF%E6%9F%A5%E5%AF%BA%E9%99%A2%E5%AE%AE%E5%BB%9F%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99.pdf#page=275"
+    },
+    {
+      "name": "台灣宗教場所資料站・先帝宮座標",
+      "url": "https://religion.olc.tw/%E6%96%B0%E5%8C%97%E5%B8%82/7c99a88e-dc5a-4a32-b75b-4f704ddca506/index.html"
+    }
+  ]
+}
 ];
