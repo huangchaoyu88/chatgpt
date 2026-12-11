@@ -7174,5 +7174,25 @@ window.ATLAS_EVENTS = [
       "url": "https://ebus.tycg.gov.tw/cms/api/route/36410/stop-address.pdf"
     }
   ]
-}
+},
+  {
+    "id": "beipu-wuzhishan-zaojuntang",
+    "title": "五指山灶君堂・夜半鑼鼓與神光",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "新竹縣",
+    "place": "北埔鄉・五指山灶君堂",
+    "lat": 24.642371,
+    "lng": 121.089321,
+    "precision": "客家委員會文化景觀普查所載廟址座標",
+    "summary": "相傳楊氏兄弟開墾五指山時，山寮夜傳鑼鼓與光芒，後依地理師建議建廟奉祀灶君。",
+    "body": "據客家委員會文化景觀普查記載，補鍋匠楊木生婚後與弟弟前往五指山開墾，在山寮奉祀行業守護神灶君，祈求墾地平安。相傳山下居民夜間屢次聽見山寮附近傳出鑼鼓聲，又見光芒照耀，宛如神仙聚會。後來北埔一位鍾姓地理師到山中勘察，認為第四指山腹是吉地，建議兄弟在此建廟。兩人遂取用山中木材興建灶君堂，延續當地信仰。",
+    "sources": [
+      {
+        "name": "客家委員會・臺灣客庄文化數位典藏：五指山灶君堂（朱文鐘普查）",
+        "url": "https://catalog.digitalarchives.tw/item/00/42/62/42.html"
+      }
+    ]
+  }
 ];
