@@ -7043,5 +7043,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.juisui.gov.tw/cp.aspx?n=1690"
     }
   ]
+},
+{
+  "id": "zhuqi-jinlan-dragon-vein",
+  "title": "白杞寮金蘭寺・地理師斷龍脈",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "嘉義縣",
+  "place": "竹崎鄉・白杞寮玉山岩金蘭寺",
+  "lat": 23.487608,
+  "lng": 120.555058,
+  "precision": "公開寺址座標，非傳說斷龍脈確址",
+  "summary": "相傳地理師利用人心貪念破壞風水，地方以龍脈受損解釋寺院興衰。",
+  "body": "據竹崎耆老林抱谷講述，白杞寮金蘭寺附近流傳一則地理師破壞風水的故事。相傳地理師原能尋得聚集靈氣的寶地，卻因人們貪求更多而心生不滿，遂利用其貪念，藉黑狗血與鋸子破壞龍脈。後來金蘭寺發生廟產爭議，地方有人將寺院的波折與風水受損相聯繫。這則口述傳說反映民間對地靈及人心貪欲的理解，並非廟產爭議成因的證明。",
+  "sources": [
+    {
+      "name": "國立臺南生活美學館・林抱谷口述（2020）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=569992&indexCode=Culture_Media"
+    },
+    {
+      "name": "白杞寮玉山岩・公開寺址座標",
+      "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%9D%9E%E5%AF%AE%E7%8E%89%E5%B1%B1%E5%B2%A9"
+    }
+  ]
 }
 ];
