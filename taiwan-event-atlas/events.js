@@ -251,7 +251,7 @@ window.ATLAS_EVENTS = [
     "lng": 120.8266,
     "precision": "玉清宮公開場域概略示意",
     "summary": "客家𪹚龍以點睛、炸龍與化龍返天祈福",
-    "body": "苗栗客庄的龍神信仰中，春耕將至，居民盼望風調雨順，便恭請天上的龍神到人間作客。竹製龍身原無神格，經點睛祈請才迎來龍神，隨庄民走訪街巷。家戶相信神龍登門能消災納福，便以炮聲迎接，煙霧中的龍宛如騰雲。巡庄結束，龍隊焚化龍身，象徵龍神攜著鄉民的祈願沿火梯返回天庭。這是客家祭儀中的神話敘事。",
+    "body": "據客家委員會記載，苗栗客庄的農民在春耕前祈求豐收，將舞龍視為迎接神龍的儀式。龍主於農閒製作龍身，再請神明賜予靈氣，讓祥龍經點睛後得以巡庄。居民相信神龍到訪能帶來福氣，便跟隨龍隊，燃放鞭炮迎接。元宵迎龍行程結束，龍隊返回原先點睛的土地公廟謝神，焚化龍身，象徵送神龍回天。這是每年重演的民俗神話，而非單次顯靈事件。",
     "sources": [
       {
         "name": "內政部宗教百景",
@@ -268,6 +268,14 @@ window.ATLAS_EVENTS = [
       {
         "name": "客家委員會・客家雲：2024苗栗火旁龍系列活動",
         "url": "https://cloud.hakka.gov.tw/Details?p=87087&pid=906893007"
+      },
+      {
+        "name": "客家委員會・民俗研究報告，第117–118頁",
+        "url": "https://cloud.hakka.gov.tw/Attachment/1/841110555571.pdf#page=126"
+      },
+      {
+        "name": "客家委員會・2023苗栗𪹚龍龍神信仰說明",
+        "url": "https://www.hakka.gov.tw/chhakka/app/data/view?id=25&module=hotnews&serno=46231"
       }
     ]
   },
@@ -7147,34 +7155,34 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "yangmei-dajingtou-bogong-consent",
-  "title": "富岡大井頭伯公・城隍廟請示遷座",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "桃園市",
-  "place": "楊梅區・大井頭福德祠",
-  "lat": 24.93594,
-  "lng": 121.08274,
-  "precision": "桃園市公車大井頭站公開座標，鄰近福德祠，非寺址精確定位",
-  "summary": "相傳居民為迎請伯公遷座，屢次擲筊未果，直到竹塹城隍廟請示才獲同意。",
-  "body": "據客家委員會收錄的地方研究，相傳楊梅富岡居民原在鐵路另一側祭拜開庄伯公，鐵路電氣化後，往返祭祀愈加不便，便商議在大井頭建廟迎神。不料居民多次擲筊，始終未能得到伯公允許，於是轉往新竹竹塹城隍廟請示。據說這次終於獲得神明同意，居民才迎請伯公到新廟鎮座。此一地方傳奇反映聚落發展與土地神信仰的關係。",
-  "sources": [
-    {
-      "name": "客家委員會・桃園縣楊梅伯公岡客家市街聚落的形成與發展研究（頁37、39）",
-      "url": "https://sign.hakka.gov.tw/File/Attach/36656/File_76060.pdf"
-    },
-    {
-      "name": "楊梅區公所・老伯公祠導覽",
-      "url": "https://www.yangmei.tycg.gov.tw/News_Content.aspx?n=6863&s=1026847"
-    },
-    {
-      "name": "桃園市公車L601站址表",
-      "url": "https://ebus.tycg.gov.tw/cms/api/route/36410/stop-address.pdf"
-    }
-  ]
-},
+  {
+    "id": "yangmei-dajingtou-bogong-consent",
+    "title": "富岡大井頭伯公・城隍廟請示遷座",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "桃園市",
+    "place": "楊梅區・大井頭福德祠",
+    "lat": 24.93594,
+    "lng": 121.08274,
+    "precision": "桃園市公車大井頭站公開座標，鄰近福德祠，非寺址精確定位",
+    "summary": "相傳居民為迎請伯公遷座，屢次擲筊未果，直到竹塹城隍廟請示才獲同意。",
+    "body": "據客家委員會收錄的地方研究，相傳楊梅富岡居民原在鐵路另一側祭拜開庄伯公，鐵路電氣化後，往返祭祀愈加不便，便商議在大井頭建廟迎神。不料居民多次擲筊，始終未能得到伯公允許，於是轉往新竹竹塹城隍廟請示。據說這次終於獲得神明同意，居民才迎請伯公到新廟鎮座。此一地方傳奇反映聚落發展與土地神信仰的關係。",
+    "sources": [
+      {
+        "name": "客家委員會・桃園縣楊梅伯公岡客家市街聚落的形成與發展研究（頁37、39）",
+        "url": "https://sign.hakka.gov.tw/File/Attach/36656/File_76060.pdf"
+      },
+      {
+        "name": "楊梅區公所・老伯公祠導覽",
+        "url": "https://www.yangmei.tycg.gov.tw/News_Content.aspx?n=6863&s=1026847"
+      },
+      {
+        "name": "桃園市公車L601站址表",
+        "url": "https://ebus.tycg.gov.tw/cms/api/route/36410/stop-address.pdf"
+      }
+    ]
+  },
   {
     "id": "beipu-wuzhishan-zaojuntang",
     "title": "五指山灶君堂・夜半鑼鼓與神光",
