@@ -4319,7 +4319,7 @@ window.ATLAS_EVENTS = [
     "lng": 121.6982557,
     "precision": "新北市政府文化局國家文化記憶庫公開廟址座標",
     "summary": "相傳曾桂依神諭安奉未婚亡女魏扁，腳疾隨後痊癒。",
-    "body": "石碇永定溪畔流傳著魏扁仙姑的故事。相傳曾桂忽然患了腳疾，四處求神問卜，才得知清代有名未婚而逝的女子魏扁，身後缺乏祭祀，希望他代為拾骨安奉。曾桂依照神諭，在一九一八年為她建廟，此後腳疾竟自行痊癒。消息傳開，鄉人逐漸前來祈求庇佑，後世信徒也以衣飾與梳妝用品敬奉仙姑。這段建廟靈驗傳說見於地方廟碑及文史記錄。",
+    "body": "據石碇區公所及廟碑記載，相傳曾桂買下一塊土地後，突然患上腳疾，便四處求神問卜。他得知清代未婚而逝的女子魏扁因無人祭祀，希望有人替她拾骨安奉。曾桂遂於一九一八年為她建廟，腳疾據說隨後痊癒。此事傳開，香客陸續前來祈願，並以婦女用品敬奉仙姑。這則地方信仰傳說也反映昔日未婚亡女缺乏祭祀的處境。",
     "sources": [
       {
         "name": "新北市政府文化局・國家文化記憶庫：石碇姑娘廟",
@@ -4328,6 +4328,10 @@ window.ATLAS_EVENTS = [
       {
         "name": "石碇區公所・石碇姑娘廟",
         "url": "https://www.shiding.ntpc.gov.tw/home.jsp?id=5cdd719049445a80"
+      },
+      {
+        "name": "石碇區公所・吃喝玩樂：姑娘廟（購地與拾骨傳說）",
+        "url": "https://www.shiding.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=79698c9d74b6fe22f9fddcf9d51b722d&id=eea19fd944b593f6"
       }
     ]
   },
@@ -6763,30 +6767,30 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "penghu-beichen-king-temple-site",
-  "title": "馬公北辰宮・帝公單腳踏廟地",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "澎湖縣",
-  "place": "馬公市・北甲北辰宮",
-  "lat": 23.56506,
-  "lng": 119.565102,
-  "precision": "台灣宗教場所資料站公開廟址座標",
-  "summary": "相傳朱府王爺請玄天上帝代尋廟地，乩童單腳跳至建廟位置。",
-  "body": "據余光弘《媽宮的寺廟》記載，馬公北甲居民早年組成神明會，由二十二戶輪流供奉朱府王爺，長久未有專廟。相傳王爺借東甲北極殿的乩童傳達神意，請玄天上帝代尋建廟之處。乩童隨即以一腳跳行，抵達今日北辰宮所在的位置，指示眾人在此興建廟宇。居民見此神異情景，更多人加入奉祀，合力籌措建廟經費，一八九九年開始建廟。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・北辰宮朱府王爺請帝公踏地尋廟地傳說（余光弘）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=309623&indexCode=Culture_Object"
-    },
-    {
-      "name": "台灣宗教場所資料站・北辰宮",
-      "url": "https://religion.olc.tw/%E6%BE%8E%E6%B9%96%E7%B8%A3/a655f011-b4e3-49ea-b3ec-c7405155e0dc/index.html"
-    }
-  ]
-},
+  {
+    "id": "penghu-beichen-king-temple-site",
+    "title": "馬公北辰宮・帝公單腳踏廟地",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "澎湖縣",
+    "place": "馬公市・北甲北辰宮",
+    "lat": 23.56506,
+    "lng": 119.565102,
+    "precision": "台灣宗教場所資料站公開廟址座標",
+    "summary": "相傳朱府王爺請玄天上帝代尋廟地，乩童單腳跳至建廟位置。",
+    "body": "據余光弘《媽宮的寺廟》記載，馬公北甲居民早年組成神明會，由二十二戶輪流供奉朱府王爺，長久未有專廟。相傳王爺借東甲北極殿的乩童傳達神意，請玄天上帝代尋建廟之處。乩童隨即以一腳跳行，抵達今日北辰宮所在的位置，指示眾人在此興建廟宇。居民見此神異情景，更多人加入奉祀，合力籌措建廟經費，一八九九年開始建廟。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・北辰宮朱府王爺請帝公踏地尋廟地傳說（余光弘）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=309623&indexCode=Culture_Object"
+      },
+      {
+        "name": "台灣宗教場所資料站・北辰宮",
+        "url": "https://religion.olc.tw/%E6%BE%8E%E6%B9%96%E7%B8%A3/a655f011-b4e3-49ea-b3ec-c7405155e0dc/index.html"
+      }
+    ]
+  },
   {
     "id": "matsu-fuao-huaguang-flying-censers",
     "title": "福澳華光大帝廟・三道光芒化香爐",
@@ -6867,231 +6871,230 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "hsinchu-gangnan-stone-immortal",
-  "title": "港南順天宮・哀鳴裂石化仙祖",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "新竹市",
-  "place": "香山區・港南順天宮",
-  "lat": 24.818699,
-  "lng": 120.92762,
-  "precision": "宗教場所資料站公開廟址，非原神石發現位置",
-  "summary": "相傳放牛婦人搬動神石，石裂而顯露石明仙祖的身分。",
-  "body": "《新竹市志》記載港南地方相傳，早年陳姓婦人放牛時，總把牛拴在一塊大石旁，常見兩隻白鷺停在石上。某日她搬動石塊，忽聞悲鳴，放下後石頭竟分為兩片，斷面浮現如字般的紋路。婦人心生敬畏，將石移至土地公廟前奉拜，據說原有的身體不適也逐漸好轉。庄中李府王爺的乩童指稱此石乃石明公化身，居民遂建小廟供奉。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・港南順天宮（新竹市志，頁809–810）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=170211&indexCode=Culture_Object"
-    },
-    {
-      "name": "台灣宗教場所資料站・港南里順天宮（定位）",
-      "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/2adff85e-ed5d-4db8-8a89-8ef3a13117a1/index.html"
-    }
-  ]
-}
-,
-{
-  "id": "yilan-cian-floating-wood-guanyin",
-  "title": "宜蘭慈安寺・香爐預兆與海漂木佛",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "宜蘭縣",
-  "place": "宜蘭市・慈安寺",
-  "lat": 24.760424,
-  "lng": 121.764201,
-  "precision": "國家文化記憶庫公開現址座標，非木佛發現地",
-  "summary": "相傳土地公廟同時發爐，數日後居民從海上迎得木佛。",
-  "body": "據慈安寺沿革傳說，蘭陽平原早期移墾居民已建有數座土地公廟。一日各廟香爐竟同時發火，有人認為這預告了地位更高的神明將至。過了幾天，居民發現海上漂來木塊，打撈後見其形貌宛如觀音，遂在下渡頭沙丘築祠祭拜。《噶瑪蘭廳志》亦載有海漂木佛受奉祀的故事。後來信眾於道光九年募資建廟，延續觀音信仰。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・宜蘭市慈安寺（蘭陽博物館2016年寺廟文物普查）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=155067&indexCode=Culture_Place"
-    }
-  ]
-},
-{
-  "id": "keelung-ciyun-guanyin-fan",
-  "title": "基隆慈雲寺・觀音揮扇顯靈",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "基隆市",
-  "place": "安樂區・慈雲寺",
-  "lat": 25.132464,
-  "lng": 121.730591,
-  "precision": "公開寺址近似座標，非傳說顯靈確址",
-  "summary": "清法戰爭期間，相傳觀音化為女子揮扇，令法軍感到寒熱不適。",
-  "body": "據一九一五年岩瀨六藏的《基隆公學校長報告》所錄傳說，清法戰爭期間，基隆居民面對戰事，寄望神明庇佑。相傳有人目睹觀音化為美麗女子，持扇朝法軍揮動，士兵隨即感到一陣冷、一陣熱。地方遂將軍中流行的熱病與慈雲寺觀音及獅球嶺土地公的顯靈相聯繫。這是當地護民信仰的傳說，並非疾病成因的歷史證明。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・慈雲寺媽祖助戰傳說（雞籠文史協進會，正文為觀音）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=650161&indexCode=Culture_Place"
-    },
-    {
-      "name": "基隆市安樂區公所・慈雲寺",
-      "url": "https://www.klal.klcg.gov.tw/tw/klal/1818-101275.html"
-    },
-    {
-      "name": "台灣廟宇祈福網・基隆慈雲寺（定位）",
-      "url": "https://taiwantemple.idataiwan.com/info/180709"
-    }
-  ]
-},
-{
-  "id": "daxi-lianzuo-guanyin-ox-tunnel",
-  "title": "大溪蓮座山觀音寺・伏牛穿鼻傳說",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "桃園市",
-  "place": "大溪區・蓮座山觀音寺",
-  "lat": 24.87211,
-  "lng": 121.28082,
-  "precision": "內政部公開寺址座標，非大慶洞確址",
-  "summary": "相傳觀音託夢指示開鑿牛鼻形地穴，以化解地方衝突。",
-  "body": "據鄭芳祥二〇一九年採錄范煥彩的口述，大溪早期移民因族群衝突而求觀音庇護。相傳觀音入夢，指出老城區的地形宛如伏牛，牛首常欲伸向大漢溪飲水，若在牛鼻所在處鑿洞，便能如同穿牛鼻一般加以駕馭。居民依照神示開鑿大慶洞，據說此後族群逐漸和平相處。這則由講述者父親傳下的故事，將地方地形與蓮座山觀音信仰相連。",
-  "sources": [
-    {
-      "name": "鄭芳祥・桃園廟宇文化紀實（2019年范煥彩口述採錄）",
-      "url": "https://www.chinese.ncu.edu.tw/uploads/book_file/member_book_file/62e9194c1d41c82d490219fa/%E9%84%AD%E8%8A%B3%E7%A5%A5_%E6%A1%83%E5%9C%92%E5%BB%9F%E5%AE%87%E6%96%87%E5%8C%96%E7%B4%80%E5%AF%A6-%E4%BB%A5%E5%85%AD%E5%BA%A7%E5%8F%A4%E8%B9%9F%E5%BB%9F%E5%AE%87%E7%82%BA%E4%BE%8B_.pdf#page=16"
-    },
-    {
-      "name": "內政部臺灣宗教文化地圖・大溪蓮座山觀音寺",
-      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=71"
-    }
-  ]
-},
-{
-  "id": "huwei-tianhou-hundred-days",
-  "title": "虎尾天后宮・百日建草廟神示",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "雲林縣",
-  "place": "虎尾鎮・天后宮",
-  "lat": 23.71281,
-  "lng": 120.42962,
-  "precision": "雲林縣政府公開現址座標，非早期草廟確址",
-  "summary": "相傳媽祖降乩選址，要求信眾百日內建成草廟。",
-  "body": "據虎尾天后宮舊廟建築小史記載，吳曾九家中原先奉祀媽祖，一日有人將神像請走，欲另建廟宇，吳家長輩因而落淚。孫子吳瑩陞得知後，立即尋回神像。相傳媽祖隨後降乩，表示若要留祂在此，須在百日內搭建一座足供奉祀的草屋，並親自指示廟地。信眾合力依照神示完成草廟，迎神安座，成為虎尾天后宮建廟沿革的一段傳說。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・虎尾天后宮舊廟建築小史",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=334856&indexCode=Culture_Object"
-    },
-    {
-      "name": "雲林縣政府・慢遊雲林",
-      "url": "https://tour.yunlin.gov.tw/mainssl/modules/MySpace/BlogInfo.php?xmlid=1037428"
-    }
-  ]
-},
-{
-  "id": "dongju-fude-sacred-snakes",
-  "title": "熾坪境福德宮・神蛇離穴與匠師還願",
-  "category": "myth",
-  "date": null,
-  "year": 1943,
-  "city": "連江縣",
-  "place": "莒光鄉・東莒熾坪境福德宮",
-  "lat": 25.957431,
-  "lng": 119.977099,
-  "precision": "連江縣政府文化處公開廟址座標，非神蛇巢穴確址",
-  "summary": "相傳修廟驚走神蛇，失信匠師亦因神罰而返回完工。",
-  "body": "據連江縣政府文化處採錄的傳說，東莒福德宮後方兩塊巨石原有神蛇棲居。一九四三年，村民集資擴建廟宇，工人誤將石塊分開，七八條赤褐色小蛇受驚逃離，地方遂將其後的不順歸因於風水受損。另據《馬祖列島記》，修廟匠師領取報酬後失約，雙腳竟浮腫難行，於是向土地公懺悔，返回村中完成修廟工作。兩事皆屬地方信仰傳說。",
-  "sources": [
-    {
-      "name": "連江縣政府文化處・熾坪境土地公顯靈傳說",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=567130&indexCode=Culture_Event"
-    },
-    {
-      "name": "連江縣政府文化處・莒光熾坪境福德宮",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=155997&indexCode=Culture_Place"
-    },
-    {
-      "name": "莒光鄉公所・福德宮沿革",
-      "url": "https://www.chukuang.gov.tw/chhtml/Detail/2577?mcid=52374"
-    }
-  ]
-},
-{
-  "id": "ruisui-saoba-twins",
-  "title": "舞鶴掃叭石柱・雙生子化石傳說",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "花蓮縣",
-  "place": "瑞穗鄉・舞鶴掃叭石柱",
-  "lat": 23.47067,
-  "lng": 121.35961,
-  "precision": "花蓮縣戶外與海洋教育中心公開遺址座標，非傳說家屋確址",
-  "summary": "相傳頭目留下雙生子，兩名孩童化為石柱守候族人。",
-  "body": "《瑞穗鄉志》記載的布東傳說中，一位頭目的妻子生下膚色不同的雙胞胎。族人受當時的禁忌觀念影響，將此事視為不祥。頭目為了村落的安全，決定把兩名孩子留在家門前，將他們繫於木柱，並帶領全村遷離。相傳孩子最後化為兩根石柱，仍在原地等待族人歸來。這是舞鶴掃叭石柱的多種由來傳說之一，並非考古學對遺址形成的解釋。",
-  "sources": [
-    {
-      "name": "文史台灣學報第十七期・論二十一世紀初花蓮地方風物傳說采集成果的學術價值（引瑞穗鄉志382頁）",
-      "url": "https://taiwan.ntue.edu.tw/var/file/29/1029/img/692/233553871.pdf#page=25"
-    },
-    {
-      "name": "花蓮縣戶外與海洋教育中心・掃叭石柱",
-      "url": "https://omec.hlc.edu.tw/travel/localdata.asp?Page=10&search=&searchtype=2"
-    },
-    {
-      "name": "瑞穗鄉公所・舞鶴掃叭頂石柱",
-      "url": "https://www.juisui.gov.tw/cp.aspx?n=1690"
-    }
-  ]
-},
-{
-  "id": "zhuqi-jinlan-dragon-vein",
-  "title": "白杞寮金蘭寺・地理師斷龍脈",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "嘉義縣",
-  "place": "竹崎鄉・白杞寮玉山岩金蘭寺",
-  "lat": 23.487608,
-  "lng": 120.555058,
-  "precision": "公開寺址座標，非傳說斷龍脈確址",
-  "summary": "相傳地理師利用人心貪念破壞風水，地方以龍脈受損解釋寺院興衰。",
-  "body": "據竹崎耆老林抱谷講述，白杞寮金蘭寺附近流傳一則地理師破壞風水的故事。相傳地理師原能尋得聚集靈氣的寶地，卻因人們貪求更多而心生不滿，遂利用其貪念，藉黑狗血與鋸子破壞龍脈。後來金蘭寺發生廟產爭議，地方有人將寺院的波折與風水受損相聯繫。這則口述傳說反映民間對地靈及人心貪欲的理解，並非廟產爭議成因的證明。",
-  "sources": [
-    {
-      "name": "國立臺南生活美學館・林抱谷口述（2020）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=569992&indexCode=Culture_Media"
-    },
-    {
-      "name": "白杞寮玉山岩・公開寺址座標",
-      "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%9D%9E%E5%AF%AE%E7%8E%89%E5%B1%B1%E5%B2%A9"
-    }
-  ]
-},
-{
-  "id": "gaoshu-guangfu-immortal-well",
-  "title": "廣福仙人井・陌生人鑿井湧泉",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "屏東縣",
-  "place": "高樹鄉・廣福村仙人井",
-  "lat": 22.758305,
-  "lng": 120.616798,
-  "precision": "廣福村公開聖中廟座標作聚落近似定位，非井址；文化記憶庫照片座標與村名有疑義",
-  "summary": "相傳陌生人協助缺水村民鑿井，泉水湧出後消失，村民遂稱此井為仙人井。",
-  "body": "據屏東縣政府文化處收錄鍾秀福的口述，早年大路關居民缺乏水源，遠赴河岸取水，合力挖井卻久久不見泉水。一名陌生人前來協助，將挖出的石塊砌成井口，並詢問居民希望舀水還是用桶汲水。村民表示能用水桶便已足夠，不久井中果然湧出清水。眾人欲向他道謝時，他已不知去向，遂相信有仙人相助，將古井命名為仙人井。",
-  "sources": [
-    {
-      "name": "屏東縣政府文化處・廣福村仙人井傳說（鍾秀福口述）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=601394&indexCode=Culture_Invisible"
-    },
-    {
-      "name": "廣福聖中廟・聚落定位參考",
-      "url": "https://religion.olc.tw/%E5%B1%8F%E6%9D%B1%E7%B8%A3/fd80c494-ae44-4004-a75f-c52630e6817b/index.html"
-    }
-  ]
-},
+  {
+    "id": "hsinchu-gangnan-stone-immortal",
+    "title": "港南順天宮・哀鳴裂石化仙祖",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "新竹市",
+    "place": "香山區・港南順天宮",
+    "lat": 24.818699,
+    "lng": 120.92762,
+    "precision": "宗教場所資料站公開廟址，非原神石發現位置",
+    "summary": "相傳放牛婦人搬動神石，石裂而顯露石明仙祖的身分。",
+    "body": "《新竹市志》記載港南地方相傳，早年陳姓婦人放牛時，總把牛拴在一塊大石旁，常見兩隻白鷺停在石上。某日她搬動石塊，忽聞悲鳴，放下後石頭竟分為兩片，斷面浮現如字般的紋路。婦人心生敬畏，將石移至土地公廟前奉拜，據說原有的身體不適也逐漸好轉。庄中李府王爺的乩童指稱此石乃石明公化身，居民遂建小廟供奉。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・港南順天宮（新竹市志，頁809–810）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=170211&indexCode=Culture_Object"
+      },
+      {
+        "name": "台灣宗教場所資料站・港南里順天宮（定位）",
+        "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/2adff85e-ed5d-4db8-8a89-8ef3a13117a1/index.html"
+      }
+    ]
+  },
+  {
+    "id": "yilan-cian-floating-wood-guanyin",
+    "title": "宜蘭慈安寺・香爐預兆與海漂木佛",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "宜蘭縣",
+    "place": "宜蘭市・慈安寺",
+    "lat": 24.760424,
+    "lng": 121.764201,
+    "precision": "國家文化記憶庫公開現址座標，非木佛發現地",
+    "summary": "相傳土地公廟同時發爐，數日後居民從海上迎得木佛。",
+    "body": "據慈安寺沿革傳說，蘭陽平原早期移墾居民已建有數座土地公廟。一日各廟香爐竟同時發火，有人認為這預告了地位更高的神明將至。過了幾天，居民發現海上漂來木塊，打撈後見其形貌宛如觀音，遂在下渡頭沙丘築祠祭拜。《噶瑪蘭廳志》亦載有海漂木佛受奉祀的故事。後來信眾於道光九年募資建廟，延續觀音信仰。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・宜蘭市慈安寺（蘭陽博物館2016年寺廟文物普查）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=155067&indexCode=Culture_Place"
+      }
+    ]
+  },
+  {
+    "id": "keelung-ciyun-guanyin-fan",
+    "title": "基隆慈雲寺・觀音揮扇顯靈",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "安樂區・慈雲寺",
+    "lat": 25.132464,
+    "lng": 121.730591,
+    "precision": "公開寺址近似座標，非傳說顯靈確址",
+    "summary": "清法戰爭期間，相傳觀音化為女子揮扇，令法軍感到寒熱不適。",
+    "body": "據一九一五年岩瀨六藏的《基隆公學校長報告》所錄傳說，清法戰爭期間，基隆居民面對戰事，寄望神明庇佑。相傳有人目睹觀音化為美麗女子，持扇朝法軍揮動，士兵隨即感到一陣冷、一陣熱。地方遂將軍中流行的熱病與慈雲寺觀音及獅球嶺土地公的顯靈相聯繫。這是當地護民信仰的傳說，並非疾病成因的歷史證明。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・慈雲寺媽祖助戰傳說（雞籠文史協進會，正文為觀音）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=650161&indexCode=Culture_Place"
+      },
+      {
+        "name": "基隆市安樂區公所・慈雲寺",
+        "url": "https://www.klal.klcg.gov.tw/tw/klal/1818-101275.html"
+      },
+      {
+        "name": "台灣廟宇祈福網・基隆慈雲寺（定位）",
+        "url": "https://taiwantemple.idataiwan.com/info/180709"
+      }
+    ]
+  },
+  {
+    "id": "daxi-lianzuo-guanyin-ox-tunnel",
+    "title": "大溪蓮座山觀音寺・伏牛穿鼻傳說",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "桃園市",
+    "place": "大溪區・蓮座山觀音寺",
+    "lat": 24.87211,
+    "lng": 121.28082,
+    "precision": "內政部公開寺址座標，非大慶洞確址",
+    "summary": "相傳觀音託夢指示開鑿牛鼻形地穴，以化解地方衝突。",
+    "body": "據鄭芳祥二〇一九年採錄范煥彩的口述，大溪早期移民因族群衝突而求觀音庇護。相傳觀音入夢，指出老城區的地形宛如伏牛，牛首常欲伸向大漢溪飲水，若在牛鼻所在處鑿洞，便能如同穿牛鼻一般加以駕馭。居民依照神示開鑿大慶洞，據說此後族群逐漸和平相處。這則由講述者父親傳下的故事，將地方地形與蓮座山觀音信仰相連。",
+    "sources": [
+      {
+        "name": "鄭芳祥・桃園廟宇文化紀實（2019年范煥彩口述採錄）",
+        "url": "https://www.chinese.ncu.edu.tw/uploads/book_file/member_book_file/62e9194c1d41c82d490219fa/%E9%84%AD%E8%8A%B3%E7%A5%A5_%E6%A1%83%E5%9C%92%E5%BB%9F%E5%AE%87%E6%96%87%E5%8C%96%E7%B4%80%E5%AF%A6-%E4%BB%A5%E5%85%AD%E5%BA%A7%E5%8F%A4%E8%B9%9F%E5%BB%9F%E5%AE%87%E7%82%BA%E4%BE%8B_.pdf#page=16"
+      },
+      {
+        "name": "內政部臺灣宗教文化地圖・大溪蓮座山觀音寺",
+        "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=71"
+      }
+    ]
+  },
+  {
+    "id": "huwei-tianhou-hundred-days",
+    "title": "虎尾天后宮・百日建草廟神示",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "雲林縣",
+    "place": "虎尾鎮・天后宮",
+    "lat": 23.71281,
+    "lng": 120.42962,
+    "precision": "雲林縣政府公開現址座標，非早期草廟確址",
+    "summary": "相傳媽祖降乩選址，要求信眾百日內建成草廟。",
+    "body": "據虎尾天后宮舊廟建築小史記載，吳曾九家中原先奉祀媽祖，一日有人將神像請走，欲另建廟宇，吳家長輩因而落淚。孫子吳瑩陞得知後，立即尋回神像。相傳媽祖隨後降乩，表示若要留祂在此，須在百日內搭建一座足供奉祀的草屋，並親自指示廟地。信眾合力依照神示完成草廟，迎神安座，成為虎尾天后宮建廟沿革的一段傳說。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・虎尾天后宮舊廟建築小史",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=334856&indexCode=Culture_Object"
+      },
+      {
+        "name": "雲林縣政府・慢遊雲林",
+        "url": "https://tour.yunlin.gov.tw/mainssl/modules/MySpace/BlogInfo.php?xmlid=1037428"
+      }
+    ]
+  },
+  {
+    "id": "dongju-fude-sacred-snakes",
+    "title": "熾坪境福德宮・神蛇離穴與匠師還願",
+    "category": "myth",
+    "date": null,
+    "year": 1943,
+    "city": "連江縣",
+    "place": "莒光鄉・東莒熾坪境福德宮",
+    "lat": 25.957431,
+    "lng": 119.977099,
+    "precision": "連江縣政府文化處公開廟址座標，非神蛇巢穴確址",
+    "summary": "相傳修廟驚走神蛇，失信匠師亦因神罰而返回完工。",
+    "body": "據連江縣政府文化處採錄的傳說，東莒福德宮後方兩塊巨石原有神蛇棲居。一九四三年，村民集資擴建廟宇，工人誤將石塊分開，七八條赤褐色小蛇受驚逃離，地方遂將其後的不順歸因於風水受損。另據《馬祖列島記》，修廟匠師領取報酬後失約，雙腳竟浮腫難行，於是向土地公懺悔，返回村中完成修廟工作。兩事皆屬地方信仰傳說。",
+    "sources": [
+      {
+        "name": "連江縣政府文化處・熾坪境土地公顯靈傳說",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=567130&indexCode=Culture_Event"
+      },
+      {
+        "name": "連江縣政府文化處・莒光熾坪境福德宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=155997&indexCode=Culture_Place"
+      },
+      {
+        "name": "莒光鄉公所・福德宮沿革",
+        "url": "https://www.chukuang.gov.tw/chhtml/Detail/2577?mcid=52374"
+      }
+    ]
+  },
+  {
+    "id": "ruisui-saoba-twins",
+    "title": "舞鶴掃叭石柱・雙生子化石傳說",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "花蓮縣",
+    "place": "瑞穗鄉・舞鶴掃叭石柱",
+    "lat": 23.47067,
+    "lng": 121.35961,
+    "precision": "花蓮縣戶外與海洋教育中心公開遺址座標，非傳說家屋確址",
+    "summary": "相傳頭目留下雙生子，兩名孩童化為石柱守候族人。",
+    "body": "《瑞穗鄉志》記載的布東傳說中，一位頭目的妻子生下膚色不同的雙胞胎。族人受當時的禁忌觀念影響，將此事視為不祥。頭目為了村落的安全，決定把兩名孩子留在家門前，將他們繫於木柱，並帶領全村遷離。相傳孩子最後化為兩根石柱，仍在原地等待族人歸來。這是舞鶴掃叭石柱的多種由來傳說之一，並非考古學對遺址形成的解釋。",
+    "sources": [
+      {
+        "name": "文史台灣學報第十七期・論二十一世紀初花蓮地方風物傳說采集成果的學術價值（引瑞穗鄉志382頁）",
+        "url": "https://taiwan.ntue.edu.tw/var/file/29/1029/img/692/233553871.pdf#page=25"
+      },
+      {
+        "name": "花蓮縣戶外與海洋教育中心・掃叭石柱",
+        "url": "https://omec.hlc.edu.tw/travel/localdata.asp?Page=10&search=&searchtype=2"
+      },
+      {
+        "name": "瑞穗鄉公所・舞鶴掃叭頂石柱",
+        "url": "https://www.juisui.gov.tw/cp.aspx?n=1690"
+      }
+    ]
+  },
+  {
+    "id": "zhuqi-jinlan-dragon-vein",
+    "title": "白杞寮金蘭寺・地理師斷龍脈",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "竹崎鄉・白杞寮玉山岩金蘭寺",
+    "lat": 23.487608,
+    "lng": 120.555058,
+    "precision": "公開寺址座標，非傳說斷龍脈確址",
+    "summary": "相傳地理師利用人心貪念破壞風水，地方以龍脈受損解釋寺院興衰。",
+    "body": "據竹崎耆老林抱谷講述，白杞寮金蘭寺附近流傳一則地理師破壞風水的故事。相傳地理師原能尋得聚集靈氣的寶地，卻因人們貪求更多而心生不滿，遂利用其貪念，藉黑狗血與鋸子破壞龍脈。後來金蘭寺發生廟產爭議，地方有人將寺院的波折與風水受損相聯繫。這則口述傳說反映民間對地靈及人心貪欲的理解，並非廟產爭議成因的證明。",
+    "sources": [
+      {
+        "name": "國立臺南生活美學館・林抱谷口述（2020）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=569992&indexCode=Culture_Media"
+      },
+      {
+        "name": "白杞寮玉山岩・公開寺址座標",
+        "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%9D%9E%E5%AF%AE%E7%8E%89%E5%B1%B1%E5%B2%A9"
+      }
+    ]
+  },
+  {
+    "id": "gaoshu-guangfu-immortal-well",
+    "title": "廣福仙人井・陌生人鑿井湧泉",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "屏東縣",
+    "place": "高樹鄉・廣福村仙人井",
+    "lat": 22.758305,
+    "lng": 120.616798,
+    "precision": "廣福村公開聖中廟座標作聚落近似定位，非井址；文化記憶庫照片座標與村名有疑義",
+    "summary": "相傳陌生人協助缺水村民鑿井，泉水湧出後消失，村民遂稱此井為仙人井。",
+    "body": "據屏東縣政府文化處收錄鍾秀福的口述，早年大路關居民缺乏水源，遠赴河岸取水，合力挖井卻久久不見泉水。一名陌生人前來協助，將挖出的石塊砌成井口，並詢問居民希望舀水還是用桶汲水。村民表示能用水桶便已足夠，不久井中果然湧出清水。眾人欲向他道謝時，他已不知去向，遂相信有仙人相助，將古井命名為仙人井。",
+    "sources": [
+      {
+        "name": "屏東縣政府文化處・廣福村仙人井傳說（鍾秀福口述）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=601394&indexCode=Culture_Invisible"
+      },
+      {
+        "name": "廣福聖中廟・聚落定位參考",
+        "url": "https://religion.olc.tw/%E5%B1%8F%E6%9D%B1%E7%B8%A3/fd80c494-ae44-4004-a75f-c52630e6817b/index.html"
+      }
+    ]
+  },
   {
     "id": "qingshui-ziyun-gaomei-guanyin",
     "title": "清水紫雲巖・高美漂木觀音回娘家",
