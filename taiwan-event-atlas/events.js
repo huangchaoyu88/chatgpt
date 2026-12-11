@@ -7091,5 +7091,33 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E5%B1%8F%E6%9D%B1%E7%B8%A3/fd80c494-ae44-4004-a75f-c52630e6817b/index.html"
     }
   ]
-}
+},
+  {
+    "id": "qingshui-ziyun-gaomei-guanyin",
+    "title": "清水紫雲巖・高美漂木觀音回娘家",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "臺中市",
+    "place": "清水區・紫雲巖",
+    "lat": 24.270929,
+    "lng": 120.579399,
+    "precision": "公開寺址座標，非漂木拾獲確址",
+    "summary": "相傳高美漁民拾得發光木材，雕成觀音神像，後迎至紫雲巖，形成回鑾傳統。",
+    "body": "據《臺灣文獻》收錄的高美地方傳說，昔日番仔寮漁民鄭嘴出海捕魚，撈起一塊異常發光的木材。返岸後，他向庄內開臺聖王請示，得知相傳是觀音附靈，欲在此濟世。居民於是聘請匠人雕塑神像，後來觀音又藉乩童表示希望前往清水街，眾人便將神像送至紫雲巖。高美居民至今視二媽為鄉土守護神，每年迎請回鄉作客。此為地方多種傳說之一。",
+    "sources": [
+      {
+        "name": "國史館臺灣文獻館・臺灣文獻第59卷第1期，頁313–315",
+        "url": "https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401059110.pdf"
+      },
+      {
+        "name": "臺中市政府文化局・國家文化記憶庫",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=662338&indexCode=Culture_Object"
+      },
+      {
+        "name": "台灣宗教場所資料站・紫雲巖座標",
+        "url": "https://religion.olc.tw/%E8%87%BA%E4%B8%AD%E5%B8%82/ecb522ca-5490-42db-9645-86f3cc2565a0/index.html"
+      }
+    ]
+  }
 ];
