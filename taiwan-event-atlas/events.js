@@ -7119,5 +7119,29 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E8%87%BA%E4%B8%AD%E5%B8%82/ecb522ca-5490-42db-9645-86f3cc2565a0/index.html"
       }
     ]
+  },
+  {
+    "id": "alian-chaofeng-flying-tiles",
+    "title": "大崗山超峰寺・飛瓦術建寺傳說",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "阿蓮區・大崗山超峰寺",
+    "lat": 22.8545222,
+    "lng": 120.3426583,
+    "precision": "佛教圖書館館刊所載寺址經緯度換算，非傳說搬運路線",
+    "summary": "相傳知府以飛瓦奇術吸引信眾攜帶磚瓦登山，眾人終於合力建寺。",
+    "body": "據高雄市政府刊載的地方傳說，清代知府蔣允焄想在大崗山興建觀音殿，卻因山路難行，苦於磚瓦不易運送。他便放出消息，聲稱山上將展演神奇的飛瓦術，凡想觀看的人都須帶一塊磚瓦登山。信眾出於好奇，紛紛攜帶建材前往，抵達後才知道並無真正的法術，而是知府為建寺所設的計策。眾人最後體諒他的用意，合力興建寺院。",
+    "sources": [
+      {
+        "name": "高雄市政府新聞局・超峰寺飛瓦傳說",
+        "url": "https://kcginfo.kcg.gov.tw/Publish_KHStyle.aspx?chapt=10179&n=59DACBB77BAEDC12&s=572B9625A0886E9F&sms=8A33013523400F35&sort=3"
+      },
+      {
+        "name": "佛教圖書館館刊第六十期・寺址經緯度",
+        "url": "https://www.gaya.org.tw/journal/m60/60-main4.htm"
+      }
+    ]
   }
 ];
