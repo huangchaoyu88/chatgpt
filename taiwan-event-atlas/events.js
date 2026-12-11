@@ -6987,5 +6987,33 @@ window.ATLAS_EVENTS = [
       "url": "https://tour.yunlin.gov.tw/mainssl/modules/MySpace/BlogInfo.php?xmlid=1037428"
     }
   ]
+},
+{
+  "id": "dongju-fude-sacred-snakes",
+  "title": "熾坪境福德宮・神蛇離穴與匠師還願",
+  "category": "myth",
+  "date": null,
+  "year": 1943,
+  "city": "連江縣",
+  "place": "莒光鄉・東莒熾坪境福德宮",
+  "lat": 25.957431,
+  "lng": 119.977099,
+  "precision": "連江縣政府文化處公開廟址座標，非神蛇巢穴確址",
+  "summary": "相傳修廟驚走神蛇，失信匠師亦因神罰而返回完工。",
+  "body": "據連江縣政府文化處採錄的傳說，東莒福德宮後方兩塊巨石原有神蛇棲居。一九四三年，村民集資擴建廟宇，工人誤將石塊分開，七八條赤褐色小蛇受驚逃離，地方遂將其後的不順歸因於風水受損。另據《馬祖列島記》，修廟匠師領取報酬後失約，雙腳竟浮腫難行，於是向土地公懺悔，返回村中完成修廟工作。兩事皆屬地方信仰傳說。",
+  "sources": [
+    {
+      "name": "連江縣政府文化處・熾坪境土地公顯靈傳說",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=567130&indexCode=Culture_Event"
+    },
+    {
+      "name": "連江縣政府文化處・莒光熾坪境福德宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=155997&indexCode=Culture_Place"
+    },
+    {
+      "name": "莒光鄉公所・福德宮沿革",
+      "url": "https://www.chukuang.gov.tw/chhtml/Detail/2577?mcid=52374"
+    }
+  ]
 }
 ];
