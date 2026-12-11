@@ -6939,5 +6939,29 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwantemple.idataiwan.com/info/180709"
     }
   ]
+},
+{
+  "id": "daxi-lianzuo-guanyin-ox-tunnel",
+  "title": "大溪蓮座山觀音寺・伏牛穿鼻傳說",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "大溪區・蓮座山觀音寺",
+  "lat": 24.87211,
+  "lng": 121.28082,
+  "precision": "內政部公開寺址座標，非大慶洞確址",
+  "summary": "相傳觀音託夢指示開鑿牛鼻形地穴，以化解地方衝突。",
+  "body": "據鄭芳祥二〇一九年採錄范煥彩的口述，大溪早期移民因族群衝突而求觀音庇護。相傳觀音入夢，指出老城區的地形宛如伏牛，牛首常欲伸向大漢溪飲水，若在牛鼻所在處鑿洞，便能如同穿牛鼻一般加以駕馭。居民依照神示開鑿大慶洞，據說此後族群逐漸和平相處。這則由講述者父親傳下的故事，將地方地形與蓮座山觀音信仰相連。",
+  "sources": [
+    {
+      "name": "鄭芳祥・桃園廟宇文化紀實（2019年范煥彩口述採錄）",
+      "url": "https://www.chinese.ncu.edu.tw/uploads/book_file/member_book_file/62e9194c1d41c82d490219fa/%E9%84%AD%E8%8A%B3%E7%A5%A5_%E6%A1%83%E5%9C%92%E5%BB%9F%E5%AE%87%E6%96%87%E5%8C%96%E7%B4%80%E5%AF%A6-%E4%BB%A5%E5%85%AD%E5%BA%A7%E5%8F%A4%E8%B9%9F%E5%BB%9F%E5%AE%87%E7%82%BA%E4%BE%8B_.pdf#page=16"
+    },
+    {
+      "name": "內政部臺灣宗教文化地圖・大溪蓮座山觀音寺",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=71"
+    }
+  ]
 }
 ];
