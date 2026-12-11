@@ -7251,5 +7251,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.wikidata.org/wiki/Q73358027"
     }
   ]
+},
+{
+  "id": "hukou-xiansheng-matsu",
+  "title": "湖口顯聖宮・池地神火與出土媽祖",
+  "category": "myth",
+  "date": null,
+  "year": 1953,
+  "city": "新竹縣",
+  "place": "湖口鄉・溪南湖口顯聖宮",
+  "lat": 24.902889,
+  "lng": 121.047997,
+  "precision": "台灣宗教場所資料站公開廟址座標，非出土點精確定位",
+  "summary": "池地相傳常見神火，拓寬街道時發現媽祖像，居民集資建廟奉祀。",
+  "body": "據內政部收錄的廟方沿革，相傳湖口市街有一處池地，昔日常出現被居民視為神火的光芒。一九五三年冬天，地方因拓寬街道而開挖池旁坡壁，竟發現一尊端坐的媽祖像。居民於是設壇奉祀，消息傳開後，前來敬拜的人日益增多。翌年春天，地主捐出土地，信眾募集經費建廟，定名溪南湖口顯聖宮。這段出土神像的傳說成為地方建廟信仰的由來。",
+  "sources": [
+    {
+      "name": "內政部・新竹縣寺院宮廟基本資料調查表（6-13）",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/06.%E6%96%B0%E7%AB%B9%E7%B8%A3-99%E5%B9%B4%E8%AA%BF%E6%9F%A5%E5%AF%BA%E9%99%A2%E5%AE%AE%E5%BB%9F%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99.pdf#page=13"
+    },
+    {
+      "name": "台灣宗教場所資料站・溪南湖口顯聖宮",
+      "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E7%B8%A3/bbd0df3a-22c1-4dcb-b101-abf1ac53fded/index.html"
+    }
+  ]
 }
 ];
