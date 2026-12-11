@@ -1,4 +1,4 @@
-[
+window.ATLAS_EVENTS = [
   {
     "id": "red-girl-1998",
     "title": "紅衣小女孩・大坑傳聞",
@@ -6909,6 +6909,34 @@
     {
       "name": "國家文化記憶庫・宜蘭市慈安寺（蘭陽博物館2016年寺廟文物普查）",
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=155067&indexCode=Culture_Place"
+    }
+  ]
+},
+{
+  "id": "keelung-ciyun-guanyin-fan",
+  "title": "基隆慈雲寺・觀音揮扇顯靈",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "基隆市",
+  "place": "安樂區・慈雲寺",
+  "lat": 25.132464,
+  "lng": 121.730591,
+  "precision": "公開寺址近似座標，非傳說顯靈確址",
+  "summary": "清法戰爭期間，相傳觀音化為女子揮扇，令法軍感到寒熱不適。",
+  "body": "據一九一五年岩瀨六藏的《基隆公學校長報告》所錄傳說，清法戰爭期間，基隆居民面對戰事，寄望神明庇佑。相傳有人目睹觀音化為美麗女子，持扇朝法軍揮動，士兵隨即感到一陣冷、一陣熱。地方遂將軍中流行的熱病與慈雲寺觀音及獅球嶺土地公的顯靈相聯繫。這是當地護民信仰的傳說，並非疾病成因的歷史證明。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・慈雲寺媽祖助戰傳說（雞籠文史協進會，正文為觀音）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=650161&indexCode=Culture_Place"
+    },
+    {
+      "name": "基隆市安樂區公所・慈雲寺",
+      "url": "https://www.klal.klcg.gov.tw/tw/klal/1818-101275.html"
+    },
+    {
+      "name": "台灣廟宇祈福網・基隆慈雲寺（定位）",
+      "url": "https://taiwantemple.idataiwan.com/info/180709"
     }
   ]
 }
