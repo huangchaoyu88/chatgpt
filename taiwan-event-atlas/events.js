@@ -7396,5 +7396,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=113&m=1"
     }
   ]
+},
+{
+  "id": "pingtung-karaipu-ancestral-rain",
+  "title": "加蚋埔・阿姆祖跳戲祈雨傳說",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "高樹鄉・泰山村加蚋埔",
+  "lat": 22.79174,
+  "lng": 120.61948,
+  "precision": "內政部臺灣宗教文化地圖公開祭典所在地座標",
+  "summary": "馬卡道族人依祖靈指引歌舞求雨，衍生夜祭酬神傳統。",
+  "body": "據加蚋埔馬卡道族人口述傳說，先民渡海來臺之初，遇上連年缺雨，田間作物難以生長。族人向共同奉祀的祖靈阿姆祖求助，得到以歌舞向天求雨的指引。他們依照神示連續跳戲四十九個時辰，終於盼來甘霖。為答謝祖靈，族人備辦供品，在公廨前歌舞酬謝，相傳此後數年雨水充足，農作豐收。這段故事也成為當地農曆十一月十五日夜祭的由來。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・加蚋埔平埔夜祭",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=40"
+    }
+  ]
 }
 ];
