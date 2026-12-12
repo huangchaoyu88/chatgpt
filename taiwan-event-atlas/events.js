@@ -7496,5 +7496,33 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=210"
     }
   ]
-}
+},
+  {
+    "id": "penghu-wangan-tiantaishan-eight-immortals",
+    "title": "望安天台山・八仙移山與仙腳印",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "澎湖縣",
+    "place": "望安鄉・天台山",
+    "lat": 23.38146,
+    "lng": 119.494328,
+    "precision": "澎湖旅遊網天台山景點座標，非足印精確位置",
+    "summary": "相傳呂洞賓移山失敗，落土化為島嶼，李鐵拐削平山頂。",
+    "body": "據《望安鄉志》所載傳說，八仙聽聞天台山景色秀麗，便相約前往遊玩。呂洞賓與李鐵拐談論法術，興起較量之意，呂洞賓欲將山移往福建，便挑起山土跨海而行。不料繩索斷裂，泥土落海，相傳化為花嶼與貓嶼。李鐵拐為免呂洞賓返回報復，施法削平山頂，眾仙遂離去。山上的足形岩痕與文石，據說分別是仙人足跡與散落的棋子。",
+    "sources": [
+      {
+        "name": "澎湖知識服務平台・天台山的傳說（引望安鄉志上冊）",
+        "url": "https://penghu.info/OB8492F0FD76DB6EDA08"
+      },
+      {
+        "name": "澎湖旅遊網・天台山",
+        "url": "https://penghutravel.com/TravelInformationSceneryDetailC000000.aspx?Cond=a42b42c3-1b7e-4c1f-80f5-3fd26e48c396&Language=1028&SearchAdvanced=True"
+      },
+      {
+        "name": "望安鄉公所・望安鄉簡介",
+        "url": "https://www.penghu.gov.tw/Twangan/ch/home.jsp?id=10"
+      }
+    ]
+  }
 ];
