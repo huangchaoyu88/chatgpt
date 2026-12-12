@@ -7315,5 +7315,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=246"
     }
   ]
+},
+{
+  "id": "taoyuan-shoushanyan-dream",
+  "title": "龜山壽山巖・榕樹下觀音託夢",
+  "category": "myth",
+  "date": null,
+  "year": 1742,
+  "city": "桃園市",
+  "place": "龜山區・壽山巖觀音寺",
+  "lat": 25.00336,
+  "lng": 121.36591,
+  "precision": "內政部臺灣宗教文化地圖公開寺址座標",
+  "summary": "順寂法師奉觀音渡海，據傳觀音託夢選定嶺頂建寺。",
+  "body": "相傳清乾隆年間，廣東嘉應的順寂法師從普陀山潮音寺迎請觀音像，渡海抵臺後來到龜山嶺頂的榕樹下。觀音在夢中指示希望於此建立寺院，法師便將神像留在當地奉祀。一七六三年，信眾搭建茅屋供奉觀音。後來總兵哈當阿途經此地，許願平定盜亂後重建佛寺，事成便邀集地方士紳籌建寺院。這段夢示選址的傳說成為壽山巖建寺沿革的一部分。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・桃園壽山巖觀音寺",
+      "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=8"
+    }
+  ]
 }
 ];
