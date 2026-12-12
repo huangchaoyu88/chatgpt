@@ -7548,5 +7548,25 @@ window.ATLAS_EVENTS = [
       "url": "https://www.taiwan66.com.tw/panoramas/detail/648"
     }
   ]
+},
+{
+  "id": "kinmen-bishan-zhaoling-opera",
+  "title": "碧山昭靈宮・戲班冒犯田府元帥",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "金沙鎮・碧山昭靈宮",
+  "lat": 24.48635,
+  "lng": 118.44247,
+  "precision": "內政部宗教文化資產昭靈宮座標",
+  "summary": "相傳戲班未先敬拜田府元帥，登臺失足後向神明求諒。",
+  "body": "金門碧山居民奉田府元帥為戲曲守護神，認為祂是唐代樂官雷海清，因此戲班登臺前須先向神明致敬。相傳某年有戲班不相信這項禁忌，刻意省去祭拜儀式，演員登臺時竟失足跌落，撞傷頭部。戲班於是向當地稱為相江爺的神明跪拜求情，許久才獲諒解。這則地方神蹟傳說見於昭靈宮的官方文化資產介紹，反映居民對戲曲守護神的敬畏。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・昭靈宮",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=178"
+    }
+  ]
 }
 ];
