@@ -7524,5 +7524,29 @@ window.ATLAS_EVENTS = [
         "url": "https://www.penghu.gov.tw/Twangan/ch/home.jsp?id=10"
       }
     ]
-  }
+  },
+{
+  "id": "penghu-qimei-wangfushi",
+  "title": "七美望夫石・海岸孕婦化石傳說",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "七美鄉・望夫石",
+  "lat": 23.187006,
+  "lng": 119.429008,
+  "precision": "臺灣蹓蹓望夫石景點座標，非傳說人物確切位置",
+  "summary": "相傳漁人妻子苦候丈夫未歸，身後海岸岩石化成孕婦模樣。",
+  "body": "相傳七美島上有一對感情深厚的夫妻，丈夫平日靠出海捕魚維生，妻子總在岸邊盼望他返航。某日丈夫出海後久久未歸，妻子仍獨自守在海濱，日夜等待，終因飢寒交迫而去世。鄉人將她葬在海旁，後來岸邊岩石竟逐漸呈現仰臥婦人的形貌，連隆起的腹部也宛如孕婦。地方遂流傳望夫石的故事，將天然海蝕地形與婦人守候丈夫的傳說相連。",
+  "sources": [
+    {
+      "name": "交通部觀光署澎湖國家風景區管理處・望夫石",
+      "url": "https://www.penghu-nsa.gov.tw/TravelInformationSceneryDetailC001200.aspx?Cond=c49125eb-d79f-4f16-8843-783813fa286c&Language=1028"
+    },
+    {
+      "name": "臺灣蹓蹓・澎湖系列望夫石（座標）",
+      "url": "https://www.taiwan66.com.tw/panoramas/detail/648"
+    }
+  ]
+}
 ];
