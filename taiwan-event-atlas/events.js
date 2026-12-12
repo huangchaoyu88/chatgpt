@@ -7295,5 +7295,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=61"
     }
   ]
+},
+{
+  "id": "yilan-bixia-oracle",
+  "title": "宜蘭碧霞宮・扶鸞神示留鄉建廟",
+  "category": "myth",
+  "date": null,
+  "year": 1896,
+  "city": "宜蘭縣",
+  "place": "宜蘭市・碧霞宮",
+  "lat": 24.75928,
+  "lng": 121.75101,
+  "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+  "summary": "宜蘭士紳扶鸞求神指引，依神諭留鄉勸善，合力建廟奉祀岳飛。",
+  "body": "據內政部宗教文化資料記載，日治初期，宜蘭士紳不願接受日本統治，遂請新民堂透過扶鸞尋求神明指引。相傳所得神諭勸眾人留在臺灣，以忠孝與善行教化地方，不必返回故鄉。陳祖疇等人因此成立坎興鸞堂，奉祀岳飛；進士楊士芳與地方士紳亦組織勸善局，雙方合力籌建廟宇。一八九九年正殿落成，這段扶鸞神示遂成為碧霞宮的建廟信仰故事。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・碧霞宮",
+      "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=246"
+    }
+  ]
 }
 ];
