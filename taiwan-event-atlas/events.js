@@ -7275,5 +7275,25 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E7%B8%A3/bbd0df3a-22c1-4dcb-b101-abf1ac53fded/index.html"
     }
   ]
+},
+{
+  "id": "yilan-zhaoying-fengshui",
+  "title": "宜蘭昭應宮・媽祖轉向與科甲傳說",
+  "category": "myth",
+  "date": null,
+  "year": 1834,
+  "city": "宜蘭縣",
+  "place": "宜蘭市・昭應宮",
+  "lat": 24.75777,
+  "lng": 121.75278,
+  "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+  "summary": "命理師預言媽祖廟改向可助地方學子登科，居民遂遷建廟宇。",
+  "body": "相傳清道光十四年，宜蘭居民因地方日益繁榮，打算擴建供奉媽祖的昭應宮。一位命理師認為廟宇位於城中，若將原本朝東面海的方向改為朝西，便能使蘭陽子弟接連考取功名。居民於是拆除舊廟，將原址改作戲臺，並在對面重建媽祖廟。此後楊士芳、李望洋等地方人士先後取得進士功名，廟宇轉向與文風興盛的關聯遂成為地方風水傳說。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・昭應宮",
+      "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=61"
+    }
+  ]
 }
 ];
