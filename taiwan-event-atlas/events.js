@@ -7355,5 +7355,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=270"
     }
   ]
+},
+{
+  "id": "taoyuan-wufu-snake-messengers",
+  "title": "南崁五福宮・神蛇使者公與雞蛋供奉",
+  "category": "myth",
+  "date": null,
+  "year": 1924,
+  "city": "桃園市",
+  "place": "蘆竹區・南崁五福宮",
+  "lat": 25.05373,
+  "lng": 121.29517,
+  "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+  "summary": "相傳建廟時群蛇現身，被奉為使者公，後來廟方建蛇洞供奉。",
+  "body": "據五福宮沿革，相傳日治時期廟方擴建時，工地發現蛇穴，居民想捕蛇卻始終未能捉到。直到廟宇落成，群蛇忽然聚集在廟前，地方居民認為是神蹟，尊牠們為使者公。傳說神蛇不傷人，卻愛偷吃農家的雞蛋，若被告到玄壇元帥面前便會受罰。為免神蛇再受責罰，廟方於一九七七年設置蛇洞收容神蛇，由信眾供應生雞蛋，形成特殊的奉祀方式。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・蘆竹五福宮",
+      "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=157"
+    }
+  ]
 }
 ];
