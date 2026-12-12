@@ -7416,5 +7416,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=40"
     }
   ]
+},
+{
+  "id": "pingtung-beishiliao-baosheng-light",
+  "title": "北勢寮保安宮・岸上燈火引香火",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "枋寮鄉・北勢寮保安宮",
+  "lat": 22.36159,
+  "lng": 120.59633,
+  "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+  "summary": "漁民循岸上燈火尋得保生大帝香火，顯靈傳說促成地方奉祀。",
+  "body": "據北勢寮保安宮廟史傳說，清代一名楊姓漁民夜間出海捕魚，望見岸邊有燈火，便循著光亮尋找，發現樹上懸掛著福建白礁保生大帝的香火。他將香火帶回家中奉祀，相傳此後屢有靈驗事蹟，吸引附近居民前來參拜。信眾於一七二七年合資雕造神像，設壇祭祀，後來又由庄民募款建廟，楊家也獻出神像，成為地方共同信奉的守護神。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・北勢寮保安宮",
+      "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=53"
+    }
+  ]
 }
 ];
