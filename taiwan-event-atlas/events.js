@@ -7456,5 +7456,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=192"
     }
   ]
+},
+{
+  "id": "tainan-biyun-fengshui-scholars",
+  "title": "關子嶺碧雲寺・風水靈穴與書生功名",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "臺南市",
+  "place": "白河區・關子嶺碧雲寺",
+  "lat": 23.32524,
+  "lng": 120.48085,
+  "precision": "內政部臺灣宗教文化地圖公開古蹟座標",
+  "summary": "應祥禪師選定風水靈穴修行，相傳附近讀書人皆取得功名。",
+  "body": "相傳清嘉慶年間，應祥禪師來到關子嶺，認為枕頭山南側有一處名為半壁吊燈火的風水寶地，便徵得師父同意，迎請觀音神像到山腰搭屋修行。林啟邦等讀書人也在附近建草寮準備科舉，並不時向禪師請教。傳說這些書生後來都取得功名，於是購置田地供寺院使用，又出資興建殿堂，於一八〇八年落成，成為今日的碧雲寺。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・關子嶺碧雲寺",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=229"
+    }
+  ]
 }
 ];
