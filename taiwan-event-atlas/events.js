@@ -7476,5 +7476,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=229"
     }
   ]
+},
+{
+  "id": "taipei-jiantan-zheng-water-monster",
+  "title": "劍潭寺・鄭成功揮劍降伏水怪",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "臺北市",
+  "place": "中山區・劍潭寺",
+  "lat": 25.08648,
+  "lng": 121.55536,
+  "precision": "內政部宗教文化地圖現址座標，非傳說發生地",
+  "summary": "相傳鄭成功降伏水怪，劍潭因而得名，今寺奉祀延平郡王。",
+  "body": "相傳鄭成功來到臺北圓山一帶，遇見水怪，便拔劍將其降伏，劍潭之名也由此而來。明鄭時期，廈門僧人華榮迎奉觀音渡海，在劍潭搭建佛堂供奉，後來發展為寺院。日治時期因神社擴建，古寺遷往大直，仍保留部分舊有建材。今日寺中除了觀音信仰，也奉祀延平郡王，使這段降伏水怪的地名傳說與寺院信仰相互呼應。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・劍潭寺",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=210"
+    }
+  ]
 }
 ];
