@@ -7569,4 +7569,29 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+  {
+    "id": "kinmen-haiyin-guanyin",
+    "title": "太武山海印寺・玉笏降世與觀音夜現",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "金門縣",
+    "place": "金湖鎮・太武山海印寺",
+    "lat": 24.46429,
+    "lng": 118.41731,
+    "precision": "內政部海印寺大雄寶殿文化資產座標",
+    "summary": "相傳玉笏降世促成建祠，後因觀音夜現而改奉佛像。",
+    "body": "相傳南宋年間，金門太武山出現玉笏自天而降的神蹟，居民因此建祠，供奉源自泉州的通遠仙翁。當時漁民仰賴祠旁塔上的夜燈辨認航向，也向仙翁祈求風雨順遂。後來廟中信眾在夜裡見到觀音菩薩顯現，遂改以觀音像為主要供奉對象，原本祭祀仙翁的祠宇逐漸轉為佛寺。據寺方沿革記載，至明永曆十五年重修時，已改稱海印寺。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・海印寺大雄寶殿",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=125"
+      },
+      {
+        "name": "內政部臺灣宗教文化地圖・金門海印寺",
+        "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=63"
+      }
+    ]
+  }
 ];
