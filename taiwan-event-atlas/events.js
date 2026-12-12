@@ -7335,5 +7335,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=8"
     }
   ]
+},
+{
+  "id": "chiayi-puzi-peitian-heavy-mazu",
+  "title": "朴子配天宮・媽祖金身忽重留駐",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "嘉義縣",
+  "place": "朴子市・配天宮",
+  "lat": 23.46791,
+  "lng": 120.2452,
+  "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+  "summary": "相傳商人林馬迎奉媽祖，途中神像忽然沉重，擲筊後留地建廟。",
+  "body": "據配天宮沿革的一種傳說，清康熙年間，東石半月庄商人林馬往來福建販售龍眼乾，經常到湄洲參拜媽祖。後來他迎奉媽祖神像返臺，途中在牛稠溪南岸歇息，準備再度上路時，卻發現神像突然變得十分沉重。林馬於是擲筊請示，認為媽祖希望留在此地，便建起茅屋供奉。廟宇以附近的樸樹命名，聚落也逐漸以此為中心發展，形成樸仔街。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・朴子配天宮",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=270"
+    }
+  ]
 }
 ];
