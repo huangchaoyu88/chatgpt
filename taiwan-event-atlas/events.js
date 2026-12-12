@@ -7436,5 +7436,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=53"
     }
   ]
+},
+{
+  "id": "taichung-yishantang-cixi-plaque",
+  "title": "壹善堂・佛祖化身老婦與慈雲普濟匾",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "臺中市",
+  "place": "南屯區・壹善堂",
+  "lat": 24.14458,
+  "lng": 120.61453,
+  "precision": "內政部臺灣宗教文化地圖公開市定古蹟座標",
+  "summary": "地方相傳佛祖化身治癒慈禧，太后遣人送匾答謝。",
+  "body": "據壹善堂所在地流傳的故事，清光緒年間，慈禧太后患重病，遍尋良藥仍未痊癒。相傳佛祖化作老婦入宮治病，太后康復後詢問恩人來處，老婦留下臺灣壹善堂的名字便離去。太后派翰林院進士渡海尋訪，進士遍尋不著，入佛堂歇息時竟認出堂中佛像與老婦相同。回宮稟報後，太后命人製作檀木匾額，遣進士送往壹善堂致謝。此為地方傳說，並非可考證的史實。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・壹善堂",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=192"
+    }
+  ]
 }
 ];
