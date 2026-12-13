@@ -1313,7 +1313,10 @@ window.ATLAS_EVENTS = [
         "name": "文化部國家文化資產網・竹塹中元城隍祭典",
         "url": "https://nchdb.boch.gov.tw/assets/overview/folklore/20091106000008"
       },
-      {"name":"內政部臺灣宗教文化資產・新竹都城隍廟（奉旨賑孤傳說）","url":"https://taiwangods.moi.gov.tw/Religious_Culture/html/cultural/3_0011.aspx?i=153"}
+      {
+        "name": "內政部臺灣宗教文化資產・新竹都城隍廟（奉旨賑孤傳說）",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/cultural/3_0011.aspx?i=153"
+      }
     ]
   },
   {
@@ -2556,7 +2559,7 @@ window.ATLAS_EVENTS = [
     "lng": 120.362028,
     "precision": "龍山寺公共地標座標，非古井精確位置",
     "summary": "先民遺落的觀音香火袋據傳夜間發光，居民遂迎奉香火並雕刻開基神像。",
-    "body": "相傳清代康熙年間，一名福建移民攜帶安海龍山寺的觀音香火渡臺，途經鳳山一口古井，為了取水解渴，暫將香火袋掛在井邊石榴樹上，離開時卻忘了取回。入夜後，附近居民發現樹上香火袋竟然發出光芒，認為是觀音菩薩顯靈，於是迎奉香火，又取石榴樹枝雕成兩尊觀音像，建寺祭祀。兩尊開基神像據載仍保存於寺中，這段建寺傳說並非確證史實。",
+    "body": "相傳清代一名泉州移民經過鳳山古井，因口渴停下汲水，把隨身攜帶的觀音香火袋掛在井旁石榴樹上，離去時忘了取回。此後居民發現香火袋每逢夜晚便透出異光，認為觀音菩薩在此顯靈，遂取石榴木雕成開基觀音像，在古井上建寺奉祀，並迎請安海龍山寺香火。地方漁民亦相信觀音能指引漁獲、護佑船隻平安，這段建寺傳說至今仍流傳。",
     "sources": [
       {
         "name": "台灣好廟網・鳳山龍山寺沿革",
@@ -2569,6 +2572,14 @@ window.ATLAS_EVENTS = [
       {
         "name": "英文維基百科・廟址座標",
         "url": "https://en.wikipedia.org/wiki/Fengshan_Longshan_Temple"
+      },
+      {
+        "name": "鳳山區公所・龍山寺",
+        "url": "https://fsdo.kcg.gov.tw/News_Content.aspx?n=2FD7FF5FCA8B9689&s=DC0059E314320D3E&sms=4EA80A7911630353"
+      },
+      {
+        "name": "內政部臺灣宗教文化資產・鳳山龍山寺",
+        "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=297"
       }
     ]
   },
@@ -7688,77 +7699,76 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "keelung-xinfeng-black-earth-god-dream",
-  "title": "新豐街福德宮・黑面土地公託夢返廟",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "基隆市",
-  "place": "中正區・新豐街福德宮",
-  "lat": 25.135,
-  "lng": 121.787,
-  "precision": "中選會公開廟址及同街廓公開門牌地理資料推定之概略位置，非廟宇精確座標",
-  "summary": "黑面土地公相傳託夢指引信眾尋回失落神像，另有香客循夢前來認神。",
-  "body": "據基隆市政府刊載的地方信仰傳說，新豐街福德宮的黑面土地公早年因求財靈驗而聞名，竟有求明牌的信徒將神像偷走。相傳後來有人夢見土地公表示希望返回原廟，並在夢中告知神像所在之處，信眾循線尋得神像，重新迎回廟中奉祀。另有一位陌生香客也說曾受神明託夢指引，來到福德宮後認出夢中所見的黑面神像，留下兩段託夢顯靈的故事。",
-  "sources": [
-    {
-      "name": "基隆市政府・魅力基隆：妙問廟答系列3",
-      "url": "https://www.klcg.gov.tw/wSite/public/Attachment/01709/f1753690048689.pdf#page=1"
-    },
-    {
-      "name": "中央選舉委員會・110年公投投開票所（公開廟址）",
-      "url": "https://web.cec.gov.tw/api/file/0ba1b546-01d4-47b1-85c0-d3a638da053e.pdf#page=1"
-    }
-  ]
-}
-,
-{
-  "id": "keelung-juexiu-crab-taboo",
-  "title": "哨船頭覺修宮・螃蟹救元帥",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "基隆市",
-  "place": "中正區・覺修宮",
-  "lat": 25.13529,
-  "lng": 121.748596,
-  "precision": "台灣宗教場所資料站所載政府開放資料廟宇點位，非傳說發生地",
-  "summary": "田都元帥幼時相傳受螃蟹救命，覺修宮祭祀因此有不用螃蟹供品的禁忌。",
-  "body": "基隆哨船頭覺修宮奉祀田都元帥，相傳這位戲曲守護神原是唐代樂官雷海青，幼年曾遭遇性命危難，幸得螃蟹相救而存活。後來他以音樂與戲劇才藝聞名，成為梨園子弟敬奉的神明。由於螃蟹在傳說中有救命之恩，信眾祭祀元帥時便忌用螃蟹作為供品。至今仍有表演藝術工作者前往覺修宮祈求演出順利，這項禁忌也成為廟宇信仰特色。",
-  "sources": [
-    {
-      "name": "基隆市政府・風光雞籠：覺修宮",
-      "url": "https://travel.klcg.gov.tw/TourContent.aspx?n=8103&s=429"
-    },
-    {
-      "name": "交通部觀光署・觀光多媒體開放資料：覺修宮",
-      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376570000a_000429"
-    },
-    {
-      "name": "台灣宗教場所資料站・覺修宮（座標）",
-      "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/350b9226-220a-444c-be25-8451174b56f7/index.html"
-    }
-  ]
-},
-{
-  "id": "taitung-handan-firecracker-legend",
-  "title": "臺東玄武堂・寒單爺畏寒傳說",
-  "category": "myth",
-  "date": null,
-  "year": null,
-  "city": "臺東縣",
-  "place": "臺東市・玄武堂",
-  "lat": 22.74951,
-  "lng": 121.15543,
-  "precision": "內政部宗教百景所列活動景點座標，非神話發生地",
-  "summary": "武財神寒單爺相傳畏寒，信眾以炮火驅寒，形成臺東元宵信仰傳統。",
-  "body": "相傳寒單爺原是商代武將趙公明，死後受封掌管天界財庫，成為民間敬奉的武財神。由於傳說中的寒單爺畏寒，臺東信眾在神明出巡時燃放鞭炮，藉炮火為祂取暖。早年神像由信徒輪流奉祀，直到一九八九年才由輪值爐主建玄武堂安奉。此後元宵期間仍有信眾扮演寒單爺巡行街頭，祈求神明庇佑，驅寒的神話也隨地方祭典流傳下來。",
-  "sources": [
-    {
-      "name": "內政部臺灣宗教文化地圖・臺東炮炸寒單爺",
-      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=92"
-    }
-  ]
-}
+  {
+    "id": "keelung-xinfeng-black-earth-god-dream",
+    "title": "新豐街福德宮・黑面土地公託夢返廟",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "中正區・新豐街福德宮",
+    "lat": 25.135,
+    "lng": 121.787,
+    "precision": "中選會公開廟址及同街廓公開門牌地理資料推定之概略位置，非廟宇精確座標",
+    "summary": "黑面土地公相傳託夢指引信眾尋回失落神像，另有香客循夢前來認神。",
+    "body": "據基隆市政府刊載的地方信仰傳說，新豐街福德宮的黑面土地公早年因求財靈驗而聞名，竟有求明牌的信徒將神像偷走。相傳後來有人夢見土地公表示希望返回原廟，並在夢中告知神像所在之處，信眾循線尋得神像，重新迎回廟中奉祀。另有一位陌生香客也說曾受神明託夢指引，來到福德宮後認出夢中所見的黑面神像，留下兩段託夢顯靈的故事。",
+    "sources": [
+      {
+        "name": "基隆市政府・魅力基隆：妙問廟答系列3",
+        "url": "https://www.klcg.gov.tw/wSite/public/Attachment/01709/f1753690048689.pdf#page=1"
+      },
+      {
+        "name": "中央選舉委員會・110年公投投開票所（公開廟址）",
+        "url": "https://web.cec.gov.tw/api/file/0ba1b546-01d4-47b1-85c0-d3a638da053e.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "keelung-juexiu-crab-taboo",
+    "title": "哨船頭覺修宮・螃蟹救元帥",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "中正區・覺修宮",
+    "lat": 25.13529,
+    "lng": 121.748596,
+    "precision": "台灣宗教場所資料站所載政府開放資料廟宇點位，非傳說發生地",
+    "summary": "田都元帥幼時相傳受螃蟹救命，覺修宮祭祀因此有不用螃蟹供品的禁忌。",
+    "body": "基隆哨船頭覺修宮奉祀田都元帥，相傳這位戲曲守護神原是唐代樂官雷海青，幼年曾遭遇性命危難，幸得螃蟹相救而存活。後來他以音樂與戲劇才藝聞名，成為梨園子弟敬奉的神明。由於螃蟹在傳說中有救命之恩，信眾祭祀元帥時便忌用螃蟹作為供品。至今仍有表演藝術工作者前往覺修宮祈求演出順利，這項禁忌也成為廟宇信仰特色。",
+    "sources": [
+      {
+        "name": "基隆市政府・風光雞籠：覺修宮",
+        "url": "https://travel.klcg.gov.tw/TourContent.aspx?n=8103&s=429"
+      },
+      {
+        "name": "交通部觀光署・觀光多媒體開放資料：覺修宮",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376570000a_000429"
+      },
+      {
+        "name": "台灣宗教場所資料站・覺修宮（座標）",
+        "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/350b9226-220a-444c-be25-8451174b56f7/index.html"
+      }
+    ]
+  },
+  {
+    "id": "taitung-handan-firecracker-legend",
+    "title": "臺東玄武堂・寒單爺畏寒傳說",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "臺東縣",
+    "place": "臺東市・玄武堂",
+    "lat": 22.74951,
+    "lng": 121.15543,
+    "precision": "內政部宗教百景所列活動景點座標，非神話發生地",
+    "summary": "武財神寒單爺相傳畏寒，信眾以炮火驅寒，形成臺東元宵信仰傳統。",
+    "body": "相傳寒單爺原是商代武將趙公明，死後受封掌管天界財庫，成為民間敬奉的武財神。由於傳說中的寒單爺畏寒，臺東信眾在神明出巡時燃放鞭炮，藉炮火為祂取暖。早年神像由信徒輪流奉祀，直到一九八九年才由輪值爐主建玄武堂安奉。此後元宵期間仍有信眾扮演寒單爺巡行街頭，祈求神明庇佑，驅寒的神話也隨地方祭典流傳下來。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・臺東炮炸寒單爺",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=92"
+      }
+    ]
+  }
 ];
