@@ -7593,5 +7593,25 @@ window.ATLAS_EVENTS = [
         "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=63"
       }
     ]
+  },
+  {
+    "id": "nantou-yuemeicuo-longde-healing",
+    "title": "月眉厝龍德廟・保生大帝醫病傳說",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "草屯鎮・月眉厝龍德廟",
+    "lat": 23.97251,
+    "lng": 120.6525,
+    "precision": "內政部月眉厝龍德廟古蹟座標",
+    "summary": "地方信仰傳稱保生大帝庇佑患病庄民，信仰由林姓聚落擴展至鄰近地區。",
+    "body": "清代，福建南靖林姓移民渡海來臺，為求平安而攜帶保生大帝香火，遷居草屯月眉厝後建立小祠供奉。隨著信眾增加，族人林浸捐地建廟，於乾隆五十八年落成。據地方信仰記載，後來庄內疫病流行，傳出患病居民蒙神庇佑而康復的神蹟，使原本以林姓庄民為主的信仰逐漸傳至芬園、南投等地，保生大帝遂成為草屯一帶受敬奉的醫神。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・月眉厝龍德廟",
+        "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=57"
+      }
+    ]
   }
 ];
