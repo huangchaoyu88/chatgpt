@@ -7711,4 +7711,33 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "keelung-juexiu-crab-taboo",
+  "title": "哨船頭覺修宮・螃蟹救元帥",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "基隆市",
+  "place": "中正區・覺修宮",
+  "lat": 25.13529,
+  "lng": 121.748596,
+  "precision": "台灣宗教場所資料站所載政府開放資料廟宇點位，非傳說發生地",
+  "summary": "田都元帥幼時相傳受螃蟹救命，覺修宮祭祀因此有不用螃蟹供品的禁忌。",
+  "body": "基隆哨船頭覺修宮奉祀田都元帥，相傳這位戲曲守護神原是唐代樂官雷海青，幼年曾遭遇性命危難，幸得螃蟹相救而存活。後來他以音樂與戲劇才藝聞名，成為梨園子弟敬奉的神明。由於螃蟹在傳說中有救命之恩，信眾祭祀元帥時便忌用螃蟹作為供品。至今仍有表演藝術工作者前往覺修宮祈求演出順利，這項禁忌也成為廟宇信仰特色。",
+  "sources": [
+    {
+      "name": "基隆市政府・風光雞籠：覺修宮",
+      "url": "https://travel.klcg.gov.tw/TourContent.aspx?n=8103&s=429"
+    },
+    {
+      "name": "交通部觀光署・觀光多媒體開放資料：覺修宮",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376570000a_000429"
+    },
+    {
+      "name": "台灣宗教場所資料站・覺修宮（座標）",
+      "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/350b9226-220a-444c-be25-8451174b56f7/index.html"
+    }
+  ]
+}
 ];
