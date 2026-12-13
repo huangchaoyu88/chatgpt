@@ -7866,5 +7866,33 @@ window.ATLAS_EVENTS = [
         "url": "https://tourism.chcg.gov.tw/AttractionsContent.aspx?chk=9ad49716-13df-44a4-a8a9-f132aa4ce6d6&id=94"
       }
     ]
+  },
+  {
+    "id": "hsinchu-wanshiye-oxcart",
+    "title": "新竹萬士爺廟・牛車神示",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹市",
+    "place": "北區・康樂里萬士爺廟",
+    "lat": 24.841047271,
+    "lng": 120.952987524,
+    "precision": "康樂里區域示意（村里資料座標，非廟址）",
+    "summary": "相傳載運無名遺骸的牛車停駐，鄉民依神示安葬並建廟。",
+    "body": "據內政部寺廟調查記載，相傳清代新竹康樂一帶的鄉民曾以牛車載運數具無名遺骸，準備送往第五公墓安葬。途中牛車行至今日萬士爺廟所在之處，忽然停住，不再向前。鄉民於是請示神意，認為萬士爺希望長眠於此，便改變原先的安葬安排，在當地安葬遺骸並建廟祭祀。這段牛車停駐的故事成為萬士爺廟的建廟傳說，至今仍見於寺廟沿革資料。",
+    "sources": [
+      {
+        "name": "內政部・新竹市99年寺院宮廟基本資料調查",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/05.%E6%96%B0%E7%AB%B9%E5%B8%82-99%E5%B9%B4%E8%AA%BF%E6%9F%A5%E5%AF%BA%E9%99%A2%E5%AE%AE%E5%BB%9F%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99.pdf#page=108"
+      },
+      {
+        "name": "臺灣宗教與民俗文化平臺・萬士爺廟",
+        "url": "https://trfc.tw/temple/TWN013983"
+      },
+      {
+        "name": "村里座標資料 village.csv（區域示意）",
+        "url": "https://gist.github.com/ronnywang/aa8011b9bd09d18faae398ef55991ee3"
+      }
+    ]
   }
 ];
