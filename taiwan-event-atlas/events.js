@@ -7770,5 +7770,37 @@ window.ATLAS_EVENTS = [
         "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=92"
       }
     ]
+  },
+  {
+    "id": "fengshan-shuangci-hen-fengshui",
+    "title": "鳳山雙慈殿・雞母穴護街傳說",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "鳳山區・雙慈殿",
+    "lat": 22.6252291,
+    "lng": 120.3578393,
+    "precision": "國家文化記憶庫廟宇點位，非風水穴位精測",
+    "summary": "地方相傳雞母穴宜由女性神明坐鎮，護佑居民及家具街商家。",
+    "body": "相傳鳳山先民認為下陂頭街的高地是一處雞母穴，適合由女性神明坐鎮，如母雞護衛雛雞。早期奉持普陀山觀音香火的居民在此搭建觀音亭，祈求神佛庇佑。清乾隆十八年，廟宇增建前殿迎奉媽祖，觀音則移居後殿，逐漸形成雙慈信仰。後來廟前發展為家具街，地方風水說法認為雞母穴能護佑商家生意興隆。這是地方風水傳說，並非經證實的因果關係。",
+    "sources": [
+      {
+        "name": "高雄市政府・高雄旅遊網：雙慈殿",
+        "url": "https://khh.travel/zh-tw/attractions/detail/197/"
+      },
+      {
+        "name": "國家文化記憶庫・鳳邑雙慈殿",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=560970&indexCode=Culture_Media"
+      },
+      {
+        "name": "國家文化記憶庫・雙慈亭",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=326128&indexCode=Culture_Object"
+      },
+      {
+        "name": "鳳山區公所・雙慈殿",
+        "url": "https://fsdo.kcg.gov.tw/News_Content.aspx?n=2FD7FF5FCA8B9689&s=0CE0C3B40D93BDA2&sms=4EA80A7911630353"
+      }
+    ]
   }
 ];
