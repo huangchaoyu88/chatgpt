@@ -7834,5 +7834,33 @@ window.ATLAS_EVENTS = [
         "url": "https://zh.wikipedia.org/wiki/七壙古墓"
       }
     ]
+  },
+  {
+    "id": "changhua-dingguang-guardian",
+    "title": "彰化定光佛廟・古佛顯靈守城",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "彰化市・定光佛廟",
+    "lat": 24.0807,
+    "lng": 120.5401,
+    "precision": "國家文化記憶庫廟宇概略點位，非閩西傳說發生地",
+    "summary": "汀州古佛護城傳說隨移民傳入彰化。",
+    "body": "相傳定光古佛原是閩西一位僧人，圓寂後仍受到地方百姓敬奉。汀州曾遭賊寇圍攻，城中居民面臨危難，傳說古佛屢次顯靈護城，使地方得以保全。朝廷因而敕封，並賜寺院定光院之名，汀州人遂尊古佛為守護神。後來汀州移民渡海來臺，在彰化建立定光庵，延續故鄉的信仰。這段守城神蹟源自閩西傳說，彰化佛廟則是信仰在臺流傳的見證。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化資產",
+        "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=161"
+      },
+      {
+        "name": "國家文化記憶庫",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=19851127000015&indexCode=BOCH_CountryCulture_11&latlon=24.0807%2C120.5401%2C1%2C31296"
+      },
+      {
+        "name": "彰化縣政府",
+        "url": "https://tourism.chcg.gov.tw/AttractionsContent.aspx?chk=9ad49716-13df-44a4-a8a9-f132aa4ce6d6&id=94"
+      }
+    ]
   }
 ];
