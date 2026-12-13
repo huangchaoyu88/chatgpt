@@ -7739,5 +7739,25 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/350b9226-220a-444c-be25-8451174b56f7/index.html"
     }
   ]
+},
+{
+  "id": "taitung-handan-firecracker-legend",
+  "title": "臺東玄武堂・寒單爺畏寒傳說",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "臺東縣",
+  "place": "臺東市・玄武堂",
+  "lat": 22.74951,
+  "lng": 121.15543,
+  "precision": "內政部宗教百景所列活動景點座標，非神話發生地",
+  "summary": "武財神寒單爺相傳畏寒，信眾以炮火驅寒，形成臺東元宵信仰傳統。",
+  "body": "相傳寒單爺原是商代武將趙公明，死後受封掌管天界財庫，成為民間敬奉的武財神。由於傳說中的寒單爺畏寒，臺東信眾在神明出巡時燃放鞭炮，藉炮火為祂取暖。早年神像由信徒輪流奉祀，直到一九八九年才由輪值爐主建玄武堂安奉。此後元宵期間仍有信眾扮演寒單爺巡行街頭，祈求神明庇佑，驅寒的神話也隨地方祭典流傳下來。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・臺東炮炸寒單爺",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/landscape/1_0011.aspx?i=92"
+    }
+  ]
 }
 ];
