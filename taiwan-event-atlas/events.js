@@ -7810,5 +7810,29 @@ window.ATLAS_EVENTS = [
         "url": "https://fsdo.kcg.gov.tw/News_Content.aspx?n=2FD7FF5FCA8B9689&s=0CE0C3B40D93BDA2&sms=4EA80A7911630353"
       }
     ]
+  },
+  {
+    "id": "changhua-qikeng-ghost-puppet-show",
+    "title": "八卦山七壙・亡靈邀戲傳說",
+    "category": "paranormal",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "彰化市・七壙古墓",
+    "lat": 24.056357,
+    "lng": 120.572057,
+    "precision": "維基百科古墓公開座標，市公所確認景點位置，非傳說戲台位置",
+    "summary": "鹿港戲班相傳受邀演出鬼戲，逃至草子埔，成為七壙古墓的地方傳奇。",
+    "body": "相傳清道光年間，鹿港七名布袋戲藝人受邀前往彰化阿彌陀佛崁演出。夜裡台下人群熱鬧，直到戲中老僧念出佛號，異象突然出現，觀眾與燈火消失，戲台竟懸在山壁間。藝人驚覺有異，慌忙逃往草子埔，傳說七人最後皆力竭而亡，後人將他們合葬。地方遂將八卦山七壙古墓與這段鬼戲傳奇相連，但墓主身分並不能由傳說證實。",
+    "sources": [
+      {
+        "name": "彰化市公所・八卦山七壙遊客中心新建工程開工動土",
+        "url": "https://www.changhua.gov.tw/RowContent/5333?pgid=1"
+      },
+      {
+        "name": "維基百科・七壙古墓（轉引1971年聯合報採訪，含座標）",
+        "url": "https://zh.wikipedia.org/wiki/七壙古墓"
+      }
+    ]
   }
 ];
