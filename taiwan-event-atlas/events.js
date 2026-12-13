@@ -7633,5 +7633,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=145"
     }
   ]
+},
+{
+  "id": "yunlin-dapi-three-kings-baixing",
+  "title": "大埤三山國王廟・百姓公神示讓殿",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "大埤鄉・三山國王廟",
+  "lat": 23.62713,
+  "lng": 120.42176,
+  "precision": "內政部三山國王廟古蹟座標",
+  "summary": "三山國王與百姓公相傳以神示協調共祀及分廟，形成順道參拜的習俗。",
+  "body": "相傳清代潮州人張忠義攜三山國王神像來到太和街，居民因病求神庇佑，據說康復者眾，香火漸盛。國王遂降示移奉百姓公祠，兩神商議後分居前後殿。日治時期信眾籌備重建廟宇，百姓公又傳出願意讓出殿位的神示。信徒劉守騰因此捐地，眾人另在廟後建祠奉祀百姓公。國王亦指示香客順道參拜百姓公，這項習俗遂延續至今。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・大埤三山國王廟",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/cultural/3_0011.aspx?i=143"
+    }
+  ]
 }
 ];
