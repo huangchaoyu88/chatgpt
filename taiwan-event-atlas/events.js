@@ -7613,5 +7613,25 @@ window.ATLAS_EVENTS = [
         "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=57"
       }
     ]
-  }
+  },
+{
+  "id": "newtaipei-tamsui-fuyou-ksitigarbha",
+  "title": "淡水福佑宮・漁網迎來地藏王",
+  "category": "myth",
+  "date": null,
+  "year": 1972,
+  "city": "新北市",
+  "place": "淡水區・福佑宮",
+  "lat": 25.17017,
+  "lng": 121.43986,
+  "precision": "內政部福佑宮古蹟座標，非海上事件位置",
+  "summary": "漁民收網發現菩薩像，迎入廟後的異象被信眾解讀為媽祖迎接地藏王。",
+  "body": "據淡水福佑宮的地方傳說，一九七二年農曆三月二十一日，信徒張水元與漁民出海作業，放下漁網後，船身突然猛烈搖動，眾人以為遇上不祥徵兆，決定返港。收網時竟發現一尊菩薩像，便迎入福佑宮供奉。次日深夜，廟內又傳出震動，神像前的燈具持續搖晃。信眾向媽祖請示，認為這是迎接地藏王菩薩入廟的神蹟。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・淡水福佑宮",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=145"
+    }
+  ]
+}
 ];
