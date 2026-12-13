@@ -7653,5 +7653,33 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/cultural/3_0011.aspx?i=143"
     }
   ]
+},
+{
+  "id": "hualien-jian-qingxiu-healing-stone",
+  "title": "吉安慶修院・光明真言石碑治病傳說",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "吉安鄉・慶修院",
+  "lat": 23.99016,
+  "lng": 121.62893,
+  "precision": "內政部文化資產頁所列座標（地址欄與沿革不一致，位置待複核）",
+  "summary": "日本移民相傳在法師帶領下誦念法號並繞行石碑，可祛除病苦。",
+  "body": "日治時期，花蓮吉野村的日本移民遇到水土不服或疾病，因當地醫藥資源有限，常向真言宗布教所祈求平安。相傳患病的信眾來到院內刻有光明真言的石碑前，由住持或布教師引領，一面誦念弘法大師的法號，一面環繞石碑，走完一百零八圈。據說連久治不癒的病症也能因此消除，石碑遂有治病的傳說。這是移民聚落的宗教信仰，並非經證實的療效。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・吉安慶修院（宗教百景）",
+      "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=61"
+    },
+    {
+      "name": "花蓮縣文化局・地方文史工作者訪談",
+      "url": "https://document.hccc.gov.tw/ebook/2019_local/files/assets/common/downloads/publication.pdf#page=27"
+    },
+    {
+      "name": "內政部臺灣宗教文化資產・吉安慶修院",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=92"
+    }
+  ]
 }
 ];
