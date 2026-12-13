@@ -7686,5 +7686,29 @@ window.ATLAS_EVENTS = [
         "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=92"
       }
     ]
-  }
+  },
+{
+  "id": "keelung-xinfeng-black-earth-god-dream",
+  "title": "新豐街福德宮・黑面土地公託夢返廟",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "基隆市",
+  "place": "中正區・新豐街福德宮",
+  "lat": 25.135,
+  "lng": 121.787,
+  "precision": "中選會公開廟址及同街廓公開門牌地理資料推定之概略位置，非廟宇精確座標",
+  "summary": "黑面土地公相傳託夢指引信眾尋回失落神像，另有香客循夢前來認神。",
+  "body": "據基隆市政府刊載的地方信仰傳說，新豐街福德宮的黑面土地公早年因求財靈驗而聞名，竟有求明牌的信徒將神像偷走。相傳後來有人夢見土地公表示希望返回原廟，並在夢中告知神像所在之處，信眾循線尋得神像，重新迎回廟中奉祀。另有一位陌生香客也說曾受神明託夢指引，來到福德宮後認出夢中所見的黑面神像，留下兩段託夢顯靈的故事。",
+  "sources": [
+    {
+      "name": "基隆市政府・魅力基隆：妙問廟答系列3",
+      "url": "https://www.klcg.gov.tw/wSite/public/Attachment/01709/f1753690048689.pdf#page=1"
+    },
+    {
+      "name": "中央選舉委員會・110年公投投開票所（公開廟址）",
+      "url": "https://web.cec.gov.tw/api/file/0ba1b546-01d4-47b1-85c0-d3a638da053e.pdf#page=1"
+    }
+  ]
+}
 ];
