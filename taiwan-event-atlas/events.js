@@ -8056,5 +8056,29 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=194"
     }
   ]
+},
+{
+  "id": "yunlin-baozhu-li-statue",
+  "title": "斗六保竹李天宮・溪畔神像顯靈",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "斗六市・保竹李天宮",
+  "lat": 23.7133131,
+  "lng": 120.5158266,
+  "precision": "萬神錄公開廟宇地圖點位，非拾獲神像確切位置",
+  "summary": "相傳保竹庄民在溪畔拾得神像，因附乩顯靈而迎回奉祀。",
+  "body": "相傳清代中葉，雲林保竹庄居民在洪水退去後，於雲林溪和虎尾溪匯流之處發現一尊神像。居民在當地祭拜，據說神像竟能藉乩童傳達神意，於是將祂迎回庄內供奉，尊稱為李府元帥。此後信眾每年以擲筊選出爐主，輪流迎請神像至家中祭祀。後來地方居民集資建宮，成為今日保竹李天宮。這段拾像顯靈的故事見於廟方沿革，屬地方信仰傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・斗六保竹李天宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=290917&indexCode=Culture_Object"
+    },
+    {
+      "name": "萬神錄・保竹李天宮（座標）",
+      "url": "https://god.novice.tw/temple/%E6%96%97%E5%85%AD%E4%BF%9D%E7%AB%B9%E6%9D%8E%E5%A4%A9%E5%AE%AE%E6%9D%8E%E5%BA%9C%E5%8D%83%E6%AD%B2-%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82"
+    }
+  ]
 }
 ];
