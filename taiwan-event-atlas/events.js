@@ -8132,5 +8132,29 @@ window.ATLAS_EVENTS = [
       "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376550000a_000275"
     }
   ]
+},
+{
+  "id": "hualien-guoqing-fude-standing-moonblocks",
+  "title": "花蓮國慶里福德宮・雙筊立地不倒",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "花蓮市・國慶里福德宮",
+  "lat": 24.001327,
+  "lng": 121.590241,
+  "precision": "國家文化記憶庫所載廟址座標",
+  "summary": "相傳信徒擲筊後兩枚筊杯直立數日，地方遂立神像紀念。",
+  "body": "花蓮國慶里福德宮原以樹下石頭為伯公，後由居民集資建廟，將原石雕成神像。相傳有一名信徒到廟中擲筊問神，兩枚筊杯落地後竟直立不倒，而且據說維持了好幾天。地方人士將此事視為伯公顯靈，特地在廟前設置一尊土地公像紀念。這段故事至今仍是當地信仰傳奇，客家文化資產數位網的田野調查亦有記載，但未載明神蹟發生的確切日期。",
+  "sources": [
+    {
+      "name": "客家文化資產數位網・食福相聚（2025）",
+      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2583&MenuID=1&Rank=&SubID=29&pageNums=1"
+    },
+    {
+      "name": "國家文化記憶庫・國慶里福德宮（座標）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=264835&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
