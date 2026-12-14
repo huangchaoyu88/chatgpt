@@ -7946,5 +7946,33 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/三塊厝靈安宮-新竹市香山區"
     }
   ]
+},
+{
+  "id": "hsinchu-shengniang-spirit",
+  "title": "三塊厝聖娘廟・冤魂受香火",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "香山區・樹下里聖娘廟",
+  "lat": 24.7994575,
+  "lng": 120.9343425,
+  "precision": "樹下里區域示意（以同里三塊厝靈安宮公開點位參照，非聖娘廟址）",
+  "summary": "相傳王爺收服擾民冤魂，讓她接受村民祭祀，成為聖娘。",
+  "body": "據香山地方文史記載，相傳樹下社區昔有一名婢女含冤而亡，死後魂魄仍在地方出沒，村民受到驚擾，遂向靈安宮王爺求助。王爺藉乩童收服冤魂，讓她選擇受罰或接受世人祭祀。婢女選擇接受香火，從此被奉為聖娘，村民也將她視為協助王爺護佑地方的神靈。此為聖娘廟起源的一種民間傳說，新竹市志另載不同的身世版本。",
+  "sources": [
+    {
+      "name": "青草湖社區大學・宋素惠〈緝鬼成神王爺公〉",
+      "url": "https://www.greenpinecollege.tw/gppot/articles/2015000025.pdf"
+    },
+    {
+      "name": "國家文化記憶庫・新竹市志聖娘廟",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=170204&indexCode=Culture_Object"
+    },
+    {
+      "name": "萬神錄・三塊厝靈安宮公開點位",
+      "url": "https://god.novice.tw/temple/三塊厝靈安宮-新竹市香山區"
+    }
+  ]
 }
 ];
