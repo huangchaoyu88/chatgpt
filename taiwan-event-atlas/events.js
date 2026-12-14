@@ -7894,5 +7894,33 @@ window.ATLAS_EVENTS = [
         "url": "https://gist.github.com/ronnywang/aa8011b9bd09d18faae398ef55991ee3"
       }
     ]
-  }
+  },
+{
+  "id": "chiayi-xingtian-deniangma",
+  "title": "嘉義興天宮・德娘媽神示塑像",
+  "category": "religion",
+  "date": null,
+  "year": 1991,
+  "city": "嘉義市",
+  "place": "西區・頭港里興天宮",
+  "lat": 23.46818,
+  "lng": 120.405701,
+  "precision": "頭港里區域示意（同里真武宮公開點位作區域參照，非興天宮廟址）",
+  "summary": "相傳許世賢獲封德娘媽，信徒依神示雕塑古裝與現代服飾神像。",
+  "body": "據嘉義市文獻及地方文史訪察，相傳一九九一年，頭港里興天宮的關聖帝君降乩，宣示已故市長許世賢獲封德娘媽。信眾起初將信將疑，便以擲筊請示，據說連得七次聖筊，於是依神示雕塑古裝神像供奉。翌年又傳出德娘媽希望以現代衣著親近民眾的神示，信徒遂另塑一尊穿套裝的神像。兩種造型並存，成為當地特殊的信仰傳說。",
+  "sources": [
+    {
+      "name": "嘉義市文獻第19期・德娘媽的故事與傳說",
+      "url": "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1463695968323&format=pdf&xmlId=1849500#page=59"
+    },
+    {
+      "name": "嘉義市社區大學文化資產社訪察・PeoPo",
+      "url": "https://www.peopo.org/news/3233"
+    },
+    {
+      "name": "台灣宗教場所資料站・頭港里區域參照",
+      "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/fe839b45-641a-4885-8aae-e878ca9d7735/index.html"
+    }
+  ]
+}
 ];
