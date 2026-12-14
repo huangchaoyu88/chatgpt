@@ -7996,5 +7996,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=286"
     }
   ]
+},
+{
+  "id": "taipei-zhishanyan-huiji-insects",
+  "title": "芝山岩惠濟宮・聖王除蟲託夢",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺北市",
+  "place": "士林區・芝山岩惠濟宮",
+  "lat": 25.10317,
+  "lng": 121.53078,
+  "precision": "內政部宗教文化資產公開廟址座標",
+  "summary": "相傳開漳聖王消除田間蟲害，並託夢黃家獻地建廟。",
+  "body": "相傳清代漳州移民黃澄清來到八芝蘭，投靠親族黃善，並將帶來的開漳聖王香火袋安奉於黃家廳堂。當地田地遭遇蟲害，據說聖王顯靈，使黃家及附近農田的蟲害消退，神威因而逐漸為地方居民所知。後來聖王又以夢境指示黃家，黃家遂遷離原先居住的圓山仔，獻出山上土地建廟奉祀。這是芝山岩惠濟宮建廟起源的其中一種民間傳說。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化資產・芝山岩惠濟宮",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/cultural/3_0011.aspx?i=73"
+    }
+  ]
 }
 ];
