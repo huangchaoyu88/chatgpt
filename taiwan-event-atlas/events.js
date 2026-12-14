@@ -7976,5 +7976,25 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/三塊厝靈安宮-新竹市香山區"
     }
   ]
+},
+{
+  "id": "hsinchu-xiangshan-mazu-sculptor",
+  "title": "香山天后宮・媽祖託夢雕像",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "香山區・香山天后宮",
+  "lat": 24.76933,
+  "lng": 120.91456,
+  "precision": "內政部宗教文化資產公開廟址座標",
+  "summary": "相傳雕塑師傅患病，受媽祖夢中指示雕造神像，完工後病癒。",
+  "body": "相傳戰後新竹香山有一位雕塑師傅，身體不適，尋求治療卻未能改善。後來媽祖在夢中指示他為自己雕造神像，師傅依照夢中指示完成金身，據說病痛也隨之消退。這尊神像便是香山天后宮供奉的鎮殿媽祖，採用軟身造像形式，與交椅相連的案桌亦是其特色。內政部宗教文化資產資料記載了這段託夢故事，但病癒與神示之間的關係屬信仰傳說。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化資產・香山天后宮",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=286"
+    }
+  ]
 }
 ];
