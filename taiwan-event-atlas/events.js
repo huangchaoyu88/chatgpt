@@ -8036,5 +8036,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=41"
     }
   ]
+},
+{
+  "id": "kaohsiung-aliguan-taizu-rain-song",
+  "title": "甲仙阿里關・太祖歌聲祈雨",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "甲仙區・阿里關太祖祭典",
+  "lat": 23.11606,
+  "lng": 120.62259,
+  "precision": "內政部宗教文化資產祭典地點，非神話事件確切位置",
+  "summary": "相傳太祖以歌聲向天祈雨，帶領族人度過七年飢荒。",
+  "body": "相傳平埔族人的祖先自海外來到臺灣，定居不久便遇上連續七年的乾旱與飢荒。太祖為了帶領子民度過困境，率領族人向天祈求雨水，並唱出哀傷的歌謠。據說上天受到歌聲感動，終於降下甘霖，使族人得以度過難關。這段故事流傳於臺南與高雄沿山聚落，甲仙阿里關亦有此說，屬太祖信仰的民間傳說，並非可確定年代的歷史事件。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化資產・大武壠阿里關太祖祭典",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=194"
+    }
+  ]
 }
 ];
