@@ -8104,5 +8104,33 @@ window.ATLAS_EVENTS = [
       "url": "https://folk.tw/temples/moi_5883_%E9%A0%86%E5%A4%A9%E5%BA%9C/"
     }
   ]
+},
+{
+  "id": "hualien-guangfu-baoan-bamboo-basket",
+  "title": "光復保安寺・白髮老翁贈銅佛",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "光復鄉・保安寺",
+  "lat": 23.67243,
+  "lng": 121.43527,
+  "precision": "交通部觀光多媒體開放資料寺址座標，非老翁出現的確切位置",
+  "summary": "相傳白髮老人留下兩尊佛像，分別成為光復與瑞穗寺院的信仰源起。",
+  "body": "相傳清代末年，馬太鞍社通事黃連勝家門前來了一位白髮老人，留下竹籠便離去。過了幾天，黃連勝見無人領取，打開竹籠，才知道裡面藏著兩尊銅鑄佛像，並附有分別供奉於馬太鞍與打馬煙的指示。他依言留下其中一尊，將另一尊送往瑞穗。居民認為老人可能是佛祖化身，後來在茅舍供奉佛像，逐漸發展為保安寺。這是寺院流傳的創建神話，年代另有異說。",
+  "sources": [
+    {
+      "name": "內政部・全國寺院宮廟基本資料調查表",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/21.%E8%8A%B1%E8%93%AE%E7%B8%A3.pdf#page=110"
+    },
+    {
+      "name": "東華大學・後山文薈學術研討會論文",
+      "url": "https://chinese.ndhu.edu.tw/var/file/56/1056/img/2589/529984399.pdf#page=14"
+    },
+    {
+      "name": "交通部觀光多媒體開放資料・保安寺",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376550000a_000275"
+    }
+  ]
 }
 ];
