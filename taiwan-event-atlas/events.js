@@ -8016,5 +8016,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/cultural/3_0011.aspx?i=73"
     }
   ]
+},
+{
+  "id": "taichung-wanhe-opera-palanquin",
+  "title": "南屯萬和宮・神轎沉重與字姓戲",
+  "category": "religion",
+  "date": null,
+  "year": 1824,
+  "city": "臺中市",
+  "place": "南屯區・萬和宮",
+  "lat": 24.137806,
+  "lng": 120.639278,
+  "precision": "現存萬和宮位置（臺中市政府景點GPS）",
+  "summary": "相傳老二媽神轎無法入廟，信眾奉神示輪流演戲酬神。",
+  "body": "相傳清道光四年，旱溪媽祖巡遊至南屯，萬和宮老二媽回廟時，抬轎信眾忽覺神轎沉重，無法將其迎入殿內。眾人不明原因，遂向神明擲筊請示，據說得到應由各姓氏邀請戲班演戲酬神的指示。此後地方宗族輪流出資演戲，形成每年農曆三月起的字姓戲習俗，並以張姓開場、林姓收尾。這段神轎異常沉重的故事，是地方解釋字姓戲由來的信仰傳說。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・臺中萬和宮老二媽西屯省親遶境",
+      "url": "https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=41"
+    }
+  ]
 }
 ];
