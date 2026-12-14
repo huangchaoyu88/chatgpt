@@ -7922,5 +7922,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/fe839b45-641a-4885-8aae-e878ca9d7735/index.html"
     }
   ]
+},
+{
+  "id": "hsinchu-lingan-zhou-statue-return",
+  "title": "三塊厝靈安宮・周王爺失像復返",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "香山區・三塊厝靈安宮",
+  "lat": 24.7994575,
+  "lng": 120.9343425,
+  "precision": "萬神錄所載公開廟宇地圖點位，非神像尋回地",
+  "summary": "相傳周王爺神像失竊後，重雕屢遇異象，村民終於尋回原像。",
+  "body": "據香山地方文史記載，相傳民國四十二年前後，三塊厝靈安宮的周王爺神像失竊。村民委託匠師另雕神像，卻屢遇鋸子斷裂，令匠師感到蹊蹺。後來一名陳姓村民前往買豬，在屋外點煙時火苗接連熄滅，入屋後竟認出失蹤的王爺神像。賣豬人表示神像購自舊貨商，得知來歷後便予以歸還。村民迎回神像並增設神龕保護，此為地方信仰傳說。",
+  "sources": [
+    {
+      "name": "青草湖社區大學・宋素惠〈緝鬼成神王爺公〉",
+      "url": "https://www.greenpinecollege.tw/gppot/articles/2015000025.pdf"
+    },
+    {
+      "name": "萬神錄・三塊厝靈安宮公開點位",
+      "url": "https://god.novice.tw/temple/三塊厝靈安宮-新竹市香山區"
+    }
+  ]
 }
 ];
