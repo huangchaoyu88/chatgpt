@@ -8080,5 +8080,29 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/%E6%96%97%E5%85%AD%E4%BF%9D%E7%AB%B9%E6%9D%8E%E5%A4%A9%E5%AE%AE%E6%9D%8E%E5%BA%9C%E5%8D%83%E6%AD%B2-%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82"
     }
   ]
+},
+{
+  "id": "yunlin-lincu-shuntian-cloth-bridge",
+  "title": "四湖林厝寮順天府・王爺布橋渡溪",
+  "category": "religion",
+  "date": null,
+  "year": 1890,
+  "city": "雲林縣",
+  "place": "四湖鄉・林厝寮順天府",
+  "lat": 23.672331,
+  "lng": 120.1791,
+  "precision": "神酷公開廟址座標，傳說渡溪地點在彰化路上厝一帶",
+  "summary": "相傳李府千歲指示以布作橋，使受困的巡狩隊伍渡溪。",
+  "body": "相傳清光緒十六年，雲林林厝寮順天府奉祀的李府千歲北上巡狩，隊伍行至彰化路上厝一帶，遇上滂沱大雨，溪水暴漲，隨行的陣頭與香丁無法繼續前進，也難以折返。據廟方沿革記載，李府千歲在此時指示眾人用布充作橋梁，隊伍竟得以抵達對岸。這段渡溪神蹟成為順天府流傳的王爺靈驗故事，屬宗教傳說，並非經證實的渡河方法。",
+  "sources": [
+    {
+      "name": "臺灣宗教與民俗文化平臺・林厝寮順天府",
+      "url": "https://trfc.tw/temple/TWN007475"
+    },
+    {
+      "name": "神酷・順天府（座標）",
+      "url": "https://folk.tw/temples/moi_5883_%E9%A0%86%E5%A4%A9%E5%BA%9C/"
+    }
+  ]
 }
 ];
