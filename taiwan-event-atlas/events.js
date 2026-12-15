@@ -8212,5 +8212,33 @@ window.ATLAS_EVENTS = [
         "url": "https://mapcarta.com/zt/24965186"
       }
     ]
-  }
+  },
+{
+  "id": "lanyu-five-caves-anito-fire",
+  "title": "蘭嶼五孔洞・鬼靈授火神話",
+  "category": "folklore",
+  "date": null,
+  "year": null,
+  "city": "臺東縣",
+  "place": "蘭嶼鄉・朗島村五孔洞",
+  "lat": 22.081863,
+  "lng": 121.512885,
+  "precision": "政府公開報告所列五孔洞地景座標，非神話事件精確位置",
+  "summary": "達悟族取火神話中，兄弟向五孔洞鬼靈學習用火，將火種帶回部落。",
+  "body": "達悟族取火神話相傳，紅頭部落祖先派兩名孫子外出覓食，兄弟空手而回途中發現五孔洞有亮光，遇見持火捕蟹的女鬼。她引導兩人向洞中的祖父請教，鬼靈老人教他們用火照明與煮食，並展示各種生活技藝。兄弟借來的火種途中熄滅，只好折返求教，學會以乾枝維持火焰，終於將火帶回部落煮食。這則神話另有不同版本。",
+  "sources": [
+    {
+      "name": "何敬堯・阿尼度—五孔洞（田野探訪及著作索引）",
+      "url": "https://yokaiwalk.blogspot.com/2023/06/blog-post_76.html"
+    },
+    {
+      "name": "五孔洞神話・引述余光弘《臺灣原住民史—雅美族史篇》",
+      "url": "https://zh.wikipedia.org/wiki/五孔洞神話"
+    },
+    {
+      "name": "澎湖縣政府公開報告・五孔洞座標",
+      "url": "https://www.penghu.gov.tw/uploaddowndoc?file=report%2F202509190851032.pdf&filedisplay=3270308_0023451_114E1003167-01.pdf&flag=doc#page=6"
+    }
+  ]
+}
 ];
