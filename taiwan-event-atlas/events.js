@@ -8518,5 +8518,29 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=58"
     }
   ]
+},
+{
+  "id": "nantou-zinan-jiaqing-crossing",
+  "title": "竹山紫南宮・土地公助嘉慶君渡溪",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "南投縣",
+  "place": "竹山鎮・紫南宮",
+  "lat": 23.8171664,
+  "lng": 120.7226577,
+  "precision": "沿用紫南宮公開廟址景點座標，非傳說渡溪位置",
+  "summary": "相傳嘉慶君受土地公庇佑渡過濁水溪，土地公因而受封戴官帽。",
+  "body": "相傳嘉慶君遊臺時來到南投竹山社寮，欲渡濁水溪，卻因溪水阻隔而無法成行，於是向當地土地公求助。據內政部宗教文化地圖所載的地方傳說，嘉慶君在神明庇佑下順利渡溪，後由鹿港出海。為感念土地公相助，傳說中土地公因此受封，得以頭戴官帽，並有文武將隨侍。這則故事解釋了地方神像的特殊裝束，屬嘉慶君遊臺的民間傳說，並非皇帝來臺的史實。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・竹山社寮紫南宮吃丁酒．借金",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Landscape/1_0011.aspx?i=52"
+    },
+    {
+      "name": "臺灣蹓蹓・廟址座標",
+      "url": "https://www.taiwan66.com.tw/panoramas/detail/712"
+    }
+  ]
 }
 ];
