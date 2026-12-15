@@ -8466,5 +8466,33 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E5%8D%97%E6%8A%95%E7%B8%A3/d69a5d5a-edf2-4832-be36-13ebeb796753/index.html"
       }
     ]
-  }
+  },
+{
+  "id": "chiayi-beimenkou-xiantian-white-king",
+  "title": "北門口先天宮・白千歲夜間顯相",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義市",
+  "place": "東區・北門口先天宮",
+  "lat": 23.4857118,
+  "lng": 120.4528929,
+  "precision": "萬神錄公開廟址點位，非傳說顯相地點",
+  "summary": "相傳吳姓商人見白千歲顯相，迎神返回諸羅奉祀，後發展為北門口先天宮。",
+  "body": "相傳清代有位吳姓商人，經常往來福建泉州與漳州經商。某個秋夜，他見到白千歲顯現神異景象，傳達赴臺護民之意。次日他前往泉州富美宮上香，向廟方說明所見，獲同意後迎請白千歲神像返回諸羅奉祀。香火歷經數次遷移，後來信眾又奉神示籌建廟宇，於一九七五年落成安座，成為今日北門口先天宮。此為廟方記載的宗教傳說。",
+  "sources": [
+    {
+      "name": "臺灣宗教與民俗文化平臺・北門口先天宮沿革",
+      "url": "https://trfc.tw/temple/TWN013671"
+    },
+    {
+      "name": "北門口先天宮・廟方沿革",
+      "url": "https://sites.google.com/site/chiayixiantiangong/王爺信仰/嘉義市北門口先天宮沿革"
+    },
+    {
+      "name": "萬神錄・公開廟址座標",
+      "url": "https://god.novice.tw/temple/嘉義市北門口先天宮五年千歲廟-嘉義市東區"
+    }
+  ]
+}
 ];
