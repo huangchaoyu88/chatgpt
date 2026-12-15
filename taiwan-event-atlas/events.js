@@ -8264,5 +8264,29 @@ window.ATLAS_EVENTS = [
         "url": "https://vrbyby.com.tw/tw/scenery_view.php?serno=429&tbname=scenerys"
       }
     ]
+  },
+  {
+    "id": "penghu-dingwan-kaidi-black-stone",
+    "title": "鼎灣開帝殿・黑石仙足鎮井",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "澎湖縣",
+    "place": "湖西鄉・鼎灣開帝殿",
+    "lat": 23.592562,
+    "lng": 119.617029,
+    "precision": "國家文化記憶庫廟址座標，非井中黑石精確位置",
+    "summary": "相傳開天仙帝指引村民尋得帶有足印的黑石，安置井中鎮煞。",
+    "body": "澎湖鼎灣村相傳曾流行怪病，居民求助開帝殿的開天仙帝。神明降乩指引眾人到太武山尋找黑石，須經三次聖筊允許才能取回。村民果然找到一塊帶有足印的石頭，足印大小與廟中神像相近，便依神示將石頭置於井內封存。據說此後村民病況逐漸好轉。後人為尋訪黑石而開挖井址，周圍低地後來形成八卦池。這是地方耆老講述的信仰傳說，並非醫療證據。",
+    "sources": [
+      {
+        "name": "交通部觀光署・湖西鼎灣四眼井與八卦池調查",
+        "url": "https://admin.taiwan.net.tw/fapi/AttFile?id=12463&type=AttFile#page=43"
+      },
+      {
+        "name": "國家文化記憶庫・鼎灣開帝殿與神農信仰",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=508525&indexCode=Culture_Place"
+      }
+    ]
   }
 ];
