@@ -8288,5 +8288,33 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=508525&indexCode=Culture_Place"
       }
     ]
+  },
+  {
+    "id": "chiayi-zhuqi-zhenwu-broken-foot",
+    "title": "竹崎真武廟・帝爺公代乩童斷腳",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "竹崎鄉・真武廟",
+    "lat": 23.5049724,
+    "lng": 120.6084832,
+    "precision": "國家文化記憶庫採錄地點，非石獅精確位置",
+    "summary": "相傳三帝爺公收妖時為救乩童而代受腳傷，神像亦留下斷裂痕跡。",
+    "body": "嘉義竹崎真武廟相傳，三帝爺公曾藉乩童之身收伏妖邪，過程中卻意外使乩童面臨斷腳之厄。據地方文史工作者簡茂宏講述，帝爺公為了救護乩童，便代替他承受腳部斷裂的傷害，廟內神像的腳部也因此被附會有斷裂痕跡。故事並與祭祀不供豆類的習俗相連，成為地方解釋神像異狀及祭祀禁忌的信仰傳說，並非經證實的神蹟。",
+    "sources": [
+      {
+        "name": "國立臺南生活美學館・竹崎真武廟帝爺公神蹟",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=568524&indexCode=Culture_Media"
+      },
+      {
+        "name": "南臺灣民間文學影像採集・簡茂宏口述",
+        "url": "https://www.youtube.com/watch?v=oYaq90Xwm-E"
+      },
+      {
+        "name": "國立臺南生活美學館・簡茂宏口述（2020）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=568521&indexCode=Culture_Media"
+      }
+    ]
   }
 ];
