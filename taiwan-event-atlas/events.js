@@ -8156,5 +8156,33 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=264835&indexCode=Culture_Place"
     }
   ]
-}
+},
+  {
+    "id": "hualien-guangfu-renshou-snake-messenger",
+    "title": "光復仁壽宮・錦蛇三返成使者",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "花蓮縣",
+    "place": "光復鄉・大全村仁壽宮",
+    "lat": 23.6157665252686,
+    "lng": 121.428199768066,
+    "precision": "神酷所載登記廟址座標，其他文史地圖點位有差異",
+    "summary": "相傳錦蛇屢次放生仍返回廟中，經神示成為玄壇元帥的使者。",
+    "body": "相傳花蓮光復仁壽宮建成之初，信徒發現供桌底下藏著一條小錦蛇，便將牠送往山野放生。不料蛇又回到廟中，即使改在較遠的地方放走，仍然折返。廟方多次遇到此事，遂請示神明，據說玄壇元帥降乩表示錦蛇是自己的部將。信徒於是安置蛇隻，尊稱使者公，平日以雞蛋餵養，並形成蛇廟的地方信仰。這是仁壽宮流傳的宗教傳說。",
+    "sources": [
+      {
+        "name": "國立臺東生活美學館・國家文化記憶庫：仁壽宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=273297&indexCode=Culture_Object"
+      },
+      {
+        "name": "中華道教總會・花蓮仁壽宮",
+        "url": "https://chinesetaoism.taoservice.org/main.php/a?page=news&serno=1779"
+      },
+      {
+        "name": "神酷・仁壽宮廟址座標",
+        "url": "https://folk.tw/temples/moi_1429_%E4%BB%81%E5%A3%BD%E5%AE%AE/"
+      }
+    ]
+  }
 ];
