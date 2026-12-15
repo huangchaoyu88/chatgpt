@@ -8316,5 +8316,33 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=568521&indexCode=Culture_Media"
       }
     ]
-  }
+  },
+{
+  "id": "chiayi-dalin-anxia-shengwang",
+  "title": "大林安霞宮・開漳聖王顯靈建廟",
+  "category": "religion",
+  "date": null,
+  "year": 1865,
+  "city": "嘉義縣",
+  "place": "大林鎮・安霞宮",
+  "lat": 23.6031276,
+  "lng": 120.4548289,
+  "precision": "萬神錄所列公開廟址地圖點位，非神蹟精確位置",
+  "summary": "相傳陳姓長者迎請開漳聖王護佑鄉民，靈驗傳聞促成安霞宮建立。",
+  "body": "相傳清同治四年，嘉義大林一帶久旱又逢疫病，居民惶恐不安。中林部落一位陳姓長者從福建漳州迎來開漳聖王，供鄉民祈求平安。據廟史記載，信眾認為祈求屢有感應，疫病平息後更加敬奉聖王。兩年後地方士紳倡議募款建廟，得到鄉民及大業戶支持，至同治七年落成，成為今日安霞宮。這是地方建廟信仰傳說，並非神力治病的證據。",
+  "sources": [
+    {
+      "name": "臺灣宗教與民俗文化平臺・安霞宮",
+      "url": "https://trfc.tw/temple/TWN009955"
+    },
+    {
+      "name": "南華大學學位論文・大林宗教民俗調查",
+      "url": "https://nhuir.nhu.edu.tw/retrieve/9786/PG88CA0263.pdf#page=19"
+    },
+    {
+      "name": "萬神錄・安霞宮地圖點位",
+      "url": "https://god.novice.tw/temple/大林安霞宮-嘉義縣大林鎮"
+    }
+  ]
+}
 ];
