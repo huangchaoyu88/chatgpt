@@ -8494,5 +8494,29 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/嘉義市北門口先天宮五年千歲廟-嘉義市東區"
     }
   ]
+},
+{
+  "id": "chiayi-city-god-ito-dream",
+  "title": "嘉義城隍廟・日本市尹夢見范謝將軍",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義市",
+  "place": "東區・嘉義城隍廟",
+  "lat": 23.478389,
+  "lng": 120.454,
+  "precision": "嘉義城隍廟公開座標，非歷史祭壇確切位置",
+  "summary": "相傳日本市尹伊藤英三身體不適時夢見范謝將軍，廟務人士勸其祭拜城隍求平安。",
+  "body": "日治時期，嘉義市尹伊藤英三初到嘉義後曾感到身體不適。據賴彰能口述，一夜他夢見兩名身形一高一矮、穿著中國古代服飾的人在旁環視。醒後，他將夢境告訴掌理城隍廟務的賴時輝，賴氏辨認兩人應是城隍駕前的范、謝將軍。考量日本官員對臺灣民間信仰的態度，賴氏以地方官治理陽間、城隍治理幽冥的觀念勸他前往祭拜求平安。此為地方口述信仰傳說。",
+  "sources": [
+    {
+      "name": "國家教育研究院收錄文獻・日本市尹與城隍信仰（賴彰能口述）",
+      "url": "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1463695968323&format=pdf&xmlId=1849500#page=19"
+    },
+    {
+      "name": "內政部臺灣宗教文化地圖・嘉義城隍廟",
+      "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=58"
+    }
+  ]
 }
 ];
