@@ -8240,5 +8240,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.penghu.gov.tw/uploaddowndoc?file=report%2F202509190851032.pdf&filedisplay=3270308_0023451_114E1003167-01.pdf&flag=doc#page=6"
     }
   ]
-}
+},
+  {
+    "id": "penghu-xiaomen-whale-cave-legend",
+    "title": "小門鯨魚洞・天鯨交戰傳說",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "澎湖縣",
+    "place": "西嶼鄉・小門嶼鯨魚洞",
+    "lat": 23.6546419,
+    "lng": 119.51914251,
+    "precision": "全國廟宇網公開景點座標，非傳說事件精確位置",
+    "summary": "相傳鯨魚不捨海底故居，在島嶼浮出時留下岩洞。",
+    "body": "澎湖小門嶼有一則鯨魚洞的地景傳說。相傳遠古時島嶼尚在海底，成群鯨魚聚集於奇特岩層間築巢。後來地層變動，島嶼逐漸露出海面，鯨群紛紛破壞原有巢穴。其中一隻鯨魚據說因捨不得離開故居，與天地變化抗爭，留下未完成的撞擊痕跡。現存洞穴及附近破損岩洞，便被附會為這場奇遇的遺跡。此為觀光資源調查報告記載的傳奇，並非地質成因。",
+    "sources": [
+      {
+        "name": "澎湖國家風景區生態旅遊資源調查規劃報告・鯨魚洞",
+        "url": "https://webpac.tad.gov.tw/ebook/A20010648.pdf#page=207"
+      },
+      {
+        "name": "全國廟宇網・鯨魚洞景點座標",
+        "url": "https://vrbyby.com.tw/tw/scenery_view.php?serno=429&tbname=scenerys"
+      }
+    ]
+  }
 ];
