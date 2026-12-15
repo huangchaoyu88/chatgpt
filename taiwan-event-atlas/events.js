@@ -1801,8 +1801,14 @@ window.ATLAS_EVENTS = [
         "name": "內政部臺灣宗教百景・新竹竹蓮寺",
         "url": "https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=30"
       },
-      {"name":"陽明交通大學客家文化學院・從新竹市竹蓮寺看竹蓮市場的演變","url":"https://hakka.nycu.edu.tw/uploads/R2_site_files/files/archive/52_5da01689.pdf#page=4"},
-      {"name":"國家文化記憶庫・新竹市志竹蓮寺","url":"https://tcmb.culture.tw/zh-tw/detail?id=170166&indexCode=Culture_Object"}
+      {
+        "name": "陽明交通大學客家文化學院・從新竹市竹蓮寺看竹蓮市場的演變",
+        "url": "https://hakka.nycu.edu.tw/uploads/R2_site_files/files/archive/52_5da01689.pdf#page=4"
+      },
+      {
+        "name": "國家文化記憶庫・新竹市志竹蓮寺",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=170166&indexCode=Culture_Object"
+      }
     ]
   },
   {
@@ -7901,266 +7907,266 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "chiayi-xingtian-deniangma",
-  "title": "嘉義興天宮・德娘媽神示塑像",
-  "category": "religion",
-  "date": null,
-  "year": 1991,
-  "city": "嘉義市",
-  "place": "西區・頭港里興天宮",
-  "lat": 23.46818,
-  "lng": 120.405701,
-  "precision": "頭港里區域示意（同里真武宮公開點位作區域參照，非興天宮廟址）",
-  "summary": "相傳許世賢獲封德娘媽，信徒依神示雕塑古裝與現代服飾神像。",
-  "body": "據嘉義市文獻及地方文史訪察，相傳一九九一年，頭港里興天宮的關聖帝君降乩，宣示已故市長許世賢獲封德娘媽。信眾起初將信將疑，便以擲筊請示，據說連得七次聖筊，於是依神示雕塑古裝神像供奉。翌年又傳出德娘媽希望以現代衣著親近民眾的神示，信徒遂另塑一尊穿套裝的神像。兩種造型並存，成為當地特殊的信仰傳說。",
-  "sources": [
-    {
-      "name": "嘉義市文獻第19期・德娘媽的故事與傳說",
-      "url": "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1463695968323&format=pdf&xmlId=1849500#page=59"
-    },
-    {
-      "name": "嘉義市社區大學文化資產社訪察・PeoPo",
-      "url": "https://www.peopo.org/news/3233"
-    },
-    {
-      "name": "台灣宗教場所資料站・頭港里區域參照",
-      "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/fe839b45-641a-4885-8aae-e878ca9d7735/index.html"
-    }
-  ]
-},
-{
-  "id": "hsinchu-lingan-zhou-statue-return",
-  "title": "三塊厝靈安宮・周王爺失像復返",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "新竹市",
-  "place": "香山區・三塊厝靈安宮",
-  "lat": 24.7994575,
-  "lng": 120.9343425,
-  "precision": "萬神錄所載公開廟宇地圖點位，非神像尋回地",
-  "summary": "相傳周王爺神像失竊後，重雕屢遇異象，村民終於尋回原像。",
-  "body": "據香山地方文史記載，相傳民國四十二年前後，三塊厝靈安宮的周王爺神像失竊。村民委託匠師另雕神像，卻屢遇鋸子斷裂，令匠師感到蹊蹺。後來一名陳姓村民前往買豬，在屋外點煙時火苗接連熄滅，入屋後竟認出失蹤的王爺神像。賣豬人表示神像購自舊貨商，得知來歷後便予以歸還。村民迎回神像並增設神龕保護，此為地方信仰傳說。",
-  "sources": [
-    {
-      "name": "青草湖社區大學・宋素惠〈緝鬼成神王爺公〉",
-      "url": "https://www.greenpinecollege.tw/gppot/articles/2015000025.pdf"
-    },
-    {
-      "name": "萬神錄・三塊厝靈安宮公開點位",
-      "url": "https://god.novice.tw/temple/三塊厝靈安宮-新竹市香山區"
-    }
-  ]
-},
-{
-  "id": "hsinchu-shengniang-spirit",
-  "title": "三塊厝聖娘廟・冤魂受香火",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "新竹市",
-  "place": "香山區・樹下里聖娘廟",
-  "lat": 24.7994575,
-  "lng": 120.9343425,
-  "precision": "樹下里區域示意（以同里三塊厝靈安宮公開點位參照，非聖娘廟址）",
-  "summary": "相傳王爺收服擾民冤魂，讓她接受村民祭祀，成為聖娘。",
-  "body": "據香山地方文史記載，相傳樹下社區昔有一名婢女含冤而亡，死後魂魄仍在地方出沒，村民受到驚擾，遂向靈安宮王爺求助。王爺藉乩童收服冤魂，讓她選擇受罰或接受世人祭祀。婢女選擇接受香火，從此被奉為聖娘，村民也將她視為協助王爺護佑地方的神靈。此為聖娘廟起源的一種民間傳說，新竹市志另載不同的身世版本。",
-  "sources": [
-    {
-      "name": "青草湖社區大學・宋素惠〈緝鬼成神王爺公〉",
-      "url": "https://www.greenpinecollege.tw/gppot/articles/2015000025.pdf"
-    },
-    {
-      "name": "國家文化記憶庫・新竹市志聖娘廟",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=170204&indexCode=Culture_Object"
-    },
-    {
-      "name": "萬神錄・三塊厝靈安宮公開點位",
-      "url": "https://god.novice.tw/temple/三塊厝靈安宮-新竹市香山區"
-    }
-  ]
-},
-{
-  "id": "hsinchu-xiangshan-mazu-sculptor",
-  "title": "香山天后宮・媽祖託夢雕像",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "新竹市",
-  "place": "香山區・香山天后宮",
-  "lat": 24.76933,
-  "lng": 120.91456,
-  "precision": "內政部宗教文化資產公開廟址座標",
-  "summary": "相傳雕塑師傅患病，受媽祖夢中指示雕造神像，完工後病癒。",
-  "body": "相傳戰後新竹香山有一位雕塑師傅，身體不適，尋求治療卻未能改善。後來媽祖在夢中指示他為自己雕造神像，師傅依照夢中指示完成金身，據說病痛也隨之消退。這尊神像便是香山天后宮供奉的鎮殿媽祖，採用軟身造像形式，與交椅相連的案桌亦是其特色。內政部宗教文化資產資料記載了這段託夢故事，但病癒與神示之間的關係屬信仰傳說。",
-  "sources": [
-    {
-      "name": "內政部臺灣宗教文化資產・香山天后宮",
-      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=286"
-    }
-  ]
-},
-{
-  "id": "taipei-zhishanyan-huiji-insects",
-  "title": "芝山岩惠濟宮・聖王除蟲託夢",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "臺北市",
-  "place": "士林區・芝山岩惠濟宮",
-  "lat": 25.10317,
-  "lng": 121.53078,
-  "precision": "內政部宗教文化資產公開廟址座標",
-  "summary": "相傳開漳聖王消除田間蟲害，並託夢黃家獻地建廟。",
-  "body": "相傳清代漳州移民黃澄清來到八芝蘭，投靠親族黃善，並將帶來的開漳聖王香火袋安奉於黃家廳堂。當地田地遭遇蟲害，據說聖王顯靈，使黃家及附近農田的蟲害消退，神威因而逐漸為地方居民所知。後來聖王又以夢境指示黃家，黃家遂遷離原先居住的圓山仔，獻出山上土地建廟奉祀。這是芝山岩惠濟宮建廟起源的其中一種民間傳說。",
-  "sources": [
-    {
-      "name": "內政部臺灣宗教文化資產・芝山岩惠濟宮",
-      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/cultural/3_0011.aspx?i=73"
-    }
-  ]
-},
-{
-  "id": "taichung-wanhe-opera-palanquin",
-  "title": "南屯萬和宮・神轎沉重與字姓戲",
-  "category": "religion",
-  "date": null,
-  "year": 1824,
-  "city": "臺中市",
-  "place": "南屯區・萬和宮",
-  "lat": 24.137806,
-  "lng": 120.639278,
-  "precision": "現存萬和宮位置（臺中市政府景點GPS）",
-  "summary": "相傳老二媽神轎無法入廟，信眾奉神示輪流演戲酬神。",
-  "body": "相傳清道光四年，旱溪媽祖巡遊至南屯，萬和宮老二媽回廟時，抬轎信眾忽覺神轎沉重，無法將其迎入殿內。眾人不明原因，遂向神明擲筊請示，據說得到應由各姓氏邀請戲班演戲酬神的指示。此後地方宗族輪流出資演戲，形成每年農曆三月起的字姓戲習俗，並以張姓開場、林姓收尾。這段神轎異常沉重的故事，是地方解釋字姓戲由來的信仰傳說。",
-  "sources": [
-    {
-      "name": "內政部臺灣宗教文化地圖・臺中萬和宮老二媽西屯省親遶境",
-      "url": "https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=41"
-    }
-  ]
-},
-{
-  "id": "kaohsiung-aliguan-taizu-rain-song",
-  "title": "甲仙阿里關・太祖歌聲祈雨",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "高雄市",
-  "place": "甲仙區・阿里關太祖祭典",
-  "lat": 23.11606,
-  "lng": 120.62259,
-  "precision": "內政部宗教文化資產祭典地點，非神話事件確切位置",
-  "summary": "相傳太祖以歌聲向天祈雨，帶領族人度過七年飢荒。",
-  "body": "相傳平埔族人的祖先自海外來到臺灣，定居不久便遇上連續七年的乾旱與飢荒。太祖為了帶領子民度過困境，率領族人向天祈求雨水，並唱出哀傷的歌謠。據說上天受到歌聲感動，終於降下甘霖，使族人得以度過難關。這段故事流傳於臺南與高雄沿山聚落，甲仙阿里關亦有此說，屬太祖信仰的民間傳說，並非可確定年代的歷史事件。",
-  "sources": [
-    {
-      "name": "內政部臺灣宗教文化資產・大武壠阿里關太祖祭典",
-      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=194"
-    }
-  ]
-},
-{
-  "id": "yunlin-baozhu-li-statue",
-  "title": "斗六保竹李天宮・溪畔神像顯靈",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "雲林縣",
-  "place": "斗六市・保竹李天宮",
-  "lat": 23.7133131,
-  "lng": 120.5158266,
-  "precision": "萬神錄公開廟宇地圖點位，非拾獲神像確切位置",
-  "summary": "相傳保竹庄民在溪畔拾得神像，因附乩顯靈而迎回奉祀。",
-  "body": "相傳清代中葉，雲林保竹庄居民在洪水退去後，於雲林溪和虎尾溪匯流之處發現一尊神像。居民在當地祭拜，據說神像竟能藉乩童傳達神意，於是將祂迎回庄內供奉，尊稱為李府元帥。此後信眾每年以擲筊選出爐主，輪流迎請神像至家中祭祀。後來地方居民集資建宮，成為今日保竹李天宮。這段拾像顯靈的故事見於廟方沿革，屬地方信仰傳說。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・斗六保竹李天宮",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=290917&indexCode=Culture_Object"
-    },
-    {
-      "name": "萬神錄・保竹李天宮（座標）",
-      "url": "https://god.novice.tw/temple/%E6%96%97%E5%85%AD%E4%BF%9D%E7%AB%B9%E6%9D%8E%E5%A4%A9%E5%AE%AE%E6%9D%8E%E5%BA%9C%E5%8D%83%E6%AD%B2-%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82"
-    }
-  ]
-},
-{
-  "id": "yunlin-lincu-shuntian-cloth-bridge",
-  "title": "四湖林厝寮順天府・王爺布橋渡溪",
-  "category": "religion",
-  "date": null,
-  "year": 1890,
-  "city": "雲林縣",
-  "place": "四湖鄉・林厝寮順天府",
-  "lat": 23.672331,
-  "lng": 120.1791,
-  "precision": "神酷公開廟址座標，傳說渡溪地點在彰化路上厝一帶",
-  "summary": "相傳李府千歲指示以布作橋，使受困的巡狩隊伍渡溪。",
-  "body": "相傳清光緒十六年，雲林林厝寮順天府奉祀的李府千歲北上巡狩，隊伍行至彰化路上厝一帶，遇上滂沱大雨，溪水暴漲，隨行的陣頭與香丁無法繼續前進，也難以折返。據廟方沿革記載，李府千歲在此時指示眾人用布充作橋梁，隊伍竟得以抵達對岸。這段渡溪神蹟成為順天府流傳的王爺靈驗故事，屬宗教傳說，並非經證實的渡河方法。",
-  "sources": [
-    {
-      "name": "臺灣宗教與民俗文化平臺・林厝寮順天府",
-      "url": "https://trfc.tw/temple/TWN007475"
-    },
-    {
-      "name": "神酷・順天府（座標）",
-      "url": "https://folk.tw/temples/moi_5883_%E9%A0%86%E5%A4%A9%E5%BA%9C/"
-    }
-  ]
-},
-{
-  "id": "hualien-guangfu-baoan-bamboo-basket",
-  "title": "光復保安寺・白髮老翁贈銅佛",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "花蓮縣",
-  "place": "光復鄉・保安寺",
-  "lat": 23.67243,
-  "lng": 121.43527,
-  "precision": "交通部觀光多媒體開放資料寺址座標，非老翁出現的確切位置",
-  "summary": "相傳白髮老人留下兩尊佛像，分別成為光復與瑞穗寺院的信仰源起。",
-  "body": "相傳清代末年，馬太鞍社通事黃連勝家門前來了一位白髮老人，留下竹籠便離去。過了幾天，黃連勝見無人領取，打開竹籠，才知道裡面藏著兩尊銅鑄佛像，並附有分別供奉於馬太鞍與打馬煙的指示。他依言留下其中一尊，將另一尊送往瑞穗。居民認為老人可能是佛祖化身，後來在茅舍供奉佛像，逐漸發展為保安寺。這是寺院流傳的創建神話，年代另有異說。",
-  "sources": [
-    {
-      "name": "內政部・全國寺院宮廟基本資料調查表",
-      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/21.%E8%8A%B1%E8%93%AE%E7%B8%A3.pdf#page=110"
-    },
-    {
-      "name": "東華大學・後山文薈學術研討會論文",
-      "url": "https://chinese.ndhu.edu.tw/var/file/56/1056/img/2589/529984399.pdf#page=14"
-    },
-    {
-      "name": "交通部觀光多媒體開放資料・保安寺",
-      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376550000a_000275"
-    }
-  ]
-},
-{
-  "id": "hualien-guoqing-fude-standing-moonblocks",
-  "title": "花蓮國慶里福德宮・雙筊立地不倒",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "花蓮縣",
-  "place": "花蓮市・國慶里福德宮",
-  "lat": 24.001327,
-  "lng": 121.590241,
-  "precision": "國家文化記憶庫所載廟址座標",
-  "summary": "相傳信徒擲筊後兩枚筊杯直立數日，地方遂立神像紀念。",
-  "body": "花蓮國慶里福德宮原以樹下石頭為伯公，後由居民集資建廟，將原石雕成神像。相傳有一名信徒到廟中擲筊問神，兩枚筊杯落地後竟直立不倒，而且據說維持了好幾天。地方人士將此事視為伯公顯靈，特地在廟前設置一尊土地公像紀念。這段故事至今仍是當地信仰傳奇，客家文化資產數位網的田野調查亦有記載，但未載明神蹟發生的確切日期。",
-  "sources": [
-    {
-      "name": "客家文化資產數位網・食福相聚（2025）",
-      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2583&MenuID=1&Rank=&SubID=29&pageNums=1"
-    },
-    {
-      "name": "國家文化記憶庫・國慶里福德宮（座標）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=264835&indexCode=Culture_Place"
-    }
-  ]
-},
+  {
+    "id": "chiayi-xingtian-deniangma",
+    "title": "嘉義興天宮・德娘媽神示塑像",
+    "category": "religion",
+    "date": null,
+    "year": 1991,
+    "city": "嘉義市",
+    "place": "西區・頭港里興天宮",
+    "lat": 23.46818,
+    "lng": 120.405701,
+    "precision": "頭港里區域示意（同里真武宮公開點位作區域參照，非興天宮廟址）",
+    "summary": "相傳許世賢獲封德娘媽，信徒依神示雕塑古裝與現代服飾神像。",
+    "body": "據嘉義市文獻及地方文史訪察，相傳一九九一年，頭港里興天宮的關聖帝君降乩，宣示已故市長許世賢獲封德娘媽。信眾起初將信將疑，便以擲筊請示，據說連得七次聖筊，於是依神示雕塑古裝神像供奉。翌年又傳出德娘媽希望以現代衣著親近民眾的神示，信徒遂另塑一尊穿套裝的神像。兩種造型並存，成為當地特殊的信仰傳說。",
+    "sources": [
+      {
+        "name": "嘉義市文獻第19期・德娘媽的故事與傳說",
+        "url": "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1463695968323&format=pdf&xmlId=1849500#page=59"
+      },
+      {
+        "name": "嘉義市社區大學文化資產社訪察・PeoPo",
+        "url": "https://www.peopo.org/news/3233"
+      },
+      {
+        "name": "台灣宗教場所資料站・頭港里區域參照",
+        "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/fe839b45-641a-4885-8aae-e878ca9d7735/index.html"
+      }
+    ]
+  },
+  {
+    "id": "hsinchu-lingan-zhou-statue-return",
+    "title": "三塊厝靈安宮・周王爺失像復返",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹市",
+    "place": "香山區・三塊厝靈安宮",
+    "lat": 24.7994575,
+    "lng": 120.9343425,
+    "precision": "萬神錄所載公開廟宇地圖點位，非神像尋回地",
+    "summary": "相傳周王爺神像失竊後，重雕屢遇異象，村民終於尋回原像。",
+    "body": "據香山地方文史記載，相傳民國四十二年前後，三塊厝靈安宮的周王爺神像失竊。村民委託匠師另雕神像，卻屢遇鋸子斷裂，令匠師感到蹊蹺。後來一名陳姓村民前往買豬，在屋外點煙時火苗接連熄滅，入屋後竟認出失蹤的王爺神像。賣豬人表示神像購自舊貨商，得知來歷後便予以歸還。村民迎回神像並增設神龕保護，此為地方信仰傳說。",
+    "sources": [
+      {
+        "name": "青草湖社區大學・宋素惠〈緝鬼成神王爺公〉",
+        "url": "https://www.greenpinecollege.tw/gppot/articles/2015000025.pdf"
+      },
+      {
+        "name": "萬神錄・三塊厝靈安宮公開點位",
+        "url": "https://god.novice.tw/temple/三塊厝靈安宮-新竹市香山區"
+      }
+    ]
+  },
+  {
+    "id": "hsinchu-shengniang-spirit",
+    "title": "三塊厝聖娘廟・冤魂受香火",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹市",
+    "place": "香山區・樹下里聖娘廟",
+    "lat": 24.7994575,
+    "lng": 120.9343425,
+    "precision": "樹下里區域示意（以同里三塊厝靈安宮公開點位參照，非聖娘廟址）",
+    "summary": "相傳王爺收服擾民冤魂，讓她接受村民祭祀，成為聖娘。",
+    "body": "據香山地方文史記載，相傳樹下社區昔有一名婢女含冤而亡，死後魂魄仍在地方出沒，村民受到驚擾，遂向靈安宮王爺求助。王爺藉乩童收服冤魂，讓她選擇受罰或接受世人祭祀。婢女選擇接受香火，從此被奉為聖娘，村民也將她視為協助王爺護佑地方的神靈。此為聖娘廟起源的一種民間傳說，新竹市志另載不同的身世版本。",
+    "sources": [
+      {
+        "name": "青草湖社區大學・宋素惠〈緝鬼成神王爺公〉",
+        "url": "https://www.greenpinecollege.tw/gppot/articles/2015000025.pdf"
+      },
+      {
+        "name": "國家文化記憶庫・新竹市志聖娘廟",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=170204&indexCode=Culture_Object"
+      },
+      {
+        "name": "萬神錄・三塊厝靈安宮公開點位",
+        "url": "https://god.novice.tw/temple/三塊厝靈安宮-新竹市香山區"
+      }
+    ]
+  },
+  {
+    "id": "hsinchu-xiangshan-mazu-sculptor",
+    "title": "香山天后宮・媽祖託夢雕像",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹市",
+    "place": "香山區・香山天后宮",
+    "lat": 24.76933,
+    "lng": 120.91456,
+    "precision": "內政部宗教文化資產公開廟址座標",
+    "summary": "相傳雕塑師傅患病，受媽祖夢中指示雕造神像，完工後病癒。",
+    "body": "相傳戰後新竹香山有一位雕塑師傅，身體不適，尋求治療卻未能改善。後來媽祖在夢中指示他為自己雕造神像，師傅依照夢中指示完成金身，據說病痛也隨之消退。這尊神像便是香山天后宮供奉的鎮殿媽祖，採用軟身造像形式，與交椅相連的案桌亦是其特色。內政部宗教文化資產資料記載了這段託夢故事，但病癒與神示之間的關係屬信仰傳說。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化資產・香山天后宮",
+        "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=286"
+      }
+    ]
+  },
+  {
+    "id": "taipei-zhishanyan-huiji-insects",
+    "title": "芝山岩惠濟宮・聖王除蟲託夢",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺北市",
+    "place": "士林區・芝山岩惠濟宮",
+    "lat": 25.10317,
+    "lng": 121.53078,
+    "precision": "內政部宗教文化資產公開廟址座標",
+    "summary": "相傳開漳聖王消除田間蟲害，並託夢黃家獻地建廟。",
+    "body": "相傳清代漳州移民黃澄清來到八芝蘭，投靠親族黃善，並將帶來的開漳聖王香火袋安奉於黃家廳堂。當地田地遭遇蟲害，據說聖王顯靈，使黃家及附近農田的蟲害消退，神威因而逐漸為地方居民所知。後來聖王又以夢境指示黃家，黃家遂遷離原先居住的圓山仔，獻出山上土地建廟奉祀。這是芝山岩惠濟宮建廟起源的其中一種民間傳說。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化資產・芝山岩惠濟宮",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/cultural/3_0011.aspx?i=73"
+      }
+    ]
+  },
+  {
+    "id": "taichung-wanhe-opera-palanquin",
+    "title": "南屯萬和宮・神轎沉重與字姓戲",
+    "category": "religion",
+    "date": null,
+    "year": 1824,
+    "city": "臺中市",
+    "place": "南屯區・萬和宮",
+    "lat": 24.137806,
+    "lng": 120.639278,
+    "precision": "現存萬和宮位置（臺中市政府景點GPS）",
+    "summary": "相傳老二媽神轎無法入廟，信眾奉神示輪流演戲酬神。",
+    "body": "相傳清道光四年，旱溪媽祖巡遊至南屯，萬和宮老二媽回廟時，抬轎信眾忽覺神轎沉重，無法將其迎入殿內。眾人不明原因，遂向神明擲筊請示，據說得到應由各姓氏邀請戲班演戲酬神的指示。此後地方宗族輪流出資演戲，形成每年農曆三月起的字姓戲習俗，並以張姓開場、林姓收尾。這段神轎異常沉重的故事，是地方解釋字姓戲由來的信仰傳說。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・臺中萬和宮老二媽西屯省親遶境",
+        "url": "https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=41"
+      }
+    ]
+  },
+  {
+    "id": "kaohsiung-aliguan-taizu-rain-song",
+    "title": "甲仙阿里關・太祖歌聲祈雨",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "甲仙區・阿里關太祖祭典",
+    "lat": 23.11606,
+    "lng": 120.62259,
+    "precision": "內政部宗教文化資產祭典地點，非神話事件確切位置",
+    "summary": "相傳太祖以歌聲向天祈雨，帶領族人度過七年飢荒。",
+    "body": "相傳平埔族人的祖先自海外來到臺灣，定居不久便遇上連續七年的乾旱與飢荒。太祖為了帶領子民度過困境，率領族人向天祈求雨水，並唱出哀傷的歌謠。據說上天受到歌聲感動，終於降下甘霖，使族人得以度過難關。這段故事流傳於臺南與高雄沿山聚落，甲仙阿里關亦有此說，屬太祖信仰的民間傳說，並非可確定年代的歷史事件。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化資產・大武壠阿里關太祖祭典",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=194"
+      }
+    ]
+  },
+  {
+    "id": "yunlin-baozhu-li-statue",
+    "title": "斗六保竹李天宮・溪畔神像顯靈",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "雲林縣",
+    "place": "斗六市・保竹李天宮",
+    "lat": 23.7133131,
+    "lng": 120.5158266,
+    "precision": "萬神錄公開廟宇地圖點位，非拾獲神像確切位置",
+    "summary": "相傳保竹庄民在溪畔拾得神像，因附乩顯靈而迎回奉祀。",
+    "body": "相傳清代中葉，雲林保竹庄居民在洪水退去後，於雲林溪和虎尾溪匯流之處發現一尊神像。居民在當地祭拜，據說神像竟能藉乩童傳達神意，於是將祂迎回庄內供奉，尊稱為李府元帥。此後信眾每年以擲筊選出爐主，輪流迎請神像至家中祭祀。後來地方居民集資建宮，成為今日保竹李天宮。這段拾像顯靈的故事見於廟方沿革，屬地方信仰傳說。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・斗六保竹李天宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=290917&indexCode=Culture_Object"
+      },
+      {
+        "name": "萬神錄・保竹李天宮（座標）",
+        "url": "https://god.novice.tw/temple/%E6%96%97%E5%85%AD%E4%BF%9D%E7%AB%B9%E6%9D%8E%E5%A4%A9%E5%AE%AE%E6%9D%8E%E5%BA%9C%E5%8D%83%E6%AD%B2-%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%85%AD%E5%B8%82"
+      }
+    ]
+  },
+  {
+    "id": "yunlin-lincu-shuntian-cloth-bridge",
+    "title": "四湖林厝寮順天府・王爺布橋渡溪",
+    "category": "religion",
+    "date": null,
+    "year": 1890,
+    "city": "雲林縣",
+    "place": "四湖鄉・林厝寮順天府",
+    "lat": 23.672331,
+    "lng": 120.1791,
+    "precision": "神酷公開廟址座標，傳說渡溪地點在彰化路上厝一帶",
+    "summary": "相傳李府千歲指示以布作橋，使受困的巡狩隊伍渡溪。",
+    "body": "相傳清光緒十六年，雲林林厝寮順天府奉祀的李府千歲北上巡狩，隊伍行至彰化路上厝一帶，遇上滂沱大雨，溪水暴漲，隨行的陣頭與香丁無法繼續前進，也難以折返。據廟方沿革記載，李府千歲在此時指示眾人用布充作橋梁，隊伍竟得以抵達對岸。這段渡溪神蹟成為順天府流傳的王爺靈驗故事，屬宗教傳說，並非經證實的渡河方法。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・林厝寮順天府",
+        "url": "https://trfc.tw/temple/TWN007475"
+      },
+      {
+        "name": "神酷・順天府（座標）",
+        "url": "https://folk.tw/temples/moi_5883_%E9%A0%86%E5%A4%A9%E5%BA%9C/"
+      }
+    ]
+  },
+  {
+    "id": "hualien-guangfu-baoan-bamboo-basket",
+    "title": "光復保安寺・白髮老翁贈銅佛",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "花蓮縣",
+    "place": "光復鄉・保安寺",
+    "lat": 23.67243,
+    "lng": 121.43527,
+    "precision": "交通部觀光多媒體開放資料寺址座標，非老翁出現的確切位置",
+    "summary": "相傳白髮老人留下兩尊佛像，分別成為光復與瑞穗寺院的信仰源起。",
+    "body": "相傳清代末年，馬太鞍社通事黃連勝家門前來了一位白髮老人，留下竹籠便離去。過了幾天，黃連勝見無人領取，打開竹籠，才知道裡面藏著兩尊銅鑄佛像，並附有分別供奉於馬太鞍與打馬煙的指示。他依言留下其中一尊，將另一尊送往瑞穗。居民認為老人可能是佛祖化身，後來在茅舍供奉佛像，逐漸發展為保安寺。這是寺院流傳的創建神話，年代另有異說。",
+    "sources": [
+      {
+        "name": "內政部・全國寺院宮廟基本資料調查表",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/21.%E8%8A%B1%E8%93%AE%E7%B8%A3.pdf#page=110"
+      },
+      {
+        "name": "東華大學・後山文薈學術研討會論文",
+        "url": "https://chinese.ndhu.edu.tw/var/file/56/1056/img/2589/529984399.pdf#page=14"
+      },
+      {
+        "name": "交通部觀光多媒體開放資料・保安寺",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376550000a_000275"
+      }
+    ]
+  },
+  {
+    "id": "hualien-guoqing-fude-standing-moonblocks",
+    "title": "花蓮國慶里福德宮・雙筊立地不倒",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "花蓮縣",
+    "place": "花蓮市・國慶里福德宮",
+    "lat": 24.001327,
+    "lng": 121.590241,
+    "precision": "國家文化記憶庫所載廟址座標",
+    "summary": "相傳信徒擲筊後兩枚筊杯直立數日，地方遂立神像紀念。",
+    "body": "花蓮國慶里福德宮原以樹下石頭為伯公，後由居民集資建廟，將原石雕成神像。相傳有一名信徒到廟中擲筊問神，兩枚筊杯落地後竟直立不倒，而且據說維持了好幾天。地方人士將此事視為伯公顯靈，特地在廟前設置一尊土地公像紀念。這段故事至今仍是當地信仰傳奇，客家文化資產數位網的田野調查亦有記載，但未載明神蹟發生的確切日期。",
+    "sources": [
+      {
+        "name": "客家文化資產數位網・食福相聚（2025）",
+        "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2583&MenuID=1&Rank=&SubID=29&pageNums=1"
+      },
+      {
+        "name": "國家文化記憶庫・國慶里福德宮（座標）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=264835&indexCode=Culture_Place"
+      }
+    ]
+  },
   {
     "id": "hualien-guangfu-renshou-snake-messenger",
     "title": "光復仁壽宮・錦蛇三返成使者",
@@ -8217,34 +8223,34 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "lanyu-five-caves-anito-fire",
-  "title": "蘭嶼五孔洞・鬼靈授火神話",
-  "category": "folklore",
-  "date": null,
-  "year": null,
-  "city": "臺東縣",
-  "place": "蘭嶼鄉・朗島村五孔洞",
-  "lat": 22.081863,
-  "lng": 121.512885,
-  "precision": "政府公開報告所列五孔洞地景座標，非神話事件精確位置",
-  "summary": "達悟族取火神話中，兄弟向五孔洞鬼靈學習用火，將火種帶回部落。",
-  "body": "達悟族取火神話相傳，紅頭部落祖先派兩名孫子外出覓食，兄弟空手而回途中發現五孔洞有亮光，遇見持火捕蟹的女鬼。她引導兩人向洞中的祖父請教，鬼靈老人教他們用火照明與煮食，並展示各種生活技藝。兄弟借來的火種途中熄滅，只好折返求教，學會以乾枝維持火焰，終於將火帶回部落煮食。這則神話另有不同版本。",
-  "sources": [
-    {
-      "name": "何敬堯・阿尼度—五孔洞（田野探訪及著作索引）",
-      "url": "https://yokaiwalk.blogspot.com/2023/06/blog-post_76.html"
-    },
-    {
-      "name": "五孔洞神話・引述余光弘《臺灣原住民史—雅美族史篇》",
-      "url": "https://zh.wikipedia.org/wiki/五孔洞神話"
-    },
-    {
-      "name": "澎湖縣政府公開報告・五孔洞座標",
-      "url": "https://www.penghu.gov.tw/uploaddowndoc?file=report%2F202509190851032.pdf&filedisplay=3270308_0023451_114E1003167-01.pdf&flag=doc#page=6"
-    }
-  ]
-},
+  {
+    "id": "lanyu-five-caves-anito-fire",
+    "title": "蘭嶼五孔洞・鬼靈授火神話",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "臺東縣",
+    "place": "蘭嶼鄉・朗島村五孔洞",
+    "lat": 22.081863,
+    "lng": 121.512885,
+    "precision": "政府公開報告所列五孔洞地景座標，非神話事件精確位置",
+    "summary": "達悟族取火神話中，兄弟向五孔洞鬼靈學習用火，將火種帶回部落。",
+    "body": "達悟族取火神話相傳，紅頭部落祖先派兩名孫子外出覓食，兄弟空手而回途中發現五孔洞有亮光，遇見持火捕蟹的女鬼。她引導兩人向洞中的祖父請教，鬼靈老人教他們用火照明與煮食，並展示各種生活技藝。兄弟借來的火種途中熄滅，只好折返求教，學會以乾枝維持火焰，終於將火帶回部落煮食。這則神話另有不同版本。",
+    "sources": [
+      {
+        "name": "何敬堯・阿尼度—五孔洞（田野探訪及著作索引）",
+        "url": "https://yokaiwalk.blogspot.com/2023/06/blog-post_76.html"
+      },
+      {
+        "name": "五孔洞神話・引述余光弘《臺灣原住民史—雅美族史篇》",
+        "url": "https://zh.wikipedia.org/wiki/五孔洞神話"
+      },
+      {
+        "name": "澎湖縣政府公開報告・五孔洞座標",
+        "url": "https://www.penghu.gov.tw/uploaddowndoc?file=report%2F202509190851032.pdf&filedisplay=3270308_0023451_114E1003167-01.pdf&flag=doc#page=6"
+      }
+    ]
+  },
   {
     "id": "penghu-xiaomen-whale-cave-legend",
     "title": "小門鯨魚洞・天鯨交戰傳說",
@@ -8304,8 +8310,8 @@ window.ATLAS_EVENTS = [
     "lat": 23.5049724,
     "lng": 120.6084832,
     "precision": "國家文化記憶庫採錄地點，非石獅精確位置",
-    "summary": "相傳三帝爺公收妖時為救乩童而代受腳傷，神像亦留下斷裂痕跡。",
-    "body": "嘉義竹崎真武廟相傳，三帝爺公曾藉乩童之身收伏妖邪，過程中卻意外使乩童面臨斷腳之厄。據地方文史工作者簡茂宏講述，帝爺公為了救護乩童，便代替他承受腳部斷裂的傷害，廟內神像的腳部也因此被附會有斷裂痕跡。故事並與祭祀不供豆類的習俗相連，成為地方解釋神像異狀及祭祀禁忌的信仰傳說，並非經證實的神蹟。",
+    "summary": "相傳帝爺公降妖時乩童斷腳，婦人追討後神明代受傷害，神像留下斷裂痕跡。",
+    "body": "嘉義竹崎真武廟流傳玄天上帝降妖的故事。相傳地方受到妖精侵擾，信眾請帝爺公藉乩童出面收伏妖邪。作法期間，乩童的腳竟然折斷，婦人因此向神明追討。據文史工作者簡茂宏採錄的說法，玄天上帝遂將腳還給乩童，法事結束後乩童安然無恙，神像的腳卻留下斷裂的痕跡。地方信眾以此傳說解釋神像的異狀，並視為帝爺公護佑乩身的神蹟。",
     "sources": [
       {
         "name": "國立臺南生活美學館・竹崎真武廟帝爺公神蹟",
@@ -8318,37 +8324,41 @@ window.ATLAS_EVENTS = [
       {
         "name": "國立臺南生活美學館・簡茂宏口述（2020）",
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=568521&indexCode=Culture_Media"
+      },
+      {
+        "name": "嘉義縣山區各鄉鎮信仰節俗類藝文資源調查計劃",
+        "url": "https://nhuir.nhu.edu.tw/retrieve/9786/PG88CA0263.pdf#page=163"
       }
     ]
   },
-{
-  "id": "chiayi-dalin-anxia-shengwang",
-  "title": "大林安霞宮・開漳聖王顯靈建廟",
-  "category": "religion",
-  "date": null,
-  "year": 1865,
-  "city": "嘉義縣",
-  "place": "大林鎮・安霞宮",
-  "lat": 23.6031276,
-  "lng": 120.4548289,
-  "precision": "萬神錄所列公開廟址地圖點位，非神蹟精確位置",
-  "summary": "相傳陳姓長者迎請開漳聖王護佑鄉民，靈驗傳聞促成安霞宮建立。",
-  "body": "相傳清同治四年，嘉義大林一帶久旱又逢疫病，居民惶恐不安。中林部落一位陳姓長者從福建漳州迎來開漳聖王，供鄉民祈求平安。據廟史記載，信眾認為祈求屢有感應，疫病平息後更加敬奉聖王。兩年後地方士紳倡議募款建廟，得到鄉民及大業戶支持，至同治七年落成，成為今日安霞宮。這是地方建廟信仰傳說，並非神力治病的證據。",
-  "sources": [
-    {
-      "name": "臺灣宗教與民俗文化平臺・安霞宮",
-      "url": "https://trfc.tw/temple/TWN009955"
-    },
-    {
-      "name": "南華大學學位論文・大林宗教民俗調查",
-      "url": "https://nhuir.nhu.edu.tw/retrieve/9786/PG88CA0263.pdf#page=19"
-    },
-    {
-      "name": "萬神錄・安霞宮地圖點位",
-      "url": "https://god.novice.tw/temple/大林安霞宮-嘉義縣大林鎮"
-    }
-  ]
-},
+  {
+    "id": "chiayi-dalin-anxia-shengwang",
+    "title": "大林安霞宮・開漳聖王顯靈建廟",
+    "category": "religion",
+    "date": null,
+    "year": 1865,
+    "city": "嘉義縣",
+    "place": "大林鎮・安霞宮",
+    "lat": 23.6031276,
+    "lng": 120.4548289,
+    "precision": "萬神錄所列公開廟址地圖點位，非神蹟精確位置",
+    "summary": "相傳陳姓長者迎請開漳聖王護佑鄉民，靈驗傳聞促成安霞宮建立。",
+    "body": "相傳清同治四年，嘉義大林一帶久旱又逢疫病，居民惶恐不安。中林部落一位陳姓長者從福建漳州迎來開漳聖王，供鄉民祈求平安。據廟史記載，信眾認為祈求屢有感應，疫病平息後更加敬奉聖王。兩年後地方士紳倡議募款建廟，得到鄉民及大業戶支持，至同治七年落成，成為今日安霞宮。這是地方建廟信仰傳說，並非神力治病的證據。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・安霞宮",
+        "url": "https://trfc.tw/temple/TWN009955"
+      },
+      {
+        "name": "南華大學學位論文・大林宗教民俗調查",
+        "url": "https://nhuir.nhu.edu.tw/retrieve/9786/PG88CA0263.pdf#page=19"
+      },
+      {
+        "name": "萬神錄・安霞宮地圖點位",
+        "url": "https://god.novice.tw/temple/大林安霞宮-嘉義縣大林鎮"
+      }
+    ]
+  },
   {
     "id": "penghu-dingwan-kaidi-jade-censer",
     "title": "鼎灣開帝殿・寶爐發火示警",
