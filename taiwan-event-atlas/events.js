@@ -8184,5 +8184,33 @@ window.ATLAS_EVENTS = [
         "url": "https://folk.tw/temples/moi_1429_%E4%BB%81%E5%A3%BD%E5%AE%AE/"
       }
     ]
+  },
+  {
+    "id": "lanyu-beauty-rock-filial-child",
+    "title": "蘭嶼玉女岩・孝子化石傳說",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "臺東縣",
+    "place": "蘭嶼鄉・朗島村玉女岩",
+    "lat": 22.08029,
+    "lng": 121.51739,
+    "precision": "Mapcarta 引用 OpenStreetMap 玉女岩景點座標，非傳說事件精確位置",
+    "summary": "相傳孩子勸阻父母爭吵未果，悲傷化為海岸岩石。",
+    "body": "蘭嶼朗島部落相傳，有個孝順的孩子見父母發生爭執，便走到兩人中間，試圖以自己的身體隔開雙方，希望他們停止爭吵。然而父母始終未能和解，孩子無計可施，只能獨自在海岸旁傷心落淚，最後化成岩石。地方另有一家三口皆化為石頭的版本。今日北岸的玉女岩又稱夫妻岩，其特殊形貌與這則化石傳說相互呼應。",
+    "sources": [
+      {
+        "name": "臺東縣政府交通及觀光發展處・玉女岩",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376540000a_000388"
+      },
+      {
+        "name": "海洋國家公園管理處・蘭嶼步道漫遊",
+        "url": "https://www.marine.gov.tw/uploads/publication_file/file/6767839a3673763bb425d897/8%E8%98%AD%E5%B6%BC%E6%AD%A5%E9%81%93%E6%BC%AB%E9%81%8A.pdf#page=46"
+      },
+      {
+        "name": "Mapcarta・玉女巖座標",
+        "url": "https://mapcarta.com/zt/24965186"
+      }
+    ]
   }
 ];
