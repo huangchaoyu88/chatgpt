@@ -8396,5 +8396,33 @@ window.ATLAS_EVENTS = [
         "url": "https://mapcarta.com/zt/W238820691"
       }
     ]
+  },
+  {
+    "id": "nantou-jiji-wuchang-growing-beard",
+    "title": "集集武昌宮・神像鬍鬚增長",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "集集鎮・武昌宮",
+    "lat": 23.8308868,
+    "lng": 120.7921448,
+    "precision": "萬神錄公開現今廟址點位，非早期奉祀位置",
+    "summary": "相傳玄天上帝神像鬍鬚逐漸伸長，信眾視為顯靈並尋地建廟。",
+    "body": "南投集集武昌宮供奉玄天上帝，早年信眾曾將神像安置於清水溪旁的鐵皮屋，後又遷往對岸。據地方廟史傳說，遷奉後神像的鬍鬚竟逐漸伸長，甚至垂到供桌上。信眾將此異象視為神明顯靈，並經乩童傳達神意尋覓建廟用地，地方人士遂捐地興建宮廟。今日武昌宮仍流傳神像鬍鬚持續生長的說法，成為當地信仰特色，並非經科學證實的現象。",
+    "sources": [
+      {
+        "name": "國家文化資產網・舊武昌宮遺蹟",
+        "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/historicSite/20221101000001"
+      },
+      {
+        "name": "日月潭國家風景區管理處・武昌宮",
+        "url": "https://www.sunmoonlake.gov.tw/Attractions/Attractions?a=20&id=68"
+      },
+      {
+        "name": "萬神錄・武昌宮",
+        "url": "https://god.novice.tw/temple/%E9%9B%86%E9%9B%86%E6%AD%A6%E6%98%8C%E5%AE%AE-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%9B%86%E9%9B%86%E9%8E%AE"
+      }
+    ]
   }
 ];
