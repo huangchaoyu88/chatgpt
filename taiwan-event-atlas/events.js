@@ -8368,5 +8368,33 @@ window.ATLAS_EVENTS = [
         "url": "https://penghu.info/OB923519B68D008299E8"
       }
     ]
+  },
+  {
+    "id": "newtaipei-yingge-bilong-turtle-stone",
+    "title": "鶯歌碧龍宮・龜石顯靈",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新北市",
+    "place": "鶯歌區・碧龍宮",
+    "lat": 24.9623,
+    "lng": 121.36607,
+    "precision": "Mapcarta 公開廟址點位，非龜石精確位置",
+    "summary": "相傳農人發現無法搬動的八卦龜形奇石，祈求靈驗後形成龜公信仰。",
+    "body": "鶯歌建德山相傳在日治末期，曾明紅耕作時發現樹下有塊奇石，想搬開以便種植，卻怎麼也移不動。他細看石頭，發現外形像龜，背上還有八卦般的紋路，拂去泥塵後竟顯得光亮，於是認為石中有靈。往後遇到困難，他便向奇石祈求，據說屢有感應。戰後前來膜拜的人日漸增多，地方人士遂建廟奉祀龜公，成為今日碧龍宮。此為地方信仰傳說。",
+    "sources": [
+      {
+        "name": "鶯歌區公所・鶯歌的傳說",
+        "url": "https://www.yingge.ntpc.gov.tw/home.jsp?id=aa967983e02a861f"
+      },
+      {
+        "name": "鶯歌區公所・碧龍宮",
+        "url": "https://www.yingge.ntpc.gov.tw/home.jsp?id=8a19b2e1b0929dea"
+      },
+      {
+        "name": "Mapcarta・碧龍宮",
+        "url": "https://mapcarta.com/zt/W238820691"
+      }
+    ]
   }
 ];
