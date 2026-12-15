@@ -8438,5 +8438,33 @@ window.ATLAS_EVENTS = [
         "url": "https://god.novice.tw/temple/%E9%9B%86%E9%9B%86%E6%AD%A6%E6%98%8C%E5%AE%AE-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%9B%86%E9%9B%86%E9%8E%AE"
       }
     ]
+  },
+  {
+    "id": "nantou-jiji-dazhong-manifestation",
+    "title": "集集大眾爺祠・神明化身求塑像",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "集集鎮・大眾爺祠",
+    "lat": 23.828999,
+    "lng": 120.780769,
+    "precision": "台灣宗教場所資料站公開廟址座標，非顯靈確切位置",
+    "summary": "相傳大眾爺在信眾重修祠宇時化身請求雕塑神像，後形成地方祭祀傳統。",
+    "body": "南投集集大眾爺祠原是地方居民祭祀亡者的祠宇。相傳清光緒初年，信眾著手重修原有小祠時，大眾爺竟化身現世，親自提出雕塑自身神像的請求。地方遂奉祀大眾爺神像，並以農曆八月二十三日為祭典日期。祠旁另有受到居民敬奉的老樟樹，與大眾爺祠共同形成地方信仰景觀。至於神明化身的具體形貌，現有資料並未詳述，此為地方宗教傳說。",
+    "sources": [
+      {
+        "name": "集集大眾爺廟・沿革與顯靈傳說",
+        "url": "https://zh.wikipedia.org/wiki/%E9%9B%86%E9%9B%86%E5%A4%A7%E7%9C%BE%E7%88%BA%E5%BB%9F"
+      },
+      {
+        "name": "日月潭國家風景區管理處・大眾爺祠",
+        "url": "https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?a=20&id=109"
+      },
+      {
+        "name": "台灣宗教場所資料站・大眾爺廟",
+        "url": "https://religion.olc.tw/%E5%8D%97%E6%8A%95%E7%B8%A3/d69a5d5a-edf2-4832-be36-13ebeb796753/index.html"
+      }
+    ]
   }
 ];
