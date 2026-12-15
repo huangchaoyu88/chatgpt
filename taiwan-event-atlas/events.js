@@ -8344,5 +8344,29 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/大林安霞宮-嘉義縣大林鎮"
     }
   ]
-}
+},
+  {
+    "id": "penghu-dingwan-kaidi-jade-censer",
+    "title": "鼎灣開帝殿・寶爐發火示警",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "澎湖縣",
+    "place": "湖西鄉・鼎灣開帝殿",
+    "lat": 23.592562,
+    "lng": 119.617029,
+    "precision": "沿用國家文化記憶庫廟址座標，非寶爐收藏位置",
+    "summary": "相傳玉質寶爐失竊時，小香爐發火示警，寶爐終被尋回。",
+    "body": "澎湖鼎灣開帝殿法師陳國華口述，相傳廟中有一只年代久遠的玉質香爐，底部雖有裂紋，盛水卻不滲漏，雨前爐身還會凝結水珠。昔日寶爐置於供桌，因珍貴而屢遭竊取。據說有一次寶爐被盜，殿內另一只小香爐突然發火，信眾視為開天仙帝示警，廟方報警追查，終於在碼頭尋回寶爐。此後廟方將它收藏，不再公開展示。這是地方信仰傳說。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・鼎灣開帝殿寶爐述異記",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=605289&indexCode=Culture_Media"
+      },
+      {
+        "name": "澎湖知識服務平台・開帝殿",
+        "url": "https://penghu.info/OB923519B68D008299E8"
+      }
+    ]
+  }
 ];
