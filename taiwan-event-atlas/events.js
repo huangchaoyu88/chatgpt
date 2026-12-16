@@ -8766,5 +8766,29 @@ window.ATLAS_EVENTS = [
         "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=225"
       }
     ]
-  }
+  },
+{
+  "id": "matsu-qingtan-daozu-dream",
+  "title": "南竿青檀澳道祖廟・老君託夢重建",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "南竿鄉・青檀澳道祖廟",
+  "lat": 26.154522,
+  "lng": 119.955263,
+  "precision": "國家文化記憶庫公開廟址座標",
+  "summary": "相傳臺北清靈宮負責人夢受神示，赴青檀協助重建老公廟。",
+  "body": "相傳清道光年間，福建長樂移民將李老公香火帶到馬祖青檀澳，居民由家中奉祀逐漸發展為村廟，並相信神明能藉乩童解厄。後來臺北清靈宮負責人張秀琴從信徒口中得知當地有老公廟，夜裡竟夢見神明囑咐她前往青檀協助建廟。她遂參與重建，村民亦捐出土地，新廟改稱道祖廟，主神正名為太上老君。此為地方宗教傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・連江縣政府文化處・南竿青檀澳道祖廟",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=154660&indexCode=Culture_Place"
+    },
+    {
+      "name": "南竿鄉公所・廟宇沿革",
+      "url": "https://www.nankan.gov.tw/chhtml/Detail/2421?mcid=32892"
+    }
+  ]
+}
 ];
