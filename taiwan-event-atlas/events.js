@@ -8790,5 +8790,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.nankan.gov.tw/chhtml/Detail/2421?mcid=32892"
     }
   ]
-}
+},
+  {
+    "id": "zhubei-liaocha-tree-taboo",
+    "title": "竹北廖茶先生媽廟・古樹禁忌",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹縣",
+    "place": "竹北市・廖茶先生媽廟",
+    "lat": 24.83523,
+    "lng": 120.99736,
+    "precision": "OpenStreetMap公開廟宇建物定位，非古樹原址",
+    "summary": "相傳地主傷及墓旁古樹，家人患病，祭拜請罪後古樹得以保存。",
+    "body": "相傳竹北豆子埔溪畔有一座古墓，先民將拾得的遺骨集中安葬，並以樹旁石塊作為記號。後來一名地主想整理土地另作他用，動手砍伐墓旁大樹，家人卻突然患病，求醫仍未好轉。據地方傳說，地主到墓前焚香致歉後，家人竟恢復健康，墓地與古樹因而得以保留。後來居民在附近建起小祠，逐漸形成先生媽信仰。此為地方宗教傳說。",
+    "sources": [
+      {
+        "name": "維基百科・廖茶先生媽廟（轉引毛熾倫，中國時報，1999-11-11）",
+        "url": "https://zh.wikipedia.org/wiki/廖茶先生媽廟"
+      },
+      {
+        "name": "Mapcarta・OpenStreetMap廟址",
+        "url": "https://mapcarta.com/W1250192868"
+      }
+    ]
+  }
 ];
