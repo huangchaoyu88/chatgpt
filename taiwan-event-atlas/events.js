@@ -8682,5 +8682,37 @@ window.ATLAS_EVENTS = [
         "url": "https://dao.jic.io/zh-Hant/site/kinmen-wudao-chenghuang-miao"
       }
     ]
+  },
+  {
+    "id": "yilan-wujian-ziyun-monkey",
+    "title": "五間紫雲寺・牧童泥塑大聖顯靈",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "宜蘭縣",
+    "place": "壯圍鄉・五間紫雲寺",
+    "lat": 24.768472,
+    "lng": 121.772806,
+    "precision": "公開遊記所載廟址GPS座標，非原始奉祀洞穴位置",
+    "summary": "相傳兩名牧童塑造齊天大聖泥像，因顯靈傳聞而形成地方信仰。",
+    "body": "相傳宜蘭五間庄的林阿富與黃永昌敬仰齊天大聖，放牛之餘便以泥土塑成孫悟空神像，挖掘洞穴安置，朝夕祭拜。據蘭陽博物館刊載的社區故事，數月後村民相信大聖顯靈庇佑地方，消息逐漸傳開，前往膜拜的人日益增加，原本由牧童建立的小小信仰空間遂發展成紫雲寺。當地另有拾獲石像的起源異說，此處採牧童塑像的宗教傳說版本。",
+    "sources": [
+      {
+        "name": "蘭陽博物館・美城社區介紹（2015）",
+        "url": "https://families.lym.gov.tw/export/sites/ilmuseums/files/calendar/201502.pdf#page=6"
+      },
+      {
+        "name": "自由時報・猴齊天廟傳百年",
+        "url": "https://features.ltn.com.tw/english/article/paper/957348"
+      },
+      {
+        "name": "五間紫雲寺・建廟異說",
+        "url": "https://zh.wikipedia.org/wiki/五間紫雲寺"
+      },
+      {
+        "name": "川川視野・公開廟址GPS",
+        "url": "https://ctionkuni.pixnet.net/blog/posts/17337956149-宜蘭縣-壯圍鄉-新生-美城-五間『紫雲寺』‐‐-齊天大聖"
+      }
+    ]
   }
 ];
