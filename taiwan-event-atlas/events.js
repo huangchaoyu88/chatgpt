@@ -8714,5 +8714,29 @@ window.ATLAS_EVENTS = [
         "url": "https://ctionkuni.pixnet.net/blog/posts/17337956149-宜蘭縣-壯圍鄉-新生-美城-五間『紫雲寺』‐‐-齊天大聖"
       }
     ]
+  },
+  {
+    "id": "pingtung-kanding-taifo-oracle",
+    "title": "崁頂泰佛宮・觀音降鸞指地建廟",
+    "category": "religion",
+    "date": null,
+    "year": 1964,
+    "city": "屏東縣",
+    "place": "崁頂鄉・泰佛宮",
+    "lat": 22.522989,
+    "lng": 120.486504,
+    "precision": "政府公開資料轉載之現今廟址座標",
+    "summary": "相傳觀音降鸞指定新廟位置及宮名，庄民集資建成泰佛宮。",
+    "body": "相傳屏東崁頂後廓庄先民自清乾隆年間奉祀觀音佛祖，起初搭建竹廟安置神尊。小廟幾度修繕仍告毀損，居民只得將神尊移入民宅供奉。數十年後，庄民商議另覓土地建廟，據泰佛宮沿革碑記載，觀音佛祖降鸞指示新廟所在，並賜名泰佛宮。建廟委員會遂出售舊廟土地籌措經費，居民也紛紛捐助，翌年新廟落成。此為地方建廟宗教傳說。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・泰佛宮沿革碑田野調查",
+        "url": "https://trfc.tw/temple/TWN005275"
+      },
+      {
+        "name": "台灣宗教場所資料站・泰佛宮座標",
+        "url": "https://religion.olc.tw/%E5%B1%8F%E6%9D%B1%E7%B8%A3/c5798bbd-d274-4efb-a63f-d64b55a9be23/index.html"
+      }
+    ]
   }
 ];
