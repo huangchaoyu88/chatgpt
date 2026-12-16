@@ -8834,5 +8834,25 @@ window.ATLAS_EVENTS = [
       "url": "https://zh.wikipedia.org/wiki/媽靈宮"
     }
   ]
-}
+},
+  {
+    "id": "keelung-dutian-mazu-request",
+    "title": "八斗子度天宮・媽祖討廟",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "中正區・八斗子度天宮",
+    "lat": 25.143434,
+    "lng": 121.798073,
+    "precision": "國家文化記憶庫公開廟址座標，非早期奉祀處",
+    "summary": "相傳漁民攜關渡媽祖香火至八斗子，後因媽祖要求建廟而成立度天宮。",
+    "body": "相傳早年一名漁民來到基隆八斗子捕魚，隨身攜有關渡宮媽祖的香火，後來塑成神像，由當地黃家奉祀。據黃家流傳的說法，這尊媽祖與關渡宮的媽祖有不能同時觀看的奇異現象。其後媽祖屢次要求建立廟宇，地方遂決定建廟，度天宮於一九五九年動工，兩年後落成。另有漁民自海中拾得神像的異說，兩者皆為地方宗教傳說。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・八斗子度天宮（基隆市政府文化局建檔，黃暐婷2019年編撰，引許梅貞2001年調查手冊；含座標）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=259179&indexCode=Culture_Place"
+      }
+    ]
+  }
 ];
