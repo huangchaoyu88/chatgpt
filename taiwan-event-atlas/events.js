@@ -8574,5 +8574,33 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E5%8D%97%E6%8A%95%E7%B8%A3/35877857-e8eb-43e7-acf7-6e3e491e8842/index.html"
     }
   ]
+},
+{
+  "id": "jinshan-guangan-flying-palanquin",
+  "title": "金山廣安宮・二王神轎凌空返廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新北市",
+  "place": "金山區・金包里廣安宮",
+  "lat": 25.22189,
+  "lng": 121.63832,
+  "precision": "觀光景點公開廟址座標，非神轎傳說路徑",
+  "summary": "相傳開漳聖王二王開光後乘轎飛返金包里，形成公館崙迎神傳統。",
+  "body": "相傳日治大正年間，金山廣安宮信徒迎請開漳聖王二王前往內湖碧山巖開光。儀式結束，眾人正要抬轎返鄉，小轎竟自行飛離廟宇。信徒急忙越山尋找，行經公館崙時，聽聞路人曾看見載著神像的轎子飛向金包里。待眾人返回廣安宮，才發現神像連同轎子早已安置於神案。據金山區公所記載，公館崙每年廟會迎請二王的習俗即與這則宗教傳說有關。",
+  "sources": [
+    {
+      "name": "金山區公所・廣安宮",
+      "url": "https://www.jinshan.ntpc.gov.tw/home.jsp?id=468e7f1294d86c36"
+    },
+    {
+      "name": "新北市觀光旅遊網・廣安宮",
+      "url": "https://newtaipei.travel/zh-tw/attractions/detail/110947"
+    },
+    {
+      "name": "交通部觀光景點資訊轉載・座標",
+      "url": "https://www.iot-sky.com/iot/scenicspot?sel_city=%E6%96%B0%E5%8C%97"
+    }
+  ]
 }
 ];
