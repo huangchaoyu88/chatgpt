@@ -8990,5 +8990,25 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E6%BE%8E%E6%B9%96%E7%B8%A3/c3793730-131c-4942-9c82-e7f214b41b97/index.html"
     }
   ]
+},
+{
+  "id": "lieyu-lin-xiyuan-crow-spirit",
+  "title": "烈嶼林希元・降伏烏鴉精",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "烈嶼鄉・傳說流傳地",
+  "lat": 24.43,
+  "lng": 118.24,
+  "precision": "國家文化記憶庫採錄地座標取至小數二位，僅代表流傳鄉域，非事件地點",
+  "summary": "相傳林希元捉住化作女子誘人渡江的烏鴉精。",
+  "body": "金門烈嶼流傳明代進士林希元降伏烏鴉精的故事。相傳有烏鴉修成精怪，化作女子，藉口渡江誘使男子背負自己過水。林希元遇上這個精怪，最後將牠捉住，放入油鍋炸熟吃掉，結束了這場人與精怪的交鋒。烈嶼林姓宗親另有奉祀林希元為恩佛的習俗，將這位歷史人物視為庇護族人的神靈。此為地方採錄的志怪傳說，並非史實。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・林希元抓烏鴉精（國立臺南生活美學館，林金樹口述）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=605217&indexCode=Culture_Media"
+    }
+  ]
 }
 ];
