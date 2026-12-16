@@ -8942,5 +8942,25 @@ window.ATLAS_EVENTS = [
       "url": "https://matsumemory.tw/articles/20474"
     }
   ]
-}
+},
+  {
+    "id": "zhongtun-yongan-royal-boat",
+    "title": "中屯永安宮・王船擲筊分靈",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "澎湖縣",
+    "place": "白沙鄉・中屯永安宮",
+    "lat": 23.612489,
+    "lng": 119.603376,
+    "precision": "國家文化記憶庫所載現今廟址，非王船擱淺點",
+    "summary": "相傳中屯與沙港居民爭迎王船神像，最後依擲筊結果分奉神像與香爐。",
+    "body": "相傳清康熙年間，一艘奉有王爺的船漂至澎湖中屯與沙港之間，擱淺在兩村附近。兩地居民都希望迎請船上的神明奉祀，於是以擲筊請示神意，決定各村應迎回何物。結果中屯村民奉回葉、朱、朝三位王爺，沙港村民則迎得香爐。中屯自此形成三府千歲信仰，到了清末，又據傳奉王爺指示迎請關聖帝君入廟。此為永安宮的地方宗教傳說。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・中屯永安宮（國立臺灣歷史博物館）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=2262469&indexCode=Culture_Place"
+      }
+    ]
+  }
 ];
