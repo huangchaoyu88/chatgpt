@@ -8630,5 +8630,29 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E6%96%B0%E5%8C%97%E5%B8%82/42340f9e-08f7-4913-a91d-26add3172c3b/index.html"
       }
     ]
+  },
+  {
+    "id": "fenyuan-baozang-mazu-stays",
+    "title": "芬園寶藏寺・媽祖駐駕不返",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "芬園鄉・寶藏寺",
+    "lat": 24.00216,
+    "lng": 120.62785,
+    "precision": "內政部臺灣宗教文化地圖公開寺址座標",
+    "summary": "相傳鹿港媽祖駐駕芬園後不願離去，擲筊允准留寺濟世。",
+    "body": "相傳清代芬園寶藏寺原奉觀音，地方居民受疫病所苦時，恰逢鹿港天后宮老大媽遶境到此。媽祖駐駕期間，鄉民相信病苦因神明庇佑而減輕。據廟方總幹事所述，鹿港信徒準備迎神返回時，竟無法請動神尊，於是以擲筊詢問媽祖是否願意留在芬園濟世，得到允准。寶藏寺遂增設聖母祠奉祀媽祖。此為宗教傳說，文獻所載年代有異。",
+    "sources": [
+      {
+        "name": "彰化縣政府・寶藏寺媽祖奉祀三百年活動及廟方說法",
+        "url": "https://www.chcg.gov.tw/ch2/print_all.aspx?bull_id=383580"
+      },
+      {
+        "name": "內政部臺灣宗教文化地圖・芬園寶藏寺（異說及座標）",
+        "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=256"
+      }
+    ]
   }
 ];
