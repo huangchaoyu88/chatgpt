@@ -8882,5 +8882,25 @@ window.ATLAS_EVENTS = [
       "url": "https://wiki.gdrain.workers.dev/zh-tw/前鎮鎮南宮"
     }
   ]
+},
+{
+  "id": "beigan-yang-bashi-fisherman",
+  "title": "北竿后沃八使隴・道士託夢報恩",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "北竿鄉・后沃八使隴與楊公八使信仰",
+  "lat": 26.224362,
+  "lng": 120.001024,
+  "precision": "國家文化記憶庫條目定位，非海上發現地點",
+  "summary": "相傳漁夫安葬楊八使，獲神明夢中許諾漁獲豐收。",
+  "body": "相傳福建道士楊八使與小龍鬥法後落海，遺體漂至馬祖北竿后沃附近。一名漁夫發現後將他帶上岸，回村尋人協助安葬，不料驟雨沖下泥土，眾人返回時遺體已埋入地下，遂在當地築墓。數日後漁夫夢見道士自報姓名，表示願以豐盛漁獲答謝安葬之恩。漁夫翌日出海果然收穫甚多，便將經過告知鄉親，村民因而萌生建廟奉祀的念頭。此為地方宗教傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・北竿后沃八使隴與楊公八使傳說（連江縣政府文化處）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=155916&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
