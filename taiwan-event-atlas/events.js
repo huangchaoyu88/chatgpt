@@ -8922,5 +8922,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=156349&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "dongyin-zhang-general-warm-stone",
+  "title": "東引張將軍廟・寒風中的暖石",
+  "category": "religion",
+  "date": null,
+  "year": 1911,
+  "city": "連江縣",
+  "place": "東引鄉・張將軍廟",
+  "lat": 26.37,
+  "lng": 120.48,
+  "precision": "馬祖記憶庫廟址約略座標（小數二位），非原石位置",
+  "summary": "相傳安葬海漂亡者後，柴澳仔一塊大石出現人形，寒冬亦溫暖無風。",
+  "body": "相傳一九一一年，東引林姓居民與友人到柴澳仔採拾貝類，發現海上漂來的遺體，便將其移至岸邊大石，翌日安葬。據地方耆老所述，那塊石頭後來浮現伏臥人形，即使冬季海風猛烈，石上仍暖和無風。多年後，燈塔主任因病求神，獲示建廟奉祀，神明又於一九八三年藉乩童表明自己是張將軍，廟宇遂改名。此為地方宗教傳說。",
+  "sources": [
+    {
+      "name": "馬祖記憶庫・東引張將軍廟（連江縣政府文化處）",
+      "url": "https://matsumemory.tw/articles/20474"
+    }
+  ]
 }
 ];
