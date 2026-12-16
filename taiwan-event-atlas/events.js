@@ -8962,5 +8962,33 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=2262469&indexCode=Culture_Place"
       }
     ]
-  }
+  },
+{
+  "id": "hejie-weiyang-flying-tiles",
+  "title": "合界威揚宮・池王飛瓦",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "西嶼鄉・合界威揚宮",
+  "lat": 23.63744,
+  "lng": 119.535164,
+  "precision": "台灣宗教場所資料站現今廟址座標，非搬運路線",
+  "summary": "相傳池王以飛瓦神示召集居民，接力搬運建廟瓦片。",
+  "body": "相傳澎湖合界初建威揚宮時，合界與后螺居民因戶數少、財力有限，只能輪流出工整地。池府王爺據說曾遣神兵助工，又購得杉木漂至岸邊，並預告將施展飛瓦神通。到了指定日子，許多民眾趕來觀看，王爺卻請大家從船邊排到廟地，逐人接力傳送瓦片。遠看瓦片彷彿在空中飛行，眾人也因此省下搬運工費，協力完成建廟工作。此為地方宗教傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・合界浮木建廟與池王飛瓦（國立臺南生活美學館）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=605173&indexCode=Culture_Media"
+    },
+    {
+      "name": "國家文化記憶庫・飛瓦傳奇（澎湖縣政府文化局）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=304393&indexCode=Culture_Object"
+    },
+    {
+      "name": "台灣宗教場所資料站・威揚宮（座標）",
+      "url": "https://religion.olc.tw/%E6%BE%8E%E6%B9%96%E7%B8%A3/c3793730-131c-4942-9c82-e7f214b41b97/index.html"
+    }
+  ]
+}
 ];
