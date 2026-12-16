@@ -8854,5 +8854,33 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=259179&indexCode=Culture_Place"
       }
     ]
-  }
+  },
+{
+  "id": "qianzhen-zhennan-guan-dream",
+  "title": "前鎮鎮南宮・關帝託夢遷廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "前鎮區・鎮南宮",
+  "lat": 22.589494,
+  "lng": 120.305502,
+  "precision": "公開廟址座標，非早期草廟位置",
+  "summary": "相傳關帝託夢地方長老遷廟，居民合力填土建成新廟。",
+  "body": "相傳高雄前鎮的朱、張兩姓先民渡海開墾，迎請原鄉關帝香火供奉。戰後舊廟狹小，竹草搭成的屋舍又常受風雨與海水侵蝕，據地方民俗資料記載，關聖帝君夜間入夢，向庄中長老示意遷建。居民商議後決定另建廟宇，於一九五一年開始動員，眾人以牛車及畚箕搬運泥土，填高低窪的海埔地，終於建成新廟。此為地方宗教傳說。",
+  "sources": [
+    {
+      "name": "高雄市學校地方教材・前鎮區民俗（鎮南宮沿革）",
+      "url": "https://kstown.chukps.kh.edu.tw/resource/good2/Cianjhen/Cianjhen-folkways.htm"
+    },
+    {
+      "name": "前鎮區公所・鎮南宮",
+      "url": "https://kccdo.kcg.gov.tw/Content_List.aspx?n=188B5D3BEFBCF81D"
+    },
+    {
+      "name": "維基百科鏡像・前鎮鎮南宮（公開座標）",
+      "url": "https://wiki.gdrain.workers.dev/zh-tw/前鎮鎮南宮"
+    }
+  ]
+}
 ];
