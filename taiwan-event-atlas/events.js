@@ -251,7 +251,7 @@ window.ATLAS_EVENTS = [
     "lng": 120.8266,
     "precision": "玉清宮公開場域概略示意",
     "summary": "客家𪹚龍以點睛、炸龍與化龍返天祈福",
-    "body": "苗栗客庄的龍主在農曆年前糊製龍身，為求庄民平安，於正月初九玉皇上帝誕辰請神點睛。依地方龍神信仰，點睛使原本的龍形獲得神靈附身，成為能巡庄除煞的祥龍。元宵期間，庄民跟隨龍隊走訪街巷，以鞭炮迎龍祈福。正月十七日，龍隊上奏表章謝神，再焚化龍身，象徵神龍帶著人間祝願返回天庭。這是逐年重演的宗教神話科儀，並非單次顯靈紀錄。",
+    "body": "苗栗客庄早年多務農，鄉民為求春耕順利、遠離疫病，於元宵前糊製龍身。依客家龍神信仰，龍隊請神開光點睛，使龍形承載神靈，化為巡庄賜福的祥龍。鄉民迎接龍隊，以鞭炮祈求合境平安。巡境結束後，龍隊返回土地公廟謝神，焚化龍身，象徵神龍帶著眾人的願望升返天庭。此為地方世代傳承的神話性宗教科儀，並非單次顯靈事件。",
     "sources": [
       {
         "name": "內政部宗教百景",
@@ -284,6 +284,10 @@ window.ATLAS_EVENTS = [
       {
         "name": "苗栗縣政府・化龍返天",
         "url": "https://www.miaoli.gov.tw/general_affairs/News_Content.aspx?n=851&s=937875"
+      },
+      {
+        "name": "客家雲・苗栗市2023火旁龍龍神信仰說明",
+        "url": "https://cloud.hakka.gov.tw/Details?p=87162&pid=906893044"
       }
     ]
   },
@@ -8467,164 +8471,164 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "chiayi-beimenkou-xiantian-white-king",
-  "title": "北門口先天宮・白千歲夜間顯相",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "嘉義市",
-  "place": "東區・北門口先天宮",
-  "lat": 23.4857118,
-  "lng": 120.4528929,
-  "precision": "萬神錄公開廟址點位，非傳說顯相地點",
-  "summary": "相傳吳姓商人見白千歲顯相，迎神返回諸羅奉祀，後發展為北門口先天宮。",
-  "body": "相傳清代有位吳姓商人，經常往來福建泉州與漳州經商。某個秋夜，他見到白千歲顯現神異景象，傳達赴臺護民之意。次日他前往泉州富美宮上香，向廟方說明所見，獲同意後迎請白千歲神像返回諸羅奉祀。香火歷經數次遷移，後來信眾又奉神示籌建廟宇，於一九七五年落成安座，成為今日北門口先天宮。此為廟方記載的宗教傳說。",
-  "sources": [
-    {
-      "name": "臺灣宗教與民俗文化平臺・北門口先天宮沿革",
-      "url": "https://trfc.tw/temple/TWN013671"
-    },
-    {
-      "name": "北門口先天宮・廟方沿革",
-      "url": "https://sites.google.com/site/chiayixiantiangong/王爺信仰/嘉義市北門口先天宮沿革"
-    },
-    {
-      "name": "萬神錄・公開廟址座標",
-      "url": "https://god.novice.tw/temple/嘉義市北門口先天宮五年千歲廟-嘉義市東區"
-    }
-  ]
-},
-{
-  "id": "chiayi-city-god-ito-dream",
-  "title": "嘉義城隍廟・日本市尹夢見范謝將軍",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "嘉義市",
-  "place": "東區・嘉義城隍廟",
-  "lat": 23.478389,
-  "lng": 120.454,
-  "precision": "嘉義城隍廟公開座標，非歷史祭壇確切位置",
-  "summary": "相傳日本市尹伊藤英三身體不適時夢見范謝將軍，廟務人士勸其祭拜城隍求平安。",
-  "body": "日治時期，嘉義市尹伊藤英三初到嘉義後曾感到身體不適。據賴彰能口述，一夜他夢見兩名身形一高一矮、穿著中國古代服飾的人在旁環視。醒後，他將夢境告訴掌理城隍廟務的賴時輝，賴氏辨認兩人應是城隍駕前的范、謝將軍。考量日本官員對臺灣民間信仰的態度，賴氏以地方官治理陽間、城隍治理幽冥的觀念勸他前往祭拜求平安。此為地方口述信仰傳說。",
-  "sources": [
-    {
-      "name": "國家教育研究院收錄文獻・日本市尹與城隍信仰（賴彰能口述）",
-      "url": "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1463695968323&format=pdf&xmlId=1849500#page=19"
-    },
-    {
-      "name": "內政部臺灣宗教文化地圖・嘉義城隍廟",
-      "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=58"
-    }
-  ]
-},
-{
-  "id": "nantou-zinan-jiaqing-crossing",
-  "title": "竹山紫南宮・土地公助嘉慶君渡溪",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "南投縣",
-  "place": "竹山鎮・紫南宮",
-  "lat": 23.8171664,
-  "lng": 120.7226577,
-  "precision": "沿用紫南宮公開廟址景點座標，非傳說渡溪位置",
-  "summary": "相傳嘉慶君受土地公庇佑渡過濁水溪，土地公因而受封戴官帽。",
-  "body": "相傳嘉慶君遊臺時來到南投竹山社寮，欲渡濁水溪，卻因溪水阻隔而無法成行，於是向當地土地公求助。據內政部宗教文化地圖所載的地方傳說，嘉慶君在神明庇佑下順利渡溪，後由鹿港出海。為感念土地公相助，傳說中土地公因此受封，得以頭戴官帽，並有文武將隨侍。這則故事解釋了地方神像的特殊裝束，屬嘉慶君遊臺的民間傳說，並非皇帝來臺的史實。",
-  "sources": [
-    {
-      "name": "內政部臺灣宗教文化地圖・竹山社寮紫南宮吃丁酒．借金",
-      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Landscape/1_0011.aspx?i=52"
-    },
-    {
-      "name": "臺灣蹓蹓・廟址座標",
-      "url": "https://www.taiwan66.com.tw/panoramas/detail/712"
-    }
-  ]
-},
-{
-  "id": "nantou-zhengjue-incense-light",
-  "title": "竹山正覺寺・香火籤夜現靈光",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "南投縣",
-  "place": "竹山鎮・正覺寺",
-  "lat": 23.756645,
-  "lng": 120.681915,
-  "precision": "宗教場所資料站公開寺址點位，非原樹位置",
-  "summary": "相傳商人遺留觀音香火籤，夜間發光引來居民奉祀。",
-  "body": "相傳清咸豐年間，嘉義民雄一名雜貨商到竹山販貨，途中因內急而把觀音香火籤掛在樹枝上，離開時忘了取回。此後附近居民屢見夜間樹旁出現異光，有人白日前往探查，才發現木籤載有打貓觀音大士的神位與聖誕日期。消息傳開，鄉民陸續前來祭拜，因相信祈求有所感應而建立信仰。這是正覺寺的建廟傳說之一，另有不同年代的沿革版本。",
-  "sources": [
-    {
-      "name": "南投縣風景區管理所・2026竹山大士爺文化祭",
-      "url": "https://saao.nantou.gov.tw/news-detail261-5.htm"
-    },
-    {
-      "name": "台灣錄影傳播事業協會・2025文化祭",
-      "url": "https://hetv.org.tw/modules/tadnews/index.php?nsn=1258"
-    },
-    {
-      "name": "內政部全國寺院宮廟基本資料調查表・異說",
-      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/11.%E5%8D%97%E6%8A%95%E7%B8%A3.pdf#page=139"
-    },
-    {
-      "name": "台灣宗教場所資料站・座標",
-      "url": "https://religion.olc.tw/%E5%8D%97%E6%8A%95%E7%B8%A3/35877857-e8eb-43e7-acf7-6e3e491e8842/index.html"
-    }
-  ]
-},
-{
-  "id": "jinshan-guangan-flying-palanquin",
-  "title": "金山廣安宮・二王神轎凌空返廟",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "新北市",
-  "place": "金山區・金包里廣安宮",
-  "lat": 25.22189,
-  "lng": 121.63832,
-  "precision": "觀光景點公開廟址座標，非神轎傳說路徑",
-  "summary": "相傳開漳聖王二王開光後乘轎飛返金包里，形成公館崙迎神傳統。",
-  "body": "相傳日治大正年間，金山廣安宮信徒迎請開漳聖王二王前往內湖碧山巖開光。儀式結束，眾人正要抬轎返鄉，小轎竟自行飛離廟宇。信徒急忙越山尋找，行經公館崙時，聽聞路人曾看見載著神像的轎子飛向金包里。待眾人返回廣安宮，才發現神像連同轎子早已安置於神案。據金山區公所記載，公館崙每年廟會迎請二王的習俗即與這則宗教傳說有關。",
-  "sources": [
-    {
-      "name": "金山區公所・廣安宮",
-      "url": "https://www.jinshan.ntpc.gov.tw/home.jsp?id=468e7f1294d86c36"
-    },
-    {
-      "name": "新北市觀光旅遊網・廣安宮",
-      "url": "https://newtaipei.travel/zh-tw/attractions/detail/110947"
-    },
-    {
-      "name": "交通部觀光景點資訊轉載・座標",
-      "url": "https://www.iot-sky.com/iot/scenicspot?sel_city=%E6%96%B0%E5%8C%97"
-    }
-  ]
-},
-{
-  "id": "banqiao-fuzhou-baoyi-egrets",
-  "title": "板橋庭天宮・保儀大夫引白鷺除蟲",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "新北市",
-  "place": "板橋區・庭天宮",
-  "lat": 25.00935,
-  "lng": 121.449997,
-  "precision": "公開宗教場所廟址點位，非傳說田地位置",
-  "summary": "相傳浮洲庄民奉夢示迎神遶境，雨水與白鷺解除蟲害，形成年度祭典。",
-  "body": "相傳日治時期，板橋浮洲庄民耕種的作物受到紅蟲侵害，居民為保住收成而求助神明。據新北市民政局記載，庄民獲得神明夢中指引，遂赴汐止忠順廟迎請保儀大夫，在地方舉行祈福遶境。傳說儀式過後下起大雨，又有白鷺鷥飛來啄食田間害蟲。居民感念神明庇佑，約定每年農曆十月十七日共同遶境，逐漸形成浮洲大拜拜的百年民俗。此為地方宗教傳說。",
-  "sources": [
-    {
-      "name": "新北市政府民政局・2026年11月25日庭天宮參拜新聞",
-      "url": "https://www.ca.ntpc.gov.tw/new/home.jsp?act=43c8cd4505626cc5&dataserno=8a6bbb0b0fa21d377d14ef7ff331f5b1&id=7909a03d82ce044c&mserno=271627cfb738ea8e792f3d907896a560"
-    },
-    {
-      "name": "台灣宗教場所資料站・庭天宮座標",
-      "url": "https://religion.olc.tw/%E6%96%B0%E5%8C%97%E5%B8%82/42340f9e-08f7-4913-a91d-26add3172c3b/index.html"
-    }
-  ]
-}
+  {
+    "id": "chiayi-beimenkou-xiantian-white-king",
+    "title": "北門口先天宮・白千歲夜間顯相",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義市",
+    "place": "東區・北門口先天宮",
+    "lat": 23.4857118,
+    "lng": 120.4528929,
+    "precision": "萬神錄公開廟址點位，非傳說顯相地點",
+    "summary": "相傳吳姓商人見白千歲顯相，迎神返回諸羅奉祀，後發展為北門口先天宮。",
+    "body": "相傳清代有位吳姓商人，經常往來福建泉州與漳州經商。某個秋夜，他見到白千歲顯現神異景象，傳達赴臺護民之意。次日他前往泉州富美宮上香，向廟方說明所見，獲同意後迎請白千歲神像返回諸羅奉祀。香火歷經數次遷移，後來信眾又奉神示籌建廟宇，於一九七五年落成安座，成為今日北門口先天宮。此為廟方記載的宗教傳說。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・北門口先天宮沿革",
+        "url": "https://trfc.tw/temple/TWN013671"
+      },
+      {
+        "name": "北門口先天宮・廟方沿革",
+        "url": "https://sites.google.com/site/chiayixiantiangong/王爺信仰/嘉義市北門口先天宮沿革"
+      },
+      {
+        "name": "萬神錄・公開廟址座標",
+        "url": "https://god.novice.tw/temple/嘉義市北門口先天宮五年千歲廟-嘉義市東區"
+      }
+    ]
+  },
+  {
+    "id": "chiayi-city-god-ito-dream",
+    "title": "嘉義城隍廟・日本市尹夢見范謝將軍",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義市",
+    "place": "東區・嘉義城隍廟",
+    "lat": 23.478389,
+    "lng": 120.454,
+    "precision": "嘉義城隍廟公開座標，非歷史祭壇確切位置",
+    "summary": "相傳日本市尹伊藤英三身體不適時夢見范謝將軍，廟務人士勸其祭拜城隍求平安。",
+    "body": "日治時期，嘉義市尹伊藤英三初到嘉義後曾感到身體不適。據賴彰能口述，一夜他夢見兩名身形一高一矮、穿著中國古代服飾的人在旁環視。醒後，他將夢境告訴掌理城隍廟務的賴時輝，賴氏辨認兩人應是城隍駕前的范、謝將軍。考量日本官員對臺灣民間信仰的態度，賴氏以地方官治理陽間、城隍治理幽冥的觀念勸他前往祭拜求平安。此為地方口述信仰傳說。",
+    "sources": [
+      {
+        "name": "國家教育研究院收錄文獻・日本市尹與城隍信仰（賴彰能口述）",
+        "url": "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1463695968323&format=pdf&xmlId=1849500#page=19"
+      },
+      {
+        "name": "內政部臺灣宗教文化地圖・嘉義城隍廟",
+        "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=58"
+      }
+    ]
+  },
+  {
+    "id": "nantou-zinan-jiaqing-crossing",
+    "title": "竹山紫南宮・土地公助嘉慶君渡溪",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "竹山鎮・紫南宮",
+    "lat": 23.8171664,
+    "lng": 120.7226577,
+    "precision": "沿用紫南宮公開廟址景點座標，非傳說渡溪位置",
+    "summary": "相傳嘉慶君受土地公庇佑渡過濁水溪，土地公因而受封戴官帽。",
+    "body": "相傳嘉慶君遊臺時來到南投竹山社寮，欲渡濁水溪，卻因溪水阻隔而無法成行，於是向當地土地公求助。據內政部宗教文化地圖所載的地方傳說，嘉慶君在神明庇佑下順利渡溪，後由鹿港出海。為感念土地公相助，傳說中土地公因此受封，得以頭戴官帽，並有文武將隨侍。這則故事解釋了地方神像的特殊裝束，屬嘉慶君遊臺的民間傳說，並非皇帝來臺的史實。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・竹山社寮紫南宮吃丁酒．借金",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Landscape/1_0011.aspx?i=52"
+      },
+      {
+        "name": "臺灣蹓蹓・廟址座標",
+        "url": "https://www.taiwan66.com.tw/panoramas/detail/712"
+      }
+    ]
+  },
+  {
+    "id": "nantou-zhengjue-incense-light",
+    "title": "竹山正覺寺・香火籤夜現靈光",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "竹山鎮・正覺寺",
+    "lat": 23.756645,
+    "lng": 120.681915,
+    "precision": "宗教場所資料站公開寺址點位，非原樹位置",
+    "summary": "相傳商人遺留觀音香火籤，夜間發光引來居民奉祀。",
+    "body": "相傳清咸豐年間，嘉義民雄一名雜貨商到竹山販貨，途中因內急而把觀音香火籤掛在樹枝上，離開時忘了取回。此後附近居民屢見夜間樹旁出現異光，有人白日前往探查，才發現木籤載有打貓觀音大士的神位與聖誕日期。消息傳開，鄉民陸續前來祭拜，因相信祈求有所感應而建立信仰。這是正覺寺的建廟傳說之一，另有不同年代的沿革版本。",
+    "sources": [
+      {
+        "name": "南投縣風景區管理所・2026竹山大士爺文化祭",
+        "url": "https://saao.nantou.gov.tw/news-detail261-5.htm"
+      },
+      {
+        "name": "台灣錄影傳播事業協會・2025文化祭",
+        "url": "https://hetv.org.tw/modules/tadnews/index.php?nsn=1258"
+      },
+      {
+        "name": "內政部全國寺院宮廟基本資料調查表・異說",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/11.%E5%8D%97%E6%8A%95%E7%B8%A3.pdf#page=139"
+      },
+      {
+        "name": "台灣宗教場所資料站・座標",
+        "url": "https://religion.olc.tw/%E5%8D%97%E6%8A%95%E7%B8%A3/35877857-e8eb-43e7-acf7-6e3e491e8842/index.html"
+      }
+    ]
+  },
+  {
+    "id": "jinshan-guangan-flying-palanquin",
+    "title": "金山廣安宮・二王神轎凌空返廟",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新北市",
+    "place": "金山區・金包里廣安宮",
+    "lat": 25.22189,
+    "lng": 121.63832,
+    "precision": "觀光景點公開廟址座標，非神轎傳說路徑",
+    "summary": "相傳開漳聖王二王開光後乘轎飛返金包里，形成公館崙迎神傳統。",
+    "body": "相傳日治大正年間，金山廣安宮信徒迎請開漳聖王二王前往內湖碧山巖開光。儀式結束，眾人正要抬轎返鄉，小轎竟自行飛離廟宇。信徒急忙越山尋找，行經公館崙時，聽聞路人曾看見載著神像的轎子飛向金包里。待眾人返回廣安宮，才發現神像連同轎子早已安置於神案。據金山區公所記載，公館崙每年廟會迎請二王的習俗即與這則宗教傳說有關。",
+    "sources": [
+      {
+        "name": "金山區公所・廣安宮",
+        "url": "https://www.jinshan.ntpc.gov.tw/home.jsp?id=468e7f1294d86c36"
+      },
+      {
+        "name": "新北市觀光旅遊網・廣安宮",
+        "url": "https://newtaipei.travel/zh-tw/attractions/detail/110947"
+      },
+      {
+        "name": "交通部觀光景點資訊轉載・座標",
+        "url": "https://www.iot-sky.com/iot/scenicspot?sel_city=%E6%96%B0%E5%8C%97"
+      }
+    ]
+  },
+  {
+    "id": "banqiao-fuzhou-baoyi-egrets",
+    "title": "板橋庭天宮・保儀大夫引白鷺除蟲",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新北市",
+    "place": "板橋區・庭天宮",
+    "lat": 25.00935,
+    "lng": 121.449997,
+    "precision": "公開宗教場所廟址點位，非傳說田地位置",
+    "summary": "相傳浮洲庄民奉夢示迎神遶境，雨水與白鷺解除蟲害，形成年度祭典。",
+    "body": "相傳日治時期，板橋浮洲庄民耕種的作物受到紅蟲侵害，居民為保住收成而求助神明。據新北市民政局記載，庄民獲得神明夢中指引，遂赴汐止忠順廟迎請保儀大夫，在地方舉行祈福遶境。傳說儀式過後下起大雨，又有白鷺鷥飛來啄食田間害蟲。居民感念神明庇佑，約定每年農曆十月十七日共同遶境，逐漸形成浮洲大拜拜的百年民俗。此為地方宗教傳說。",
+    "sources": [
+      {
+        "name": "新北市政府民政局・2026年11月25日庭天宮參拜新聞",
+        "url": "https://www.ca.ntpc.gov.tw/new/home.jsp?act=43c8cd4505626cc5&dataserno=8a6bbb0b0fa21d377d14ef7ff331f5b1&id=7909a03d82ce044c&mserno=271627cfb738ea8e792f3d907896a560"
+      },
+      {
+        "name": "台灣宗教場所資料站・庭天宮座標",
+        "url": "https://religion.olc.tw/%E6%96%B0%E5%8C%97%E5%B8%82/42340f9e-08f7-4913-a91d-26add3172c3b/index.html"
+      }
+    ]
+  }
 ];
