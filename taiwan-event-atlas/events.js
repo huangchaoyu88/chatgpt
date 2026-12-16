@@ -8602,5 +8602,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.iot-sky.com/iot/scenicspot?sel_city=%E6%96%B0%E5%8C%97"
     }
   ]
+},
+{
+  "id": "banqiao-fuzhou-baoyi-egrets",
+  "title": "板橋庭天宮・保儀大夫引白鷺除蟲",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新北市",
+  "place": "板橋區・庭天宮",
+  "lat": 25.00935,
+  "lng": 121.449997,
+  "precision": "公開宗教場所廟址點位，非傳說田地位置",
+  "summary": "相傳浮洲庄民奉夢示迎神遶境，雨水與白鷺解除蟲害，形成年度祭典。",
+  "body": "相傳日治時期，板橋浮洲庄民耕種的作物受到紅蟲侵害，居民為保住收成而求助神明。據新北市民政局記載，庄民獲得神明夢中指引，遂赴汐止忠順廟迎請保儀大夫，在地方舉行祈福遶境。傳說儀式過後下起大雨，又有白鷺鷥飛來啄食田間害蟲。居民感念神明庇佑，約定每年農曆十月十七日共同遶境，逐漸形成浮洲大拜拜的百年民俗。此為地方宗教傳說。",
+  "sources": [
+    {
+      "name": "新北市政府民政局・2026年11月25日庭天宮參拜新聞",
+      "url": "https://www.ca.ntpc.gov.tw/new/home.jsp?act=43c8cd4505626cc5&dataserno=8a6bbb0b0fa21d377d14ef7ff331f5b1&id=7909a03d82ce044c&mserno=271627cfb738ea8e792f3d907896a560"
+    },
+    {
+      "name": "台灣宗教場所資料站・庭天宮座標",
+      "url": "https://religion.olc.tw/%E6%96%B0%E5%8C%97%E5%B8%82/42340f9e-08f7-4913-a91d-26add3172c3b/index.html"
+    }
+  ]
 }
 ];
