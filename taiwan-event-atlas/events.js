@@ -8738,5 +8738,33 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E5%B1%8F%E6%9D%B1%E7%B8%A3/c5798bbd-d274-4efb-a63f-d64b55a9be23/index.html"
       }
     ]
+  },
+  {
+    "id": "taichung-lecheng-mazu-insect-rain",
+    "title": "旱溪樂成宮・媽祖降雨除蟲",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺中市",
+    "place": "東區・樂成宮",
+    "lat": 24.14076,
+    "lng": 120.69802,
+    "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+    "summary": "相傳旱溪媽祖巡行各庄，所至降雨除蟲，形成十八庄遶境民俗。",
+    "body": "相傳清道光初年，臺中大屯地區稻田遭烏龜仔蟲侵害，農民眼見收成受到威脅，便到旱溪樂成宮迎請媽祖巡庄祈福。據東區區公所記載，神轎從烏日出巡，沿途村庄相繼降下大雨，害蟲也隨之消退。其他庄民聞訊，紛紛迎請媽祖前來庇佑。後來蟲害平息，居民仍延續每年迎神的習俗，逐漸形成十八庄遶境。此為地方宗教傳說。",
+    "sources": [
+      {
+        "name": "臺中市東區區公所・旱溪媽祖遶境十八庄",
+        "url": "https://www.east.taichung.gov.tw/833385/833395/833400/1855366"
+      },
+      {
+        "name": "國家文化記憶庫・旱溪媽祖遶境十八庄",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=662120&indexCode=Culture_Object"
+      },
+      {
+        "name": "內政部臺灣宗教文化地圖・臺中樂成宮",
+        "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=225"
+      }
+    ]
   }
 ];
