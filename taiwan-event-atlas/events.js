@@ -8902,5 +8902,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=155916&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "xiju-kunqiu-zhao-snake",
+  "title": "西莒坤坵境趙大王廟・神像紅蛇顯靈",
+  "category": "religion",
+  "date": null,
+  "year": 1949,
+  "city": "連江縣",
+  "place": "莒光鄉・坤坵境趙大王廟",
+  "lat": 25.977857,
+  "lng": 119.932132,
+  "precision": "國家文化記憶庫公開廟址座標，非神像漂抵的精確位置",
+  "summary": "相傳海漂神像安奉時出現紅蛇，村民請示後奉為趙大王。",
+  "body": "相傳一九四九年夏天，西莒坤坵居民在港灣岩石旁發現一尊木雕神像，海浪反覆拍打卻未將它帶走。村民遂迎起神像，安置於今日趙大王廟後方的岩石旁。據地方記載，安奉之際竟有紅蛇自神像鼻中探出，旋即不見，居民視為神異。經靈媒請示及長老夢中獲示，得知神明來自福建長樂，遂募資建廟奉祀，漁民豐收時亦以魚酬神。此為地方宗教傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・莒光坤坵境趙大王廟（連江縣政府文化處）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=156349&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
