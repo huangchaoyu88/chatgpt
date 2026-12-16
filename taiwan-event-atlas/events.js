@@ -8654,5 +8654,33 @@ window.ATLAS_EVENTS = [
         "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=256"
       }
     ]
+  },
+  {
+    "id": "kinmen-wudao-su-rain",
+    "title": "浯島城隍廟・蘇府王爺祈雨與返駕受阻",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "金門縣",
+    "place": "金城鎮・浯島城隍廟",
+    "lat": 24.4323,
+    "lng": 118.3161,
+    "precision": "全球道教資料庫公開廟址座標",
+    "summary": "相傳伍德宮蘇府王爺赴城隍廟求雨，返駕另有地方神祇阻攔的傳說。",
+    "body": "相傳金門新頭伍德宮的蘇府王爺曾為地方求雨，三度前往後浦城隍廟。據民俗研究記載，最後一次在一九四一年，廟中陳姓老乩童曾親歷其事，當日果然降雨，居民因而稱頌神恩。另據周成弟採錄傳說，蘇王爺赴金城祈雨後，返駕途中還受到地方有應公阻攔。這段宗教傳說反映金湖與金城神明之間的地域關係，也說明民間何以將兩神相提並論。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・金門各地至浯島城隍廟祈雨傳說（周成弟採錄）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=605226&indexCode=Culture_Media"
+      },
+      {
+        "name": "臺灣文獻75卷1期・明清以來城隍信仰的再思考：以金門地區為例",
+        "url": "https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401075101.pdf#page=30"
+      },
+      {
+        "name": "全球道教資料庫・浯島城隍廟座標",
+        "url": "https://dao.jic.io/zh-Hant/site/kinmen-wudao-chenghuang-miao"
+      }
+    ]
   }
 ];
