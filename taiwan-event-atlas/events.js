@@ -8542,5 +8542,37 @@ window.ATLAS_EVENTS = [
       "url": "https://www.taiwan66.com.tw/panoramas/detail/712"
     }
   ]
+},
+{
+  "id": "nantou-zhengjue-incense-light",
+  "title": "竹山正覺寺・香火籤夜現靈光",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "南投縣",
+  "place": "竹山鎮・正覺寺",
+  "lat": 23.756645,
+  "lng": 120.681915,
+  "precision": "宗教場所資料站公開寺址點位，非原樹位置",
+  "summary": "相傳商人遺留觀音香火籤，夜間發光引來居民奉祀。",
+  "body": "相傳清咸豐年間，嘉義民雄一名雜貨商到竹山販貨，途中因內急而把觀音香火籤掛在樹枝上，離開時忘了取回。此後附近居民屢見夜間樹旁出現異光，有人白日前往探查，才發現木籤載有打貓觀音大士的神位與聖誕日期。消息傳開，鄉民陸續前來祭拜，因相信祈求有所感應而建立信仰。這是正覺寺的建廟傳說之一，另有不同年代的沿革版本。",
+  "sources": [
+    {
+      "name": "南投縣風景區管理所・2026竹山大士爺文化祭",
+      "url": "https://saao.nantou.gov.tw/news-detail261-5.htm"
+    },
+    {
+      "name": "台灣錄影傳播事業協會・2025文化祭",
+      "url": "https://hetv.org.tw/modules/tadnews/index.php?nsn=1258"
+    },
+    {
+      "name": "內政部全國寺院宮廟基本資料調查表・異說",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/11.%E5%8D%97%E6%8A%95%E7%B8%A3.pdf#page=139"
+    },
+    {
+      "name": "台灣宗教場所資料站・座標",
+      "url": "https://religion.olc.tw/%E5%8D%97%E6%8A%95%E7%B8%A3/35877857-e8eb-43e7-acf7-6e3e491e8842/index.html"
+    }
+  ]
 }
 ];
