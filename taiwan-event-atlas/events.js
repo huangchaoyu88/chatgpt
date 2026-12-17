@@ -9058,5 +9058,25 @@ window.ATLAS_EVENTS = [
         "url": "https://mapcarta.com/zt/15681806"
       }
     ]
+  },
+  {
+    "id": "toufen-saisiyat-soro",
+    "title": "頭份五福龍神宮・龍神竹占設壇",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "頭份區・龍神信仰流傳地",
+    "lat": 24.69,
+    "lng": 120.9,
+    "precision": "國家文化記憶庫頭份定位取至小數二位，非私人神壇精確位置",
+    "summary": "相傳賽夏龍神傳達濟世意願，族人經竹占選定設壇者。",
+    "body": "賽夏族傳說中的龍神Soro形似蛇而有四足，原由新竹五峰夏姓族人在卡蘭祭中奉祀。據宗教研究記載，一九八七年有道士來到夏家，傳達龍神欲濟世的訊息。族人後來以竹占請示，選定移居苗栗頭份的夏茂隆設壇奉祀。相傳其後陸續出現龍神附身降駕的情形，神壇遂對外開放，逐漸吸引各地信徒。此為地方宗教傳說。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・苗栗賽夏五福龍神宮（苗栗縣政府文化觀光局；引簡鴻模2007年宗教研究）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=311083&indexCode=Culture_Place"
+      }
+    ]
   }
 ];
