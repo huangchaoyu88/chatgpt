@@ -9186,5 +9186,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=334983&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "pingtung-gangxi-flagpole-miracle",
+  "title": "港西善良宮聖賢殿・旗杆浮現神字",
+  "category": "religion",
+  "date": null,
+  "year": 1968,
+  "city": "屏東縣",
+  "place": "新園鄉・港西善良宮聖賢殿",
+  "lat": 22.4774001,
+  "lng": 120.442154,
+  "precision": "國家文化記憶庫採錄地點示意，非精確廟址",
+  "summary": "相傳信眾奉王爺旨意取回旗杆，杆上浮現神字，立杆後消失。",
+  "body": "屏東新園港西善良宮聖賢殿流傳旗杆顯字的故事。據耆老蔡壹保口述，一九六八年，吳府千歲指派三十六人前往潮州泗林取回兩支長短不同的旗杆。相傳旗杆上竟浮現玉旨風雷令的字樣，引來各地民眾觀看，消息也迅速傳開。待旗杆豎立後，那些字形又自行消失。蔡壹保自述當年亦參與取杆，此事成為廟中流傳的神蹟故事，並非經獨立證實的事實。",
+  "sources": [
+    {
+      "name": "國立臺南生活美學館・港西善良宮聖賢殿旗杆傳奇（蔡壹保口述，2020）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=605236&indexCode=Culture_Media"
+    }
+  ]
 }
 ];
