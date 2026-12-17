@@ -9266,5 +9266,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=568515&indexCode=Culture_Media"
     }
   ]
+},
+{
+  "id": "changhua-beidou-pudu-paper-deity",
+  "title": "北斗普度公壇・紙神現身受封",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "北斗鎮・普度公壇",
+  "lat": 23.87069,
+  "lng": 120.52463,
+  "precision": "內政部臺灣宗教文化地圖公開廟址，非傳說確切發生地",
+  "summary": "相傳紙製普度公現身拜見嘉慶君，因而獲准雕塑金身奉祀。",
+  "body": "北斗街相傳，嘉慶君遊臺時來到彰化北斗，恰逢當地舉行中元普度，居民依習俗迎請紙製普度公主持祭典。據說紙像忽然化現神靈，前來拜見嘉慶君，嘉慶君見狀承認神明在場，普度公便領受旨意。地方居民因此認為普度公獲准雕塑永久奉祀的神像，不再僅以紙像迎神。今日北斗普度公壇仍供奉金身，此為地方宗教傳說，並非皇帝訪臺的史實。",
+  "sources": [
+    {
+      "name": "彰化縣文化局・謝瑞隆《北斗鄉土誌》：彰化北斗普度公壇",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=478137&indexCode=Culture_Place"
+    },
+    {
+      "name": "內政部臺灣宗教文化地圖・北斗普度公壇",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/cultural/3_0011.aspx?i=262"
+    }
+  ]
 }
 ];
