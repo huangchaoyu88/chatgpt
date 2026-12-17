@@ -9102,5 +9102,25 @@ window.ATLAS_EVENTS = [
         "url": "https://www.wikidata.org/wiki/Q97021996"
       }
     ]
-  }
+  },
+{
+  "id": "yilan-qingan-guandi-clay",
+  "title": "宜蘭慶安廟・牧童泥塑帝君",
+  "category": "religion",
+  "date": null,
+  "year": 1924,
+  "city": "宜蘭縣",
+  "place": "宜蘭市・慶安廟",
+  "lat": 24.742675,
+  "lng": 121.771207,
+  "precision": "國家文化記憶庫現今公開廟址座標，非原草廟位置",
+  "summary": "三名牧童塑造關帝土像，地方相傳帝君顯靈，促成建廟。",
+  "body": "相傳一九二三年，宜蘭壯四庄三名牧童聽聞關聖帝君忠義事蹟，便趁農閒合力捏塑神像，置於堤岸草屋中奉拜。翌年庄內孩童患病，向神像祈求爐丹並服用青草藥，據說病情好轉，居民認為是帝君庇佑。地方長者林餘慶因而倡議建廟，獲庄民捐地，建立慶安廟，後來香客漸多，廟宇亦數度改建。此為地方宗教傳說，非醫療證據。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・宜蘭市慶安廟（全國教師會；引2016宜蘭市寺廟文物普查）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=155842&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
