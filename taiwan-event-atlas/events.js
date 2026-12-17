@@ -9310,5 +9310,29 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=556496&indexCode=Culture_Place"
       }
     ]
+  },
+  {
+    "id": "taoyuan-daxi-liubei-guanyu-dream",
+    "title": "大溪白帝城・關公託夢為兄建廟",
+    "category": "religion",
+    "date": null,
+    "year": 1981,
+    "city": "桃園市",
+    "place": "大溪區・白帝城劉備廟",
+    "lat": 24.83092,
+    "lng": 121.31861,
+    "precision": "Mapcarta／OpenStreetMap 公開廟宇建物定位，非託夢地點",
+    "summary": "相傳關聖帝君託夢陳家，請有緣人為劉備建立專廟。",
+    "body": "桃園大溪白帝城劉備廟相傳因關公的一場託夢而興建。一九八一年，陳姓家族據說在夢中受到關聖帝君請託，希望有緣人替祂的兄長劉備建立專廟。陳家於是走訪臺灣各地，發現劉備多與其他神明合祀，便著手籌建廟宇。一九九一年，廟宇在大溪落成，奉劉備為主神，並供奉關羽、張飛及蜀漢群臣。此為地方建廟傳說，託夢情節並非可證實的史實。",
+    "sources": [
+      {
+        "name": "桃園市政府・好風土文化有限公司：劉備廟",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=700249&indexCode=Culture_Object"
+      },
+      {
+        "name": "Mapcarta／OpenStreetMap：白帝城劉備廟座標",
+        "url": "https://mapcarta.com/W416631745"
+      }
+    ]
   }
 ];
