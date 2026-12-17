@@ -9226,5 +9226,25 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=293242&indexCode=Culture_Place"
       }
     ]
-  }
+  },
+{
+  "id": "chiayi-songhu-white-horse-spirit",
+  "title": "蔦松松湖宮・老池王大戰白馬精",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義縣",
+  "place": "東石鄉・蔦松松湖宮",
+  "lat": 23.47,
+  "lng": 120.17,
+  "precision": "國家文化記憶庫採錄地點約略定位，非精確廟址",
+  "summary": "相傳白馬精為替其他精怪爭取生存空間而挑戰老池王。",
+  "body": "嘉義東石蔦松村流傳老池王與白馬精交鋒的故事。據蔡春期口述，白馬精見同伴陸續遭神明收伏，為了能在地方繼續生活，便主動挑戰神明。相傳牠在爭鬥中並未傷害居民，甚至願意成為神明的坐騎。然而被白馬精附身的乩童，據說因此失去原本主神的庇護，最後提早離世，神明降駕時也表示遺憾。此為地方宗教精怪傳說。",
+  "sources": [
+    {
+      "name": "國立臺南生活美學館・蔦松松湖宮老池王大戰白馬精（蔡春期口述，2020）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=605122&indexCode=Culture_Media"
+    }
+  ]
+}
 ];
