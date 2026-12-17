@@ -9078,5 +9078,29 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=311083&indexCode=Culture_Place"
       }
     ]
+  },
+  {
+    "id": "sanyi-pazeh-fanpo-ghost",
+    "title": "三義鯉魚潭・巴宰族番婆鬼",
+    "category": "myth",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "三義鄉・鯉魚潭村",
+    "lat": 24.343529,
+    "lng": 120.757159,
+    "precision": "Wikidata鯉魚潭村行政區概略座標，非私人住址",
+    "summary": "巴宰族口述傳說中，長輩以番婆鬼故事告誡孩童。",
+    "body": "苗栗鯉魚潭巴宰族流傳番婆鬼的故事，相傳某些女子能化為具有巫術的精怪，甚至飛行。族人潘素珠回憶，幼時母親外出，交代她照顧妹妹，並警告她避開一名被傳具有法術的老婦。當地昔日相信孩童若遭精怪侵害，背上可能留下黑色掌印，因此長輩會察看孩童背部。隨著族人改信基督教，這類說法逐漸淡出生活。此為民俗傳說，並非對任何人的事實指控。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・潘素珠講述番婆鬼傳說（苗栗縣政府文化觀光局；唐菓創意有限公司）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=315660&indexCode=Culture_Invisible"
+      },
+      {
+        "name": "Wikidata・鯉魚潭村行政區座標",
+        "url": "https://www.wikidata.org/wiki/Q97021996"
+      }
+    ]
   }
 ];
