@@ -9010,5 +9010,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=605217&indexCode=Culture_Media"
     }
   ]
+},
+{
+  "id": "lieyu-lin-xiyuan-healing",
+  "title": "烈嶼林希元・治疫成恩佛",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "烈嶼鄉・上林傳說流傳地",
+  "lat": 24.43,
+  "lng": 118.24,
+  "precision": "國家文化記憶庫採錄地座標取至小數二位，僅代表流傳鄉域，非家廟或事件精確位置",
+  "summary": "相傳林希元曾為疫病患者治病，後受上林林氏宗親奉祀。",
+  "body": "金門烈嶼上林林氏宗親奉祀明代進士林希元。據地方傳說，昔日曾流行一種被稱為臭頭的瘟疫，當時人們請林希元前來治病，相傳因此救活許多患者。後來族人將他奉入上林林氏家廟，每年九月二十九日逢其忌日便前往祭拜。烈嶼林姓宗親尊他為恩佛，這段治病故事也成為家族信仰的一部分。此為地方宗教傳說，並非經醫學證實的事蹟。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・烈嶼林希元老祖傳說（國立臺南生活美學館，林金樹2020年8月5日口述）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=605216&indexCode=Culture_Media"
+    },
+    {
+      "name": "國家文化記憶庫・林希元抓烏鴉精（恩佛信仰背景）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=605217&indexCode=Culture_Media"
+    }
+  ]
 }
 ];
