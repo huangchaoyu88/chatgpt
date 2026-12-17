@@ -9362,5 +9362,29 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/高雄市/e5b10cda-fe35-45a0-ac32-ad7dec6ba844/index.html"
       }
     ]
-  }
+  },
+{
+  "id": "pingtung-xinpi-bogong-bopo-white-horse",
+  "title": "千三庄頓水伯婆・伯公騎白馬迎神",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "新埤鄉・千三庄",
+  "lat": 22.47,
+  "lng": 120.57,
+  "precision": "依屏東縣政府文化處千三庄水頭伯公公開座標取至小數二位，僅聚落示意，非頓水伯婆廟址",
+  "summary": "相傳新埤頭開基伯公於新春祈福時騎白馬迎接安平伯婆。",
+  "body": "屏東新埤頭每逢元宵前舉行新春祈福，邀請各方伯公作客。據耆老葉得金妹幼時聽聞的故事，相傳守夜村民曾見開基伯公騎白馬前往千三庄，迎接安平伯婆赴會。祭典結束後，伯公竟改騎腳踏車送伯婆返家。另有村民傳說，出發時只見一團紅光，歸來時卻有兩團紅光相伴。兩庄居民藉此神明相聚的故事增進情誼，此為客家民間宗教傳說。",
+  "sources": [
+    {
+      "name": "屏東縣政府文化處・千三庄頓水伯婆傳說（葉得金妹等口述）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=601388&indexCode=Culture_Invisible"
+    },
+    {
+      "name": "屏東縣政府文化處・千三庄水頭伯公（聚落定位參考）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=557831&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
