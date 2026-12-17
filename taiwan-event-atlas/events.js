@@ -9122,5 +9122,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=155842&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "keelung-sheling-mazu-rivalry",
+  "title": "和平島社靈廟・媽祖爭香火",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "基隆市",
+  "place": "中正區・和平島社靈廟",
+  "lat": 25.155033,
+  "lng": 121.765212,
+  "precision": "基隆市政府文化局公開廟址座標",
+  "summary": "地方口述相傳王爺香火鼎盛，引出媽祖降令焚廟的故事。",
+  "body": "基隆和平島社靈廟供奉三府王爺，地方口述另有一段神明爭香火的傳說。相傳昔日王爺信仰十分興盛，乩童起乩時，連仙洞居民也渡海前來祭拜，媽祖廟的香客因而減少。據說媽祖為此動怒，降令焚燒社靈廟，連同王船也遭燒毀。信眾透過乩童詢問緣由，得到媽祖生氣的解釋。這是地方耆老講述的宗教傳說，並非經查證的火災紀錄。",
+  "sources": [
+    {
+      "name": "基隆市政府文化局・社靈廟（黃家怡，國家文化記憶庫）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=302493&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
