@@ -9162,5 +9162,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=147573&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "yunlin-huwei-dexing-fengshui",
+  "title": "虎尾德興宮・文昌祠破王爺地理",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "虎尾鎮・德興宮",
+  "lat": 23.707932,
+  "lng": 120.432738,
+  "precision": "國家文化記憶庫現今公開廟址，非原廟位置",
+  "summary": "相傳彰化縣令以文昌祠制衡池府王爺的風水，後來王爺反而入祀文昌廟。",
+  "body": "雲林虎尾大崙腳流傳一則王爺風水故事。相傳清代彰化縣令楊桂森認為池府千歲屬武神，便命人在王爺廟東南方興建文昌祠，企圖以文神制衡武神，破除原有風水。地方傳聞認為此後聚落不得安寧。多年後，原廟產業轉讓，居民反而將池府千歲迎入原文昌廟奉祀，形成今日德興宮的遷廟傳說。此為地方民俗說法，並非確定史實。",
+  "sources": [
+    {
+      "name": "雲林縣政府文化觀光處・虎尾大崙腳王爺的風水地理傳說（沈沐蒼）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=159734&indexCode=Culture_Invisible"
+    },
+    {
+      "name": "雲林縣政府文化觀光處・虎尾大崙腳王爺廟德興宮建築小史（郭喜斌）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=334983&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
