@@ -9290,5 +9290,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/cultural/3_0011.aspx?i=262"
     }
   ]
-}
+},
+  {
+    "id": "taitung-shengtiantang-erlu-return",
+    "title": "臺東聖天堂・二路元帥降乩尋香火",
+    "category": "religion",
+    "date": null,
+    "year": 1954,
+    "city": "臺東縣",
+    "place": "臺東市・聖天堂",
+    "lat": 22.7542426,
+    "lng": 121.1562929,
+    "precision": "國家文化記憶庫公開現今廟址，非降乩確切地點",
+    "summary": "相傳二路元帥藉觀戲民眾降乩，請信徒迎回藏匿多年的神像。",
+    "body": "臺東聖天堂相傳源於一場酬神戲。一九五四年，里長鍾進平為關聖帝君祝壽演戲，忽有觀戲民眾起乩，自稱二路元帥，表示自己原受奉於富里公埔，日治時期因廟宇遭毀而被信徒藏起，如今希望重受香火。鍾進平循線查訪，據廟史記載果然找到相關線索，遂迎回神明，三年後正式立廟，又由關帝降乩賜名聖天堂。此為廟宇宗教傳說。",
+    "sources": [
+      {
+        "name": "臺東縣政府文化處・柯宗鑫：臺東聖天堂",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=556496&indexCode=Culture_Place"
+      }
+    ]
+  }
 ];
