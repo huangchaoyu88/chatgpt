@@ -9206,5 +9206,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=605236&indexCode=Culture_Media"
     }
   ]
-}
+},
+  {
+    "id": "penghu-dachi-xilin-guanyin",
+    "title": "大池西林寺・觀音發爐求靈修",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "澎湖縣",
+    "place": "西嶼鄉・大池西林寺",
+    "lat": 23.6228457,
+    "lng": 119.5078705,
+    "precision": "國家文化記憶庫公開寺址",
+    "summary": "相傳治安宮香爐異常冒煙，三太子降壇傳達觀音另覓修行之地的意願。",
+    "body": "澎湖西嶼大池村相傳，治安宮廟公一次上香時，發現香爐突然冒出白煙，連續請示卻未得到答案，於是請三太子降壇。據說三太子告知，原本配祀的觀音佛祖希望離開宮中另覓修行之地，村民便將神像移往村東土地公祠。後因祠堂狹小，村長王國華與地方人士另覓港灣旁土地興建寺院，於二〇一四年落成。此為地方宗教傳說。",
+    "sources": [
+      {
+        "name": "澎湖縣政府文化局・大池村西林寺（王暁星）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=293242&indexCode=Culture_Place"
+      }
+    ]
+  }
 ];
