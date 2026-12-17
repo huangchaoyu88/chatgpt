@@ -9246,5 +9246,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=605122&indexCode=Culture_Media"
     }
   ]
+},
+{
+  "id": "chiayi-songhu-tiger-general",
+  "title": "蔦松松湖宮・虎爺結緣與升壇",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義縣",
+  "place": "東石鄉・蔦松松湖宮",
+  "lat": 23.47,
+  "lng": 120.17,
+  "precision": "國家文化記憶庫採錄地點約略定位，非精確廟址",
+  "summary": "相傳虎爺與乩童結緣，協助建廟及尋回失金，因而獲得神桌上的尊位。",
+  "body": "嘉義東石蔦松村的松湖宮，相傳奉祀來自南鯤鯓代天府的虎爺將軍。據曾任廟方主委的蔡春期口述，乩童余水淹因機緣與虎爺相遇，受到神威感化，虎爺也協助地方建立廟宇。據說虎爺與池府王爺合力替信徒尋回遭竊的金錢，信眾因感念神恩而獻金牌、雕塑神像。由於虎爺被視為建廟功臣，遂有別於一般供在桌下的虎爺，獲奉於神桌之上。此為地方宗教傳說。",
+  "sources": [
+    {
+      "name": "國立臺南生活美學館・蔦松松湖宮第一山軍虎爺將軍（蔡春期口述，2020）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=568515&indexCode=Culture_Media"
+    }
+  ]
 }
 ];
