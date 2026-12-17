@@ -9034,5 +9034,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=605217&indexCode=Culture_Media"
     }
   ]
-}
+},
+  {
+    "id": "xinshe-danan-fude-dream",
+    "title": "大南庄中福德祠・王爺託夢破符",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺中市",
+    "place": "新社區大南・傳說流傳地",
+    "lat": 24.23,
+    "lng": 120.8,
+    "precision": "Mapcarta大南聚落座標取至小數二位，非廟址或事件精確位置",
+    "summary": "相傳洪府王爺託夢指示村民解除香爐符咒並改建土地公廟。",
+    "body": "相傳新社大南庄土地公廟後方出現墳墓後，接連有村長在任內過世，神像也不知去向。一名劉姓婦人務農返家途中，在食水嵙溪發現被石塊壓住的神像，便迎回廟中。洪府王爺據說託夢告知村民，廟宇朝向不宜，香爐中又藏有狗牙符咒。村民遂取出狗牙，召集十二生肖之人舉行油炸儀式，並改建廟宇，傳說此後村長皆平安。此為地方宗教傳說。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・大南庄中福德祠（臺中市政府文化局、白冷圳數位典藏小組）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=661943&indexCode=Culture_Object"
+      },
+      {
+        "name": "Mapcarta・大南聚落定位",
+        "url": "https://mapcarta.com/zt/15681806"
+      }
+    ]
+  }
 ];
