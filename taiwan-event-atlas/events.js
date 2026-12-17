@@ -9334,5 +9334,33 @@ window.ATLAS_EVENTS = [
         "url": "https://mapcarta.com/W416631745"
       }
     ]
+  },
+  {
+    "id": "kaohsiung-lingya-shenggongma-light",
+    "title": "苓仔寮聖公媽・夜光引漁舟",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "苓雅區・萬應公廟",
+    "lat": 22.61553,
+    "lng": 120.293503,
+    "precision": "政府公開宗教場所資料轉載之現今廟址，非昔日沙洲位置",
+    "summary": "相傳聖公媽祠夜間發光，漁民視為護航神蹟。",
+    "body": "高雄苓雅寮早年靠海，渡臺移民中有客死異鄉而無人祭祀者，地方善心人士便收葬遺骨並立祠。據耆老溫財旺口述，相傳沙洲上的小祠入夜後會發出光芒；另據地方廟碑相關記述，漁民將光芒視為引導船隻返航的神蹟。此後出海討生活的人常在往返時祭拜，祈求航程平安，聖公媽也逐漸成為地方信仰。此為民間宗教傳說。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・苓仔寮聖公媽接炸彈與濟世傳說",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=605260&indexCode=Culture_Media"
+      },
+      {
+        "name": "國立中山大學・城市下的陰聲暗影：高雄陰廟信仰采風記",
+        "url": "https://westbay-la.nsysu.edu.tw/p/406-1303-222196%2Cr4275.php?Lang=zh-tw"
+      },
+      {
+        "name": "台灣宗教場所資料站・萬應公廟",
+        "url": "https://religion.olc.tw/高雄市/e5b10cda-fe35-45a0-ac32-ad7dec6ba844/index.html"
+      }
+    ]
   }
 ];
