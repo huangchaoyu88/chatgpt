@@ -9142,5 +9142,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=302493&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "yunlin-mayuan-mango-tree-king",
+  "title": "古坑麻園王公廟・芒果樹救駕封神",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "古坑鄉・麻園王公廟",
+  "lat": 23.637086,
+  "lng": 120.542931,
+  "precision": "國家文化記憶庫公開廟址座標，非原老樹位置",
+  "summary": "老芒果樹相傳救駕受封，樹身腐朽後仍由村民奉祀。",
+  "body": "雲林古坑麻園村奉祀的檨仔王公，原是一株生長在村口水圳旁的老芒果樹。地方相傳，嘉慶君曾受這株樹救護，因而賜封檨府千歲，村民遂以神明之禮奉祀。早年村中缺乏醫療資源，居民也會向王公祈求敬茶。老樹後來腐朽，信仰卻未消失，神像曾由各戶輪流奉祀，最終村民合力改造閒置幼稚園為廟，延續王公香火。此為地方樹神傳說。",
+  "sources": [
+    {
+      "name": "雲林縣政府文化觀光處・古坑麻園王公廟（李漢鵬，田野訪談）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=147573&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
