@@ -9386,5 +9386,33 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=557831&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "hsinchu-baoshan-xiyuandong-immortal",
+  "title": "寶山溪源洞・白髮仙翁救苦",
+  "category": "religion",
+  "date": null,
+  "year": 1907,
+  "city": "新竹縣",
+  "place": "寶山鄉・溪源洞老仙爺廟",
+  "lat": 24.72705,
+  "lng": 121.04198,
+  "precision": "Mapcarta／OpenStreetMap 現今廟宇建物定位，非傳說發生地",
+  "summary": "相傳採茶婦人依白髮仙翁指點返家呼父，病痛消失，地方遂建廟奉祀。",
+  "body": "相傳一九〇七年，新竹寶山上大壢的彭李妹因病而行動不便，仍須採茶維持生計。一日她在山上聽見有人喚她，循聲下山，遇見坐在橋頭石上的白髮老翁。老翁指點她回娘家呼喚父親，她依言而行，據說手腳竟恢復如常。地方人士姜滿堂與劉建賢後來籌資鑿洞建廟，奉仙翁為救苦大仙，形成溪源洞信仰。此為客家宗教傳說，並非醫療事實。",
+  "sources": [
+    {
+      "name": "客家委員會・臺灣客庄文化數位典藏（救苦大仙爺宮）",
+      "url": "https://catalog.digitalarchives.tw/item/00/42/62/43.html"
+    },
+    {
+      "name": "新竹縣政府傳播行銷處・溪源洞老仙爺廟",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376440000a_000103"
+    },
+    {
+      "name": "Mapcarta・老仙爺廟",
+      "url": "https://mapcarta.com/W1191835797"
+    }
+  ]
 }
 ];
