@@ -9684,5 +9684,29 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/cultural/3_0011.aspx?i=155"
     }
   ]
-}
+},
+  {
+    "id": "changhua-huatan-hushanyan-herdboys",
+    "title": "花壇虎山巖・牧童供奉觀音",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "花壇鄉虎山巖",
+    "lat": 24.04315,
+    "lng": 120.55963,
+    "precision": "公開廟宇周邊概略座標",
+    "summary": "牧童拆除供奉觀音的草庵後心神不寧，家人祈求平安，促成建寺之議。",
+    "body": "相傳清雍正年間，彰化花壇的牧童每天到山後放牛，為免牛隻走失，便搭起草庵，塑造泥土觀音像供奉。到了年底休牧，孩子們拆掉草庵，回家後卻心神不寧。父母得知事情經過，向觀音祈求庇佑，據說孩子們因此恢復平安，居民也開始商議興建佛寺。後來地方信徒募建虎山巖，供奉觀音菩薩。這段故事屬地方建寺傳說，並非神蹟實證。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・虎山巖",
+        "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=305"
+      },
+      {
+        "name": "文化部國家文化資產網・虎山巖",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19851127000019"
+      }
+    ]
+  }
 ];
