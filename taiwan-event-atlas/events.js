@@ -9439,5 +9439,33 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E7%B8%A3/971f6284-38ed-491f-ad6d-c121db4ae371/index.html"
       }
     ]
-  }
+  },
+{
+  "id": "chiayi-city-shuide-temple-guanyin-upstream",
+  "title": "嘉義水得寺・觀音逆水而來",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義市",
+  "place": "西區・水得寺",
+  "lat": 23.45494,
+  "lng": 120.43786,
+  "precision": "Mapcarta／OpenStreetMap 現今廟宇建物定位",
+  "summary": "相傳牧童從下洋溝拾得逆流而來的觀音神像，成為水得寺信仰起源。",
+  "body": "嘉義湖內一帶相傳有牧童在下洋溝發現一尊觀音神像，奇特的是，神像據說並非順流漂下，而是逆著水勢而來。牧童將神像撈起，地方遂在溝渠西側的龍眼樹下搭建茅屋奉祀。後來埤肚庄民羅光輝等人於清道光八年募資建廟，因神像得自水中，寺廟取名水得寺，逐漸成為地方信仰中心。此為建廟傳說，逆流情節並非經證實的史實。",
+  "sources": [
+    {
+      "name": "國立臺灣大學學術研究資料・嘉義宗教調查",
+      "url": "https://homepage.ntu.edu.tw/~ntucbs/001/Upload/1716/relfile/111619/223283/6e7cce63-9eb9-4501-aebf-c4f7786195a1.pdf#page=25"
+    },
+    {
+      "name": "祈福寺廟網・嘉義水得寺",
+      "url": "https://pho.droupnir.com/2013/02/blog-post_6323.html"
+    },
+    {
+      "name": "Mapcarta・水得寺",
+      "url": "https://mapcarta.com/W456198730"
+    }
+  ]
+}
 ];
