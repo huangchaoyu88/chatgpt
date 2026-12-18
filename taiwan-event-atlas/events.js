@@ -9664,4 +9664,25 @@ window.ATLAS_EVENTS = [
       }
     ]
   }
+,
+{
+  "id": "changhua-shetou-yongan-light",
+  "title": "社頭永安宮・土地公飛光尋伴",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "社頭鄉・張厝永安宮",
+  "lat": 23.90118,
+  "lng": 120.57734,
+  "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+  "summary": "村民將飛往鄰村的光束解讀為土地公尋伴，因而增祀土地婆。",
+  "body": "彰化社頭張厝庄的永安宮原是一座小型石造土地公廟。相傳早年有鄉民看見一道光從廟中飛出，朝新興村方向而去。村民猜想土地公是前往鄰村與土地婆相會，於是另外雕塑土地婆神像，安奉在廟內陪伴土地公。後來村民擴建廟宇時仍保留原有石廟與神像，形成廟中有廟的格局。這段飛光尋伴的故事見於內政部宗教文化資料，屬地方信仰傳說。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・社頭張厝土地公廟",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/cultural/3_0011.aspx?i=155"
+    }
+  ]
+}
 ];
