@@ -9414,5 +9414,29 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/W1191835797"
     }
   ]
-}
+},
+  {
+    "id": "hsinchu-zhubei-tiandegong-land-god-dream",
+    "title": "竹北天德宮・土地公託夢索廟",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹縣",
+    "place": "竹北市・天德宮",
+    "lat": 24.873655,
+    "lng": 120.956848,
+    "precision": "台灣宗教場所資料站公開廟址定位",
+    "summary": "相傳土地公讓地予九天玄女，後託夢要求履行另建土地廟的約定。",
+    "body": "據竹北天德宮廟方傳說，宮主在廟宇安座後屢夢土地公要求建廟，卻因經費不足而延宕。後來土地公在夢中解釋，自己曾將土地讓給九天玄女，雙方約定另建土地廟。九天玄女據說也降乩證實此事，並指引陳姓人士找到一尊帶有天然白鬚的小木雕土地公。廟方於是動工建廟，當地里長得知後，亦提起前任里長曾夢見村中應有兩座土地廟的往事。",
+    "sources": [
+      {
+        "name": "竹北天德宮官方網站・土地公的故事",
+        "url": "https://zhubeitiandegong.com/about?id=50"
+      },
+      {
+        "name": "台灣宗教場所資料站・天德宮",
+        "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E7%B8%A3/971f6284-38ed-491f-ad6d-c121db4ae371/index.html"
+      }
+    ]
+  }
 ];
