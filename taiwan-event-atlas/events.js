@@ -9551,5 +9551,33 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/914c5df0-79ab-4953-9d60-cb12a5f10cd3/index.html"
       }
     ]
-  }
+  },
+{
+  "id": "keelung-fuqing-earth-god-chancellor",
+  "title": "八斗子福清宮・土地公受封宰相",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "基隆市",
+  "place": "中正區・福清宮",
+  "lat": 25.139678,
+  "lng": 121.795889,
+  "precision": "沿用同廟既有國家文化記憶庫公開廟址座標，非傳說發生地",
+  "summary": "相傳官員參拜後採煤順遂，土地公獲皇帝敕封為宰相。",
+  "body": "相傳基隆八斗子開採官煤時，礦工因環境艱苦而向附近福德宮的土地公祈求平安。據地方流傳的一種說法，清廷官員前往廟中參拜後，採煤工作漸趨順利，遂將此事歸功於神明庇佑。皇帝據說因此賜廟名為福清宮，並敕封土地公為宰相。今日廟中神像頭戴官帽，成為這段信仰故事的象徵。各版本對皇帝身分說法不一，敕封亦屬地方傳說。",
+  "sources": [
+    {
+      "name": "基隆市中正區公所・砂子里",
+      "url": "https://www.klzz.klcg.gov.tw/tw/klzz/971-99483.html"
+    },
+    {
+      "name": "中央社・八斗子福清宮擲出立筊",
+      "url": "https://www.cna.com.tw/news/aloc/202202090135.aspx"
+    },
+    {
+      "name": "國家文化記憶庫・八斗子福清宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=302497&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
