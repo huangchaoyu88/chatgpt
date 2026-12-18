@@ -9495,5 +9495,37 @@ window.ATLAS_EVENTS = [
         "url": "https://mapcarta.com/W1381593146"
       }
     ]
+  },
+  {
+    "id": "chiayi-lucao-yuciye-duck-dream",
+    "title": "鹿草余慈爺公廟・託夢養鴨還願",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "鹿草鄉・余慈爺公廟",
+    "lat": 23.4343,
+    "lng": 120.32379,
+    "precision": "Mapcarta／OpenStreetMap 現今廟宇定位點",
+    "summary": "相傳施結誠受余慈爺託夢改營養鴨，生活改善後與兄弟建廟還願。",
+    "body": "嘉義鹿草後寮村的施結誠原以務農維生，收入僅足糊口。相傳他受余慈爺託夢指點，改在排水溝放養鴨群，即使遇上颱風，鴨群也少有損失，栽種的小黃瓜亦能賣得好價錢。他將生活改善歸功於神明庇佑，遂發願建廟。民國五十九年，他與兄弟集資立廟奉祀，後來信眾日增，廟宇再行擴建，並以酬神戲聞名。此為地方宗教傳說。",
+    "sources": [
+      {
+        "name": "嘉義縣創新教育白皮書・家鄉100問",
+        "url": "https://cdnc.heyzine.com/files/uploaded/v2/c90b280d3420c31113616722fad083134a41e2d8.pdf#page=46"
+      },
+      {
+        "name": "內政部・全國寺院宮廟基本資料",
+        "url": "https://www.moi.gov.tw/files/civil_download_file/14.%E5%98%89%E7%BE%A9%E7%B8%A3.pdf#page=57"
+      },
+      {
+        "name": "拜好廟求好運・余慈爺公廟",
+        "url": "https://www.17baibai.com.tw/temple/index/779"
+      },
+      {
+        "name": "Mapcarta・余慈爺公廟",
+        "url": "https://mapcarta.com/zt/N4294756831"
+      }
+    ]
   }
 ];
