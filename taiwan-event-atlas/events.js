@@ -9467,5 +9467,33 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/W456198730"
     }
   ]
-}
+},
+  {
+    "id": "chiayi-jingpu-xianfu-mango-tree-child",
+    "title": "民雄菁埔西安府・檨仔王公救童",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "民雄鄉・菁埔西安府",
+    "lat": 23.55739,
+    "lng": 120.39693,
+    "precision": "Mapcarta／OpenStreetMap 現今廟宇建物定位",
+    "summary": "相傳農夫的孩子受芒果樹神庇佑甦醒，村民後以老樹雕成王公神像。",
+    "body": "相傳清嘉慶年間，嘉義民雄菁埔一名農夫因孩子亡故，悲傷地帶著孩子前往郊外安葬。途中發現忘帶鋤頭，怕孩子遭野狗傷害，便暫將他安置於芒果樹枝間。農夫取回工具後，竟見孩子甦醒，夜裡又夢知是樹神相助，遂設香位答謝。後來老樹遭風災吹倒，村民將樹幹雕成三尊王公神像，建廟奉祀。此為地方樹神信仰傳說。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・菁埔西安府",
+        "url": "https://trfc.tw/temple/TWN009479"
+      },
+      {
+        "name": "內政部・全國寺院宮廟基本資料（嘉義縣）",
+        "url": "https://www.moi.gov.tw/files/civil_download_file/14.%E5%98%89%E7%BE%A9%E7%B8%A3.pdf#page=190"
+      },
+      {
+        "name": "Mapcarta・菁埔西安府",
+        "url": "https://mapcarta.com/W1381593146"
+      }
+    ]
+  }
 ];
