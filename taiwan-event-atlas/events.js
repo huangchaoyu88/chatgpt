@@ -9635,5 +9635,33 @@ window.ATLAS_EVENTS = [
         "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19850819000053"
       }
     ]
+  },
+  {
+    "id": "hsinchu-chenghuang-hidden-well",
+    "title": "新竹都城隍廟・古井兵馬通道",
+    "category": "paranormal",
+    "date": null,
+    "year": null,
+    "city": "新竹市",
+    "place": "北區・新竹都城隍廟",
+    "lat": 24.80449,
+    "lng": 120.96588,
+    "precision": "沿用內政部宗教文化地圖公開廟宇座標，非古井精確位置",
+    "summary": "廟方沿革記載古井兵馬傳說，後有透地雷達探測地下構造。",
+    "body": "新竹都城隍廟左側昔日有一處空地，地上留有古井。相傳城隍爺派遣兵馬巡察陰陽兩界時，便以此井作為往返通道。附近居民據說曾在夜深時聽見審問鬼犯的聲響，使古井蒙上一層神秘色彩。後來廟方邀請中華大學師生以透地雷達探測，發現法蓮寺鐘樓下疑有井體，與地方傳說相互呼應。然而探測結果只能作為地下構造的線索，不能證明神明兵馬出入。",
+    "sources": [
+      {
+        "name": "新竹都城隍廟・歷史沿革",
+        "url": "https://weiling.org.tw/?act=menuinfo&ml_id=20240918010"
+      },
+      {
+        "name": "好房網・新竹城隍廟地下真有古井",
+        "url": "https://news.housefun.com.tw/news/article/11738545827.html"
+      },
+      {
+        "name": "內政部臺灣宗教文化地圖・廟址座標",
+        "url": "https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=9"
+      }
+    ]
   }
 ];
