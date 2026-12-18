@@ -9583,5 +9583,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=302497&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "taitung-jialulan-flying-kite",
+  "title": "加路蘭・阿美族巨型風箏傳說",
+  "category": "folklore",
+  "date": null,
+  "year": null,
+  "city": "臺東縣",
+  "place": "加路蘭一帶",
+  "lat": 22.808171,
+  "lng": 121.197247,
+  "precision": "荒野保護協會加路蘭海岸區域示意，非風箏石確切位置",
+  "summary": "相傳加路蘭族人以能載人的巨型風箏抵禦外敵。",
+  "body": "臺東加路蘭的阿美族流傳一則風箏石故事。相傳早年都蘭山附近的部落屢受卑南族人侵擾，加路蘭族人為了抵禦來犯者，想出從空中反擊的方法。他們製作一具據說足以載二十人的巨大風箏，乘著風箏升空，再從空中投擲標槍，終於取得勝利。這段奇異故事後來被記錄於地方圍牆上，成為風箏石相關傳說的一部分，並非經證實的歷史戰事。",
+  "sources": [
+    {
+      "name": "林業保育署公開報告・風箏石傳說",
+      "url": "https://www.forest.gov.tw/file/85744#page=38"
+    },
+    {
+      "name": "荒野保護協會・臺東加路蘭地理座標",
+      "url": "https://www.sow.org.tw/sites/default/files/p1-200_0628_xiao_.pdf#page=156"
+    }
+  ]
 }
 ];
