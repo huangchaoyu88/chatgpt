@@ -9611,5 +9611,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.sow.org.tw/sites/default/files/p1-200_0628_xiao_.pdf#page=156"
     }
   ]
-}
+},
+  {
+    "id": "taoyuan-wufu-glowing-incense",
+    "title": "南崁五福宮・遺留香火夜放光",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "桃園市",
+    "place": "蘆竹區・南崁五福宮",
+    "lat": 25.05373,
+    "lng": 121.29517,
+    "precision": "沿用同廟內政部公開廟址座標，非傳說事件精確位置",
+    "summary": "相傳軍隊遺留的玄壇元帥香火夜間發光，居民搭廬奉祀。",
+    "body": "相傳鄭成功軍隊北上時，曾在南崁虎頭山下駐紮，兵士隨軍奉祀玄壇元帥，離營時卻將神明香火遺留在原地。附近居民夜間經過，發現營地有異常亮光，循光探看，認為是元帥顯靈，於是搭建茅廬供奉香火。隨著前來祭拜的人逐漸增加，地方於清乾隆年間改建廟宇，成為今日南崁五福宮的前身。這段建廟緣起屬地方宗教傳說，並非神蹟實證。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・蘆竹五福宮",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=157"
+      },
+      {
+        "name": "文化部國家文化資產網・蘆竹五福宮",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19850819000053"
+      }
+    ]
+  }
 ];
