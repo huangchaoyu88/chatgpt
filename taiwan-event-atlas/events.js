@@ -9527,5 +9527,29 @@ window.ATLAS_EVENTS = [
         "url": "https://mapcarta.com/zt/N4294756831"
       }
     ]
+  },
+  {
+    "id": "chiayi-jisheng-seven-monkey-gods",
+    "title": "嘉義吉聖宮・七尊大聖金身與雷雨",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義市",
+    "place": "東區・吉聖宮",
+    "lat": 23.497091,
+    "lng": 120.479523,
+    "precision": "台灣宗教場所資料站現今廟址定位",
+    "summary": "相傳大聖指定非專業雕刻師製作七尊金身，入神時雷雨忽至，禮畢放晴。",
+    "body": "據嘉義吉聖宮一九八六年編印的廟史，相傳齊天大聖降乩指示李姓信徒招集七人，各奉一尊神像。眾人請示雕刻人選，神明選中並非專業雕刻師的賴正先，還允許他借舊像參考。賴氏雕成七尊金身，入神儀式時據說晴空忽降雷雨，禮畢即放晴。七尊手雕神像又相似得難以辨認，信眾視為神助，後集力建成吉聖宮。此為廟方宗教傳說。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・吉聖宮（引1986年廟方《齊天大聖由來》）",
+        "url": "https://trfc.tw/temple/TWN013626"
+      },
+      {
+        "name": "台灣宗教場所資料站・吉聖宮",
+        "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/914c5df0-79ab-4953-9d60-cb12a5f10cd3/index.html"
+      }
+    ]
   }
 ];
