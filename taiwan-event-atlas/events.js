@@ -9708,5 +9708,29 @@ window.ATLAS_EVENTS = [
         "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19851127000019"
       }
     ]
-  }
+  },
+{
+  "id": "taipei-songshan-cihui-mother-command",
+  "title": "松山慈惠堂・金母降旨建堂",
+  "category": "religion",
+  "date": null,
+  "year": 1968,
+  "city": "臺北市",
+  "place": "信義區・松山慈惠堂",
+  "lat": 25.03654,
+  "lng": 121.58751,
+  "precision": "內政部宗教文化地圖公開廟址座標",
+  "summary": "郭葉子相傳奉瑤池金母指示開堂，後再奉神旨尋地建廟。",
+  "body": "相傳一九六八年，臺北郭葉子受到瑤池金母指示，開始為信眾解惑濟世，翌年正式開堂。隨著前來求助的人日益增加，原有道場逐漸不敷使用。一九七九年，她據稱再次接到金母神諭，於是尋覓適合興建道場的土地，選定福壽山麓，與信徒共同籌措經費，並於一九八一年動工。後來松山慈惠堂成為北臺灣母娘信仰中心，神諭部分屬廟方信仰傳說。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・松山慈惠堂",
+      "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=3"
+    },
+    {
+      "name": "松山慈惠堂官方沿革",
+      "url": "https://old.sstht.org.tw/about/origin"
+    }
+  ]
+}
 ];
