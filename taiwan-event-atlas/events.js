@@ -9872,5 +9872,25 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E6%BE%8E%E6%B9%96%E7%B8%A3/94731bbe-cb24-4120-8f29-e6e8d3c44d48/index.html"
     }
   ]
+},
+{
+  "id": "yilan-ligong-dream",
+  "title": "宜蘭李公廟・亡者託夢求祭",
+  "category": "religion",
+  "date": null,
+  "year": 1971,
+  "city": "宜蘭縣",
+  "place": "宜蘭市・李公廟",
+  "lat": 24.728016,
+  "lng": 121.757106,
+  "precision": "國家文化記憶庫公開廟址座標",
+  "summary": "地方耆老相傳，李姓亡者託夢求祭，居民病癒後建廟奉祀。",
+  "body": "據宜蘭地方耆老所述，一九七一年有位黃陳姓居民患病，病中相傳夢見昔日住在附近的李姓亡者，對方因身後無人祭祀而前來求助。居民康復後便建起小廟奉祀，妻子也接續照料香火。鄰里認為神明靈驗，逐漸前來參拜，後由其妻倡議募款，於二〇〇一年重建廟宇。如今廟內供奉李公與李媽，這段託夢故事成為地方信仰的起源傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・宜蘭市李公廟（朱堯麟、陳志倫；蘭陽博物館2016寺廟普查）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=161493&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
