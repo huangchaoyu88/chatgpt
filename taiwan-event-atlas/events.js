@@ -9824,5 +9824,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=2261573&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "penghu-baikeng-rooster-spirit",
+  "title": "白坑玉聖殿・紅羅上帝公收雞精",
+  "category": "folklore",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "湖西鄉・白坑玉聖殿",
+  "lat": 23.594473,
+  "lng": 119.658287,
+  "precision": "公開廟址座標，非精怪傳說確切發生地",
+  "summary": "相傳紅羅玄天上帝協助白坑吳府王爺降伏企圖奪廟的雞精。",
+  "body": "澎湖白坑老法師相傳，有孩童將死去的小雞埋葬祭拜，小雞受香火與天地精華滋養，竟修成精怪。牠起初善待恩人，後來卻想奪取王爺廟，召集大批兵馬，連吳府王爺也一時難以抵擋。王爺昔日的結拜兄弟紅羅上帝公前來援助，以七星劍傷其腿部，虎爺隨即擒住雞精，將牠投入油鍋降伏。此為白坑法師許天富轉述前輩的地方傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・紅羅上帝公助白坑收雞精（國立臺南生活美學館，2020年採錄）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=605166&indexCode=Culture_Media"
+    },
+    {
+      "name": "台灣宗教場所資料站・玉聖殿公開座標",
+      "url": "https://religion.olc.tw/%E6%BE%8E%E6%B9%96%E7%B8%A3/8c17c7f6-8b17-4b94-87bb-6e6f9d4ace73/index.html"
+    }
+  ]
 }
 ];
