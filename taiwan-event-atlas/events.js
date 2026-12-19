@@ -9974,5 +9974,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=247232&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "taichung-damaopu-taixing-guardian",
+  "title": "東勢大茅埔泰興宮・國王顯靈護庄",
+  "category": "religion",
+  "date": null,
+  "year": 1920,
+  "city": "臺中市",
+  "place": "東勢區・大茅埔泰興宮",
+  "lat": 24.20242,
+  "lng": 120.84232,
+  "precision": "國家文化記憶庫國王廟公開地點座標，非傳說發生位置",
+  "summary": "相傳三山國王化為持刀勇士，守護大茅埔聚落。",
+  "body": "大茅埔泰興宮流傳一則三山國王護庄故事。相傳一九二〇年，當地聚落與泰雅族人發生衝突，一群人夜間接近村庄時，忽見一名蓄著長鬚的勇士持刀立於路上，眾人驚懼而退。後來雙方派人議和，來訪者在泰興宮看見三山國王神像，認出其形貌與當夜所見相同。庄民因此相信是國王顯靈守護家園，這段傳說也成為地方信仰的一部分。",
+  "sources": [
+    {
+      "name": "農業部・我的幸福小地方：台中市東勢區大茅埔",
+      "url": "https://www.moa.gov.tw/ws.php?id=22831"
+    },
+    {
+      "name": "國家文化記憶庫・國王廟",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=163646&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
