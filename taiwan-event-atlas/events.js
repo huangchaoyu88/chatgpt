@@ -9848,5 +9848,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E6%BE%8E%E6%B9%96%E7%B8%A3/8c17c7f6-8b17-4b94-87bb-6e6f9d4ace73/index.html"
     }
   ]
+},
+{
+  "id": "penghu-xixi-zhongyong-arm",
+  "title": "西溪忠勇侯廟・斷手救部屬",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "湖西鄉・西溪忠勇侯廟",
+  "lat": 23.584555,
+  "lng": 119.640213,
+  "precision": "公開廟址座標，非傳說戰場位置",
+  "summary": "相傳忠勇侯為救部屬而失去一手，地方雕刻師據此塑造神像。",
+  "body": "澎湖西溪村的忠勇侯神像少了一隻手。地方相傳，忠勇侯昔日在戰場上為了救援麾下部屬，遭敵軍砍傷而失去一手。後來雕刻師依村民流傳的故事塑造神像，保留缺手的形象。村民至今奉祀忠勇侯，每逢農曆三月初三玄天上帝慶典，還會迎請祂到北極殿作客。這段傳說解釋了神像不同於一般神像的外觀，也呈現地方對忠勇精神的敬重。",
+  "sources": [
+    {
+      "name": "澎湖縣政府文化局・國家文化記憶庫（許玉河，2019）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=320487&indexCode=Culture_Object"
+    },
+    {
+      "name": "台灣宗教場所資料站・忠勇侯廟",
+      "url": "https://religion.olc.tw/%E6%BE%8E%E6%B9%96%E7%B8%A3/94731bbe-cb24-4120-8f29-e6e8d3c44d48/index.html"
+    }
+  ]
 }
 ];
