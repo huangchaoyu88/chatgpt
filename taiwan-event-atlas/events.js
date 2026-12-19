@@ -9780,5 +9780,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=561338&indexCode=Culture_Object"
     }
   ]
+},
+{
+  "id": "taitung-zhangyuan-tianlong-alizu",
+  "title": "樟原天龍宮・金母神示奉祀阿立祖",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺東縣",
+  "place": "長濱鄉・樟原天龍宮",
+  "lat": 23.412871,
+  "lng": 121.482274,
+  "precision": "國家文化記憶庫公開廟址座標",
+  "summary": "潘金理自述奉金母神示建立天龍宮及阿立祖文化紀念館。",
+  "body": "據地方信仰記載，長濱噶瑪蘭族人潘金理三十三歲時患病，四處求醫仍未查明原因，後來走訪各地宮廟。她自述在花蓮慈惠石壁部堂領受瑤池金母神示，從此投入宗教服務，並在樟原建立天龍宮。相傳母娘又指示她奉祀平埔族祖靈，她遂設立原住民族阿立祖文化紀念館，讓不同族群的祖靈同受敬奉。神示情節屬當事人的宗教信仰敘事。",
+  "sources": [
+    {
+      "name": "臺東縣政府文化處・國家文化記憶庫：長濱樟原天龍宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=274071&indexCode=Culture_Place"
+    },
+    {
+      "name": "國家文化記憶庫・原住民族阿立祖文化紀念館",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=627209&indexCode=Culture_Organization"
+    }
+  ]
 }
 ];
