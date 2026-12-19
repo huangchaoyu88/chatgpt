@@ -9756,5 +9756,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=567307&indexCode=Culture_Object"
     }
   ]
+},
+{
+  "id": "hualien-makotaay-ilisin-guardian-spirit",
+  "title": "港口部落・守護靈與豐年祭起源",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "豐濱鄉・港口部落",
+  "lat": 23.475212,
+  "lng": 121.502547,
+  "precision": "國家文化記憶庫港口社區公開座標，代表部落範圍",
+  "summary": "港口部落相傳以亡者之魂為守護靈，另有小米收成謝神的祭典起源說。",
+  "body": "花蓮港口部落阿美族相傳，昔日族人遭遇困厄或作物歉收時，祭司家族便依循傳統出草，將罹難者的魂靈奉為部落守護靈，藉祭祀祈求生活安穩與農作順利。另一種耆老口傳則說，祖先深知小米耕作艱辛，每逢收成便舉行慶典，答謝神靈賜予的恩惠。兩種說法皆用來解釋部落豐年祭的由來，反映族人對神靈與土地的信仰，屬民俗起源傳說。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・港口部落豐年祭",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=195"
+    },
+    {
+      "name": "國家文化記憶庫・黃貴潮拍攝的港口部落豐年祭",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=561338&indexCode=Culture_Object"
+    }
+  ]
 }
 ];
