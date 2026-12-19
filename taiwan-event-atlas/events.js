@@ -9804,5 +9804,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=627209&indexCode=Culture_Organization"
     }
   ]
+},
+{
+  "id": "penghu-jiangmei-longde-lion-spirit",
+  "title": "講美龍德宮・泥獅化怪",
+  "category": "paranormal",
+  "date": null,
+  "year": 1964,
+  "city": "澎湖縣",
+  "place": "白沙鄉・講美龍德宮",
+  "lat": 23.632613,
+  "lng": 119.598743,
+  "precision": "國家文化記憶庫公開廟址座標",
+  "summary": "相傳龍德宮重修後泥獅化怪，蔣府王爺鎮伏並指示改用石獅。",
+  "body": "相傳一九六四年，澎湖講美村重修龍德宮，廟前原應雕刻的石獅改用泥塑製作，造型卻不甚勻稱。完工後村民感到地方不寧，便到廟裡請示神明，據說得知泥獅竟在夜間化為怪物，擾亂村落。後寮威靈宮的蔣府王爺遂出面施咒降伏獅怪，並命人拆除泥獅，重新雕製一對石獅安放廟前。此後村民相傳地方恢復安寧，這段軼聞也成為講美石雕工藝與信仰的地方傳說。",
+  "sources": [
+    {
+      "name": "國立臺灣歷史博物館・國家文化記憶庫：講美龍德宮獅怪軼聞",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=2261573&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
