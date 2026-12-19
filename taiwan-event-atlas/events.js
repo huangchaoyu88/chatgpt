@@ -9732,5 +9732,29 @@ window.ATLAS_EVENTS = [
       "url": "https://old.sstht.org.tw/about/origin"
     }
   ]
+},
+{
+  "id": "taipei-shezi-xuanan-command",
+  "title": "社子島玄安宮・玄天上帝降旨建廟",
+  "category": "religion",
+  "date": null,
+  "year": 1991,
+  "city": "臺北市",
+  "place": "士林區・社子島玄安宮",
+  "lat": 25.09671,
+  "lng": 121.49515,
+  "precision": "內政部宗教文化地圖公開廟址座標",
+  "summary": "謝氏祖厝相傳奉玄天上帝降駕指示改建為庄頭廟宇。",
+  "body": "清代乾隆年間，謝氏族人自福建渡海來臺，將玄天上帝等神像裝入米袋，以扁擔挑往社子島柑仔園安奉。道光年間，族人建成祖厝，延續家族祭祀。相傳一九九一年，開基玄天上帝降駕，指示地方耆老整修祖厝，使原本的家族祭祀場所成為供居民參拜的廟宇。翌年工程完成，玄安宮正式開廟，成為庄頭信仰中心。降駕情節屬地方宗教傳說。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・社子島玄安宮",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=221"
+    },
+    {
+      "name": "國家文化記憶庫・社子島玄安宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=567307&indexCode=Culture_Object"
+    }
+  ]
 }
 ];
