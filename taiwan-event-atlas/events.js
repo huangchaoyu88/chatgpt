@@ -9954,5 +9954,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=594249&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "taichung-dingtai-xindeng-matsu",
+  "title": "霧峰新登宮・二媽移溪",
+  "category": "religion",
+  "date": null,
+  "year": 1928,
+  "city": "臺中市",
+  "place": "霧峰區・新登宮",
+  "lat": 24.048874,
+  "lng": 120.675399,
+  "precision": "國家文化記憶庫公開廟址座標，非溪流位置",
+  "summary": "相傳丁台居民迎請二媽，祈求移溪護佑村落。",
+  "body": "霧峰丁台村早年因烏溪尚無護岸，每逢下雨便容易積水，居民深受困擾。相傳一九二八年，村中長者魏冬水與何樹等人到彰化南瑤宮迎請二媽金身，希望藉由媽祖神力改變溪流走向，庇佑村落。此事在地方留下二媽移溪的傳說，媽祖也逐漸成為居民信仰的核心。後來信眾發起建廟，於一九七二年底完成新登宮，延續奉祀二媽的傳統。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・新登宮（余淑敏、全國教師會）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=247232&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
