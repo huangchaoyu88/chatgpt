@@ -9999,4 +9999,25 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "newtaipei-shiding-fuan-dream",
+  "title": "石碇福安宮・土地公託夢召三房",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新北市",
+  "place": "石碇區・福安宮",
+  "lat": 25.0089188,
+  "lng": 121.6613489,
+  "precision": "新北市政府文化局公開廟址座標",
+  "summary": "相傳土地公託夢李氏三房，促成子孫返鄉擴建廟宇。",
+  "body": "據石碇福安宮碑記及地方文史資料，一九〇八年李氏家族為感念祖先開創基業與神明庇佑，建立土地公祠，祈求農事順遂。後來祭祀逐漸興盛，附近居民也前往求平安。隨著李家三房子孫陸續離鄉創業，廟中香火漸衰。相傳土地公於此時向三房子孫託夢，促使他們返回故鄉，出力擴建原有廟宇，遂形成今日福安宮的規模。",
+  "sources": [
+    {
+      "name": "新北市政府文化局・葉家豪（國家文化記憶庫）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=312964&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
