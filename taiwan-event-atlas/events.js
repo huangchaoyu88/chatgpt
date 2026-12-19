@@ -9934,5 +9934,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=155069&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "kaohsiung-lingkou-biyun-well",
+  "title": "旗山南光碧雲寺・古井黑金破風水",
+  "category": "folklore",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "旗山區・南光碧雲寺",
+  "lat": 22.774807,
+  "lng": 120.441254,
+  "precision": "國家文化記憶庫公開地點座標，代表現寺而非古井",
+  "summary": "相傳清代官員取走古井旁的石頭，使古廟風水受損。",
+  "body": "旗山嶺口相傳，清代有位官員乘轎經過蘭陂嶺，見轎夫爬坡疲憊，便在古廟歇息。他發現廟旁有一口湧泉古井，井中竟浮現文字，暗示腳下藏有黑金。官員以為踩著的石頭是寶物，遂將它搬走。地方傳說認為此舉破壞了風水，古廟香火逐漸衰落，觀音神像後來分往其他地方奉祀。嶺口居民則延續輪流奉神的習俗，直到後來募款興建碧雲寺。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・南勝015南光碧雲寺（李宜晉）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=594249&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
