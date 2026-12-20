@@ -10275,5 +10275,33 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E8%8B%97%E6%A0%97%E7%B8%A3/1512aef4-1805-4fb3-b82b-178ca6acade4/index.html"
     }
   ]
+},
+{
+  "id": "touwu-shiguanyin-dragon-spring",
+  "title": "頭屋石觀音寺・龍口靈泉",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "頭屋鄉・石觀音寺",
+  "lat": 24.542569,
+  "lng": 120.890936,
+  "precision": "數位典藏與學習聯合目錄所載寺址座標，非泉眼精確位置",
+  "summary": "相傳羅普雲在龍形石洞奉祀觀音，泉水靈驗之說促成建寺。",
+  "body": "據中央研究院民俗研究所載建寺傳說，清光緒八年，羅普雲居士來到苗栗頭屋山間，發現天然石洞形似一條龍，洞口又有清泉流出。他便在洞前供奉石刻觀音，後來民間流傳泉水可以解除病痛，遠近信眾紛紛前來祈求，香火日盛，終於形成石觀音寺。另有地方耆老口述，將石像的由來歸於村民尋回走失家畜後的還願，兩說並存。",
+  "sources": [
+    {
+      "name": "中央研究院歷史語言研究所・台灣觀音道場的建寺傳奇初探",
+      "url": "https://www1.ihp.sinica.edu.tw/storage/publish3L/8-7.pdf#page=12"
+    },
+    {
+      "name": "臺大佛學數位博物館・苗栗縣市寺院",
+      "url": "https://dlbs.liberal.ntu.edu.tw/museum/formosa/temple/b/02taojhumiao03.htm"
+    },
+    {
+      "name": "數位典藏與學習聯合目錄・石觀音寺",
+      "url": "https://catalog.digitalarchives.tw/item/00/42/63/34.html"
+    }
+  ]
 }
 ];
