@@ -10222,5 +10222,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.chunan.org.tw/scene.asp"
     }
   ]
+},
+{
+  "id": "zhunan-houcuo-lame-third-mazu",
+  "title": "竹南后厝龍鳳宮・落腳三媽",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "竹南鎮・后厝龍鳳宮",
+  "lat": 24.69,
+  "lng": 120.88,
+  "precision": "沿用庫內竹南鎮區域概略示意，非廟址或神蹟精確座標",
+  "summary": "相傳羅姓女子成為三媽神靈，神像左足出巡時偶爾脫落。",
+  "body": "據客家文化資產數位網記載，相傳竹南后厝龍鳳宮的三媽原是頭份後庄羅姓客家女子，為救落水者而遇難。她死後仍顯靈提醒下游居民避險，後奉媽祖旨意附於三媽神像，成為遶境隊伍的先鋒。傳說她生前左腳曾受傷，因此神像出巡時左足偶爾脫落，信眾將此視為神明降臨的徵兆。地方遂以落腳三媽稱呼她，並由先鋒轎班迎奉出巡。",
+  "sources": [
+    {
+      "name": "客家文化資產數位網・后厝龍鳳宮落腳三媽傳說",
+      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=1526&MenuID=1&Rank=&SubID=24&pageNums=4"
+    },
+    {
+      "name": "客家文化資產數位網・三媽先鋒轎班",
+      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=1527&MenuID=1&SubID=28&pageNums="
+    }
+  ]
 }
 ];
