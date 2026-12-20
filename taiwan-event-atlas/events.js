@@ -10099,5 +10099,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=333614&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "kinmen-guangze-rain-legend",
+  "title": "浯島城隍廟・廣澤尊王祈雨",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "金城鎮・浯島城隍廟",
+  "lat": 24.4323,
+  "lng": 118.3161,
+  "precision": "沿用既有浯島城隍廟公共地標座標",
+  "summary": "地方口述中廣澤尊王赴城隍廟祈雨，面對不同信仰者的質疑。",
+  "body": "據金城鎮地方人士周成弟口述，相傳廣澤尊王曾因地方求雨之需，來到浯島城隍廟參與祈雨儀式。當時有人信奉西方宗教，對神明能否如期帶來雨水抱持懷疑，形成傳說中的考驗。故事以祈雨靈驗彰顯神威，也反映不同信仰之間的觀念差異。這則故事與蘇府王爺祈雨傳說分屬不同事蹟，後來由國立臺南生活美學館採錄保存。",
+  "sources": [
+    {
+      "name": "國立臺南生活美學館・周成弟口述（國家文化記憶庫）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=605226&indexCode=Culture_Media"
+    }
+  ]
 }
 ];
