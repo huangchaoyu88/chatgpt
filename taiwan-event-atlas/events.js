@@ -10198,5 +10198,29 @@ window.ATLAS_EVENTS = [
         "url": "https://god.novice.tw/temple/%E5%98%89%E9%82%91%E5%8C%97%E9%96%80%E4%B8%8A%E5%B8%9D%E5%BB%9F-%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80"
       }
     ]
-  }
+  },
+{
+  "id": "zhunan-houcuo-mazu-migration",
+  "title": "竹南后厝龍鳳宮・媽祖顯靈示遷",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "竹南鎮・后厝龍鳳宮",
+  "lat": 24.69,
+  "lng": 120.88,
+  "precision": "沿用庫內竹南鎮區域概略示意，非廟址或神蹟精確座標",
+  "summary": "相傳媽祖於香爐前顯靈，指示居民遷往後厝。",
+  "body": "據竹南鎮公所記載的地方傳說，明永曆年間，一名隨鄭成功來臺的武將攜來湄洲媽祖神像，在竹南海濱建立小廟奉祀。相傳媽祖屢次顯靈，逐漸受到附近居民敬奉。清道光十五年，媽祖又在香爐前顯現神蹟，指示居民離開海濱，遷往內地後厝仔，以求避禍。鎮公所將這段神示與遷居故事列入龍鳳宮沿革，反映沿海居民對媽祖護佑的信仰。",
+  "sources": [
+    {
+      "name": "竹南鎮公所・宗教廟宇介紹",
+      "url": "https://www.chunan.gov.tw/News4.aspx?n=2612&sms=10342"
+    },
+    {
+      "name": "竹南鎮農會・地方景點",
+      "url": "https://www.chunan.org.tw/scene.asp"
+    }
+  ]
+}
 ];
