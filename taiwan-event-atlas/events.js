@@ -10019,5 +10019,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=312964&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "newtaipei-zhonghe-yuming-deity",
+  "title": "中和玉明宮・廣澤尊王降旨建廟",
+  "category": "religion",
+  "date": null,
+  "year": 1990,
+  "city": "新北市",
+  "place": "中和區・玉明宮",
+  "lat": 24.9962178,
+  "lng": 121.4853103,
+  "precision": "國家文化記憶庫公開宮廟座標",
+  "summary": "相傳廣澤尊王降駕指示建廟濟世，並以託夢安排奉祀神祇。",
+  "body": "據永和社區大學訪查紀錄，中和瓦磘下庄早年有不少泉州許姓移民。相傳一九九〇年，廣澤尊王降駕於乩身，表示希望在此濟世，於是信眾依照神旨建立玉明宮。其後尊王又藉託夢或降乩指示奉祀其他神明，並告知信眾不必焚燒金紙，因此宮內沒有設置金爐。後來乩身去世，宮廟不再提供問事服務，但這段建廟傳說仍由宮方保存。",
+  "sources": [
+    {
+      "name": "永和社區大學（國家文化記憶庫）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=330991&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
