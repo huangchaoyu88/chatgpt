@@ -10171,5 +10171,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/4907fe5a-8285-437d-a7ae-138efc41152c/index.html"
     }
   ]
+},
+{
+  "id": "chiayi-beimen-shangdi-divine-name",
+  "title": "嘉邑北門上帝廟・玄天上帝賜名",
+  "category": "religion",
+  "date": null,
+  "year": 1948,
+  "city": "嘉義市",
+  "place": "東區・嘉邑北門上帝廟",
+  "lat": 23.4892487,
+  "lng": 120.4534883,
+  "precision": "萬神錄公開宮廟地圖點位",
+  "summary": "相傳林場居民奉祀玄天上帝獲靈驗，集資建廟並蒙神明賜名。",
+  "body": "據內政部宮廟調查，嘉義北門一帶早年尚無廟宇，居民多在林場工作，收入有限。民國三十七年，幾位信徒合力雕刻玄天上帝神像，相傳開光後屢有靈驗，居民便推選爐主、舉行祭典，並以起乩方式請示神明。隨著信眾增加，陳聰明等人邀集林場員工及地方人士籌款建廟。依廟方傳說，玄天上帝又開示賜予廟名，遂稱上帝廟。",
+  "sources": [
+    {
+      "name": "內政部全國寺院宮廟基本資料調查表・嘉義市",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/13.%E5%98%89%E7%BE%A9%E5%B8%82.pdf#page=3"
+    },
+    {
+      "name": "萬神錄・嘉邑北門上帝廟",
+      "url": "https://god.novice.tw/temple/%E5%98%89%E9%82%91%E5%8C%97%E9%96%80%E4%B8%8A%E5%B8%9D%E5%BB%9F-%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80"
+    }
+  ]
 }
 ];
