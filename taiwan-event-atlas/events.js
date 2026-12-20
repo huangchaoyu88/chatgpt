@@ -10303,5 +10303,33 @@ window.ATLAS_EVENTS = [
       "url": "https://catalog.digitalarchives.tw/item/00/42/63/34.html"
     }
   ]
+},
+{
+  "id": "xihu-xianhua-divine-name",
+  "title": "西湖顯化宮・關帝顯靈賜名",
+  "category": "religion",
+  "date": null,
+  "year": 1968,
+  "city": "苗栗縣",
+  "place": "西湖鄉・五湖顯化宮",
+  "lat": 24.524364,
+  "lng": 120.780785,
+  "precision": "台灣宗教場所資料站公開廟址座標",
+  "summary": "邱氏世代奉祀關帝，相傳神明顯靈賜名，家族信仰發展為地方道場。",
+  "body": "據內政部宮廟調查所載傳說，清乾隆年間，邱法生在廣東陸豐迎奉關聖帝君，後於苗栗西湖金雞山安奉神明。邱家子孫世代承接祭祀，鄉民也因信仰中的靈驗事蹟逐漸前來參拜。相傳民國五十七年三月十五日，神明顯靈賜下顯化宮之名，自此香客日增。民國六十年春，信眾成立管理委員會並完成道場，家族奉祀遂發展為地方共同信仰。",
+  "sources": [
+    {
+      "name": "內政部・全國寺院宮廟基本資料調查表",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/07.%E8%8B%97%E6%A0%97%E7%B8%A3.pdf#page=140"
+    },
+    {
+      "name": "西湖鄉公所・顯化宮",
+      "url": "https://www.xihu.gov.tw/News_Content.aspx?n=3604&s=135543"
+    },
+    {
+      "name": "台灣宗教場所資料站・顯化宮",
+      "url": "https://religion.olc.tw/%E8%8B%97%E6%A0%97%E7%B8%A3/d688abac-e4bb-4ad4-acab-c8a0ebe9b4a5/index.html"
+    }
+  ]
 }
 ];
