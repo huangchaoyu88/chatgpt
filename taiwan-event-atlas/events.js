@@ -10147,5 +10147,29 @@ window.ATLAS_EVENTS = [
       "url": "https://yingtingshih.com/2020-12-14-3254/"
     }
   ]
+},
+{
+  "id": "chiayi-beishewei-zhenbei-chenghuang",
+  "title": "北社尾鎮北宮・私祀城隍顯靈",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義市",
+  "place": "西區・北社尾鎮北宮",
+  "lat": 23.492849,
+  "lng": 120.422897,
+  "precision": "台灣宗教場所資料站公開廟宇座標",
+  "summary": "相傳王家私奉城隍顯靈濟世，逐漸轉為地方公祀。",
+  "body": "據臺灣宗教與民俗文化平臺所載廟史，嘉義北社尾王家先人王謙原本在家中奉祀城隍神像。相傳城隍後來顯靈濟世，受到地方信眾敬仰，原屬一家供奉的神像遂轉為公祀。大正五年，地方九位信徒共同出資購地，次年建廟完成，迎請城隍入廟安奉，並訂農曆五月二十八日為祭祀日。後來廟宇增祀玄天上帝，歷經改建與更名，成為今日的鎮北宮。",
+  "sources": [
+    {
+      "name": "臺灣宗教與民俗文化平臺・鎮北宮",
+      "url": "https://trfc.tw/temple/TWN013733"
+    },
+    {
+      "name": "台灣宗教場所資料站",
+      "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/4907fe5a-8285-437d-a7ae-138efc41152c/index.html"
+    }
+  ]
 }
 ];
