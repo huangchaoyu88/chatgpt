@@ -10247,4 +10247,33 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "miaoli-wugaomei-ziyun-spring",
+  "title": "五高眉紫雲寺・牧童與石觀音靈泉",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "通霄鎮・五高眉紫雲寺",
+  "lat": 24.50416,
+  "lng": 120.760231,
+  "precision": "台灣宗教場所資料站公開寺址座標，非傳說泉池確切位置",
+  "summary": "牧童尋水發現靈泉，鄉民尋得天然石佛，因而建立觀音寺院。",
+  "body": "據紫雲寺沿革傳說，清初五高眉一帶遇上旱年，牧童為了替牛群尋水，在山腰發現一池清泉。不料牛群走近時忽然退縮，牧童十分驚異。後來鄉間流傳池水能解除病痛的說法，吸引地方人士前來探查。他們清理草木後，發現池後岩石下有三尊天然形成的佛像，遂搭草寮奉祀。草寮後來遭火焚毀，居民感念菩薩護佑，合力捐資建成紫雲寺。",
+  "sources": [
+    {
+      "name": "客家文化資產數位網・紫雲寺沿革",
+      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2596&MenuID=1&Rank=&SubID=8&pageNums=1"
+    },
+    {
+      "name": "臺大佛學數位博物館・苗栗寺院",
+      "url": "https://dlbs.liberal.ntu.edu.tw/museum/formosa/temple/b/02taojhumiao03.htm"
+    },
+    {
+      "name": "台灣宗教場所資料站・紫雲寺座標",
+      "url": "https://religion.olc.tw/%E8%8B%97%E6%A0%97%E7%B8%A3/1512aef4-1805-4fb3-b82b-178ca6acade4/index.html"
+    }
+  ]
+}
 ];
