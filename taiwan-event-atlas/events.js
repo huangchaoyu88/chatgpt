@@ -10059,5 +10059,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=333616&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "newtaipei-zhonghe-tianfeng-dream",
+  "title": "中和天鳳寶殿・王母託夢領旨",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新北市",
+  "place": "中和區・瓦磘溝周邊",
+  "lat": 24.995,
+  "lng": 121.516,
+  "precision": "國家文化記憶庫宮廟座標取至小數三位，概略位置",
+  "summary": "相傳宮主屢次夢受王母指示，建廟濟世，歷經搬遷後落腳中和。",
+  "body": "據永和社區大學訪查，中和天鳳寶殿宮主年輕時，相傳屢次夢見王母娘娘，受到神明指示領旨濟世，遂在臺北承德路建立宮廟。後來原廟因違建遭拆除，曾有信眾願捐出苗栗山區土地供其重建，卻因交通不便而未成。經過多次波折，宮廟終於遷至中和瓦磘溝附近，繼續奉祀王母娘娘，並依地方信仰提供收驚、祭改等服務。",
+  "sources": [
+    {
+      "name": "永和社區大學（國家文化記憶庫）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=333613&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
