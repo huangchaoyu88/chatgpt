@@ -10079,5 +10079,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=333613&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "newtaipei-zhonghe-tianhou-relocation",
+  "title": "中和天后宮・媽祖指示遷廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新北市",
+  "place": "中和區・瓦磘溝周邊",
+  "lat": 24.995,
+  "lng": 121.509,
+  "precision": "國家文化記憶庫公開宮廟座標取至小數三位",
+  "summary": "宮主口述曾依媽祖指示購置廟址，從秀朗遷往中和。",
+  "body": "據永和社區大學訪查，來自苗栗白沙屯的陳姓宮主，早年北上打拼，自認受到媽祖庇佑，後來在永和秀朗一帶落腳約三十年。由於原有空間是租來的，他希望取得固定場所，便向分靈自白沙屯拱天宮的媽祖請示。依宮主口述，他遵循神明指示購置新址，將宮廟遷往中和瓦磘溝附近。此後仍奉祀媽祖，並持續舉辦進香活動。",
+  "sources": [
+    {
+      "name": "永和社區大學（國家文化記憶庫）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=333614&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
