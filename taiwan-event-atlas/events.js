@@ -10039,5 +10039,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=330991&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "newtaipei-zhonghe-tianshang-jishi-dream",
+  "title": "中和無極天上濟世宮・王母託夢",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新北市",
+  "place": "中和區・華泰市場",
+  "lat": 24.9973596,
+  "lng": 121.5067468,
+  "precision": "國家文化記憶庫公開宮廟座標",
+  "summary": "相傳宮主夢受王母娘娘指示，在華泰市場建立宮廟。",
+  "body": "據永和社區大學訪查紀錄，中和華泰市場內的無極天上濟世宮，起源於宮主的一段夢境。相傳王母娘娘曾入夢傳達神旨，宮主因而創立宮廟，以王母娘娘為主神，並奉祀九天玄女、濟公活佛等神祇。此後宮主負責管理宮務，提供收驚與祭改等民俗服務，每年亦舉辦進香活動，市場攤商常攜家人參與，甚至聘請陣頭隨行，延續地方信仰。",
+  "sources": [
+    {
+      "name": "永和社區大學（國家文化記憶庫）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=333616&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
