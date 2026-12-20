@@ -10331,5 +10331,33 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E8%8B%97%E6%A0%97%E7%B8%A3/d688abac-e4bb-4ad4-acab-c8a0ebe9b4a5/index.html"
     }
   ]
+},
+{
+  "id": "zhuolan-zhaozhong-divine-moth",
+  "title": "卓蘭昭忠廟・武顯將軍化神蛾",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "卓蘭鎮・軍民（昭忠）廟",
+  "lat": 24.31105,
+  "lng": 120.83439,
+  "precision": "公開古蹟資料所載廟址座標",
+  "summary": "相傳飛蛾停留廟中，居民視為武顯將軍顯靈，塑像奉祀。",
+  "body": "卓蘭軍民廟奉祀武顯將軍劉少斌，地方居民藉此追念昔日駐守卓蘭的湖南軍。相傳廟方籌辦紀念活動期間，有一隻色彩鮮明的飛蛾來到廟中，停留許久而未離去。居民因而聯想到受奉祀的將軍，將飛蛾視為其顯靈化身，尊稱神蛾，並塑像紀念。這段傳說使原本祭祀軍士的廟宇增添了動物神信仰，神蛾也成為地方特殊的奉祀對象。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・卓蘭軍民（昭忠）廟",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=203800&indexCode=Culture_Place"
+    },
+    {
+      "name": "NOWnews・苗栗卓蘭昭忠廟",
+      "url": "https://www.nownews.com/news/2778273"
+    },
+    {
+      "name": "台灣古蹟文化探索・卓蘭軍民廟",
+      "url": "https://historic-site.chuimouplus.com/historic_site/卓蘭軍民（昭忠）廟｜探索寺廟類型古蹟的深遠歷史/"
+    }
+  ]
 }
 ];
