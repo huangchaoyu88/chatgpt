@@ -10119,5 +10119,33 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=605226&indexCode=Culture_Media"
     }
   ]
+},
+{
+  "id": "kinmen-lieyu-general-li-leaf-soldiers",
+  "title": "烈嶼上林將軍廟・樹葉化神兵",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "烈嶼鄉・上林將軍廟",
+  "lat": 24.4291,
+  "lng": 118.2284,
+  "precision": "公開旅遊景點座標（施旅行度分秒換算），非傳說發生確切位置",
+  "summary": "相傳李府將軍使樹葉化為神兵，嚇退海盜，保護烈嶼聚落。",
+  "body": "據烈嶼鄉公所及金門觀光資料，相傳李府將軍曾帶領軍民來到小金門開墾，深受百姓敬重。明代海盜屢次趁夜逼近上林海岸，企圖侵擾聚落。傳說將軍顯靈，使樹葉化作神兵，海盜見神兵聲勢浩大，驚恐之下紛紛掉頭離去，附近村莊因而得以保全。後人感念將軍護民之恩，在其登陸及海盜出沒之處建廟奉祀，祈求地方平安。",
+  "sources": [
+    {
+      "name": "烈嶼鄉公所",
+      "url": "https://lieyu.kinmen.gov.tw/travel/cp.aspx?n=e252103284d88999"
+    },
+    {
+      "name": "金門觀光旅遊網",
+      "url": "https://kinmen.travel/zh-tw/travel/attraction/805"
+    },
+    {
+      "name": "施旅行・上林將軍廟景點座標",
+      "url": "https://yingtingshih.com/2020-12-14-3254/"
+    }
+  ]
 }
 ];
