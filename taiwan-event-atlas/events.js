@@ -10450,5 +10450,29 @@ window.ATLAS_EVENTS = [
       "url": "https://temple-map.chuimouplus.com/temple/龍角峰五靈公廟連江縣寺廟探索/"
     }
   ]
+},
+{
+  "id": "dongju-laotoushan-xuantian-procession",
+  "title": "東莒老頭山玄天上帝・迎神車停傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "莒光鄉大坪村・老頭山玄天上帝廟",
+  "lat": 25.960647,
+  "lng": 119.972608,
+  "precision": "國家文化記憶庫公開廟址座標，非車隊停留確址",
+  "summary": "相傳迎神車隊未向玄天上帝致意而停駛，經祭拜後恢復行進。",
+  "body": "據馬祖廟宇調查所載，二十世紀六十年代，東莒駐軍在老頭山澳口拾得漂來的木雕神像，築小廟安奉。相傳某年全島迎神遶境，車隊經過老頭山時未向神明致意，領頭車輛忽然無法發動。經長者提醒，眾人前往膜拜，車隊才得以繼續行進。信眾後來從神像腳下的龜蛇及手持寶劍辨認出玄天上帝，廟宇亦於一九八八年擴建。停車情節屬地方信仰傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・莒光熾坪境老頭山玄天上帝廟",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=156002&indexCode=Culture_Place"
+    },
+    {
+      "name": "玄天上帝廟蒐錄・引馬祖地區廟宇調查與研究",
+      "url": "https://xtshandi.faceweb.tw/%E7%8E%84%E5%A4%A9%E4%B8%8A%E5%B8%9D%E5%BB%9F%E8%92%90%E9%8C%84-%E9%80%A3%E6%B1%9F%E7%B8%A3/"
+    }
+  ]
 }
 ];
