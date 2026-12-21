@@ -10387,5 +10387,33 @@ window.ATLAS_EVENTS = [
       "url": "https://www.nusc.gov.tw/share/file/rmc/mnNoW2X3YjgMdZV-41Y6LA__.pdf#page=54"
     }
   ]
+},
+{
+  "id": "zhongliao-shilong-noodle-vow",
+  "title": "中寮石龍宮・泡麵還願傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "南投縣",
+  "place": "中寮鄉永和村・石龍宮",
+  "lat": 23.9237066,
+  "lng": 120.7386318,
+  "precision": "公開廟宇地圖點位，約數十公尺",
+  "summary": "相傳求財信徒以泡麵還願，形成石龍宮特有的祭祀習俗。",
+  "body": "南投中寮石龍宮奉祀福德正神。相傳大家樂盛行時，有信徒深夜入山向土地公求明牌，因附近少有店家，便在廟中以泡麵充飢。據廟方受訪所述，曾有香客吃了泡麵後中了大獎，遂帶泡麵回廟還願。其他信眾逐漸仿效，將祭拜後的泡麵留給後來的香客享用，形成供麵與分享平安麵的習俗。石龍宮因此有泡麵土地公之稱，中獎情節屬地方信仰傳說。",
+  "sources": [
+    {
+      "name": "南投旅遊網・千人泡麵節",
+      "url": "https://travel.nantou.gov.tw/news-press/%E5%8D%97%E6%8A%95%E5%8D%83%E4%BA%BA%E6%B3%A1%E9%BA%B5%E7%AF%80/"
+    },
+    {
+      "name": "中國時報・中寮石龍宮拜泡麵吃泡麵求財夯",
+      "url": "https://reader.turnnewsapp.com/ct/20230127/b08aa8/q1rfmjaymzaxmjdfqthfmw2/share"
+    },
+    {
+      "name": "萬神錄・石龍宮座標",
+      "url": "https://god.novice.tw/temple/%E7%9F%B3%E9%BE%8D%E5%AE%AE-%E5%8D%97%E6%8A%95%E7%B8%A3%E4%B8%AD%E5%AF%AE%E9%84%89"
+    }
+  ]
 }
 ];
