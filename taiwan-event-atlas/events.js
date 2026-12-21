@@ -10422,5 +10422,33 @@ window.ATLAS_EVENTS = [
         "url": "https://god.novice.tw/temple/%E7%9F%B3%E9%BE%8D%E5%AE%AE-%E5%8D%97%E6%8A%95%E7%B8%A3%E4%B8%AD%E5%AF%AE%E9%84%89"
       }
     ]
-  }
+  },
+{
+  "id": "beigan-longjiaofeng-nine-immortals-dream",
+  "title": "芹壁龍角峰・九仙渡海賜夢",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "北竿鄉・芹壁龍角峰五靈公廟",
+  "lat": 26.223475,
+  "lng": 119.984489,
+  "precision": "公開廟址座標，非傳說發生的大坵島舊居",
+  "summary": "相傳何氏九仙每年正月二十九日渡海至芹壁，為信眾賜夢解惑。",
+  "body": "馬祖北竿芹壁龍角峰流傳何氏九仙賜夢的故事。據廟宇執事所述，福建漳港祖廟在農曆正月二十九日不舉行祈夢儀式，相傳九位仙翁便於這一天渡海來到芹壁，替前來朝山的信眾解答疑惑。人們帶著心願入廟，在神前或坐或臥，等待夢中指引；若自己難以入睡，也可請人代為祈夢。這段神仙傳說使當地形成一年僅一次的祈夢民俗，延續至今。",
+  "sources": [
+    {
+      "name": "文化部國家文化記憶庫・祈夢",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=152287&indexCode=Culture_Invisible"
+    },
+    {
+      "name": "馬祖國家風景區・北竿芹壁龍角峰祈夢解惑",
+      "url": "https://www.matsu-nsa.gov.tw/zh-TW/news-detail/1931"
+    },
+    {
+      "name": "台灣寺廟與教會地圖・公開座標",
+      "url": "https://temple-map.chuimouplus.com/temple/龍角峰五靈公廟連江縣寺廟探索/"
+    }
+  ]
+}
 ];
