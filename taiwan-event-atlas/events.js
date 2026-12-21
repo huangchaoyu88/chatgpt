@@ -10359,5 +10359,33 @@ window.ATLAS_EVENTS = [
       "url": "https://historic-site.chuimouplus.com/historic_site/卓蘭軍民（昭忠）廟｜探索寺廟類型古蹟的深遠歷史/"
     }
   ]
+},
+{
+  "id": "guoxing-yuanbao-earth-god-dream",
+  "title": "國姓元寶土地公・託夢建廟",
+  "category": "religion",
+  "date": null,
+  "year": 2020,
+  "city": "南投縣",
+  "place": "國姓鄉南港村・元寶土地公廟",
+  "lat": 23.970572,
+  "lng": 120.875419,
+  "precision": "核安會公開報告所列景點座標",
+  "summary": "地主自述夢見土地公要求建廟，遂整建原有小廟。",
+  "body": "據南投縣政府刊物及地方報導所述，熊帷盛購得國姓鄉南港村土地後，發現地上原有一座土地公小廟，內奉歷史悠久的福德正神石碑。他自述曾夢見土地公希望有新廟可住，於是出資整建，並因廟前山形及附近奇石而採用元寶主題。新廟落成後，信眾前來祈福求財，廟旁亦設置可轉動的石球，寓意時來運轉。託夢情節屬當事人所述的信仰故事。",
+  "sources": [
+    {
+      "name": "南投縣政府・土地公托夢討廟住",
+      "url": "https://www.nantou.gov.tw/ebook/pages/ebook_308.pdf#page=54"
+    },
+    {
+      "name": "人間福報・有緣 他幫土地公造元寶廟",
+      "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=609904"
+    },
+    {
+      "name": "核安會公開報告 RMC-112-203",
+      "url": "https://www.nusc.gov.tw/share/file/rmc/mnNoW2X3YjgMdZV-41Y6LA__.pdf#page=54"
+    }
+  ]
 }
 ];
