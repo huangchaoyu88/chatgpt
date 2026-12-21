@@ -10632,5 +10632,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/344c57fb-bb52-4930-9cc3-4391f40e6e53/index.html"
     }
   ]
-}
+},
+  {
+    "id": "hsinchu-shuiyuan-floating-incense",
+    "title": "新竹水源里・漂來的土地公香爐",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹市",
+    "place": "東區・水源里",
+    "lat": 24.81174,
+    "lng": 120.9958,
+    "precision": "水源里公開福德宮地圖點作區域示意，未確認為同一廟址",
+    "summary": "相傳香爐漂至庄內，居民擲筊認為是土地公選址，遂立祠奉祀。",
+    "body": "據《新竹市志》記載，水源里早年相傳有一只香爐從內山漂來，在庄內停住。附近居民見狀便擲筊請示，認為是土地公選定此地，於是以石片圍成簡陋的祭祀場所，安奉香爐與石頭。後來信眾捐資建廟，於一九八三年落成。廟內土地公神像置於地面而非神龕，據說也是神明指示。居民每年農曆八月二十八日祭祀，延續這段地方信仰傳說。",
+    "sources": [
+      {
+        "name": "新竹市政府《新竹市志》卷二住民志下第852頁",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=170296&indexCode=Culture_Object"
+      },
+      {
+        "name": "Mapcarta／OpenStreetMap 水源里福德宮區域定位",
+        "url": "https://mapcarta.com/zt/W1352479913"
+      }
+    ]
+  }
 ];
