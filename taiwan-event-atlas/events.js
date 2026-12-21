@@ -10499,5 +10499,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=156360&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "beigan-banli-laotang-spirit",
+  "title": "北竿坂里天后宮・老堂公討食",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "北竿鄉坂里境天后宮",
+  "lat": 26.22,
+  "lng": 119.97,
+  "precision": "馬祖記憶庫公開廟址概略座標，約公里級",
+  "summary": "相傳村民為安撫無人祭祀的幼兒孤魂，於天后宮旁設龕供奉老堂公。",
+  "body": "據馬祖記憶庫記載，北竿坂里村長者相傳，早年村中有夭折幼兒的孤魂，因沒有後代祭祀，無法享用香火，便時常擾弄居民，向人討食。村民為安撫這些無人奉祀的亡魂，在天后宮左側設立神龕，奉祀稱為老堂公的神明，使其有接受供奉的場所。地方亦稱老堂為老郎，廟中神像呈清代服飾打扮。此為坂里居民口述的民間信仰傳說，並非經證實的靈異事件。",
+  "sources": [
+    {
+      "name": "馬祖記憶庫・北竿坂里境天后宮",
+      "url": "https://matsumemory.tw/articles/20429"
+    }
+  ]
 }
 ];
