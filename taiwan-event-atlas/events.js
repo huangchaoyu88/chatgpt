@@ -4267,7 +4267,7 @@ window.ATLAS_EVENTS = [
     "lng": 120.694408,
     "precision": "維基百科公開廟址座標，非夢境發生位置",
     "summary": "果農相傳受神明夢示，捐出果園興建葫蘆形廟宇。",
-    "body": "南投草屯虎山的榕樹嶺原是張文杞的楊桃園。相傳他夢見神明指點，要他行善助人，另有夢中老人要求興建倒葫蘆形廟宇的說法。他因此捐出果園土地，向農會借款，委請建築師規劃廟宇。建成的慈德宮以橫臥葫蘆為主體，入口另設斗笠造型，成為地方特殊的信仰地標。內政部寺廟調查亦記載佛祖託夢建廟之說，夢示細節則有不同版本。",
+    "body": "南投草屯虎山榕樹嶺原是張文杞的果園，老榕樹下供奉土地公。據地方報導，相傳他夢見土地公希望在此長住，便捐地籌款建廟，依神明指示採橫臥葫蘆造型，入口另設斗笠形拜亭。工程於民國六十八年動工，七十三年落成，成為地方信仰地標。內政部寺廟調查另記載佛祖託夢建廟之說，兩者皆屬地方信仰傳說，夢示細節有異。",
     "sources": [
       {
         "name": "內政部全國寺院宮廟基本資料調查表・南投縣第54頁",
@@ -4276,6 +4276,14 @@ window.ATLAS_EVENTS = [
       {
         "name": "草屯慈德宮・建廟異說與座標",
         "url": "https://zh.wikipedia.org/wiki/草屯慈德宮"
+      },
+      {
+        "name": "人間福報・草屯慈德宮 土地公住在臥葫蘆",
+        "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=37282"
+      },
+      {
+        "name": "南投旅遊網・宗教探索",
+        "url": "https://travel.nantou.gov.tw/religious-events/"
       }
     ]
   },
@@ -10199,221 +10207,220 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "zhunan-houcuo-mazu-migration",
-  "title": "竹南后厝龍鳳宮・媽祖顯靈示遷",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "苗栗縣",
-  "place": "竹南鎮・后厝龍鳳宮",
-  "lat": 24.69,
-  "lng": 120.88,
-  "precision": "沿用庫內竹南鎮區域概略示意，非廟址或神蹟精確座標",
-  "summary": "相傳媽祖於香爐前顯靈，指示居民遷往後厝。",
-  "body": "據竹南鎮公所記載的地方傳說，明永曆年間，一名隨鄭成功來臺的武將攜來湄洲媽祖神像，在竹南海濱建立小廟奉祀。相傳媽祖屢次顯靈，逐漸受到附近居民敬奉。清道光十五年，媽祖又在香爐前顯現神蹟，指示居民離開海濱，遷往內地後厝仔，以求避禍。鎮公所將這段神示與遷居故事列入龍鳳宮沿革，反映沿海居民對媽祖護佑的信仰。",
-  "sources": [
-    {
-      "name": "竹南鎮公所・宗教廟宇介紹",
-      "url": "https://www.chunan.gov.tw/News4.aspx?n=2612&sms=10342"
-    },
-    {
-      "name": "竹南鎮農會・地方景點",
-      "url": "https://www.chunan.org.tw/scene.asp"
-    }
-  ]
-},
-{
-  "id": "zhunan-houcuo-lame-third-mazu",
-  "title": "竹南后厝龍鳳宮・落腳三媽",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "苗栗縣",
-  "place": "竹南鎮・后厝龍鳳宮",
-  "lat": 24.69,
-  "lng": 120.88,
-  "precision": "沿用庫內竹南鎮區域概略示意，非廟址或神蹟精確座標",
-  "summary": "相傳羅姓女子成為三媽神靈，神像左足出巡時偶爾脫落。",
-  "body": "據客家文化資產數位網記載，相傳竹南后厝龍鳳宮的三媽原是頭份後庄羅姓客家女子，為救落水者而遇難。她死後仍顯靈提醒下游居民避險，後奉媽祖旨意附於三媽神像，成為遶境隊伍的先鋒。傳說她生前左腳曾受傷，因此神像出巡時左足偶爾脫落，信眾將此視為神明降臨的徵兆。地方遂以落腳三媽稱呼她，並由先鋒轎班迎奉出巡。",
-  "sources": [
-    {
-      "name": "客家文化資產數位網・后厝龍鳳宮落腳三媽傳說",
-      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=1526&MenuID=1&Rank=&SubID=24&pageNums=4"
-    },
-    {
-      "name": "客家文化資產數位網・三媽先鋒轎班",
-      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=1527&MenuID=1&SubID=28&pageNums="
-    }
-  ]
-}
-,
-{
-  "id": "miaoli-wugaomei-ziyun-spring",
-  "title": "五高眉紫雲寺・牧童與石觀音靈泉",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "苗栗縣",
-  "place": "通霄鎮・五高眉紫雲寺",
-  "lat": 24.50416,
-  "lng": 120.760231,
-  "precision": "台灣宗教場所資料站公開寺址座標，非傳說泉池確切位置",
-  "summary": "牧童尋水發現靈泉，鄉民尋得天然石佛，因而建立觀音寺院。",
-  "body": "據紫雲寺沿革傳說，清初五高眉一帶遇上旱年，牧童為了替牛群尋水，在山腰發現一池清泉。不料牛群走近時忽然退縮，牧童十分驚異。後來鄉間流傳池水能解除病痛的說法，吸引地方人士前來探查。他們清理草木後，發現池後岩石下有三尊天然形成的佛像，遂搭草寮奉祀。草寮後來遭火焚毀，居民感念菩薩護佑，合力捐資建成紫雲寺。",
-  "sources": [
-    {
-      "name": "客家文化資產數位網・紫雲寺沿革",
-      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2596&MenuID=1&Rank=&SubID=8&pageNums=1"
-    },
-    {
-      "name": "臺大佛學數位博物館・苗栗寺院",
-      "url": "https://dlbs.liberal.ntu.edu.tw/museum/formosa/temple/b/02taojhumiao03.htm"
-    },
-    {
-      "name": "台灣宗教場所資料站・紫雲寺座標",
-      "url": "https://religion.olc.tw/%E8%8B%97%E6%A0%97%E7%B8%A3/1512aef4-1805-4fb3-b82b-178ca6acade4/index.html"
-    }
-  ]
-},
-{
-  "id": "touwu-shiguanyin-dragon-spring",
-  "title": "頭屋石觀音寺・龍口靈泉",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "苗栗縣",
-  "place": "頭屋鄉・石觀音寺",
-  "lat": 24.542569,
-  "lng": 120.890936,
-  "precision": "數位典藏與學習聯合目錄所載寺址座標，非泉眼精確位置",
-  "summary": "相傳羅普雲在龍形石洞奉祀觀音，泉水靈驗之說促成建寺。",
-  "body": "據中央研究院民俗研究所載建寺傳說，清光緒八年，羅普雲居士來到苗栗頭屋山間，發現天然石洞形似一條龍，洞口又有清泉流出。他便在洞前供奉石刻觀音，後來民間流傳泉水可以解除病痛，遠近信眾紛紛前來祈求，香火日盛，終於形成石觀音寺。另有地方耆老口述，將石像的由來歸於村民尋回走失家畜後的還願，兩說並存。",
-  "sources": [
-    {
-      "name": "中央研究院歷史語言研究所・台灣觀音道場的建寺傳奇初探",
-      "url": "https://www1.ihp.sinica.edu.tw/storage/publish3L/8-7.pdf#page=12"
-    },
-    {
-      "name": "臺大佛學數位博物館・苗栗縣市寺院",
-      "url": "https://dlbs.liberal.ntu.edu.tw/museum/formosa/temple/b/02taojhumiao03.htm"
-    },
-    {
-      "name": "數位典藏與學習聯合目錄・石觀音寺",
-      "url": "https://catalog.digitalarchives.tw/item/00/42/63/34.html"
-    }
-  ]
-},
-{
-  "id": "xihu-xianhua-divine-name",
-  "title": "西湖顯化宮・關帝顯靈賜名",
-  "category": "religion",
-  "date": null,
-  "year": 1968,
-  "city": "苗栗縣",
-  "place": "西湖鄉・五湖顯化宮",
-  "lat": 24.524364,
-  "lng": 120.780785,
-  "precision": "台灣宗教場所資料站公開廟址座標",
-  "summary": "邱氏世代奉祀關帝，相傳神明顯靈賜名，家族信仰發展為地方道場。",
-  "body": "據內政部宮廟調查所載傳說，清乾隆年間，邱法生在廣東陸豐迎奉關聖帝君，後於苗栗西湖金雞山安奉神明。邱家子孫世代承接祭祀，鄉民也因信仰中的靈驗事蹟逐漸前來參拜。相傳民國五十七年三月十五日，神明顯靈賜下顯化宮之名，自此香客日增。民國六十年春，信眾成立管理委員會並完成道場，家族奉祀遂發展為地方共同信仰。",
-  "sources": [
-    {
-      "name": "內政部・全國寺院宮廟基本資料調查表",
-      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/07.%E8%8B%97%E6%A0%97%E7%B8%A3.pdf#page=140"
-    },
-    {
-      "name": "西湖鄉公所・顯化宮",
-      "url": "https://www.xihu.gov.tw/News_Content.aspx?n=3604&s=135543"
-    },
-    {
-      "name": "台灣宗教場所資料站・顯化宮",
-      "url": "https://religion.olc.tw/%E8%8B%97%E6%A0%97%E7%B8%A3/d688abac-e4bb-4ad4-acab-c8a0ebe9b4a5/index.html"
-    }
-  ]
-},
-{
-  "id": "zhuolan-zhaozhong-divine-moth",
-  "title": "卓蘭昭忠廟・武顯將軍化神蛾",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "苗栗縣",
-  "place": "卓蘭鎮・軍民（昭忠）廟",
-  "lat": 24.31105,
-  "lng": 120.83439,
-  "precision": "公開古蹟資料所載廟址座標",
-  "summary": "相傳飛蛾停留廟中，居民視為武顯將軍顯靈，塑像奉祀。",
-  "body": "卓蘭軍民廟奉祀武顯將軍劉少斌，地方居民藉此追念昔日駐守卓蘭的湖南軍。相傳廟方籌辦紀念活動期間，有一隻色彩鮮明的飛蛾來到廟中，停留許久而未離去。居民因而聯想到受奉祀的將軍，將飛蛾視為其顯靈化身，尊稱神蛾，並塑像紀念。這段傳說使原本祭祀軍士的廟宇增添了動物神信仰，神蛾也成為地方特殊的奉祀對象。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・卓蘭軍民（昭忠）廟",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=203800&indexCode=Culture_Place"
-    },
-    {
-      "name": "NOWnews・苗栗卓蘭昭忠廟",
-      "url": "https://www.nownews.com/news/2778273"
-    },
-    {
-      "name": "台灣古蹟文化探索・卓蘭軍民廟",
-      "url": "https://historic-site.chuimouplus.com/historic_site/卓蘭軍民（昭忠）廟｜探索寺廟類型古蹟的深遠歷史/"
-    }
-  ]
-},
-{
-  "id": "guoxing-yuanbao-earth-god-dream",
-  "title": "國姓元寶土地公・託夢建廟",
-  "category": "religion",
-  "date": null,
-  "year": 2020,
-  "city": "南投縣",
-  "place": "國姓鄉南港村・元寶土地公廟",
-  "lat": 23.970572,
-  "lng": 120.875419,
-  "precision": "核安會公開報告所列景點座標",
-  "summary": "地主自述夢見土地公要求建廟，遂整建原有小廟。",
-  "body": "據南投縣政府刊物及地方報導所述，熊帷盛購得國姓鄉南港村土地後，發現地上原有一座土地公小廟，內奉歷史悠久的福德正神石碑。他自述曾夢見土地公希望有新廟可住，於是出資整建，並因廟前山形及附近奇石而採用元寶主題。新廟落成後，信眾前來祈福求財，廟旁亦設置可轉動的石球，寓意時來運轉。託夢情節屬當事人所述的信仰故事。",
-  "sources": [
-    {
-      "name": "南投縣政府・土地公托夢討廟住",
-      "url": "https://www.nantou.gov.tw/ebook/pages/ebook_308.pdf#page=54"
-    },
-    {
-      "name": "人間福報・有緣 他幫土地公造元寶廟",
-      "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=609904"
-    },
-    {
-      "name": "核安會公開報告 RMC-112-203",
-      "url": "https://www.nusc.gov.tw/share/file/rmc/mnNoW2X3YjgMdZV-41Y6LA__.pdf#page=54"
-    }
-  ]
-},
-{
-  "id": "zhongliao-shilong-noodle-vow",
-  "title": "中寮石龍宮・泡麵還願傳說",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "南投縣",
-  "place": "中寮鄉永和村・石龍宮",
-  "lat": 23.9237066,
-  "lng": 120.7386318,
-  "precision": "公開廟宇地圖點位，約數十公尺",
-  "summary": "相傳求財信徒以泡麵還願，形成石龍宮特有的祭祀習俗。",
-  "body": "南投中寮石龍宮奉祀福德正神。相傳大家樂盛行時，有信徒深夜入山向土地公求明牌，因附近少有店家，便在廟中以泡麵充飢。據廟方受訪所述，曾有香客吃了泡麵後中了大獎，遂帶泡麵回廟還願。其他信眾逐漸仿效，將祭拜後的泡麵留給後來的香客享用，形成供麵與分享平安麵的習俗。石龍宮因此有泡麵土地公之稱，中獎情節屬地方信仰傳說。",
-  "sources": [
-    {
-      "name": "南投旅遊網・千人泡麵節",
-      "url": "https://travel.nantou.gov.tw/news-press/%E5%8D%97%E6%8A%95%E5%8D%83%E4%BA%BA%E6%B3%A1%E9%BA%B5%E7%AF%80/"
-    },
-    {
-      "name": "中國時報・中寮石龍宮拜泡麵吃泡麵求財夯",
-      "url": "https://reader.turnnewsapp.com/ct/20230127/b08aa8/q1rfmjaymzaxmjdfqthfmw2/share"
-    },
-    {
-      "name": "萬神錄・石龍宮座標",
-      "url": "https://god.novice.tw/temple/%E7%9F%B3%E9%BE%8D%E5%AE%AE-%E5%8D%97%E6%8A%95%E7%B8%A3%E4%B8%AD%E5%AF%AE%E9%84%89"
-    }
-  ]
-}
+  {
+    "id": "zhunan-houcuo-mazu-migration",
+    "title": "竹南后厝龍鳳宮・媽祖顯靈示遷",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "竹南鎮・后厝龍鳳宮",
+    "lat": 24.69,
+    "lng": 120.88,
+    "precision": "沿用庫內竹南鎮區域概略示意，非廟址或神蹟精確座標",
+    "summary": "相傳媽祖於香爐前顯靈，指示居民遷往後厝。",
+    "body": "據竹南鎮公所記載的地方傳說，明永曆年間，一名隨鄭成功來臺的武將攜來湄洲媽祖神像，在竹南海濱建立小廟奉祀。相傳媽祖屢次顯靈，逐漸受到附近居民敬奉。清道光十五年，媽祖又在香爐前顯現神蹟，指示居民離開海濱，遷往內地後厝仔，以求避禍。鎮公所將這段神示與遷居故事列入龍鳳宮沿革，反映沿海居民對媽祖護佑的信仰。",
+    "sources": [
+      {
+        "name": "竹南鎮公所・宗教廟宇介紹",
+        "url": "https://www.chunan.gov.tw/News4.aspx?n=2612&sms=10342"
+      },
+      {
+        "name": "竹南鎮農會・地方景點",
+        "url": "https://www.chunan.org.tw/scene.asp"
+      }
+    ]
+  },
+  {
+    "id": "zhunan-houcuo-lame-third-mazu",
+    "title": "竹南后厝龍鳳宮・落腳三媽",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "竹南鎮・后厝龍鳳宮",
+    "lat": 24.69,
+    "lng": 120.88,
+    "precision": "沿用庫內竹南鎮區域概略示意，非廟址或神蹟精確座標",
+    "summary": "相傳羅姓女子成為三媽神靈，神像左足出巡時偶爾脫落。",
+    "body": "據客家文化資產數位網記載，相傳竹南后厝龍鳳宮的三媽原是頭份後庄羅姓客家女子，為救落水者而遇難。她死後仍顯靈提醒下游居民避險，後奉媽祖旨意附於三媽神像，成為遶境隊伍的先鋒。傳說她生前左腳曾受傷，因此神像出巡時左足偶爾脫落，信眾將此視為神明降臨的徵兆。地方遂以落腳三媽稱呼她，並由先鋒轎班迎奉出巡。",
+    "sources": [
+      {
+        "name": "客家文化資產數位網・后厝龍鳳宮落腳三媽傳說",
+        "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=1526&MenuID=1&Rank=&SubID=24&pageNums=4"
+      },
+      {
+        "name": "客家文化資產數位網・三媽先鋒轎班",
+        "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=1527&MenuID=1&SubID=28&pageNums="
+      }
+    ]
+  },
+  {
+    "id": "miaoli-wugaomei-ziyun-spring",
+    "title": "五高眉紫雲寺・牧童與石觀音靈泉",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "通霄鎮・五高眉紫雲寺",
+    "lat": 24.50416,
+    "lng": 120.760231,
+    "precision": "台灣宗教場所資料站公開寺址座標，非傳說泉池確切位置",
+    "summary": "牧童尋水發現靈泉，鄉民尋得天然石佛，因而建立觀音寺院。",
+    "body": "據紫雲寺沿革傳說，清初五高眉一帶遇上旱年，牧童為了替牛群尋水，在山腰發現一池清泉。不料牛群走近時忽然退縮，牧童十分驚異。後來鄉間流傳池水能解除病痛的說法，吸引地方人士前來探查。他們清理草木後，發現池後岩石下有三尊天然形成的佛像，遂搭草寮奉祀。草寮後來遭火焚毀，居民感念菩薩護佑，合力捐資建成紫雲寺。",
+    "sources": [
+      {
+        "name": "客家文化資產數位網・紫雲寺沿革",
+        "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2596&MenuID=1&Rank=&SubID=8&pageNums=1"
+      },
+      {
+        "name": "臺大佛學數位博物館・苗栗寺院",
+        "url": "https://dlbs.liberal.ntu.edu.tw/museum/formosa/temple/b/02taojhumiao03.htm"
+      },
+      {
+        "name": "台灣宗教場所資料站・紫雲寺座標",
+        "url": "https://religion.olc.tw/%E8%8B%97%E6%A0%97%E7%B8%A3/1512aef4-1805-4fb3-b82b-178ca6acade4/index.html"
+      }
+    ]
+  },
+  {
+    "id": "touwu-shiguanyin-dragon-spring",
+    "title": "頭屋石觀音寺・龍口靈泉",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "頭屋鄉・石觀音寺",
+    "lat": 24.542569,
+    "lng": 120.890936,
+    "precision": "數位典藏與學習聯合目錄所載寺址座標，非泉眼精確位置",
+    "summary": "相傳羅普雲在龍形石洞奉祀觀音，泉水靈驗之說促成建寺。",
+    "body": "據中央研究院民俗研究所載建寺傳說，清光緒八年，羅普雲居士來到苗栗頭屋山間，發現天然石洞形似一條龍，洞口又有清泉流出。他便在洞前供奉石刻觀音，後來民間流傳泉水可以解除病痛，遠近信眾紛紛前來祈求，香火日盛，終於形成石觀音寺。另有地方耆老口述，將石像的由來歸於村民尋回走失家畜後的還願，兩說並存。",
+    "sources": [
+      {
+        "name": "中央研究院歷史語言研究所・台灣觀音道場的建寺傳奇初探",
+        "url": "https://www1.ihp.sinica.edu.tw/storage/publish3L/8-7.pdf#page=12"
+      },
+      {
+        "name": "臺大佛學數位博物館・苗栗縣市寺院",
+        "url": "https://dlbs.liberal.ntu.edu.tw/museum/formosa/temple/b/02taojhumiao03.htm"
+      },
+      {
+        "name": "數位典藏與學習聯合目錄・石觀音寺",
+        "url": "https://catalog.digitalarchives.tw/item/00/42/63/34.html"
+      }
+    ]
+  },
+  {
+    "id": "xihu-xianhua-divine-name",
+    "title": "西湖顯化宮・關帝顯靈賜名",
+    "category": "religion",
+    "date": null,
+    "year": 1968,
+    "city": "苗栗縣",
+    "place": "西湖鄉・五湖顯化宮",
+    "lat": 24.524364,
+    "lng": 120.780785,
+    "precision": "台灣宗教場所資料站公開廟址座標",
+    "summary": "邱氏世代奉祀關帝，相傳神明顯靈賜名，家族信仰發展為地方道場。",
+    "body": "據內政部宮廟調查所載傳說，清乾隆年間，邱法生在廣東陸豐迎奉關聖帝君，後於苗栗西湖金雞山安奉神明。邱家子孫世代承接祭祀，鄉民也因信仰中的靈驗事蹟逐漸前來參拜。相傳民國五十七年三月十五日，神明顯靈賜下顯化宮之名，自此香客日增。民國六十年春，信眾成立管理委員會並完成道場，家族奉祀遂發展為地方共同信仰。",
+    "sources": [
+      {
+        "name": "內政部・全國寺院宮廟基本資料調查表",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/07.%E8%8B%97%E6%A0%97%E7%B8%A3.pdf#page=140"
+      },
+      {
+        "name": "西湖鄉公所・顯化宮",
+        "url": "https://www.xihu.gov.tw/News_Content.aspx?n=3604&s=135543"
+      },
+      {
+        "name": "台灣宗教場所資料站・顯化宮",
+        "url": "https://religion.olc.tw/%E8%8B%97%E6%A0%97%E7%B8%A3/d688abac-e4bb-4ad4-acab-c8a0ebe9b4a5/index.html"
+      }
+    ]
+  },
+  {
+    "id": "zhuolan-zhaozhong-divine-moth",
+    "title": "卓蘭昭忠廟・武顯將軍化神蛾",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "卓蘭鎮・軍民（昭忠）廟",
+    "lat": 24.31105,
+    "lng": 120.83439,
+    "precision": "公開古蹟資料所載廟址座標",
+    "summary": "相傳飛蛾停留廟中，居民視為武顯將軍顯靈，塑像奉祀。",
+    "body": "卓蘭軍民廟奉祀武顯將軍劉少斌，地方居民藉此追念昔日駐守卓蘭的湖南軍。相傳廟方籌辦紀念活動期間，有一隻色彩鮮明的飛蛾來到廟中，停留許久而未離去。居民因而聯想到受奉祀的將軍，將飛蛾視為其顯靈化身，尊稱神蛾，並塑像紀念。這段傳說使原本祭祀軍士的廟宇增添了動物神信仰，神蛾也成為地方特殊的奉祀對象。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・卓蘭軍民（昭忠）廟",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=203800&indexCode=Culture_Place"
+      },
+      {
+        "name": "NOWnews・苗栗卓蘭昭忠廟",
+        "url": "https://www.nownews.com/news/2778273"
+      },
+      {
+        "name": "台灣古蹟文化探索・卓蘭軍民廟",
+        "url": "https://historic-site.chuimouplus.com/historic_site/卓蘭軍民（昭忠）廟｜探索寺廟類型古蹟的深遠歷史/"
+      }
+    ]
+  },
+  {
+    "id": "guoxing-yuanbao-earth-god-dream",
+    "title": "國姓元寶土地公・託夢建廟",
+    "category": "religion",
+    "date": null,
+    "year": 2020,
+    "city": "南投縣",
+    "place": "國姓鄉南港村・元寶土地公廟",
+    "lat": 23.970572,
+    "lng": 120.875419,
+    "precision": "核安會公開報告所列景點座標",
+    "summary": "地主自述夢見土地公要求建廟，遂整建原有小廟。",
+    "body": "據南投縣政府刊物及地方報導所述，熊帷盛購得國姓鄉南港村土地後，發現地上原有一座土地公小廟，內奉歷史悠久的福德正神石碑。他自述曾夢見土地公希望有新廟可住，於是出資整建，並因廟前山形及附近奇石而採用元寶主題。新廟落成後，信眾前來祈福求財，廟旁亦設置可轉動的石球，寓意時來運轉。託夢情節屬當事人所述的信仰故事。",
+    "sources": [
+      {
+        "name": "南投縣政府・土地公托夢討廟住",
+        "url": "https://www.nantou.gov.tw/ebook/pages/ebook_308.pdf#page=54"
+      },
+      {
+        "name": "人間福報・有緣 他幫土地公造元寶廟",
+        "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=609904"
+      },
+      {
+        "name": "核安會公開報告 RMC-112-203",
+        "url": "https://www.nusc.gov.tw/share/file/rmc/mnNoW2X3YjgMdZV-41Y6LA__.pdf#page=54"
+      }
+    ]
+  },
+  {
+    "id": "zhongliao-shilong-noodle-vow",
+    "title": "中寮石龍宮・泡麵還願傳說",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "中寮鄉永和村・石龍宮",
+    "lat": 23.9237066,
+    "lng": 120.7386318,
+    "precision": "公開廟宇地圖點位，約數十公尺",
+    "summary": "相傳求財信徒以泡麵還願，形成石龍宮特有的祭祀習俗。",
+    "body": "南投中寮石龍宮奉祀福德正神。相傳大家樂盛行時，有信徒深夜入山向土地公求明牌，因附近少有店家，便在廟中以泡麵充飢。據廟方受訪所述，曾有香客吃了泡麵後中了大獎，遂帶泡麵回廟還願。其他信眾逐漸仿效，將祭拜後的泡麵留給後來的香客享用，形成供麵與分享平安麵的習俗。石龍宮因此有泡麵土地公之稱，中獎情節屬地方信仰傳說。",
+    "sources": [
+      {
+        "name": "南投旅遊網・千人泡麵節",
+        "url": "https://travel.nantou.gov.tw/news-press/%E5%8D%97%E6%8A%95%E5%8D%83%E4%BA%BA%E6%B3%A1%E9%BA%B5%E7%AF%80/"
+      },
+      {
+        "name": "中國時報・中寮石龍宮拜泡麵吃泡麵求財夯",
+        "url": "https://reader.turnnewsapp.com/ct/20230127/b08aa8/q1rfmjaymzaxmjdfqthfmw2/share"
+      },
+      {
+        "name": "萬神錄・石龍宮座標",
+        "url": "https://god.novice.tw/temple/%E7%9F%B3%E9%BE%8D%E5%AE%AE-%E5%8D%97%E6%8A%95%E7%B8%A3%E4%B8%AD%E5%AF%AE%E9%84%89"
+      }
+    ]
+  }
 ];
