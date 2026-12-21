@@ -10580,4 +10580,29 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+  {
+    "id": "keelung-detian-dream-painter",
+    "title": "基隆德天宮・帝爺公夢授彩繪",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "安樂區・德天宮",
+    "lat": 25.128563,
+    "lng": 121.730232,
+    "precision": "宗教場所資料站公開廟址座標",
+    "summary": "相傳玄天上帝在整建期間入夢指導畫師，協助完成廟宇裝飾。",
+    "body": "基隆德天宮早年由移居當地的礦工搭建木板小廟，奉祀玄天上帝。隨著廟宇多次整建，廟方在製作梁柱雕刻與天花板彩繪時，先向帝爺公請示。據基隆市政府刊物記載，相傳帝爺公還會入夢指點畫師，從圖案比例到著色方式，都有神明指導的說法。廟宇於二〇二三年安座落成，外觀形似古代官帽。這段託夢故事反映信眾對神明參與建廟的信仰。",
+    "sources": [
+      {
+        "name": "基隆市政府《魅力基隆》雞籠廟宇傳統",
+        "url": "https://www.klcg.gov.tw/wSite/public/Attachment/01709/f1748227249908.pdf#page=5"
+      },
+      {
+        "name": "台灣宗教場所資料站・德天宮",
+        "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/9b58e4ec-fc26-4717-86b0-c4f753f4af2b/index.html"
+      }
+    ]
+  }
 ];
