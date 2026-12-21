@@ -10519,5 +10519,25 @@ window.ATLAS_EVENTS = [
       "url": "https://matsumemory.tw/articles/20429"
     }
   ]
+},
+{
+  "id": "beigan-daqiu-king-dream",
+  "title": "北竿大坵大王・漂海神像與正名",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "北竿鄉大坵大王廟",
+  "lat": 26.22,
+  "lng": 120,
+  "precision": "馬祖記憶庫公開概略座標，公里級",
+  "summary": "相傳漂海神像託夢求建廟，後又降乩要求正名，鄉親重塑金身。",
+  "body": "據馬祖記憶庫記載，相傳大坵大王的神像漂抵北竿大坵島岸邊石縫，一九七一年託夢給居民張金木，請他安排安身之所，村民遂募款建廟。島民遷離後，廟宇漸少香客。二〇〇三年十二月，相傳大王藉乩身向鄉親表明自己才是地方守護神，要求重塑神像並更正廟名。鄉親會遂籌辦重塑金身，翌年二月安座。此為地方信仰傳說。",
+  "sources": [
+    {
+      "name": "馬祖記憶庫・北竿大坵大王廟",
+      "url": "https://matsumemory.tw/articles/20445"
+    }
+  ]
 }
 ];
