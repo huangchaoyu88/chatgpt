@@ -10539,5 +10539,25 @@ window.ATLAS_EVENTS = [
       "url": "https://matsumemory.tw/articles/20445"
     }
   ]
+},
+{
+  "id": "nangan-xiwei-tianmu-navigation",
+  "title": "南竿西尾天母宮・海夜神火引航",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "南竿鄉四維村西尾境天母宮",
+  "lat": 26.17,
+  "lng": 119.92,
+  "precision": "馬祖記憶庫公開概略廟址，公里級",
+  "summary": "相傳漂海神像經乩童報名為天母，廟宇夜間發光指引迷航漁民。",
+  "body": "據馬祖記憶庫記載，南竿四維村長者相傳，昔日福建一帶發生水患，神像隨木材漂至村中澳口，後由地方奉祀。傳說神明藉乩童報出天上皇母娘娘的名號，居民才得知其身分。早年漁民出海捕魚，若在夜間迷失航向，相傳天母宮便會發出火光，為船隻指引方向。地方因而視天母為靈驗神祇，至今仍有擺暝祭典。此為地方信仰傳說。",
+  "sources": [
+    {
+      "name": "馬祖記憶庫・南竿西尾境天母宮",
+      "url": "https://matsumemory.tw/articles/20417"
+    }
+  ]
 }
 ];
