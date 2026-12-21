@@ -10604,5 +10604,33 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/9b58e4ec-fc26-4717-86b0-c4f753f4af2b/index.html"
       }
     ]
-  }
+  },
+{
+  "id": "keelung-shiqiuling-earth-god",
+  "title": "基隆獅球嶺平安宮・土地公化身護鄉",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "基隆市",
+  "place": "仁愛區・獅球嶺平安宮",
+  "lat": 25.123337,
+  "lng": 121.733643,
+  "precision": "宗教場所資料站公開廟址座標，非顯靈確址",
+  "summary": "相傳土地公化身白髮老翁護衛獅球嶺，後成為廟宇壁畫題材。",
+  "body": "清法戰爭期間，基隆獅球嶺居民相傳，法軍來犯之際，山上出現一位拄杖的白髮老翁。老翁以手杖指向敵軍，士兵便感到身體不適，地方傳說因此將法軍退卻歸功於平安宮土地公顯靈。一九一五年的基隆公學校調查已記錄此事，後來廟方重修時，又以這段故事作為交趾陶壁畫的題材。此為地方護鄉信仰，並非戰事或疾病成因的史實證明。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・平安宮清法戰爭畫",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=650156&indexCode=Culture_Place"
+    },
+    {
+      "name": "基隆市政府・獅球嶺平安宮",
+      "url": "https://www.klra.klcg.gov.tw/tw/klra/1979-104859.html"
+    },
+    {
+      "name": "台灣宗教場所資料站・獅球嶺平安宮",
+      "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/344c57fb-bb52-4930-9cc3-4391f40e6e53/index.html"
+    }
+  ]
+}
 ];
