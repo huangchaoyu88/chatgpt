@@ -10559,5 +10559,25 @@ window.ATLAS_EVENTS = [
       "url": "https://matsumemory.tw/articles/20417"
     }
   ]
+},
+{
+  "id": "nangan-zhulu-flying-incense",
+  "title": "南竿珠螺玄天上帝廟・飛來香爐",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "南竿鄉珠螺境玄天上帝廟",
+  "lat": 26.16,
+  "lng": 119.93,
+  "precision": "馬祖記憶庫公開概略廟址，公里級",
+  "summary": "相傳香爐自天而降，村民珍藏供奉，後有地方人士還願重建廟宇。",
+  "body": "據馬祖記憶庫記載，南竿珠螺村長者相傳，一只刻有玄天上帝名號的香爐從天邊飛來，落在今日廟址。村民視為神物，怕遭人偷走，先寄放在居民家中供奉，後來才建小廟塑像。二十世紀三十年代，地方人士林義和赴廈門辦事前向神明祈求平安，順利返回後便延請匠師重建廟宇，並增設陪祀神像。飛來香爐的情節屬地方信仰傳說。",
+  "sources": [
+    {
+      "name": "馬祖記憶庫・南竿珠螺境玄天上帝廟",
+      "url": "https://matsumemory.tw/articles/20414"
+    }
+  ]
 }
 ];
