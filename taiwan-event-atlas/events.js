@@ -10475,4 +10475,29 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "dongyin-xu-jie-stone-generals",
+  "title": "東引中柱島・雙石將軍",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "東引鄉南澳關帝廟",
+  "lat": 26.368166,
+  "lng": 120.485909,
+  "precision": "馬祖記憶庫公開現廟座標，非原巨石位置",
+  "summary": "相傳中柱島雙石為許、杰將軍，漁民祭拜求平安，後遷入關帝廟奉祀。",
+  "body": "據馬祖記憶庫所載，東引漁民相傳中柱島兩塊高低不同的巨石為許、杰兩位將軍。昔日黃魚漁業興盛，漁船經過此地，往往先向雙石祭拜，祈求航行平安與漁獲豐收。後來興建連接西引的堤道，較矮的石頭遭移除，地方居民將其後的不安歸於神明失所，於是合力籌資建廟。一九八九年關帝廟遷建，兩位將軍亦入廟同受祭祀。此為地方漁業信仰傳說。",
+  "sources": [
+    {
+      "name": "馬祖記憶庫・東引關帝廟（2021年師大文化景觀研究）",
+      "url": "https://matsumemory.tw/articles/28494"
+    },
+    {
+      "name": "國家文化記憶庫・東引南澳關帝廟",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=156360&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
