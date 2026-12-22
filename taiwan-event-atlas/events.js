@@ -10850,4 +10850,29 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "qingye-fire-eye",
+  "title": "青葉部落・碴督魯的火眼睛",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "三地門鄉・青葉部落",
+  "lat": 22.84,
+  "lng": 120.64,
+  "precision": "依原民會青葉部落公開設施座標取小數二位，為口述傳承地示意，非山洞位置",
+  "summary": "魯凱族傳說中，碴督魯的眼睛具有焚燒萬物的異能。",
+  "body": "據屏東縣三地門鄉青葉村賴次郎口述的魯凱族傳說，碴督魯生來具有異能，一眼睜開便能焚毀眼前事物。為免傷及族人，他依長老建議搬入山洞，族人每日送飯，以模仿獸鳴通知他遮住眼睛。外族人得知這項約定，便假冒送飯者襲擊他。碴督魯受傷後揭開遮眼的布，火光吞沒敵人，洞土也被燒紅，附近草木盡毀，他最後亦失去生命。",
+  "sources": [
+    {
+      "name": "屏東縣政府文化處・碴督魯的火眼睛（賴次郎口述）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=594514&indexCode=Culture_Invisible"
+    },
+    {
+      "name": "原住民族委員會・青葉部落AP1座標",
+      "url": "https://www.cip.gov.tw/data/bid/202309/T-75627549.pdf?c=E7B87C12B40FC8012C6955B0096C03DB&fn=4113C6B20DDACD37D2D5247C55FDEF86&s=F3BCE8469CA2FAD8#page=24"
+    }
+  ]
+}
 ];
