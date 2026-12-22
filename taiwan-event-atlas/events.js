@@ -10825,5 +10825,29 @@ window.ATLAS_EVENTS = [
         "url": "https://matsumemory.tw/articles/28493"
       }
     ]
-  }
+  },
+{
+  "id": "taiwu-jiaxing-guardian-giant",
+  "title": "泰武佳興部落・巨人搬石護村",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "泰武鄉・佳興部落",
+  "lat": 22.57,
+  "lng": 120.66,
+  "precision": "依佳興活動中心公開地圖座標取小數二位作部落示意，非舊村石牆位置",
+  "summary": "相傳佳興村的守護巨人從河川搬來大石，圍護村莊以抵禦外來侵擾。",
+  "body": "屏東泰武鄉佳興部落流傳一則巨人守護村莊的故事。相傳昔日的佳興村住著一名巨人，當時村民經常受到外來人群的侵擾，生活難以安定。巨人為了保護村裡的人，便前往河川搬運巨大的石塊，將石頭一一安置在村莊周圍，形成一道防護屏障。據說自從巨人用大石圍住村莊以後，其他族人的侵擾便逐漸減少，巨人也因此被視為村莊的守護神。",
+  "sources": [
+    {
+      "name": "屏東縣政府文化處・佳興村巨人守護神故事",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=561582&indexCode=Culture_Invisible"
+    },
+    {
+      "name": "Mapcarta・佳興活動中心（區域定位）",
+      "url": "https://mapcarta.com/zt/W1351636039"
+    }
+  ]
+}
 ];
