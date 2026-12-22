@@ -10684,5 +10684,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=2261424&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "penghu-chongguang-qiu-stone-guardian",
+  "title": "重光里威靈殿・邱王爺指示立石敢當",
+  "category": "religion",
+  "date": null,
+  "year": 1933,
+  "city": "澎湖縣",
+  "place": "馬公市・重光里海堤內石敢當",
+  "lat": 23.5848865,
+  "lng": 119.5620267,
+  "precision": "國家文化記憶庫石碑所在地座標",
+  "summary": "相傳邱王爺指示設立石敢當，鎮壓地方風水缺陷。",
+  "body": "澎湖馬公重光里相傳，威靈殿的邱王爺能辨識地勢方位的吉凶，地方遇到風水疑難，往往由神明降旨決定如何處理。昔日海邊有一處被認為地理不佳的地方，據田野訪談記載，邱王爺指示設置石敢當，藉此鎮煞護境。石碑背面刻有昭和八年的紀年，後來海堤興建，阻隔了風浪，原有環境也隨之改變。這座石碑仍見證當地的民俗信仰。",
+  "sources": [
+    {
+      "name": "澎湖縣政府文化局・重光里石敢當（海堤內），胡蘊玉田野訪談",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=293230&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
