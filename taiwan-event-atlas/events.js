@@ -10874,5 +10874,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.cip.gov.tw/data/bid/202309/T-75627549.pdf?c=E7B87C12B40FC8012C6955B0096C03DB&fn=4113C6B20DDACD37D2D5247C55FDEF86&s=F3BCE8469CA2FAD8#page=24"
     }
   ]
+},
+{
+  "id": "dadele-snake-bee-guardians",
+  "title": "青葉口述・百步蛇王的聘禮與護法",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "三地門鄉・青葉部落（口述地）",
+  "lat": 22.84,
+  "lng": 120.64,
+  "precision": "依原民會青葉部落公開設施座標取小數二位，為口述傳承地示意，非舊部落位置",
+  "summary": "相傳百步蛇王贈送鐵鍋，並派蜜蜂與百步蛇守護巴冷公主及頭目家。",
+  "body": "據青葉社區巴俊傑口述，昔日dadele部落的頭目家有一口常年盛水的大鐵鍋，供口渴的族人飲用，相傳是百步蛇王向巴冷公主求婚時送來的聘禮。蛇王又派蜜蜂與百步蛇分守頭目家的門戶，阻止其他求婚者接近公主。據說若有人心懷惡意，企圖傷害頭目家或部落，兩名護法也會主動出擊，使來犯者無法得逞。這是魯凱族的地方傳說。",
+  "sources": [
+    {
+      "name": "屏東縣政府文化處・dadele 舊部落傳說（巴俊傑口述）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=594499&indexCode=Culture_Invisible"
+    },
+    {
+      "name": "原住民族委員會・青葉部落AP1座標",
+      "url": "https://www.cip.gov.tw/data/bid/202309/T-75627549.pdf?c=E7B87C12B40FC8012C6955B0096C03DB&fn=4113C6B20DDACD37D2D5247C55FDEF86&s=F3BCE8469CA2FAD8#page=24"
+    }
+  ]
 }
 ];
