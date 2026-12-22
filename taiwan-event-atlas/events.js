@@ -10724,5 +10724,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=2261454&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "penghu-chikan-dog-rock-guardian",
+  "title": "赤崁狗頭穴・踢石立碑傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "白沙鄉・赤崁狗頭穴遺址",
+  "lat": 23.66882,
+  "lng": 119.60354,
+  "precision": "北海遊客中心官方座標作鄰近區域示意，石碑位於其南方，非碑體精確定位",
+  "summary": "相傳青年踢倒狗頭石像，村民祭拜修復，神明指示立碑鎮煞。",
+  "body": "澎湖赤崁村相傳，西嶼一名船商帶著兒子到港口販賣番薯籤，兒子因與村民打賭，竟踹倒海岸形似狗頭的石像。數日後，村中一位受人敬重的長老病倒，居民認為此事與破壞石像有關，要求青年備辦祭品謝罪，向龍德宮奉獻香油錢，並修補受損之處。據說廟中神明也透過乩童指示立碑鎮煞，後來當地留下多面石敢當，成為這段民間傳說的見證。",
+  "sources": [
+    {
+      "name": "澎湖縣政府文化局・國家文化記憶庫（許玉河）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=321765&indexCode=Culture_Object"
+    },
+    {
+      "name": "澎湖旅遊網・北海遊客服務中心（鄰近定位）",
+      "url": "https://penghutravel.com/TravelInformationSceneryDetailC000000.aspx?Cond=6a9c5258-544e-4f45-97f6-183f92cd6c26&Keyword=%E8%9B%87%E9%A0%AD&Language=1028&SearchAdvanced=False&SortType=1"
+    }
+  ]
 }
 ];
