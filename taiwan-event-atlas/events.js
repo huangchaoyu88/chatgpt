@@ -10704,5 +10704,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=293230&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "penghu-houliao-demon-stele",
+  "title": "後寮威靈宮・魑魅魍魎碑鎮妖",
+  "category": "religion",
+  "date": null,
+  "year": 1842,
+  "city": "澎湖縣",
+  "place": "白沙鄉・後寮威靈宮",
+  "lat": 23.667463,
+  "lng": 119.575185,
+  "precision": "國家文化記憶庫現存石碑所在廟址",
+  "summary": "相傳保生大帝指示村民立碑於風口，以鎮妖魅。",
+  "body": "澎湖後寮相傳，道光年間村民常在夜裡聽見怪聲，當地風勢又十分強烈，居民以為有妖魅侵擾，於是向保生大帝求助。據說神明指示眾人立碑鎮邪，村民便合力鑿製玄武岩石碑，在碑上刻下加有雨字頭的魑魅魍魎四字，於一八四二年立在聚落西北的風口。後來因廟宇修建，石碑移至威靈宮旁保存，成為地方鎮妖傳說的實物見證。",
+  "sources": [
+    {
+      "name": "國立臺灣歷史博物館・國家文化記憶庫（郭致良、洪庭萱）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=2261454&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
