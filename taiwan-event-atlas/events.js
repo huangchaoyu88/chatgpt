@@ -10773,5 +10773,33 @@ window.ATLAS_EVENTS = [
       "url": "https://matsumemory.tw/articles/28493"
     }
   ]
+},
+{
+  "id": "dongyin-guanyin-subdues-demon",
+  "title": "東引朝山觀音・追妖入山",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "東引鄉・恩愛山東北海岸",
+  "lat": 26.37,
+  "lng": 120.49,
+  "precision": "依馬祖記憶庫東引天后宮公開座標取小數二位作島域示意，非奇岩位置",
+  "summary": "相傳普陀山觀音追捕妖怪至東引，降妖後留下朝山石像。",
+  "body": "東引鄉誌記載一則朝山觀音的地方傳說。昔日普陀山的觀音大士為了捉拿妖怪，乘雲一路追趕至東引島。妖怪見無法逃脫，便遁入山岩之中，觀音於是降下雲端，將妖魔降服，留下朝向山壁的身影。後來人們從恩愛山東北方海面仰望，可見一座宛如觀音的巨石；從不同角度觀看，石像又有站立與端坐的姿態，因而得名朝山觀音。",
+  "sources": [
+    {
+      "name": "東引鄉公所・觀光景點",
+      "url": "https://www.dongyin.gov.tw/chhtml/Detail/2542?mcid=97379"
+    },
+    {
+      "name": "東引鄉公所・陳瑞琛《觀光景點由來傳說》",
+      "url": "https://www.dongyin.gov.tw/chhtml/Detail/2545?mcid=97428"
+    },
+    {
+      "name": "馬祖記憶庫・東引天后宮（島域定位參考）",
+      "url": "https://matsumemory.tw/articles/28493"
+    }
+  ]
 }
 ];
