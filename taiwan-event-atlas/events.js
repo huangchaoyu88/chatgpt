@@ -10656,5 +10656,33 @@ window.ATLAS_EVENTS = [
         "url": "https://mapcarta.com/zt/W1352479913"
       }
     ]
-  }
+  },
+{
+  "id": "penghu-jibei-guanyin-guardian-towers",
+  "title": "澎湖吉貝・觀音託夢建護境塔",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "白沙鄉・吉貝東方龍馬",
+  "lat": 23.74168,
+  "lng": 119.618947,
+  "precision": "國家文化記憶庫東方龍馬石塔定位，代表東西兩塔傳說",
+  "summary": "相傳觀音託夢耆老，在港口兩側設立石塔護佑聚落。",
+  "body": "澎湖吉貝嶼相傳，觀音菩薩為了守護島上居民並促進地方繁榮，曾在夢中向村內耆老指示，要在港口兩側設置鎮物。村民依照神明指示，在東側龍馬所在之處建造黃色磐缽石塔，西側則立起紅色木魚石塔，並在附近岩石題字。兩座石塔自此東西相對，與村內觀音寺相互呼應，成為居民祈求合境平安的信仰地標。這段建塔緣起至今仍以地方傳說流傳。",
+  "sources": [
+    {
+      "name": "澎湖國家風景區管理處・東方龍馬",
+      "url": "https://www.penghu-nsa.gov.tw/TravelInformationSceneryDetailC001200.aspx?Cond=77ca178c-9df9-4f23-84f5-d04b9307be72&Language=1028&SearchAdvanced=False"
+    },
+    {
+      "name": "國家文化記憶庫・吉貝東西護境塔的信仰佈局與厭勝文化",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=2261421&indexCode=Culture_Place"
+    },
+    {
+      "name": "國家文化記憶庫・吉貝東方龍馬（座標）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=2261424&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
