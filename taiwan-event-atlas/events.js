@@ -10801,5 +10801,29 @@ window.ATLAS_EVENTS = [
       "url": "https://matsumemory.tw/articles/28493"
     }
   ]
-}
+},
+  {
+    "id": "dongyin-mouse-rock-lin-fengshui",
+    "title": "東引老鼠石・板橋林家風水傳說",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "連江縣",
+    "place": "東引鄉・二重山南方海岸",
+    "lat": 26.37,
+    "lng": 120.49,
+    "precision": "依馬祖記憶庫東引天后宮公開座標取小數二位作島域示意，非奇岩位置",
+    "summary": "相傳板橋林家正廳朝向東引老鼠石，因風水而家業興旺。",
+    "body": "東引地方流傳一則與板橋林家有關的風水故事。二重山南側海岸有塊形似巨鼠的岩石，上方大石由小岩塊支撐，彷彿懸立於海崖。相傳林家花園正廳的朝向恰好對著這塊奇岩，因此民間將林家的興旺與老鼠石的風水相連，認為林家藉此累積財富。附近海岸也因岩石形貌而稱為老鼠沙。這是地方流傳的風水傳說，並無史料證實林家致富與岩石有關。",
+    "sources": [
+      {
+        "name": "東引鄉公所轉載馬祖日報・老鼠石凌空而立（2026-10-07）",
+        "url": "https://www.dongyin.gov.tw/chhtml/Detail/2618?mcid=113715"
+      },
+      {
+        "name": "馬祖記憶庫・東引天后宮（島域定位參考）",
+        "url": "https://matsumemory.tw/articles/28493"
+      }
+    ]
+  }
 ];
