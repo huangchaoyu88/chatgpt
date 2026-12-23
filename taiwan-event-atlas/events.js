@@ -11002,5 +11002,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=310625&indexCode=Culture_Event"
     }
   ]
+},
+{
+  "id": "jiugang-four-spirits",
+  "title": "舊港四公靈祠・四位先民顯靈",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "北區・舊港島",
+  "lat": 24.85,
+  "lng": 120.94,
+  "precision": "依舊港里竹港大橋公開地圖位置代碼取小數二位，僅為島嶼周邊區域示意，不標私人庭院",
+  "summary": "四位先民漂至舊港，相傳顯靈後居民建祠奉祀。",
+  "body": "新竹舊港島的四公靈祠留有建廟緣起，據地方耆老轉述祖先的傳說，清代有四位先民身故，遺體隨風浪漂至舊港岸邊。當地居民相傳此後屢有顯靈之事，於是為四人建立小廟奉祀。後世信眾陸續募款重修，使原本的小祠逐漸成為雕刻精緻的廟宇。地方訪談記錄廟中懸有祈求靈驗的匾額，居民至今仍可前往祭拜，延續沿海聚落奉祀無主亡者的民間信仰。",
+  "sources": [
+    {
+      "name": "見域・南寮專題（四公靈祠碑記及地方訪談）",
+      "url": "https://vocus.cc/article/5a121b4eeceaed97b4026afd"
+    },
+    {
+      "name": "Mapcarta・竹港大橋區域定位",
+      "url": "https://mapcarta.com/zt/25546510"
+    }
+  ]
 }
 ];
