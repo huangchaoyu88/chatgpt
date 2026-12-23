@@ -10950,5 +10950,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=310625&indexCode=Culture_Event"
     }
   ]
+},
+{
+  "id": "baihe-kanding-fuan-lost-buffalo",
+  "title": "崁頂福安宮・土地公尋牛顯靈",
+  "category": "religion",
+  "date": null,
+  "year": 1936,
+  "city": "臺南市",
+  "place": "白河區・崁頂福安宮",
+  "lat": 23.2974345,
+  "lng": 120.5028658,
+  "precision": "萬神錄所列公開廟宇地圖點位，非尋牛事件確切位置",
+  "summary": "開墾夫妻祈求走失的牛歸來，相傳應驗後履行重建小祠的誓願。",
+  "body": "據《白河鎮志》所載傳說，一九三六年，一對年輕夫妻到大凍山腳開墾，家境清寒，仍拿出全部積蓄向獵人買牛。不料繫在樹旁的野牛掙脫逃走，夫妻四處尋覓無果，便到石板搭成的土地公小祠祈求牛能歸來。相傳願望應驗後，夫妻又許願，若年底存款超過千元，就將小祠改建成三尺高的廟。後來兩人果然履行誓願，成為福安宮早期建廟的信仰故事。",
+  "sources": [
+    {
+      "name": "臺灣宗教與民俗文化平臺・崁頂福安宮（引白河鎮志）",
+      "url": "https://trfc.tw/temple/TWN002365"
+    },
+    {
+      "name": "萬神錄・崁頂福安宮公開座標",
+      "url": "https://god.novice.tw/temple/%E5%B4%81%E9%A0%82%E7%A6%8F%E5%AE%89%E5%AE%AE-%E8%87%BA%E5%8D%97%E5%B8%82%E7%99%BD%E6%B2%B3%E5%8D%80"
+    }
+  ]
 }
 ];
