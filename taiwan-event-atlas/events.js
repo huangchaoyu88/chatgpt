@@ -10926,5 +10926,29 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/zt/15702722"
     }
   ]
+},
+{
+  "id": "nanliao-xiegongma-fishermen",
+  "title": "南寮謝公媽・漁民收骨護航傳說",
+  "category": "folklore",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "北區・南寮漁港周邊",
+  "lat": 24.85,
+  "lng": 120.93,
+  "precision": "依新竹市文化局南寮漁港相關文化紀錄座標取小數二位，為傳承區域示意",
+  "summary": "漁民收葬海上無名遺骨，相傳亡者受祭後庇佑出海平安。",
+  "body": "新竹南寮的地方訪談記載，昔日漁民出海捕魚，若遇見海上漂流的遺骸，便會將其帶回岸上。據一位在地居民轉述父親的故事，某年漁獲一直不佳，農曆七月過後，漁民忽然撈起沉重的漁網，發現其中混有白骨，於是向熟悉撿骨的父親求助。他整理遺骨，建議立廟安葬。當地民間信仰認為，受到祭祀的無名亡者會回報漁民，庇佑出海平安。",
+  "sources": [
+    {
+      "name": "見域・南寮專題地方居民訪談",
+      "url": "https://vocus.cc/article/5a121b4eeceaed97b4026afd"
+    },
+    {
+      "name": "新竹市文化局・新船下水典禮（區域座標）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=310625&indexCode=Culture_Event"
+    }
+  ]
 }
 ];
