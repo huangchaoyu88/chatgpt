@@ -11247,5 +11247,33 @@ window.ATLAS_EVENTS = [
       "url": "https://tour.yunlin.gov.tw/main/modules/MySpace/index.php?xmlid=1037433"
     }
   ]
+},
+{
+  "id": "yunlin-lunbei-qian-clay-gods",
+  "title": "崙背啟安廟・三尊泥神擇地",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "崙背鄉羅厝村・啟安廟",
+  "lat": 23.757093,
+  "lng": 120.365936,
+  "precision": "台灣宗教場所資料站公開廟址座標",
+  "summary": "相傳販貨夫婦挑著三尊泥神行至羅厝，神像忽然無法抬動，遂就地奉祀。",
+  "body": "據崙背鄉公所記載，民國初年鄭新登身故後，有善心人士在彰化路旁搭建茅屋安放。相傳一對販賣雜貨的夫婦經過，發現屋內有三尊泥塑神像，認為是鄭新登與兩位將軍顯靈，便用擔子挑著神像四處行走。到了羅厝，神像竟無法再被抬起，夫婦遂在當地搭建茅屋奉祀。後來信眾逐漸增加，居民改建廟宇，形成今日啟安廟的地方信仰。",
+  "sources": [
+    {
+      "name": "崙背鄉公所・景點介紹",
+      "url": "https://lunbei.yunlin.gov.tw/cp.aspx?n=2677"
+    },
+    {
+      "name": "客家委員會・2016國立雲林科技大學詔安客家研究計畫",
+      "url": "https://www.hakka.gov.tw/File/Attach/38895/File_78625.pdf#page=82"
+    },
+    {
+      "name": "台灣宗教場所資料站・啟安廟",
+      "url": "https://religion.olc.tw/%E9%9B%B2%E6%9E%97%E7%B8%A3/f61f11ef-fba1-4f0c-b89a-0d92ff9c1ec4/index.html"
+    }
+  ]
 }
 ];
