@@ -11303,5 +11303,25 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/%E5%BD%B0%E5%8C%96%E8%8A%B1%E5%A3%87%E7%99%BD%E6%B2%99%E5%9D%91%E6%96%87%E5%BE%B7%E5%AE%AE-%E5%BD%B0%E5%8C%96%E7%B8%A3%E8%8A%B1%E5%A3%87%E9%84%89"
     }
   ]
+},
+{
+  "id": "hualien-yuli-yuquan-divine-design",
+  "title": "玉里玉泉寺・神示改建廟貌",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "玉里鎮・玉泉寺",
+  "lat": 23.3369271,
+  "lng": 121.3081887,
+  "precision": "國家文化記憶庫公開寺廟座標",
+  "summary": "相傳玉泉寺改建時，神明指示採道教廟宇格局。",
+  "body": "花蓮玉里玉泉寺原屬曹洞宗，由地方人士賴阿漢倡議興建，於一九三二年落成。據民俗研究者姚誠所述，一九九二年寺方籌備改建時，原曾考慮採用較為簡樸的佛寺形式。相傳眾人請示神明後，得到應依道教廟宇格局興建的指示，於是延請竹東工匠依照神示施工，形成後來的寺廟外觀。這段故事流傳於寺廟沿革之中，呈現地方信仰與建築形式的關係。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・姚誠：玉泉寺",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=273279&indexCode=Culture_Object"
+    }
+  ]
 }
 ];
