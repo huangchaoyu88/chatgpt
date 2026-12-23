@@ -11219,5 +11219,33 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/%E5%9B%9B%E6%B9%96%E9%A3%9B%E6%B2%99%E9%A3%9B%E7%8E%8B%E5%AE%AE%E6%9D%8E%E5%BA%9C%E5%8D%83%E6%AD%B2-%E9%9B%B2%E6%9E%97%E7%B8%A3%E5%9B%9B%E6%B9%96%E9%84%89"
     }
   ]
+},
+{
+  "id": "yunlin-huwei-lienei-divine-soldiers",
+  "title": "虎尾埒內・子龍神兵與神木將軍",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "虎尾鎮・埒內聚落",
+  "lat": 23.72247,
+  "lng": 120.444687,
+  "precision": "雲林縣觀光網站拱雲宮點位，作聚落示意，非神木位置",
+  "summary": "相傳趙子龍派神兵護庄，後以紅絲線轉移神木靈氣。",
+  "body": "據虎尾鎮公所記載，埒內庄早年與鄰近過溪庄不睦，居民常派人登上苦苓樹瞭望。相傳有一次趙子龍公降鸞，囑咐庄民留在家中，來犯者抵達庄外時，竟見埔壟出現耀眼的神兵，驚懼退去。居民相信是子龍公派兵護庄。後來苦苓樹枯倒，神明又降乩指示以紅絲線將樹的靈氣引入附近朴子樹，村民遂在樹旁立祠，後建神木大將軍廟奉祀。",
+  "sources": [
+    {
+      "name": "虎尾鎮公所・里界地圖",
+      "url": "https://huwei.yunlin.gov.tw/cp.aspx?n=20400"
+    },
+    {
+      "name": "國家文化記憶庫・虎尾埒內拱雲宮古匾",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=564881&indexCode=Culture_Object"
+    },
+    {
+      "name": "慢遊雲林・埒內拱雲宮",
+      "url": "https://tour.yunlin.gov.tw/main/modules/MySpace/index.php?xmlid=1037433"
+    }
+  ]
 }
 ];
