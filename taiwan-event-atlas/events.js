@@ -11026,5 +11026,33 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/zt/25546510"
     }
   ]
+},
+{
+  "id": "xinwu-yongan-baosheng-rain",
+  "title": "新屋永安保生宮・神像抵租與祈雨",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "新屋區・永安保生宮",
+  "lat": 24.988149,
+  "lng": 121.027633,
+  "precision": "依保生大帝參拜巡禮公開廟宇座標，非傳說事件精確位置",
+  "summary": "佃農以神像抵租，相傳保生大帝後來應村民祈求降雨。",
+  "body": "新屋永安保生宮流傳一則清嘉慶年間的故事。相傳吳姓佃農因家境困窘，無力繳交田租，收租者郭龍明憐憫他的處境，接受他家供奉的保生大帝神像抵租，帶回家中祭拜。後來地方久旱，田地乾裂，村民便到郭家向神明祈求降雨，據說不久便迎來甘霖。此事使保生大帝的信仰逐漸傳開，後因家廟難以容納信眾，地方人士集資興建保生宮。",
+  "sources": [
+    {
+      "name": "國史館臺灣文獻館・臺灣文獻第六十一卷第三期",
+      "url": "https://ws.th.gov.tw/Download.ashx?n=NDAxMDYyMzA2LnBkZg%3D%3D&u=LzAwMi9USC90anBkZjIwMjQxMDE1L3Zhci93d3cvaHRtbC9uZXdfc2l0ZS8wNXB1Ymxpc2gvMDNwdWJsaXNocXVlcnkvMDJqb3VybmFsL3RqLzQwMTA2MjMwNi5wZGY%3D"
+    },
+    {
+      "name": "桃園市新屋區公所・寺廟",
+      "url": "https://www.xinwu.tycg.gov.tw/cp.aspx?n=6662"
+    },
+    {
+      "name": "保生大帝廟宇位置・桃園新竹苗栗",
+      "url": "https://hubert-martian.blogspot.com/2015/01/blog-post.html"
+    }
+  ]
 }
 ];
