@@ -10974,5 +10974,33 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/%E5%B4%81%E9%A0%82%E7%A6%8F%E5%AE%89%E5%AE%AE-%E8%87%BA%E5%8D%97%E5%B8%82%E7%99%BD%E6%B2%B3%E5%8D%80"
     }
   ]
+},
+{
+  "id": "nanliao-zhou-bogong-harbor",
+  "title": "南寮周伯公・點燈守護竹塹港",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "北區・南寮漁港周邊",
+  "lat": 24.85,
+  "lng": 120.93,
+  "precision": "依文化局記載位於南寮漁港東北方，沿用漁港區域示意座標，非廟宇精確點位",
+  "summary": "陳周生前點燈引船，身後受居民奉祀為航道守護神。",
+  "body": "新竹南寮流傳的周伯公信仰，源於清代一名叫陳周的男子。當時竹塹港夜間航行不易，陳周負責點亮航道燈火，使往來船隻得以辨認方向，平安入港。他去世後，居民感念其善行，逐漸建立小祠奉祀，尊稱他為周伯公，並將他視為航道守護神。文化局記載，早期祭祀以墓碑作為牌位，直到一九八二年重建廟祠才設置神像。至於最初起祀的確切緣由，仍無定論。",
+  "sources": [
+    {
+      "name": "新竹市文化局・守護竹塹港周伯公",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=489497&indexCode=Culture_People"
+    },
+    {
+      "name": "新竹市文化局・從周伯公廟談伯公另一層隱微的意義",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=160233&indexCode=Culture_Object"
+    },
+    {
+      "name": "新竹市文化局・南寮漁港區域座標",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=310625&indexCode=Culture_Event"
+    }
+  ]
 }
 ];
