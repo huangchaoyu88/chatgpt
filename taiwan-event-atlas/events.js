@@ -10898,5 +10898,33 @@ window.ATLAS_EVENTS = [
       "url": "https://www.cip.gov.tw/data/bid/202309/T-75627549.pdf?c=E7B87C12B40FC8012C6955B0096C03DB&fn=4113C6B20DDACD37D2D5247C55FDEF86&s=F3BCE8469CA2FAD8#page=24"
     }
   ]
+},
+{
+  "id": "kasavakan-sacred-deer-princess",
+  "title": "建和部落・神鹿與公主",
+  "category": "myth",
+  "date": null,
+  "year": null,
+  "city": "臺東縣",
+  "place": "臺東市・建和部落",
+  "lat": 22.73,
+  "lng": 121.06,
+  "precision": "依Mapcarta建和聚落座標取小數二位，為傳承地區域示意，非舊部落位置",
+  "summary": "卑南族神鹿與公主的悲戀，亦與部落祭儀中的琉璃珠有關。",
+  "body": "卑南族射馬干部落相傳，頭目的女兒沙咪利幹在田間遇見神鹿，兩者相愛，神鹿每次相會都贈她琉璃珠。由於田裡的作物屢遭鹿群破壞，頭目命勇士捕鹿，公主為保護神鹿而不再赴約。神鹿仍來尋她，卻遭族人獵殺，公主悲傷而亡。頭目整理女兒遺物，才明白神鹿的特殊身分，遂禁止獵鹿，並以琉璃珠與檳榔作為祭儀中聯繫祖靈的象徵。",
+  "sources": [
+    {
+      "name": "林業及自然保育署・知本自然教育中心",
+      "url": "https://recreation.forest.gov.tw/Education/NC?typ=3&typ_id=JB"
+    },
+    {
+      "name": "國家文化記憶庫・神鹿與公主",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=568148&indexCode=Culture_Invisible"
+    },
+    {
+      "name": "Mapcarta・建和聚落座標",
+      "url": "https://mapcarta.com/zt/15702722"
+    }
+  ]
 }
 ];
