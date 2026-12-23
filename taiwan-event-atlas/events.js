@@ -11082,5 +11082,29 @@ window.ATLAS_EVENTS = [
       "url": "https://edjimy.blogspot.com/2022/05/20220513.html"
     }
   ]
+},
+{
+  "id": "hsinchu-guxian-wang-grave",
+  "title": "古賢王先生廟・棺墓擇地傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "北區・王先生廟",
+  "lat": 24.83049,
+  "lng": 120.95708,
+  "precision": "Mapcarta 所載公開廟宇建築點位，非原墓位置",
+  "summary": "相傳王先生墓遷移時突然沉重，居民擲筊後就地安葬奉祀。",
+  "body": "據內政部寺廟調查記載，清代王先生來到竹塹苦苓腳定居，生前熱心替居民排解糾紛，死後葬於頭前溪畔。相傳某夜村民聽見呼救聲，循聲尋找，發現他的墓受溪水沖刷，棺木卻未漂走。居民決定遷葬，途中棺墓忽然沉重，連繩索也斷裂。眾人擲筊請示，認為王先生有意留在此處，遂就地安葬。後來顯靈治病的傳聞漸廣，地方居民又集資建廟奉祀。",
+  "sources": [
+    {
+      "name": "內政部・新竹市99年寺院宮廟基本資料調查",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/05.%E6%96%B0%E7%AB%B9%E5%B8%82-99%E5%B9%B4%E8%AA%BF%E6%9F%A5%E5%AF%BA%E9%99%A2%E5%AE%AE%E5%BB%9F%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99.pdf#page=105"
+    },
+    {
+      "name": "Mapcarta・王先生廟定位",
+      "url": "https://mapcarta.com/W1009555170"
+    }
+  ]
 }
 ];
