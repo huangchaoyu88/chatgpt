@@ -11187,5 +11187,37 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/W1356264287"
     }
   ]
+},
+{
+  "id": "yunlin-sihu-feiwang-bamboo",
+  "title": "飛沙飛王宮・四童插竹定廟址",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "四湖鄉・飛沙飛王宮",
+  "lat": 23.64,
+  "lng": 120.18,
+  "precision": "兩個公開廟宇點位有差異，取約公里級聚落示意",
+  "summary": "相傳李府千歲指定四名學生扶輦，以竹棍插地選定重建廟址。",
+  "body": "雲林四湖飛沙居民長年奉祀李府千歲，後因飛王宮空間不足，信眾商議重建。據廟宇沿革所述，二〇〇一年農曆十月，廟方舉行關大輦儀式請示神明。相傳王爺指定四名國中及國小學生扶輦，選定新廟位置，並將粗竹棍插入地面兩台尺有餘，定出方向。信眾視此為神蹟，隨後請堪輿師鑑定並籌建，至二〇〇六年新廟落成。",
+  "sources": [
+    {
+      "name": "內政部全國寺院宮廟基本資料調查表・飛王宮",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/12.%E9%9B%B2%E6%9E%97%E7%B8%A3.pdf#page=208"
+    },
+    {
+      "name": "拜好廟求好運・飛王宮沿革",
+      "url": "https://www.17baibai.com.tw/temple/index/3901"
+    },
+    {
+      "name": "台灣宗教場所資料站・飛王宮",
+      "url": "https://religion.olc.tw/%E9%9B%B2%E6%9E%97%E7%B8%A3/cf2cad3e-dfe9-43f1-9211-a8a3873b7619/index.html"
+    },
+    {
+      "name": "萬神錄・飛沙飛王宮",
+      "url": "https://god.novice.tw/temple/%E5%9B%9B%E6%B9%96%E9%A3%9B%E6%B2%99%E9%A3%9B%E7%8E%8B%E5%AE%AE%E6%9D%8E%E5%BA%9C%E5%8D%83%E6%AD%B2-%E9%9B%B2%E6%9E%97%E7%B8%A3%E5%9B%9B%E6%B9%96%E9%84%89"
+    }
+  ]
 }
 ];
