@@ -11275,5 +11275,33 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E9%9B%B2%E6%9E%97%E7%B8%A3/f61f11ef-fba1-4f0c-b89a-0d92ff9c1ec4/index.html"
     }
   ]
+},
+{
+  "id": "changhua-wende-lin-family-field",
+  "title": "白沙坑文德宮・林家酬神贈田",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "花壇鄉・白沙坑文德宮",
+  "lat": 24.0429504,
+  "lng": 120.5474399,
+  "precision": "萬神錄公開廟宇座標，非傳說發生地",
+  "summary": "相傳福德老爺為霧峰林家治病，林家贈水田酬神。",
+  "body": "彰化花壇白沙坑文德宮的福德老爺，素有扶鸞濟世的信仰傳說。據彰化縣文化局建檔資料，霧峰林家曾有病患，相傳土地公顯靈治病，林家因而贈予廟方三分多地的水田。地方另有神像座下木屑作藥引的民俗記載，但林家求治的具體經過與年代並未詳載，不能確定是否使用此法。這則贈田故事反映信眾對神明庇佑的感念，並非醫療療效的證明。",
+  "sources": [
+    {
+      "name": "彰化縣文化局・國家文化記憶庫：文德宮神蹟傳說",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=342054&indexCode=Culture_Object"
+    },
+    {
+      "name": "彰化縣文化局・國家文化記憶庫：神像木屑當藥引",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=342053&indexCode=Culture_Object"
+    },
+    {
+      "name": "萬神錄・文德宮座標",
+      "url": "https://god.novice.tw/temple/%E5%BD%B0%E5%8C%96%E8%8A%B1%E5%A3%87%E7%99%BD%E6%B2%99%E5%9D%91%E6%96%87%E5%BE%B7%E5%AE%AE-%E5%BD%B0%E5%8C%96%E7%B8%A3%E8%8A%B1%E5%A3%87%E9%84%89"
+    }
+  ]
 }
 ];
