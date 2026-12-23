@@ -11159,5 +11159,33 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/W1231613020"
     }
   ]
+},
+{
+  "id": "yunlin-mailiao-leicuo-mazu-driftwood",
+  "title": "雷厝順天宮・香木化為四庄媽",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "麥寮鄉・雷厝順天宮",
+  "lat": 23.80641,
+  "lng": 120.28943,
+  "precision": "Mapcarta 公開廟宇建築點位，非香木漂流位置",
+  "summary": "相傳濁水溪漂來奇木，先民雕成媽祖神像，後建順天宮奉祀。",
+  "body": "據雷厝順天宮沿革所述，相傳清道光十一年，雷厝等四庄先民發現濁水溪岸邊有一塊形狀奇特的香木，在水中盤旋不去。居民將木頭帶回，雕成媽祖神像，稱為四庄媽，起初供奉於民宅。地方信眾相信聖母曾顯靈護佑沿溪聚落，因而更加敬奉。經過近百年的民宅祭祀，居民於一九二七年合力籌建順天宮，這尊神像也成為廟內的開基二媽。",
+  "sources": [
+    {
+      "name": "內政部全國寺院宮廟基本資料調查表・雲林縣順天宮",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/12.%E9%9B%B2%E6%9E%97%E7%B8%A3.pdf#page=110"
+    },
+    {
+      "name": "五股宮廟・雷厝順天宮沿革",
+      "url": "https://kft.woi.tw/%E4%BA%94%E8%82%A1%E5%AE%AE%E5%BB%9F/%E8%A5%BF%E5%8C%97%E8%82%A1/item/103-%E9%9B%B7%E5%8E%9D-%E9%A0%86%E5%A4%A9%E5%AE%AE.html"
+    },
+    {
+      "name": "Mapcarta・順天宮",
+      "url": "https://mapcarta.com/W1356264287"
+    }
+  ]
 }
 ];
