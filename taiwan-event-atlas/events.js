@@ -11054,5 +11054,33 @@ window.ATLAS_EVENTS = [
       "url": "https://hubert-martian.blogspot.com/2015/01/blog-post.html"
     }
   ]
+},
+{
+  "id": "qionglin-wangyekeng-sanshan",
+  "title": "芎林福昌宮・王爺坑神像失而復得",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹縣",
+  "place": "芎林鄉・永興村王爺坑",
+  "lat": 24.76,
+  "lng": 121.12,
+  "precision": "王爺坑聚落公里級區域示意（依竹36鄉道公開路線座標概略換算，非事件點位）",
+  "summary": "地方傳說將三山國王神像失而復得的經過，與王爺坑地名相連。",
+  "body": "清代芎林石壁潭的墾民奉祀三山國王，祈求開墾平安。據地方耆老傳說，道光年間有人取走福昌宮的神像，帶往上窩仔山谷，途中突然腹痛難忍。他以為觸犯神明，慌忙將神像留在山谷半途。信眾得知神像下落後，便將其迎回奉祀。相傳上窩仔因此改稱王爺坑，這段故事也成為地方三山國王信仰的一部分。不同資料對神像迎回後的安奉地點記載不一。",
+  "sources": [
+    {
+      "name": "客家文化資產數位網・芎林三山國王信仰",
+      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=1239&MenuID=3&SubID=8&pageNums=3"
+    },
+    {
+      "name": "教育部數位走讀",
+      "url": "https://proj.moe.edu.tw/vr360nccu/cl.aspx?n=5899"
+    },
+    {
+      "name": "王爺坑竹36鄉道座標紀錄",
+      "url": "https://edjimy.blogspot.com/2022/05/20220513.html"
+    }
+  ]
 }
 ];
