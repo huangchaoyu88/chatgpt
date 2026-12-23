@@ -11106,5 +11106,29 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/W1009555170"
     }
   ]
+},
+{
+  "id": "yunlin-lunbei-seven-thunder-stones",
+  "title": "崙背新莊・七石雷鎮水鬼",
+  "category": "folklore",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "崙背鄉・新莊開山宮周邊",
+  "lat": 23.787029,
+  "lng": 120.363618,
+  "precision": "沿用國家文化記憶庫公開開山宮廟址座標，僅作周邊傳說示意",
+  "summary": "相傳居民依神明指示安置七個雷公石，鎮住大廟窟水鬼。",
+  "body": "雲林崙背新莊流傳七石雷鎮水鬼的故事。相傳早年地方械鬥後，大廟窟水底留有亡者，居民認為冤魂化成水鬼，擾得聚落不得安寧。村民於是前往開山宮向神明請示，依指示在水窟附近安置七個象徵雷公的石頭，希望鎮住邪祟。據說此後水鬼不再作亂，地方恢復平靜。後來地方文史調查記錄了這則傳說，七石雷也成為新莊聚落的民俗記憶。",
+  "sources": [
+    {
+      "name": "雲林縣政府文化觀光處・崙背新莊七石雷",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=159739&indexCode=Culture_Invisible"
+    },
+    {
+      "name": "國家文化記憶庫・崙背新莊開山宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=161714&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
