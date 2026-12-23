@@ -11131,4 +11131,33 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "yunlin-sihu-guandi-fire",
+  "title": "四湖參天宮・烈火不毀關帝像",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "四湖鄉・參天宮",
+  "lat": 23.6396,
+  "lng": 120.22644,
+  "precision": "Mapcarta 公開廟宇建築點位，非焚像事件地點",
+  "summary": "相傳日治時期關帝神像在焚像儀式中未被燒毀，戰後迎返四湖奉祀。",
+  "body": "日治時期推行寺廟整理，四湖參天宮信眾將開基關帝像藏在民宅，另一尊供進香的神像卻被收走。相傳一九四三年，神像被送到四湖國小操場準備焚燒，竟在火中安然無恙，令在場官員敬畏，轉而奉祀。戰後，地方又流傳關帝託夢庄長莊明，告知即將返回四湖的故事。後來居民迎回神像並重建廟宇，這段神蹟也被記入廟方沿革。",
+  "sources": [
+    {
+      "name": "人間福報・燒不毀的關聖帝君（廟誌與耆老傳說）",
+      "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=590613"
+    },
+    {
+      "name": "雲林縣政府文化觀光處・四湖參天宮原北港神社日式神轎",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=147389&indexCode=Culture_Object"
+    },
+    {
+      "name": "Mapcarta・四湖參天宮",
+      "url": "https://mapcarta.com/W1231613020"
+    }
+  ]
+}
 ];
