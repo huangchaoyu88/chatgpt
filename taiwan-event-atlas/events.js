@@ -11526,5 +11526,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=71"
     }
   ]
+},
+{
+  "id": "taipei-zhinan-epidemic-temple-origin",
+  "title": "木柵指南宮・仙公鎮厄建廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺北市",
+  "place": "文山區・指南宮",
+  "lat": 24.97986,
+  "lng": 121.58663,
+  "precision": "沿用內政部臺灣宗教文化地圖公開廟址座標，非早期奉祀地",
+  "summary": "景美士紳迎請呂仙公鎮厄，相傳獲庇佑而建指南宮。",
+  "body": "據內政部臺灣宗教文化地圖記載，清光緒年間，淡水知縣王彬林來臺任職，將山西永樂宮的呂仙公香火迎至艋舺玉清齋奉祀。後來景美地方疫病流行，士紳遂迎請呂洞賓神像前往鎮厄。民眾相傳受到仙公庇佑，為感念神恩，於光緒十六年在木柵山上建立指南宮。此後廟中逐漸形成扶鸞信仰，成為北臺灣重要的仙公廟。神明鎮厄屬宗教信仰說法。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・臺北指南宮",
+      "url": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=16"
+    }
+  ]
 }
 ];
