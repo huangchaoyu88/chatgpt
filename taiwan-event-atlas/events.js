@@ -11324,4 +11324,29 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "kaohsiung-xiande-five-kings-site",
+  "title": "籬仔內憲德宮・五王神示重建",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "前鎮區・籬仔內憲德宮",
+  "lat": 22.604679,
+  "lng": 120.321999,
+  "precision": "台灣宗教場所資料站公開廟址座標",
+  "summary": "相傳五府千歲降乩選定新廟位置與開工日期。",
+  "body": "高雄籬仔內憲德宮早年由公厝發展而來，原奉朱府千歲。據前鎮區公所刊載的廟宇沿革，舊廟年久失修，遠道而來的信徒有時也難以找到廟址，地方人士遂倡議重建。相傳五府千歲降乩，為信眾選定廟地與動工吉日，居民依照神示延聘工匠，並共同捐資興建。新廟於一九六三年動工，一九六五年完工，成為地方王爺信仰中心。",
+  "sources": [
+    {
+      "name": "高雄市前鎮區公所・憲德宮沿革",
+      "url": "https://kccdo.kcg.gov.tw/cp.aspx?n=22D584163A8984F6"
+    },
+    {
+      "name": "台灣宗教場所資料站・憲德宮",
+      "url": "https://religion.olc.tw/高雄市/c4d49194-ee77-4a72-a9b0-9546fca81a66/index.html"
+    }
+  ]
+}
 ];
