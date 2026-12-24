@@ -11478,4 +11478,29 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "hualien-tianding-mother-spirit",
+  "title": "花蓮天鼎宮・王母降駕建宮",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "花蓮市・天鼎宮",
+  "lat": 24.00621,
+  "lng": 121.575798,
+  "precision": "台灣宗教場所資料站公開現址座標，非最初降駕地",
+  "summary": "陳氏三兄弟相傳因王母降駕而奉神立宮，後遷建花蓮。",
+  "body": "據花蓮天鼎宮官方沿革，陳氏三兄弟早年赴臺北經商，因事業不順而經友人引介奉祀王母娘娘。相傳母娘數次降駕於公司員工身上，哭泣而不言。一九八三年，兄弟在樹林工廠設壇，請陳順吉道長開光，據說道長亦曾受神靈附身，抱起王母神像。兄弟後來將事業好轉歸於神恩，發願建廟還願，信仰逐漸發展，最終遷建花蓮天鼎宮。",
+  "sources": [
+    {
+      "name": "花蓮天鼎宮官方沿革",
+      "url": "https://www.tianding.org/about_tw_1.php"
+    },
+    {
+      "name": "台灣宗教場所資料站",
+      "url": "https://religion.olc.tw/%E8%8A%B1%E8%93%AE%E7%B8%A3/3423cbf0-74a5-40ef-84e4-17711d69ba74/index.html"
+    }
+  ]
+}
 ];
