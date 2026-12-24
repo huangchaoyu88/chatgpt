@@ -11571,5 +11571,29 @@ window.ATLAS_EVENTS = [
       "url": "https://temple-map.chuimouplus.com/temple/%E9%9B%99%E9%BE%8D%E5%AF%BA%E9%AB%98%E9%9B%84%E5%B8%82%E5%AF%BA%E5%BB%9F%E6%8E%A2%E7%B4%A2/"
     }
   ]
+},
+{
+  "id": "hsinchu-yousheng-fengdu-arrival",
+  "title": "新竹佑聖宮・酆都城隍降駕",
+  "category": "religion",
+  "date": null,
+  "year": 1996,
+  "city": "新竹市",
+  "place": "北區・佑聖宮",
+  "lat": 24.83654,
+  "lng": 120.944702,
+  "precision": "公開宗教場所現址座標，非降駕事件確址",
+  "summary": "相傳酆都城隍借黑面城隍神像降駕，從此駐留佑聖宮。",
+  "body": "據新竹佑聖宮廟方記載，民國八十五年某夜，廟務人員正在商議事務，相傳陰陽司公忽然察覺有神明到訪，推算後認為是來自四川的酆都城隍借黑面城隍神像降駕。陰陽司公遂以紅布繫於神像頭部，依禮迎請神明留下。此後據廟方所述，酆都城隍屢次降駕為信眾辦事，逐漸成為宮中奉祀的神祇之一。這是廟方記錄的宗教信仰故事。",
+  "sources": [
+    {
+      "name": "佑聖宮官方・城隍爺的故事",
+      "url": "https://www.youshenggong.tw/about/City-god"
+    },
+    {
+      "name": "台灣宗教場所資料站・佑聖宮",
+      "url": "https://religion.olc.tw/%E6%96%B0%E7%AB%B9%E5%B8%82/952f38be-eca4-410d-9620-f9f703674443/index.html"
+    }
+  ]
 }
 ];
