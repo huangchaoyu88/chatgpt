@@ -11621,4 +11621,33 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "zhudong-wawuxia-water-bogong",
+  "title": "竹東瓦屋下伯公・護佑水圳",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹縣",
+  "place": "竹東鎮・軟橋社區",
+  "lat": 24.6946,
+  "lng": 121.098,
+  "precision": "公開軟橋社區概略座標，非伯公廟或工程確址",
+  "summary": "相傳竹東圳開挖屢遭崩塌，設立水頭伯公後才順利完工。",
+  "body": "據客家委員會旅遊資料及地方耆老彭增春的口述，昔日竹東圳開鑿引水道時，工人白天施工順利，到了夜間卻又發生崩塌，工程因而難以推進。相傳彭增春的祖父建議設立水頭伯公，祈求土地神護佑，之後工程便順利完成。當地舊稱瓦屋下，故這座伯公被稱為瓦屋下伯公。此故事反映客家聚落對水源與土地神的信仰，並非工程因果的實證。",
+  "sources": [
+    {
+      "name": "客家委員會・浪漫客庄達人帶路",
+      "url": "https://romantichakka.hakka.gov.tw/zh-tw/hakkatours/TourExpert?a=1202&fromlist=1&id=1211"
+    },
+    {
+      "name": "小葉美食旅遊頻道・地方耆老口述紀錄",
+      "url": "https://yeh0410.com/hsinchu_zhudong/"
+    },
+    {
+      "name": "斯麥樂三號旅遊趴趴走・軟橋社區概略座標",
+      "url": "https://vzfun.com/510/"
+    }
+  ]
+}
 ];
