@@ -11449,5 +11449,33 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=273331&indexCode=Culture_Object"
     }
   ]
+},
+{
+  "id": "hualien-yuli-xietian-protection",
+  "title": "玉里協天宮・關帝後山保障",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "玉里鎮・協天宮",
+  "lat": 23.33387,
+  "lng": 121.316002,
+  "precision": "台灣宗教場所資料站公開廟址座標",
+  "summary": "相傳清軍統領吳光亮向關帝祈求庇佑，因而建立小廟奉祀。",
+  "body": "據民俗研究者姚誠記載，清代總兵吳光亮率飛虎軍開闢通往後山的道路，軍中帶有關聖帝君香火。相傳部隊駐紮璞石閣期間，地方疫病流行，吳光亮遂向關帝祈求平安，並將獲得庇佑歸於神恩，於營地建起草頂小廟奉祀。後來地方人士陸續擴建廟宇，形成今日玉里協天宮。廟中留有後山保障古匾，見證這段信仰傳承；祈禱獲佑屬民間說法。",
+  "sources": [
+    {
+      "name": "姚誠・國家文化記憶庫協天宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=273280&indexCode=Culture_Object"
+    },
+    {
+      "name": "國家文化記憶庫・花蓮玉里協天宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=267408&indexCode=Culture_Object"
+    },
+    {
+      "name": "台灣宗教場所資料站",
+      "url": "https://religion.olc.tw/%E8%8A%B1%E8%93%AE%E7%B8%A3/5ff9c9e9-bf3f-4b75-b6ba-f19164aee177/index.html"
+    }
+  ]
 }
 ];
