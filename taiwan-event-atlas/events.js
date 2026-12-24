@@ -11649,5 +11649,33 @@ window.ATLAS_EVENTS = [
       "url": "https://vzfun.com/510/"
     }
   ]
+},
+{
+  "id": "hengshan-chating-bogong",
+  "title": "橫山茶亭古道・伯公護佑開路",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹縣",
+  "place": "橫山鄉・茶亭古道",
+  "lat": 24.708819,
+  "lng": 121.132182,
+  "precision": "健行筆記公開古道北口座標，非伯公廟確址",
+  "summary": "相傳鍾石妹設立伯公後，順利開通大山背山路。",
+  "body": "據客家委員會出版資料，相傳清代鍾石妹率人開拓橫山大山背時，因山區道路難以開通，遂依建議在山腰奉祀伯公，祈求土地神庇佑。據說設立伯公後，道路終於順利打通，後來成為居民往返山區與外地的重要通道，也就是今日的茶亭古道。昔日居民沿途挑運農產，伯公則持續受到奉祀。這則傳說呈現客家先民拓墾山林時對土地神的信仰。",
+  "sources": [
+    {
+      "name": "客家委員會・茶亭古道伯公",
+      "url": "https://www.hakka.gov.tw/File/EBook/611/EBook_47123.PDF#page=27"
+    },
+    {
+      "name": "客家文化資產數位網",
+      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=1203&MenuID=1&Rank=&SubID=24&pageNums=4"
+    },
+    {
+      "name": "健行筆記・茶亭古道",
+      "url": "https://hiking.biji.co/index.php?act=detail&id=1855&q=trail"
+    }
+  ]
 }
 ];
