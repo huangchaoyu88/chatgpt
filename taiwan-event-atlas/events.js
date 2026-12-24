@@ -11502,5 +11502,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E8%8A%B1%E8%93%AE%E7%B8%A3/3423cbf0-74a5-40ef-84e4-17711d69ba74/index.html"
     }
   ]
+},
+{
+  "id": "daxi-lianzuo-guanyin-rice-porridge",
+  "title": "大溪蓮座山觀音寺・稀飯解圍",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "大溪區・蓮座山觀音寺",
+  "lat": 24.87211,
+  "lng": 121.28082,
+  "precision": "沿用同寺內政部公開寺址座標，非傳說事件確址",
+  "summary": "相傳觀音指示受困農民煮稀飯倒向山下，化解圍困。",
+  "body": "據鄭芳祥採錄的地方口述，大溪月眉與溪州兩地農民昔日因灌溉用水發生爭執，溪州客籍農民敗退後被圍困於蓮座山。相傳觀音菩薩庇佑受困者，指示他們煮起大鍋稀飯，再將稀飯倒向山下，終使雙方解除圍困。這段故事由講述者幼時聽父親轉述，後經研究者記錄，反映地方居民將農業用水紛爭的化解與觀音信仰相連的民間傳說。",
+  "sources": [
+    {
+      "name": "鄭芳祥・桃園廟宇文化紀實（2019年范煥彩口述採錄）",
+      "url": "https://www.chinese.ncu.edu.tw/uploads/book_file/member_book_file/62e9194c1d41c82d490219fa/%E9%84%AD%E8%8A%B3%E7%A5%A5_%E6%A1%83%E5%9C%92%E5%BB%9F%E5%AE%87%E6%96%87%E5%8C%96%E7%B4%80%E5%AF%A6-%E4%BB%A5%E5%85%AD%E5%BA%A7%E5%8F%A4%E8%B9%9F%E5%BB%9F%E5%AE%87%E7%82%BA%E4%BE%8B_.pdf#page=16"
+    },
+    {
+      "name": "內政部臺灣宗教文化地圖・大溪蓮座山觀音寺",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=71"
+    }
+  ]
 }
 ];
