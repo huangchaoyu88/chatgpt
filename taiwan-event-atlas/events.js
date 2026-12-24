@@ -11373,5 +11373,33 @@ window.ATLAS_EVENTS = [
       "url": "https://spectralcodex.com/taichung-nantian-temple/"
     }
   ]
-}
+},
+  {
+    "id": "taichung-tienhsing-dream",
+    "title": "南屯天行宮・地藏王託夢弘道",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺中市",
+    "place": "南屯區・天行宮",
+    "lat": 24.1211,
+    "lng": 120.6309,
+    "precision": "永春東三路附近路段示意，非廟址精確點位",
+    "summary": "相傳地藏王隨住持遷居臺中並託夢弘道，後扶鸞命名立宮。",
+    "body": "據南屯天行宮官方沿革，住持吳水木早年在嘉義民雄家中奉祀地藏王菩薩，視為家內神。一九八三年全家遷往臺中，相傳菩薩多次入夢，表示願隨住持弘揚大道。一九九二年六月，乩童扶鸞降示宮名，八月又傳神示接旨，天行宮遂正式成立。同年十二月組成委員會並遷往向上路，後來再遷至南屯現址，成為奉祀地藏王的地方信仰場所。",
+    "sources": [
+      {
+        "name": "天行宮官方沿革",
+        "url": "https://www.tienhsingkung.com/"
+      },
+      {
+        "name": "永春東三路130巷街道資料",
+        "url": "https://taiwanjiedao.openalfa.com/街道/永春東三路130巷-楓樹脚-楓樹里-南屯區"
+      },
+      {
+        "name": "永春東三路附近路段座標參考",
+        "url": "https://housetw.com/addr/臺中市-南屯區-永春東三路133號"
+      }
+    ]
+  }
 ];
