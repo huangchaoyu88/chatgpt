@@ -11401,5 +11401,33 @@ window.ATLAS_EVENTS = [
         "url": "https://housetw.com/addr/臺中市-南屯區-永春東三路133號"
       }
     ]
-  }
+  },
+{
+  "id": "taichung-dali-fuxing-lotus",
+  "title": "大里杙福興宮・蓮花寶穴",
+  "category": "folklore",
+  "date": null,
+  "year": null,
+  "city": "臺中市",
+  "place": "大里區・福興宮",
+  "lat": 24.098096,
+  "lng": 120.677482,
+  "precision": "神酷公開現今廟宇座標，非原廟址",
+  "summary": "相傳楊桂森以九座土牛及遷廟破除三座媽祖廟形成的蓮花風水。",
+  "body": "據大里地方傳說，清代彰化知縣楊桂森勘察地勢，認為福興宮、振坤宮與新興宮三廟相對，構成能孕育豪傑的蓮花寶穴。他擔心地方再度出現林爽文式的反抗，便在旱溪附近築起九座土牛，意圖截斷蓮花根脈，又以興建官署為由要求福興宮搬遷。居民只得將廟宇改建為朝南的格局，相傳原有風水因此遭到破壞。此為地方民俗說法，並非已證實的史實。",
+  "sources": [
+    {
+      "name": "臺中市政府文化局・國家文化記憶庫",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=662113&indexCode=Culture_Object"
+    },
+    {
+      "name": "大里區公所・文化篇",
+      "url": "https://www.dali.taichung.gov.tw/media/324381/3369221771.pdf"
+    },
+    {
+      "name": "神酷・大里杙福興宮座標",
+      "url": "https://folk.tw/temples/moi_6955_%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%A7/"
+    }
+  ]
+}
 ];
