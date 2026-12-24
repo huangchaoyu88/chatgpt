@@ -11349,4 +11349,29 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "taichung-nantian-bagua-dream",
+  "title": "臺中南天宮・帝君託夢八卦圖騰",
+  "category": "religion",
+  "date": "2011-03-08",
+  "year": 2011,
+  "city": "臺中市",
+  "place": "東區・南天宮",
+  "lat": 24.143174,
+  "lng": 120.695331,
+  "precision": "公開廟宇座標（Spectral Codex）",
+  "summary": "廟方記載信徒夢見帝君指示安裝八卦造型通風設備，後與未公開設計相符。",
+  "body": "據臺中南天宮公布的神蹟故事，二〇一一年三月八日起，一名從事通風工程的林姓信徒接連夢見關聖帝君，指示他到有八卦圖案的關帝廟安裝通風設備。他尋訪多座廟宇未果，後來想起兒時參拜的南天宮，便前往詢問。廟方副主委驚訝地表示，當時正與設計師規劃八卦造型的抽風設備，尚未公開。林姓信徒遂承諾贊助設備，以答謝神恩。",
+  "sources": [
+    {
+      "name": "臺中南天宮・關公來託夢",
+      "url": "https://www.tcntg.com/load_page/get_news_content/12/170"
+    },
+    {
+      "name": "Spectral Codex・南天宮座標",
+      "url": "https://spectralcodex.com/taichung-nantian-temple/"
+    }
+  ]
+}
 ];
