@@ -11547,4 +11547,29 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "qishan-shuanglong-dong-cat-hole",
+  "title": "旗山雙龍寺・董公乩童指示貓洞",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "旗山區・中洲雙龍寺",
+  "lat": 22.83972,
+  "lng": 120.467903,
+  "precision": "公開寺廟地圖現址座標，非傳說事件確址",
+  "summary": "相傳董公乩童指示移除貓洞障礙，居民依言而獲平安。",
+  "body": "據國家文化記憶庫採錄旗山中洲里郭建勝的口述，相傳昔日雙龍寺有一位喜好賭博的乩童，某次正在賭博時，有居民因家中婦人難產而前來求助。乩童指出居民家中的貓洞遭物品堵塞，囑其回家移除障礙。居民依言照辦，據說孩子隨後順利出生。這則由長輩傳下的故事，反映中洲居民對董公真仙及乩童神示的信仰，並非經醫學證實的因果關係。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・中洲285雙龍寺董公真仙",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=594349&indexCode=Culture_Object"
+    },
+    {
+      "name": "台灣寺廟與教會地圖・雙龍寺",
+      "url": "https://temple-map.chuimouplus.com/temple/%E9%9B%99%E9%BE%8D%E5%AF%BA%E9%AB%98%E9%9B%84%E5%B8%82%E5%AF%BA%E5%BB%9F%E6%8E%A2%E7%B4%A2/"
+    }
+  ]
+}
 ];
