@@ -11429,5 +11429,25 @@ window.ATLAS_EVENTS = [
       "url": "https://folk.tw/temples/moi_6955_%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%A7/"
     }
   ]
+},
+{
+  "id": "hualien-cisheng-earth-mother",
+  "title": "花蓮慈聖宮・地母降旨救世",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "花蓮市・慈聖宮",
+  "lat": 23.9717465,
+  "lng": 121.592298,
+  "precision": "國家文化記憶庫公開廟宇座標",
+  "summary": "相傳地母娘娘降旨赴花蓮救世，信眾建立慈聖宮奉祀。",
+  "body": "據民俗研究者姚誠所錄廟方說法，相傳地母娘娘曾降下神旨，表示要前往花蓮救世。信眾因而在七腳川溪下游一帶建立慈聖宮，一九六五年已有簡樸的木造廟堂，至一九七四年又在原地改建為三層樓的廟宇。花蓮早已有其他廟宇奉祀地母娘娘，但慈聖宮以地母為主神，形成不同於一般配祀的地方信仰。降旨的具體經過並無詳載，此為廟方傳承故事。",
+  "sources": [
+    {
+      "name": "姚誠・國家文化記憶庫慈聖宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=273331&indexCode=Culture_Object"
+    }
+  ]
 }
 ];
