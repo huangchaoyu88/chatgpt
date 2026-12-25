@@ -11954,5 +11954,29 @@ window.ATLAS_EVENTS = [
         "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=21"
       }
     ]
-  }
+  },
+{
+  "id": "pingtung-gaoshanyan-elderly-couple",
+  "title": "高山巖福德宮・老夫婦引路",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "恆春鎮・高山巖福德宮",
+  "lat": 21.96367,
+  "lng": 120.71961,
+  "precision": "Mapcarta轉載OpenStreetMap公開廟址座標，非傳說事件確址",
+  "summary": "拓墾者屢見老夫婦上山，尋得岩洞並奉祀土地公。",
+  "body": "據恆春高山巖福德宮沿革記載，相傳明末拓墾者陳文成每逢傍晚離開田園，屢見一對持杖老人走向高山。當時山上並無人家，他心生疑惑，便上山探查，發現三處岩洞，洞外景色宛如仙境。他認為先前遇見的老夫婦是土地公顯靈，遂選擇中央較大的洞穴安奉福德正神，讓附近居民參拜。廟方將這段奇遇視為高山巖信仰的起源。",
+  "sources": [
+    {
+      "name": "高山巖福德宮・歷史沿革",
+      "url": "https://www.kosanen.org.tw/?act=menuinfo&ml_id=20240701001"
+    },
+    {
+      "name": "Mapcarta・高山巖福德宮",
+      "url": "https://mapcarta.com/25547196"
+    }
+  ]
+}
 ];
