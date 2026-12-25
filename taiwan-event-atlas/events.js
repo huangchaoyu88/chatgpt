@@ -11930,5 +11930,29 @@ window.ATLAS_EVENTS = [
         "url": "https://data.bluezz.tw/c.php?id=25539"
       }
     ]
+  },
+  {
+    "id": "tainan-citygod-dream-pilgrimage",
+    "title": "臺灣府城隍廟・老翁夢中受邀",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺南市",
+    "place": "中西區・臺灣府城隍廟",
+    "lat": 22.99204,
+    "lng": 120.20909,
+    "precision": "內政部臺灣宗教文化地圖公開廟址座標，非夢境確址",
+    "summary": "桃園老翁據稱夢見城隍邀約，南下尋廟並持續參拜。",
+    "body": "據臺灣府城隍廟記載，桃園一名陳姓老翁長年受肺疾困擾，病情發作時往往需要住院。有一年端午節後，他夢見自稱府城隍的神明邀他前往參拜結緣。由於從未到過臺南，他便與女兒南下尋訪，終於找到府城隍廟，依客家祭祀習俗獻上豬公，此後也時常回廟參拜。據其妻轉述，他後來較少發病。此為廟方記錄的信仰故事，並非療效證明。",
+    "sources": [
+      {
+        "name": "臺灣府城隍廟・城隍爺神蹟顯現",
+        "url": "https://www.twcitygod.org.tw/?page_id=99"
+      },
+      {
+        "name": "內政部臺灣宗教文化地圖・臺灣府城隍廟",
+        "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=21"
+      }
+    ]
   }
 ];
