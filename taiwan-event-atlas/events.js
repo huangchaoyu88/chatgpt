@@ -11979,4 +11979,29 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "pingtung-gaoshanyan-cattle-guidance",
+  "title": "高山巖福德宮・牧民祈神尋牛",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "恆春鎮・高山巖福德宮",
+  "lat": 21.96367,
+  "lng": 120.71961,
+  "precision": "Mapcarta轉載OpenStreetMap公開廟址座標，非傳說事件確址",
+  "summary": "牧民在茂密山林遺失牛隻，相傳循土地公指示尋回。",
+  "body": "據高山巖福德宮沿革記載，相傳恆春樹林莊開墾初期，附近山林草木茂密，居民常將牛隻放到山間吃草。每到傍晚準備返家，牧民卻往往找不到藏在林中的牛。情急之下，他們便登上高山巖，來到供奉土地公的岩洞小祠，有人以樹枝代替香，有人合掌祈求神明指示尋牛方向。據說牧民循著指示總能找回牛隻，這段故事反映當地早期農牧生活與土地公信仰的關係。",
+  "sources": [
+    {
+      "name": "高山巖福德宮・歷史沿革",
+      "url": "https://www.kosanen.org.tw/?act=menuinfo&ml_id=20240701001"
+    },
+    {
+      "name": "Mapcarta・高山巖福德宮",
+      "url": "https://mapcarta.com/25547196"
+    }
+  ]
+}
 ];
