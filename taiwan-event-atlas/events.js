@@ -12003,5 +12003,33 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/25547196"
     }
   ]
+},
+{
+  "id": "pingtung-gaoshanyan-you-vow",
+  "title": "高山巖福德宮・尤炳文求嗣還願",
+  "category": "religion",
+  "date": null,
+  "year": 1891,
+  "city": "屏東縣",
+  "place": "恆春鎮・高山巖福德宮",
+  "lat": 21.96367,
+  "lng": 120.71961,
+  "precision": "Mapcarta轉載OpenStreetMap公開廟址座標，非傳說事件確址",
+  "summary": "尤炳文向土地公求子，相傳如願後募資重修廟祠。",
+  "body": "據高山巖福德宮沿革記載，清光緒十七年，恆春地方人士尤炳文因成婚多年仍未得子，便前往高山巖向土地公祈求子嗣。他在神前許願，若能如願，便號召信眾共同出資整修廟祠。相傳後來尤炳文果然得子，於是履行先前的承諾，推動廟宇重修。地方民俗資料亦記錄尤氏在光緒年間重修此廟，至於求子靈驗的經過，則屬廟方流傳的信仰故事。",
+  "sources": [
+    {
+      "name": "高山巖福德宮・歷史沿革",
+      "url": "https://www.kosanen.org.tw/?act=menuinfo&ml_id=20240701001"
+    },
+    {
+      "name": "Mapcarta・高山巖福德宮",
+      "url": "https://mapcarta.com/25547196"
+    },
+    {
+      "name": "臺灣宗教與民俗文化平臺・高山巖福德宮",
+      "url": "https://trfc.tw/temple/TWN004535"
+    }
+  ]
 }
 ];
