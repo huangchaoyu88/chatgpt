@@ -11837,5 +11837,33 @@ window.ATLAS_EVENTS = [
       "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit02%2F202412091820110.pdf&filedisplay=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E9%81%A9%E5%AE%9C%E5%81%9A%E7%82%BA%E9%A2%A8%E7%81%BD%E3%80%81%E6%B0%B4%E7%81%BD%E3%80%81%E9%9C%87%E7%81%BD%E3%80%81%E6%B5%B7%E5%98%AF%E9%81%BF%E9%9B%A3%E6%94%B6%E5%AE%B9%E8%99%95%E6%89%80%E4%B8%80%E8%A6%BD%E8%A1%A8-1131022.pdf&flag=doc#page=5"
     }
   ]
+},
+{
+  "id": "chiayi-shuangzhong-seal-dream",
+  "title": "嘉義雙忠廟・託夢尋回元帥印",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義市",
+  "place": "東區・雙忠廟",
+  "lat": 23.4791,
+  "lng": 120.45451,
+  "precision": "沿用既有雙忠廟公開座標，非託夢確址",
+  "summary": "據廟方口述，亡父託夢指引家人尋回張許元帥印。",
+  "body": "據嘉義市文獻收錄的廟方口述，雙忠廟管理人林錦峰曾提及一件尋回古印的奇事。父親過世後，據說在夢中向林錦峰的妻子交代尋找廟內的張許元帥印。家人依此尋覓，終於在張元帥誕辰祭典前夕，從辦公桌抽屜後面發現古印。這方印章是雙忠廟的重要文物，地方文獻將其尋回經過與神馬故事並列記錄，成為廟宇流傳的託夢傳說。",
+  "sources": [
+    {
+      "name": "嘉義市文獻・雙忠廟的傳說與故事（廟方口述）",
+      "url": "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1463695968323&format=pdf&xmlId=1849500#page=31"
+    },
+    {
+      "name": "嘉義市政府文化局・國家文化記憶庫",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=251799&indexCode=Culture_Object"
+    },
+    {
+      "name": "內政部・臺灣宗教文化地圖：雙忠廟",
+      "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=291"
+    }
+  ]
 }
 ];
