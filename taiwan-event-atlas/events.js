@@ -11890,5 +11890,29 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=291"
     }
   ]
+},
+{
+  "id": "pingtung-beishiliao-baosheng-magistrate",
+  "title": "北勢寮保安宮・神像顯威懾縣官",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "枋寮鄉・北勢寮保安宮",
+  "lat": 22.36159,
+  "lng": 120.59633,
+  "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+  "summary": "相傳縣官辱神時見神像顯異，驚懼叩首認錯。",
+  "body": "據《臺灣文獻》所錄北勢寮保安宮傳說，清乾隆年間，官府增加田租，村民不願繳納，鳳山縣官凌老大遂前往查問。他到了神壇，與居民發生爭執，又出言侮辱保生大帝，正要踢神像時，據說竟見神像髮豎額汗。凌老大驚懼之下向神明叩頭認錯，祈求寬恕，隨後離去。地方信眾因這段神威懾服官員的故事，更加敬奉保生大帝。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・北勢寮保安宮",
+      "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=53"
+    },
+    {
+      "name": "國史館臺灣文獻館・臺灣文獻第六十一卷第三期",
+      "url": "https://ws.th.gov.tw/Download.ashx?n=NDAxMDYyMzA2LnBkZg%3D%3D&u=LzAwMi9USC90anBkZjIwMjQxMDE1L3Zhci93d3cvaHRtbC9uZXdfc2l0ZS8wNXB1Ymxpc2gvMDNwdWJsaXNocXVlcnkvMDJqb3VybmFsL3RqLzQwMTA2MjMwNi5wZGY%3D"
+    }
+  ]
 }
 ];
