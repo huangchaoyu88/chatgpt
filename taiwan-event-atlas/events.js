@@ -11789,5 +11789,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=157102&indexCode=Culture_Invisible"
     }
   ]
+},
+{
+  "id": "penghu-tongpan-fuhai-monkey-king",
+  "title": "桶盤福海宮・大聖降伏鳥精",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "馬公市・桶盤福海宮",
+  "lat": 23.511777,
+  "lng": 119.517946,
+  "precision": "沿用澎湖縣政府公開福海宮座標，非鳥精出現確址",
+  "summary": "相傳溫府王爺延請齊天大聖下凡鎮服鳥精。",
+  "body": "據《臺灣地名辭書》所載，相傳澎湖桶盤福海宮初建不久，有鳥精在島上作怪。主祀的溫府王爺為了鎮伏妖怪，便前往天庭學習武藝，並請擅長降妖的齊天大聖孫悟空一同下凡。傳說兩位神明終於鎮服鳥精，大聖爺也從此留在福海宮受居民奉祀。廟中溫府王爺配有雙刀，而福海宮亦成為澎湖少數配祀孫悟空的廟宇之一。",
+  "sources": [
+    {
+      "name": "澎湖知識服務平台・臺灣地名辭書（卷六）澎湖縣",
+      "url": "https://penghu.info/OB209D17DF6FC1884E52"
+    },
+    {
+      "name": "澎湖縣政府・公開廟址座標",
+      "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit02%2F202412091820110.pdf&filedisplay=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E9%81%A9%E5%AE%9C%E5%81%9A%E7%82%BA%E9%A2%A8%E7%81%BD%E3%80%81%E6%B0%B4%E7%81%BD%E3%80%81%E9%9C%87%E7%81%BD%E3%80%81%E6%B5%B7%E5%98%AF%E9%81%BF%E9%9B%A3%E6%94%B6%E5%AE%B9%E8%99%95%E6%89%80%E4%B8%80%E8%A6%BD%E8%A1%A8-1131022.pdf&flag=doc#page=5"
+    }
+  ]
 }
 ];
