@@ -11765,5 +11765,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E6%A1%83%E5%9C%92%E5%B8%82/152c15be-3809-4b7b-bc40-c80b166a0d76/index.html"
     }
   ]
+},
+{
+  "id": "beigan-lin-nushuai-spirit-name",
+  "title": "北竿林女帥宮・漂海神像報名",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "北竿鄉・橋仔境上惠林女帥宮",
+  "lat": 26.233512,
+  "lng": 119.992644,
+  "precision": "國家文化記憶庫公開廟址座標，非神像漂抵位置",
+  "summary": "相傳漂海神像藉村民報出名號，後獲信眾建廟奉祀。",
+  "body": "據連江縣政府文化處記載，相傳一九六〇年，一尊神像漂至北竿橋仔，漁民將其迎入玄天上帝廟暫時奉祀，信眾又為神像重塑金身。某日神明據說附在村民身上，自報名號，經玄天上帝確認為林女帥。居民逐漸向她祈求子嗣與孩童平安，不少家庭讓孩子認她為義母。信眾後來集資另建宮廟，於二〇〇四年完工，延續這段地方信仰傳說。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・北竿上惠林女帥宮（連江縣政府文化處）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=155987&indexCode=Culture_Place"
+    },
+    {
+      "name": "國家文化記憶庫・北竿橋仔境上惠林女帥",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=157102&indexCode=Culture_Invisible"
+    }
+  ]
 }
 ];
