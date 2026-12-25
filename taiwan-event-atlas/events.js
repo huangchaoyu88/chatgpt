@@ -11914,5 +11914,29 @@ window.ATLAS_EVENTS = [
       "url": "https://ws.th.gov.tw/Download.ashx?n=NDAxMDYyMzA2LnBkZg%3D%3D&u=LzAwMi9USC90anBkZjIwMjQxMDE1L3Zhci93d3cvaHRtbC9uZXdfc2l0ZS8wNXB1Ymxpc2gvMDNwdWJsaXNocXVlcnkvMDJqb3VybmFsL3RqLzQwMTA2MjMwNi5wZGY%3D"
     }
   ]
+},
+{
+  "id": "changhua-shenqing-zhang-yugu",
+  "title": "伸慶宮・張玉姑顯靈",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "伸港鄉・伸慶宮",
+  "lat": 24.16538,
+  "lng": 120.5135,
+  "precision": "臺灣觀光資訊資料庫轉載之公開景點座標，非傳說事件確址",
+  "summary": "相傳張玉姑顯靈濟世，居民建廟奉祀，香火鼎盛。",
+  "body": "據彰化縣文化局採錄的地方傳說，張玉姑原名金花，乳名阿麵，是臺中水堀頭人。相傳她年少時在溪中捕魚，遭洪水沖走，漂至伸港溪底一帶。數年後，地方流傳她顯靈濟世的故事，居民遂於一九五六年建廟奉祀。據說當年香火極盛，遠近信眾乘牛車或遊覽車前來參拜，連筊杯也不敷使用，有人便以木屐代替，留下伸慶宮信仰興盛的地方記憶。",
+  "sources": [
+    {
+      "name": "彰化縣文化局・國家文化記憶庫",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=550767&indexCode=Culture_Place"
+    },
+    {
+      "name": "臺灣觀光資訊資料庫轉載・張玉姑廟",
+      "url": "https://data.bluezz.tw/c.php?id=25539"
+    }
+  ]
 }
 ];
