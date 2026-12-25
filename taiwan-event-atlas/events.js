@@ -1897,7 +1897,7 @@ window.ATLAS_EVENTS = [
   },
   {
     "id": "lukang-fengtian-driftwood",
-    "title": "鹿港奉天宮・不肯離去的奇木",
+    "title": "鹿港奉天宮・奇木託夢解字謎",
     "category": "religion",
     "city": "彰化縣",
     "place": "鹿港鎮北頭地區",
