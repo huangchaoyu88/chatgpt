@@ -11677,5 +11677,33 @@ window.ATLAS_EVENTS = [
       "url": "https://hiking.biji.co/index.php?act=detail&id=1855&q=trail"
     }
   ]
+},
+{
+  "id": "dayuan-fuhai-wanggong-timber",
+  "title": "大園福海宮・王公化人取杉木",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "大園區・竹圍福海宮舊址",
+  "lat": 25.105349,
+  "lng": 121.242691,
+  "precision": "台灣宗教場所資料站所列舊廟址座標，非木材交易地點或現行臨時廟址",
+  "summary": "相傳輔信王公化作凡人與木商打賭，取得建廟杉木。",
+  "body": "據桃園市廟宇文化巡禮記載，相傳竹圍福海宮初建時缺乏杉木，輔信王公便化作凡人，向木材商提出賭約，若兩日後風勢將杉木吹倒，商人便須無償交出木材。傳說風果然吹倒杉木，木料也渡海而來，解決了建廟所需。這段神明化身籌措建材的故事，後來成為地方流傳的賊仔王公事蹟之一，反映竹圍居民對輔信王公的信仰。",
+  "sources": [
+    {
+      "name": "桃園市廟宇文化巡禮・大園福海宮",
+      "url": "https://sites.google.com/view/taoyuan-temple/%E5%A4%A7%E5%9C%92%E5%8D%80/%E5%A4%A7%E5%9C%92%E7%A6%8F%E6%B5%B7%E5%AE%AE"
+    },
+    {
+      "name": "台灣宗教場所資料站・舊址座標",
+      "url": "https://religion.olc.tw/%E6%A1%83%E5%9C%92%E5%B8%82/898fb1e8-57fe-4e55-b931-b5e209e8bcf5/index.html"
+    },
+    {
+      "name": "桃園市政府民政局・臨時廟址",
+      "url": "https://cab.tycg.gov.tw/News_Content.aspx?n=18319&s=1315320"
+    }
+  ]
 }
 ];
