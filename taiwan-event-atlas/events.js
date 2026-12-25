@@ -11705,5 +11705,37 @@ window.ATLAS_EVENTS = [
       "url": "https://cab.tycg.gov.tw/News_Content.aspx?n=18319&s=1315320"
     }
   ]
+},
+{
+  "id": "dayuan-fuhai-wanggong-return",
+  "title": "大園福海宮・王公神示返港",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "大園區・竹圍福海宮舊址",
+  "lat": 25.105349,
+  "lng": 121.242691,
+  "precision": "台灣宗教場所資料站所列福海宮舊址座標，非渡海或返港事件確址",
+  "summary": "相傳陳佑迎請王公受阻，獲神示返港後終於迎得金身。",
+  "body": "據桃園在地化課程及宗教學研究記載，相傳清咸豐三年，竹圍航海家陳佑赴福建漳浦迎請輔信王公金身，雖獲神明允杯，卻遭祖廟信眾阻攔。陳佑乘船離去，途中遇浪，恍惚間聽見王公勸他勿空手而返，醒來竟發現船已回到原港。後來他終於迎得神像渡海抵達基隆，再由竹圍信眾迎回奉祀，隔年地方人士集資建立福海宮。",
+  "sources": [
+    {
+      "name": "桃園在地化課程・福海宮",
+      "url": "https://tlc.tyc.edu.tw/temples/fuhai-palace/"
+    },
+    {
+      "name": "玄奘大學宗教學系碩士論文・桃園縣大園地區宗教信仰之研究",
+      "url": "https://student.hlc.edu.tw/Upload/file/1018/20250930093655523.pdf#page=76"
+    },
+    {
+      "name": "文化部文化資產局・竹圍福海宮飛輦轎過金火",
+      "url": "https://nchdb.boch.gov.tw/assets/overview/folklore/20130927000001"
+    },
+    {
+      "name": "台灣宗教場所資料站・舊址座標",
+      "url": "https://religion.olc.tw/%E6%A1%83%E5%9C%92%E5%B8%82/898fb1e8-57fe-4e55-b931-b5e209e8bcf5/index.html"
+    }
+  ]
 }
 ];
