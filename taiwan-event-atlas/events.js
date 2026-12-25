@@ -11866,4 +11866,29 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "chiayi-shuangzhong-horse-ear-dream",
+  "title": "嘉義雙忠廟・夢見神馬缺耳",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義市",
+  "place": "東區・雙忠廟",
+  "lat": 23.4791,
+  "lng": 120.45451,
+  "precision": "沿用既有雙忠廟公開座標，非託夢確址",
+  "summary": "相傳盧夫人夢見神馬缺耳，夫妻發願重塑神馬還願。",
+  "body": "據《嘉義文獻》記載，相傳熱心雙忠廟廟務的盧禎祥，其妻年約四十時身患重病，視力衰退且難以行走。一夜她夢見廟裡有匹神馬缺了一隻耳朵，便請丈夫陪同前往祭拜，竟發現神馬果真缺耳。夫妻於是許願，若病況好轉便重塑神馬。據說盧夫人後來逐漸康復，全家遂合力塑馬還願，這段故事也成為廟內大型神馬的由來傳說。",
+  "sources": [
+    {
+      "name": "嘉義文獻・雙忠廟的傳說與故事",
+      "url": "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1463695968323&format=pdf&xmlId=1849500#page=30"
+    },
+    {
+      "name": "內政部・臺灣宗教文化地圖：雙忠廟",
+      "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=291"
+    }
+  ]
+}
 ];
