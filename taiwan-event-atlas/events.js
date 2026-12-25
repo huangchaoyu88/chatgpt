@@ -11813,5 +11813,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit02%2F202412091820110.pdf&filedisplay=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E9%81%A9%E5%AE%9C%E5%81%9A%E7%82%BA%E9%A2%A8%E7%81%BD%E3%80%81%E6%B0%B4%E7%81%BD%E3%80%81%E9%9C%87%E7%81%BD%E3%80%81%E6%B5%B7%E5%98%AF%E9%81%BF%E9%9B%A3%E6%94%B6%E5%AE%B9%E8%99%95%E6%89%80%E4%B8%80%E8%A6%BD%E8%A1%A8-1131022.pdf&flag=doc#page=5"
     }
   ]
+},
+{
+  "id": "penghu-tongpan-fuhai-incense-origin",
+  "title": "桶盤福海宮・溫王顯聖聚香火",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "馬公市・桶盤福海宮",
+  "lat": 23.511777,
+  "lng": 119.517946,
+  "precision": "沿用澎湖縣政府公開福海宮座標，非早期民宅位置",
+  "summary": "相傳顏姓移民奉祀的溫王屢次顯聖，遂成全村共同祭祀的神明。",
+  "body": "據澎湖縣政府文化局採錄的桶盤耆老口述，相傳風櫃里顏姓居民前往桶盤島開墾時，帶著故鄉溫王殿的香火，在家中奉祀溫府王爺。後來王爺屢次顯聖，原本由顏家供奉的神明逐漸受到其他居民敬仰，村民也陸續前來祭拜，並倡議共同建廟。溫王遂由一家所奉的神明轉為全村共同祭祀的主神，這段傳說也成為桶盤福海宮香火起源的地方記憶。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・澎湖縣政府文化局採錄桶盤耆老口述",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=304512&indexCode=Culture_Object"
+    },
+    {
+      "name": "澎湖縣政府・公開廟址座標",
+      "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit02%2F202412091820110.pdf&filedisplay=%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%A6%AC%E5%85%AC%E5%B8%82%E9%81%A9%E5%AE%9C%E5%81%9A%E7%82%BA%E9%A2%A8%E7%81%BD%E3%80%81%E6%B0%B4%E7%81%BD%E3%80%81%E9%9C%87%E7%81%BD%E3%80%81%E6%B5%B7%E5%98%AF%E9%81%BF%E9%9B%A3%E6%94%B6%E5%AE%B9%E8%99%95%E6%89%80%E4%B8%80%E8%A6%BD%E8%A1%A8-1131022.pdf&flag=doc#page=5"
+    }
+  ]
 }
 ];
