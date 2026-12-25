@@ -11737,5 +11737,33 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E6%A1%83%E5%9C%92%E5%B8%82/898fb1e8-57fe-4e55-b931-b5e209e8bcf5/index.html"
     }
   ]
+},
+{
+  "id": "taoyuan-cihu-mazu-voyage",
+  "title": "桃園慈護宮・媽祖護航渡海",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "桃園區・慈護宮",
+  "lat": 24.98881,
+  "lng": 121.306602,
+  "precision": "台灣宗教場所資料站現址座標，非渡海事件確址",
+  "summary": "相傳游姓先民蒙媽祖護航抵臺，香火後傳至桃園。",
+  "body": "據桃園慈護宮沿革，相傳清代游姓先民為求渡海平安，自福建迎請媽祖神像隨船來臺，蒙神明庇佑而順利抵達宜蘭。他在五結奉祀媽祖，並為居民施藥治病，信眾漸多，遂集資建廟。後來游氏後人救出受損廟宇中的神像與印信，輾轉奉祀，終由桃園程氏迎請金身。地方士紳再集資建廟，沿用慈護宮之名，延續這段媽祖護航的信仰傳說。",
+  "sources": [
+    {
+      "name": "桃園區公所・慈護宮",
+      "url": "https://www.tao.tycg.gov.tw/News_Content.aspx?n=6277&s=648454"
+    },
+    {
+      "name": "內政部宗教沿革資料轉載・神酷",
+      "url": "https://folk.tw/temples/moi_5097_%E6%A1%83%E5%9C%92%E6%85%88%E8%AD%B7%E5%AE%AE/"
+    },
+    {
+      "name": "台灣宗教場所資料站・座標",
+      "url": "https://religion.olc.tw/%E6%A1%83%E5%9C%92%E5%B8%82/152c15be-3809-4b7b-bc40-c80b166a0d76/index.html"
+    }
+  ]
 }
 ];
