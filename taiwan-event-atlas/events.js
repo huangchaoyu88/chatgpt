@@ -12031,5 +12031,25 @@ window.ATLAS_EVENTS = [
       "url": "https://trfc.tw/temple/TWN004535"
     }
   ]
+},
+{
+  "id": "kinmen-mumahou-lin-spirit-marriage",
+  "title": "豐蓮山牧馬侯祠・林女結縭恩主公",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "金城鎮・豐蓮山牧馬侯祠",
+  "lat": 24.42061,
+  "lng": 118.32238,
+  "precision": "沿用既有文化部文化資產局公布古蹟座標，非傳說事件確址",
+  "summary": "林姓女子傾慕牧馬侯，相傳死後與神明並祀。",
+  "body": "據金門縣政府介紹，相傳昔日有一名林姓女子，家中以採桑養蠶為業。她前往奉祀牧馬侯陳淵的廟宇參拜，向神明表達傾慕之情，離開廟宇後不久便去世。鄉人遂為她塑造神像，與陳淵一同奉祀，尊稱她為恩主娘。地方傳說又稱元順帝曾敕封林氏為助靈夫人，與恩主公的封號相配。這段人神結縭的故事流傳於金門，屬地方宗教信仰傳說。",
+  "sources": [
+    {
+      "name": "金門縣政府・牧馬侯信仰介紹",
+      "url": "https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=3DAB165AFE494D0E&sms=BF7D6D478B935644"
+    }
+  ]
 }
 ];
