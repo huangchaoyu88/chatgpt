@@ -12051,5 +12051,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=3DAB165AFE494D0E&sms=BF7D6D478B935644"
     }
   ]
+},
+{
+  "id": "keelung-detian-divine-banquet",
+  "title": "基隆德天宮・帝爺公宴請仙友",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "基隆市",
+  "place": "安樂區・德天宮",
+  "lat": 25.128563,
+  "lng": 121.730232,
+  "precision": "宗教場所資料站公開廟址座標",
+  "summary": "春秋祭典中，相傳帝爺公邀仙家赴宴，信眾為無形賓客奉茶布菜。",
+  "body": "據基隆市政府刊物記載，德天宮每逢春秋祭典，相傳主神玄天上帝會邀請仙家好友赴宴。廟方為迎接這些肉眼看不見的賓客，在主殿擺設長桌，備妥雞鴨魚肉等菜餚。席間雖不見客人入座，信眾仍依照宴客禮節，由護法逐一布菜，主委與信眾也為席上的仙家奉茶斟酒。這場宴席以有形的供品款待無形的神明，成為地方宗教信仰中獨特的祭典傳說。",
+  "sources": [
+    {
+      "name": "基隆市政府《魅力基隆》雞籠廟宇傳統",
+      "url": "https://www.klcg.gov.tw/wSite/public/Attachment/01709/f1748227249908.pdf#page=6"
+    },
+    {
+      "name": "台灣宗教場所資料站・德天宮",
+      "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/9b58e4ec-fc26-4717-86b0-c4f753f4af2b/index.html"
+    }
+  ]
 }
 ];
