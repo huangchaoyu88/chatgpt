@@ -12193,5 +12193,25 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=602940&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "yilan-lize-guanghui-fox-bride",
+  "title": "利澤簡廣惠宮・妖狐新娘與淨尪",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "宜蘭縣",
+  "place": "五結鄉・利澤簡廣惠宮",
+  "lat": 24.66736,
+  "lng": 121.82389,
+  "precision": "內政部宗教文化資產公開廟址，非原鄉傳說發生地",
+  "summary": "原鄉相傳王公巡庄識破妖狐新娘，淨尪習俗隨移民傳入利澤簡。",
+  "body": "內政部宗教文化資產資料記載，福建漳浦烏石林相傳曾有妖狐變成女子，嫁給村中男子。某年元宵，廣惠尊王巡庄時忽然闖入一戶人家捉妖，村民這才得知新娘竟是狐狸化身。此後地方形成元宵巡訪新婚家戶的淨尪習俗。清領時期林姓先民渡海定居宜蘭利澤簡，也將守護神及這項習俗帶來臺灣，使原鄉志怪傳說成為當地信仰文化的一部分。",
+  "sources": [
+    {
+      "name": "內政部・臺灣宗教文化資產利澤簡廣惠宮",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=249"
+    }
+  ]
 }
 ];
