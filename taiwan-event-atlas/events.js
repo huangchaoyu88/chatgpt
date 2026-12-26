@@ -12258,4 +12258,25 @@ window.ATLAS_EVENTS = [
       }
     ]
   }
+,
+{
+  "id": "nantou-toushe-sansheng-spirit-soldiers",
+  "title": "頭社三聖宮・三山國王顯靈操兵",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "南投縣",
+  "place": "魚池鄉・頭社三聖宮",
+  "lat": 23.822349,
+  "lng": 120.907309,
+  "precision": "日月潭國家風景區管理處景點地圖廟址",
+  "summary": "相傳頭社墾民迎請三山國王守護聚落，神明顯現操兵景象，後成地方信仰中心。",
+  "body": "日月潭國家風景區管理處記載，早期頭社一帶的漢人墾民因與原住民族發生衝突，迎請三山國王作為守護神。地方傳說，每當附近山頭出現原住民身影，三山國王便會顯現率領神兵演練的景象，使對方退去。三尊神明起初分別供奉於民宅，居民因相信祂們能護庄及求雨，遂倡議建廟共同祭祀。頭社居民又稱祂們為三仙國王，形成地方信仰特色。",
+  "sources": [
+    {
+      "name": "交通部觀光署日月潭國家風景區管理處・三聖宮",
+      "url": "https://www.sunmoonlake.gov.tw/Attractions/Attractions?a=20&id=71"
+    }
+  ]
+}
 ];
