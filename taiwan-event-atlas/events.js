@@ -12237,5 +12237,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=249"
     }
   ]
-}
+},
+  {
+    "id": "yilan-lize-guanghui-river-crabs",
+    "title": "利澤簡廣惠宮・王公神轎入河取蟹",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "宜蘭縣",
+    "place": "五結鄉・利澤簡廣惠宮",
+    "lat": 24.66736,
+    "lng": 121.82389,
+    "precision": "沿用同廟官方公開廟址，非神轎入河確切位置",
+    "summary": "相傳王公神轎引領轎夫奔入冬山河取蟹，民間視為神明救助病患的事蹟。",
+    "body": "蘭陽博物館記錄，利澤簡相傳昔日地方居民染病，廣惠尊王曾以神轎指引信眾尋求救助。據說轎夫忽然抬著王公神轎奔向冬山河，連負責敲鑼的人也追趕不上。轎夫到了河畔仍未停步，河面頓時濺起水花，返回岸上時身上竟帶著許多螃蟹。民間傳說這些螃蟹配合廟中藥籤所載方藥，使不少病患康復，地方遂將此事視為王公顯靈的事蹟。",
+    "sources": [
+      {
+        "name": "蘭陽博物館・049期廣惠宮（王公廟）淨尪",
+        "url": "https://www.lym.gov.tw/ch/collection/epaper/epaper-detail/32899533-4984-11eb-b345-2760f1289ae7/"
+      }
+    ]
+  }
 ];
