@@ -12278,5 +12278,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.sunmoonlake.gov.tw/Attractions/Attractions?a=20&id=71"
     }
   ]
-}
+},
+  {
+    "id": "nantou-xitou-longshan-red-rice",
+    "title": "溪頭龍山廟・祖師紅飯示警",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "鹿谷鄉・溪頭龍山廟",
+    "lat": 23.6795339,
+    "lng": 120.7934269,
+    "precision": "萬神錄公開廟址地圖點位，非山中工寮位置",
+    "summary": "相傳慚愧祖師以米飯變紅示警，伐木工人因而停工避險。",
+    "body": "民俗研究記載，早年鹿谷山區的伐木工人往往須在深山停留數日，因此入山前會向溪頭龍山廟慚愧祖師求取香火，帶到工寮供奉。相傳若山中將有危險，祖師便會藉煮飯時出現的異象示警，使整鍋白飯變成紅色。工人見到紅飯，便停止伐木，聚集在工寮內守候，或提前結束工作下山。這則神蹟傳說反映早期山林工作者對祖師護佑的信仰。",
+    "sources": [
+      {
+        "name": "民俗研究資料・溪頭龍山廟神蹟（四）",
+        "url": "https://acad.mitust.edu.tw/var/file/4/1004/img/318871511.pdf#page=9"
+      },
+      {
+        "name": "萬神錄・溪頭龍山廟定位",
+        "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
+      }
+    ]
+  }
 ];
