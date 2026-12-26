@@ -12399,5 +12399,33 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
     }
   ]
+},
+{
+  "id": "taitung-fugang-ruyi-floating-wood",
+  "title": "富岡海神廟・如意娘娘浮木成神",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺東縣",
+  "place": "臺東市・富岡海神廟",
+  "lat": 22.79276,
+  "lng": 121.19198,
+  "precision": "公開地圖廟址約略定位，非傳說發生海域",
+  "summary": "相傳漁山島少女尋親失蹤後浮木化為神像，信仰隨移民傳至富岡。",
+  "body": "據臺東縣政府文化處記錄，相傳浙江漁山島有位漁家少女，得知父兄出海遇難，便入海尋親，從此失去蹤影。村民後來在她消失的海域發現浮木，將木頭雕成神像，建廟奉為如意娘娘，祈求出海平安。一九五五年漁山島居民遷臺，也將神像帶到臺東，後於富岡新村建廟供奉。當地漁民相信娘娘能護佑航海，這段成神故事遂隨移民信仰流傳至今。",
+  "sources": [
+    {
+      "name": "臺東縣政府文化處・如意娘娘",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=563053&indexCode=Culture_Object"
+    },
+    {
+      "name": "國立臺東生活美學館・海神廟",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=263350&indexCode=Culture_Object"
+    },
+    {
+      "name": "Around Us・公開廟址座標",
+      "url": "https://zh.aroundus.com/p/9689388-fu-gang-hai-shen-miao"
+    }
+  ]
 }
 ];
