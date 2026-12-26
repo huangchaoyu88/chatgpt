@@ -12213,5 +12213,29 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=249"
     }
   ]
+},
+{
+  "id": "yilan-lize-guanghui-tiger-skin",
+  "title": "利澤簡廣惠宮・王公化身訂虎皮",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "宜蘭縣",
+  "place": "五結鄉・利澤簡廣惠宮",
+  "lat": 24.66736,
+  "lng": 121.82389,
+  "precision": "沿用同廟官方公開廟址座標",
+  "summary": "相傳王公化身訂購虎皮，商人認出神像後獻皮，形成求虎皮保平安的習俗。",
+  "body": "宜蘭縣政府文化局記錄，清代利澤簡相傳曾有疫病，廣惠尊王為替居民消災，化身向唐山商人訂購虎皮。商人渡海送貨，四處尋訪卻找不到買主，入廟休息時才驚覺神像正是訂貨之人，於是將虎皮獻給廟方。地方居民後來向王公求取小片虎皮，為孩童收驚或替服役者祈求平安。日治時期寺廟臺帳亦曾登錄虎皮一件，如今則以虎紋毛皮延續民俗。",
+  "sources": [
+    {
+      "name": "宜蘭縣政府文化局・國家文化記憶庫利澤簡廣惠宮畫虎皮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=602910&indexCode=Culture_Event"
+    },
+    {
+      "name": "內政部・臺灣宗教文化資產利澤簡廣惠宮",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=249"
+    }
+  ]
 }
 ];
