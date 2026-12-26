@@ -12148,5 +12148,29 @@ window.ATLAS_EVENTS = [
       "url": "https://cabkc.kinmen.gov.tw/uploads/files/202004/af6454a2-1596-4584-aad7-6b4a3b89abf5.pdf#page=60"
     }
   ]
-}
+},
+  {
+    "id": "chiayi-dongshi-blackskin-lady",
+    "title": "東石豬娘娘・黑皮夫人",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "東石鄉・港口村豬娘娘廟",
+    "lat": 23.47,
+    "lng": 120.17,
+    "precision": "沿用庫內東石鄉區域示意座標，非廟址確點",
+    "summary": "相傳母豬死後化為鬼魂，經媽祖調解而受封為地方神祇。",
+    "body": "據地方耆老訪談記錄，東石港口村相傳有頭懷胎母豬，因夜間偷吃番薯葉，被田主打死。飼主發現母豬腹中尚有十二頭仔豬，憤而施符報復。傳說母豬向閻羅王申冤，獲賜烏令旗，陰魂遂在村中作祟，連農民收成也受到影響。港口宮媽祖出面調解，母豬答應接受村民建廟祭祀，玉皇大帝收回令旗，封牠為黑皮夫人，自此成為地方信仰中的神祇。",
+    "sources": [
+      {
+        "name": "賴鵬智・港口村耆老訪談紀錄",
+        "url": "https://blog.pcbird.org/archives/1380"
+      },
+      {
+        "name": "何敬堯・神話妖怪臺灣島研究資料庫",
+        "url": "https://yokaiwalk.blogspot.com/2023/06/blog-post_983.html"
+      }
+    ]
+  }
 ];
