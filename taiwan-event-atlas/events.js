@@ -12351,5 +12351,29 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
     }
   ]
-}
+},
+  {
+    "id": "nantou-xitou-longshan-settler-protection",
+    "title": "溪頭龍山廟・祖師護佑墾民",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "鹿谷鄉・溪頭龍山廟",
+    "lat": 23.6795339,
+    "lng": 120.7934269,
+    "precision": "沿用公開廟址定位，非早期開墾地確切位置",
+    "summary": "相傳陳氏先民迎奉慚愧祖師至溪頭，祖師顯靈護佑墾民。",
+    "body": "民俗研究記載，清代康熙年間，福建移民陳春渡海來臺時攜帶慚愧祖師神像，起初供奉於雲林林內家中。道光年間，其子陳乞食前往鹿谷開墾，將神像迎至溪頭觀音樹湖。相傳當地山林生活艱困，祖師屢次顯靈，提醒居民防備山中危險，使墾民得以渡過難關。祖師因此逐漸成為溪頭居民的信仰寄託，後來發展為龍山廟的主祀神明。",
+    "sources": [
+      {
+        "name": "民俗研究資料・溪頭龍山廟創建沿革",
+        "url": "https://acad.mitust.edu.tw/var/file/4/1004/img/404453026.pdf#page=29"
+      },
+      {
+        "name": "萬神錄・溪頭龍山廟定位",
+        "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
+      }
+    ]
+  }
 ];
