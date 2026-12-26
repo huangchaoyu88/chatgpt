@@ -12451,5 +12451,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=563211&indexCode=Culture_Object"
     }
   ]
+},
+{
+  "id": "taitung-fuan-tiger-roar",
+  "title": "臺東福安宮・虎爺怒吼",
+  "category": "religion",
+  "date": null,
+  "year": 1999,
+  "city": "臺東縣",
+  "place": "臺東市・福安宮",
+  "lat": 22.7547493,
+  "lng": 121.1576637,
+  "precision": "臺東縣政府文化處田野調查公開廟址座標",
+  "summary": "相傳法會籌備時未請示便搬動虎爺神座，眾人聽見怒吼。",
+  "body": "據臺東福安宮歷史沿革記事，相傳一九九九年某日傍晚，廟內鑾生與信徒正忙著準備一場小型法會。籌備期間需要移動虎爺的神座，眾人卻未先向神明請示。據說此時廟內突然傳出響亮的吼聲，在場籌辦法會的人都聽見了。廟方將這聲巨響解釋為福德正神座下虎爺因神座被擅自搬動而發怒，並將此事記入廟宇沿革，成為提醒信眾敬重神明的地方信仰故事。",
+  "sources": [
+    {
+      "name": "Tode土地公・轉載臺東福安宮歷史沿革記事",
+      "url": "https://tode.tw/taitung-city/1038/"
+    },
+    {
+      "name": "臺東縣政府文化處・臺東福安宮（座標）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=313536&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
