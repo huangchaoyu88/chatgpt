@@ -12124,5 +12124,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E9%87%91%E9%96%80%E7%B8%A3/3333d51d-6f58-4efe-9805-297c5b61b023/index.html"
     }
   ]
+},
+{
+  "id": "kinmen-old-city-liwang-bundle-stone",
+  "title": "金門城厲王爺・包袱化石",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "金城鎮・金門城南門外大橫坪",
+  "lat": 24.4,
+  "lng": 118.3,
+  "precision": "沿用既有金門城聚落概略定位，非包袱石確址",
+  "summary": "相傳厲王爺採買建廟材料歸來，遺落的包袱化為圓石。",
+  "body": "據金門日報及金門縣文化局的地方記述，相傳厲王爺為了在金門城興建廟宇，曾化身前往大陸採買木材、磚瓦與石料，並親自選定建廟地點。祂採買歸來，途中在石坪歇息，起身離去時卻忘了帶走隨身包袱。傳說遺留的包袱後來化為一塊圓石，地方遂稱它為包袱石。文化資產調查亦記錄金門城南門外石坪上的這項傳說，將地景與王爺信仰相連。",
+  "sources": [
+    {
+      "name": "金門日報・金門城地方傳說",
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/139873/h"
+    },
+    {
+      "name": "金門縣文化局・金門城舊址區域文化資產價值評估計畫",
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202004/af6454a2-1596-4584-aad7-6b4a3b89abf5.pdf#page=60"
+    }
+  ]
 }
 ];
