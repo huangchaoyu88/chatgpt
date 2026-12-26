@@ -12303,4 +12303,29 @@ window.ATLAS_EVENTS = [
       }
     ]
   }
+,
+{
+  "id": "nantou-xitou-longshan-incense-burner",
+  "title": "溪頭龍山廟・祖師化解香爐異象",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "南投縣",
+  "place": "鹿谷鄉・溪頭龍山廟",
+  "lat": 23.6795339,
+  "lng": 120.7934269,
+  "precision": "沿用公開廟址定位，非私人住宅位置",
+  "summary": "相傳慚愧祖師降駕指出祖先香爐異象，化解家宅不安。",
+  "body": "民俗研究資料記載，鹿谷溪尾相傳有戶人家買下住宅後，因屋內出現被認為是神靈不安的異象，遲遲無法入住。屋主於是前往溪頭龍山廟請求慚愧祖師指點。據說祖師到宅降駕，指出祖先香爐遭人施法而歪斜，才引起神靈不安。經祖師出面處理，屋主一家終於恢復平安。這則神蹟傳說呈現地方信眾對祖先祭祀與家宅安寧的重視。",
+  "sources": [
+    {
+      "name": "民俗研究資料・溪頭龍山廟神蹟（三）",
+      "url": "https://acad.mitust.edu.tw/var/file/4/1004/img/318871511.pdf#page=9"
+    },
+    {
+      "name": "萬神錄・溪頭龍山廟定位",
+      "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
+    }
+  ]
+}
 ];
