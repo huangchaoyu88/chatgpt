@@ -12375,5 +12375,29 @@ window.ATLAS_EVENTS = [
         "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
       }
     ]
-  }
+  },
+{
+  "id": "nantou-xitou-longshan-wufeng-family",
+  "title": "溪頭龍山廟・霧峰信眾三訪祖師",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "南投縣",
+  "place": "鹿谷鄉・溪頭龍山廟",
+  "lat": 23.6795339,
+  "lng": 120.7934269,
+  "precision": "沿用公開廟址定位，非私人住宅位置",
+  "summary": "相傳霧峰信眾三次尋訪龍山廟，迎請慚愧祖師回家供奉。",
+  "body": "民俗研究記載，臺中霧峰相傳有戶人家為獨子治病，幾乎耗盡家產，後到草屯向玄天上帝求助，得到前往溪頭龍山廟的指示。家人兩次尋廟未果，第三次才找到慚愧祖師，請求降駕指點。據說祖師以民間因果觀解釋病情，家人遂迎請神像回家供奉，傳說孩子後來康復。這是信眾流傳的神蹟敘事，並非經醫學證實的療效。",
+  "sources": [
+    {
+      "name": "民俗研究資料・溪頭龍山廟神蹟（二）",
+      "url": "https://acad.mitust.edu.tw/var/file/4/1004/img/318871511.pdf#page=9"
+    },
+    {
+      "name": "萬神錄・溪頭龍山廟定位",
+      "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
+    }
+  ]
+}
 ];
