@@ -12427,5 +12427,29 @@ window.ATLAS_EVENTS = [
       "url": "https://zh.aroundus.com/p/9689388-fu-gang-hai-shen-miao"
     }
   ]
+},
+{
+  "id": "taitung-chenggong-swordfish-dream",
+  "title": "成功萬善廟・旗魚神託夢",
+  "category": "religion",
+  "date": null,
+  "year": 2000,
+  "city": "臺東縣",
+  "place": "成功鎮・成功萬善廟",
+  "lat": 23.0982114,
+  "lng": 121.3819475,
+  "precision": "東部海岸國家風景區官方景點地圖座標，非捕魚海域",
+  "summary": "相傳萬善爺託夢指引漁民捕魚，促成旗魚神信仰。",
+  "body": "據東部海岸國家風景區管理處記載，二〇〇〇年成功漁港漁獲減少，漁民向萬善爺祈求協助。相傳廟婆夢見萬善爺指示捕魚海域，並要求雕刻旗魚神像。漁民依照夢中指引出海，據說果然捕得大量漁獲。廟婆隨即委託木雕師傅製作神像，安置於萬善廟供奉。此後漁民前來祈求豐收，旗魚神也參與地方節慶遶境，成為成功鎮獨特的海洋信仰傳說。",
+  "sources": [
+    {
+      "name": "東部海岸國家風景區管理處・成功旗魚廟及地圖",
+      "url": "https://www.eastcoast-nsa.gov.tw/zh-tw/attractions/detail/281/"
+    },
+    {
+      "name": "臺東縣政府文化處・旗魚神",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=563211&indexCode=Culture_Object"
+    }
+  ]
 }
 ];
