@@ -12327,5 +12327,29 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
     }
   ]
+},
+{
+  "id": "nantou-xitou-longshan-mountain-ban",
+  "title": "溪頭龍山廟・祖師禁山令",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "南投縣",
+  "place": "鹿谷鄉・溪頭龍山廟",
+  "lat": 23.6795339,
+  "lng": 120.7934269,
+  "precision": "沿用公開廟址定位，非禁山範圍",
+  "summary": "相傳慚愧祖師提前三日發出禁山令，提醒村民暫停入山。",
+  "body": "民俗研究記載，早年鹿谷山區居民仰賴入山工作維生，出發前往往向溪頭龍山廟慚愧祖師稟告行程，祈求平安。相傳祖師若預知山中有危險，便會提前三日發出禁山令，告誡村民暫停入山。居民接到神明警示後，須留在山下等候，直到祖師收回禁令，才重新進山工作。這項傳說反映昔日山林生活的不確定性，以及地方居民對守護神的信賴。",
+  "sources": [
+    {
+      "name": "民俗研究資料・溪頭龍山廟神蹟（五）",
+      "url": "https://acad.mitust.edu.tw/var/file/4/1004/img/318871511.pdf#page=9"
+    },
+    {
+      "name": "萬神錄・溪頭龍山廟定位",
+      "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
+    }
+  ]
 }
 ];
