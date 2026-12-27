@@ -12500,4 +12500,29 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "taitung-fuan-growing-nails",
+  "title": "臺東福安宮・二伯公神像長指甲",
+  "category": "religion",
+  "date": null,
+  "year": 1965,
+  "city": "臺東縣",
+  "place": "臺東市・福安宮",
+  "lat": 22.7547493,
+  "lng": 121.1576637,
+  "precision": "臺東縣政府文化處田野調查公開廟址座標",
+  "summary": "廟方相傳二伯公神像指甲持續生長，信徒請示後定期修剪。",
+  "body": "據臺東福安宮歷史沿革記事，相傳一九六五年，廟中供奉的二伯公神像出現異象，原本雕塑而成的指甲竟在數月之間持續增長。鑾生與信徒因這件異事向神明請示，據廟方記載，神明降旨交代信眾定期修剪指甲，於是修剪神像指甲成為這段神蹟故事的結局。福安宮奉祀三尊土地公，其中二伯公姓張名福德，此事屬廟方信仰記述，並非經科學證實的現象。",
+  "sources": [
+    {
+      "name": "Tode土地公・轉載臺東福安宮歷史沿革記事",
+      "url": "https://tode.tw/taitung-city/1038/"
+    },
+    {
+      "name": "臺東縣政府文化處・臺東福安宮（座標）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=313536&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
