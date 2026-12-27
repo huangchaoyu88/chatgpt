@@ -12653,5 +12653,29 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Landscape/1_0011.aspx?i=13"
     }
   ]
+},
+{
+  "id": "taipei-guangzhao-jiaru-insect-procession",
+  "title": "加蚋廣照宮・雙神遶境驅蟲",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺北市",
+  "place": "萬華區・廣照宮",
+  "lat": 25.0235595703125,
+  "lng": 121.500396728516,
+  "precision": "公開寺廟資料之廣照宮座標，非昔日田地位置",
+  "summary": "相傳加蚋庄迎請保儀大夫與飛天大聖遶境，害蟲消失，形成年度祈福祭典。",
+  "body": "據廣照宮官方沿革，相傳昔日臺北加蚋庄以農業維生，一年田間害蟲肆虐，農民眼見作物受損，便向地方耆老求助。耆老建議迎請木柵的保儀大夫，與庄內奉祀的飛天大聖共同巡行田園所在的聚落，為農家祈福。據說遶境之後害蟲不再出現，庄民感念神明庇佑，後來形成每年農曆三月十二日的祈福遶境習俗。此為地方宗教傳說。",
+  "sources": [
+    {
+      "name": "廣照宮官方沿革",
+      "url": "https://www.gjgtp.org.tw/About.aspx"
+    },
+    {
+      "name": "台灣寺廟與教會地圖・廣照宮座標",
+      "url": "https://temple-map.chuimouplus.com/temple/%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%87%BA%E5%8C%97%E5%B8%82%E5%BB%A3%E7%85%A7%E5%AE%AE%E8%87%BA%E5%8C%97%E5%B8%82%E5%AF%BA%E5%BB%9F%E6%8E%A2%E7%B4%A2/"
+    }
+  ]
 }
 ];
