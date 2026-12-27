@@ -12525,4 +12525,29 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "taipei-xiahai-city-god-weiling",
+  "title": "霞海城隍廟・威靈公護城傳說",
+  "category": "religion",
+  "date": null,
+  "year": 1884,
+  "city": "臺北市",
+  "place": "大同區・霞海城隍廟",
+  "lat": 25.05562,
+  "lng": 121.51014,
+  "precision": "內政部宗教文化地圖公開廟址座標",
+  "summary": "相傳清法戰爭期間居民祈求城隍護佑，戰後尊稱神明為威靈公。",
+  "body": "據臺北市政府觀光資料記載，相傳一八八四年清法戰爭期間，法軍進攻臺灣，臺北居民擔心城池受到威脅，便到大稻埕霞海城隍廟虔誠祈求神明護佑。後來法軍未能攻占臺北，民間將此結果歸於城隍爺顯靈庇護，因而尊稱祂為威靈公。這段故事流傳於地方信仰之中，反映居民在戰亂時寄望神明守護家園的心情，並非神力左右戰事的歷史實證。",
+  "sources": [
+    {
+      "name": "臺北市政府・臺北旅遊網",
+      "url": "https://travel.taipei/zh-tw/media/audio-guide/details/15"
+    },
+    {
+      "name": "內政部宗教文化地圖・霞海城隍廟",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Landscape/1_0011.aspx?i=13"
+    }
+  ]
+}
 ];
