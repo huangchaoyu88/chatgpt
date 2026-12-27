@@ -12726,5 +12726,33 @@ window.ATLAS_EVENTS = [
       "url": "https://folk.tw/temples/moi_2592_%E7%A6%8F%E5%AE%89%E5%AE%AE/"
     }
   ]
+},
+{
+  "id": "chiayi-liujiao-sugar-mazu-black-dog",
+  "title": "蒜頭糖廠配天宮・媽祖降伏黑狗精",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義縣",
+  "place": "六腳鄉・糖廠配天宮",
+  "lat": 23.481529,
+  "lng": 120.300697,
+  "precision": "公開宗教場所資料座標，代表現今廟址",
+  "summary": "相傳糖廠員工迎請朴子媽祖降伏黑狗精，並建廟謝恩。",
+  "body": "據嘉義縣志宗教志及台糖通訊記載，相傳日治時期蒜頭糖廠機械屢有故障，員工認為是黑狗精作祟，便向日籍主管請求迎奉朴子配天宮媽祖。傳說媽祖顯靈降妖，工人挖出狗精遺骨，以油鍋處置，此後廠內恢復平靜。員工與居民為答謝神恩，經廠方同意搭建草廟，稱為副配天宮，後來形成糖廠媽祖信仰，這是地方流傳的降妖故事。",
+  "sources": [
+    {
+      "name": "臺灣宗教與民俗文化平臺・嘉義縣志宗教志",
+      "url": "https://trfc.tw/temple/TWN009916"
+    },
+    {
+      "name": "台糖通訊",
+      "url": "https://www.taisugar.com.tw/monthly/CPN.aspx?ms=1465&p=13388193&s=13388211"
+    },
+    {
+      "name": "台灣宗教場所資料站",
+      "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E7%B8%A3/b039c79b-e6d8-4c6c-a04e-482fecbeca2b/index.html"
+    }
+  ]
 }
 ];
