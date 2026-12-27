@@ -12778,5 +12778,29 @@ window.ATLAS_EVENTS = [
       "url": "https://chiayitravel.kptw.org/index.php?doc=23"
     }
   ]
+},
+{
+  "id": "chiayi-taibao-golden-ox",
+  "title": "太保水牛厝・金牛顯靈受封",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義縣",
+  "place": "太保市・慧明牛將軍廟",
+  "lat": 23.4962,
+  "lng": 120.38783,
+  "precision": "交通部觀光署公開景點座標，非水牛埋葬位置",
+  "summary": "相傳拓荒水牛死後化為金牛顯靈，獲恩主公封為牛將軍。",
+  "body": "相傳明鄭時期，八頭水牛被帶到嘉義水牛厝協助居民開墾，後因勞累相繼死亡。居民感念牠們的功勞，將牛隻厚葬，其中一頭葬在池塘東岸。地方傳說這頭牛死後仍在夜間以金牛形象出現。後來五聖恩主公準備在當地建廟，牛靈據說向神明請求立廟，因生前有功而獲封牛將軍。居民以牧草與清水祭祀，延續感念拓荒水牛的信仰。",
+  "sources": [
+    {
+      "name": "人間福報・牛將軍廟與五聖恩主公廟",
+      "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=873888"
+    },
+    {
+      "name": "嘉義縣文化觀光局・觀光多媒體開放資料",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376500000a_000025"
+    }
+  ]
 }
 ];
