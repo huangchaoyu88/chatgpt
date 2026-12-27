@@ -12629,5 +12629,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.1968services.tw/travel/C1_397000000A_000217"
     }
   ]
+},
+{
+  "id": "taipei-xiahai-city-god-happiness-shoes",
+  "title": "霞海城隍廟・城隍夫人幸福鞋",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺北市",
+  "place": "大同區・霞海城隍廟",
+  "lat": 25.05562,
+  "lng": 121.51014,
+  "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+  "summary": "相傳城隍夫婦年齡相差約七十歲，民間相信夫人能護佑婚姻，衍生幸福鞋信仰。",
+  "body": "據臺北市政府觀光資料，相傳大稻埕霞海城隍爺與城隍夫人的年齡相差約七十歲，城隍爺十分疼愛年輕的妻子。地方信眾因而相信這對神明能庇佑夫妻感情，使家庭和睦，逐漸形成向城隍夫人祈求婚姻幸福的習俗。廟中供信眾祈求的鞋形御守，又稱馭夫鞋或幸福鞋，成為地方知名的信仰象徵。這是民間對神明夫妻關係的傳說。",
+  "sources": [
+    {
+      "name": "交通部觀光署觀光多媒體開放資料・臺北市政府",
+      "url": "https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_379000000a_000069"
+    },
+    {
+      "name": "內政部臺灣宗教文化地圖",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Landscape/1_0011.aspx?i=13"
+    }
+  ]
 }
 ];
