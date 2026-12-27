@@ -12549,5 +12549,33 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Landscape/1_0011.aspx?i=13"
     }
   ]
+},
+{
+  "id": "kaohsiung-eighteen-lords-tunnel",
+  "title": "西子灣十八王公・焚香護佑山洞工程",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "鼓山區・西子灣隧道",
+  "lat": 22.624389,
+  "lng": 120.269472,
+  "precision": "西子灣隧道公開座標，定位傳說工程地點",
+  "summary": "相傳日治時期山洞工程受阻，日本官府依居民建議祭拜十八王公後順利完工。",
+  "body": "據高雄市政府觀光資料，相傳日治時期日本官府為開闢高雄港而開鑿西子灣山洞，工程屢遇困難。地方居民建議官府向十八王公焚香祈求庇佑，據說祭拜後工程終於順利完成。地方人士其後募款建廟，原廟位於今日中山大學運動場一帶，後因建校遷至港口旁山岬。這段傳說反映地方居民對十八王公護佑的信仰，並非神力影響工程的實證。",
+  "sources": [
+    {
+      "name": "高雄市政府・高雄旅遊網",
+      "url": "https://khh.travel/zh-tw/attractions/detail/103/"
+    },
+    {
+      "name": "國家自然公園管理處・壽山景點",
+      "url": "https://www.nnp.gov.tw/ch/titlelist/shoushan/249"
+    },
+    {
+      "name": "西子灣隧道公開座標",
+      "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AD%90%E7%81%A3%E9%9A%A7%E9%81%93"
+    }
+  ]
 }
 ];
