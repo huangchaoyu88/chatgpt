@@ -12677,5 +12677,29 @@ window.ATLAS_EVENTS = [
       "url": "https://temple-map.chuimouplus.com/temple/%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%87%BA%E5%8C%97%E5%B8%82%E5%BB%A3%E7%85%A7%E5%AE%AE%E8%87%BA%E5%8C%97%E5%B8%82%E5%AF%BA%E5%BB%9F%E6%8E%A2%E7%B4%A2/"
     }
   ]
+},
+{
+  "id": "keelung-city-god-wartime-protection",
+  "title": "基隆護國城隍廟・歷戰火神威護廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "基隆市",
+  "place": "仁愛區・基隆護國城隍廟",
+  "lat": 25.130819,
+  "lng": 121.740601,
+  "precision": "公開宗教場所資料座標，代表祭祀地",
+  "summary": "地方居民將城隍廟歷經戰火而保存完好視為神威顯赫的象徵。",
+  "body": "據基隆市政府觀光資料，基隆護國城隍廟奉祀守護地方的城隍爺。港市曾經歷戰火，然而這座廟宇卻未遭戰火摧毀，建築得以保存，地方居民因而將此事視為城隍神威顯赫的象徵。廟內供奉泥塑粉面城隍及木雕黑面城隍，並有文武判官等神祇，至今仍是居民祈求平安的信仰場所。此為地方對廟宇歷劫保存的宗教傳說，並非神力經歷史驗證的證據。",
+  "sources": [
+    {
+      "name": "基隆市政府文化觀光局",
+      "url": "https://travel.klcg.gov.tw/TourContent.aspx?n=8103&s=445"
+    },
+    {
+      "name": "台灣宗教場所資料站・基隆護國城隍廟",
+      "url": "https://religion.olc.tw/基隆市/dfa1135c-eb3e-4209-b64e-245c2a7174cd/index.html"
+    }
+  ]
 }
 ];
