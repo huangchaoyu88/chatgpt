@@ -12702,4 +12702,29 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "changhua-xihu-fuan-swaying-lamp",
+  "title": "溪湖福安宮・媽祖喜事搖燈",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "溪湖鎮・福安宮",
+  "lat": 23.9639701843262,
+  "lng": 120.479400634766,
+  "precision": "沿用既有溪湖福安宮公開廟址座標",
+  "summary": "相傳遇到喜事時，媽祖神像上方的日光燈會自行搖動。",
+  "body": "據國家文化記憶庫收錄的溪湖福安宮資料，地方信眾奉祀自鹿港分香而來的媽祖，廟宇歷經數次遷建與重建。相傳宮中媽祖神像上方懸掛的日光燈，在遇到喜事時，即使沒有焚香產生的熱氣，也會自行搖動不止。這種異象被視為媽祖顯靈的祥瑞，成為福安宮流傳的神蹟故事。廟方香火分靈遍及臺灣各地，而燈具搖動的說法屬地方信仰記載。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・彰化福安宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=652776&indexCode=Culture_Place"
+    },
+    {
+      "name": "神酷・福安宮寺廟登記座標",
+      "url": "https://folk.tw/temples/moi_2592_%E7%A6%8F%E5%AE%89%E5%AE%AE/"
+    }
+  ]
+}
 ];
