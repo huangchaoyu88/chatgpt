@@ -12605,5 +12605,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.1968services.tw/travel/C1_397000000A_000217"
     }
   ]
+},
+{
+  "id": "kaohsiung-neimen-zizhu-seven-wells",
+  "title": "內門紫竹寺・觀音神示七星井",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "內門區・觀亭紫竹寺",
+  "lat": 22.9172,
+  "lng": 120.455,
+  "precision": "沿用寺址公開景點座標，非各井精確位置",
+  "summary": "相傳村民依觀音神示開鑿七口水井，留下七星井信仰傳說。",
+  "body": "據內門紫竹寺沿革，相傳清康熙年間，地方久旱缺水，村民為求平安，聚集向觀音佛祖祈禱。據說觀音指示在寺廟周圍開鑿七口井，村民便以擲筊選定位置，挖掘後果然湧出泉水。信眾相傳飲水後病情好轉，為感念神恩而保存水井。後來寺院擴建，六口井被封存，留下七星井的信仰記憶。此為廟方神蹟傳說，並非井水具有治病功效的醫學證據。",
+  "sources": [
+    {
+      "name": "內門紫竹寺・歷史文物",
+      "url": "https://www.nmzizhusi.org.tw/?act=menuinfo&ml_id=20221129002"
+    },
+    {
+      "name": "高速公路資訊網",
+      "url": "https://www.1968services.tw/travel/C1_397000000A_000217"
+    }
+  ]
 }
 ];
