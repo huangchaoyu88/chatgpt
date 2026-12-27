@@ -12577,5 +12577,33 @@ window.ATLAS_EVENTS = [
       "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AD%90%E7%81%A3%E9%9A%A7%E9%81%93"
     }
   ]
+},
+{
+  "id": "kaohsiung-neimen-zizhu-flying-censer",
+  "title": "內門紫竹寺・觀音飛爐選址",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "內門區・觀亭紫竹寺",
+  "lat": 22.9172,
+  "lng": 120.455,
+  "precision": "高速公路資訊網公開景點座標，定位現今寺址",
+  "summary": "相傳郭氏家中香爐屢次飛往番石榴樹上，居民視為觀音選址神示，遂共同建寺。",
+  "body": "據高雄市政府觀光資料，相傳清康熙年間，郭姓移民在內門番子路開墾，家中奉祀觀音菩薩。原本安放於廳堂的香爐，據說多次自行飛往林間，停在番石榴樹枝上。居民認為觀音有意選擇這處被視為蓮花穴的地方接受奉祀，遂共同出資建寺，逐漸形成地方信仰中心。寺方至今仍保存傳說中的香爐與樹枝，供信眾追念建寺因緣。",
+  "sources": [
+    {
+      "name": "高雄市政府觀光局",
+      "url": "https://khh.travel/zh-tw/attractions/detail/151/"
+    },
+    {
+      "name": "內門紫竹寺・歷史文物",
+      "url": "https://www.nmzizhusi.org.tw/?act=menuinfo&ml_id=20221129002"
+    },
+    {
+      "name": "高速公路資訊網",
+      "url": "https://www.1968services.tw/travel/C1_397000000A_000217"
+    }
+  ]
 }
 ];
