@@ -12850,5 +12850,29 @@ window.ATLAS_EVENTS = [
       "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376500000a_000025"
     }
   ]
+},
+{
+  "id": "changhua-erlin-tianchi-zhu-guidance",
+  "title": "二林天慈聖宮・朱府千歲指地安居",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "二林鎮・無極天慈聖宮",
+  "lat": 23.8847283,
+  "lng": 120.4299684,
+  "precision": "公開宮廟地圖定位，代表現今信仰場所，非清代開墾地精確位置",
+  "summary": "曾氏先祖攜神像渡海，相傳獲朱府千歲指示定居大突。",
+  "body": "據二林鎮廟宇檔案所載，相傳乾隆年間，曾氏先祖靜宜為求生計，向福建漳州的朱府千歲祈求渡海平安，隨後背負神像，與五名族親同行來臺。眾人四處尋覓適合落腳的地方，據說朱府千歲顯靈，指示彰化大突一帶土地適宜安居。曾氏感念神明庇佑，便在族人開墾的土地上以土角和木樑建屋奉祀，香火延續，成為今日無極天慈聖宮的信仰淵源。",
+  "sources": [
+    {
+      "name": "彰化縣政府・二林鎮廟宇檔案47",
+      "url": "https://files.chcg.gov.tw/files/64_20220809155749205_47_%E7%84%A1%E6%A5%B5%E5%A4%A9%E6%85%88%E8%81%96%E5%AE%AE.pdf"
+    },
+    {
+      "name": "萬神錄・無極天慈聖宮公開地圖座標",
+      "url": "https://god.novice.tw/temple/%E7%84%A1%E6%A5%B5%E5%A4%A9%E6%85%88%E8%81%96%E5%AE%AE-%E5%BD%B0%E5%8C%96%E7%B8%A3%E4%BA%8C%E6%9E%97%E9%8E%AE"
+    }
+  ]
 }
 ];
