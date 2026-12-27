@@ -12754,5 +12754,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E7%B8%A3/b039c79b-e6d8-4c6c-a04e-482fecbeca2b/index.html"
     }
   ]
+},
+{
+  "id": "chiayi-city-dizang-silver-dream",
+  "title": "九華山地藏庵・拾銀還主夢中顯靈",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義市",
+  "place": "東區・九華山地藏庵",
+  "lat": 23.483376,
+  "lng": 120.456627,
+  "precision": "公開觀光資料廟址座標，非昔日攤位位置",
+  "summary": "相傳冷飲攤販拾銀不昧，夜夢地藏菩薩顯靈。",
+  "body": "據臺大數位典藏收錄的佛寺資料，相傳日治初期，一名腿腳不便的冷飲攤販在嘉義地藏庵附近拾得一包銀圓。他為等候失主而錯過返家時間，歸還錢財後也婉拒酬謝，只得在攤位過夜。夢中一位老人稱讚他的善行，並替他治療雙腿。據說他醒來竟能行走，翌日入廟參拜，認出夢中老人正是地藏菩薩。此事遂成為當地勸善與神明顯靈的傳說。",
+  "sources": [
+    {
+      "name": "臺大數位典藏・嘉義市地藏庵佛寺資料",
+      "url": "https://dlbs.liberal.ntu.edu.tw/museum/formosa/temple/b/04yungjuanan02.htm"
+    },
+    {
+      "name": "嘉義旅遊觀光介紹・九華山地藏庵座標",
+      "url": "https://chiayitravel.kptw.org/index.php?doc=23"
+    }
+  ]
 }
 ];
