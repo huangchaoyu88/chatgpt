@@ -12802,5 +12802,29 @@ window.ATLAS_EVENTS = [
       "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376500000a_000025"
     }
   ]
+},
+{
+  "id": "chiayi-budai-qinghua-spirit",
+  "title": "布袋清華祠・陳蕊娘顯化成神",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義縣",
+  "place": "布袋鎮・清華祠",
+  "lat": 23.382811,
+  "lng": 120.172302,
+  "precision": "公開宗教場所廟址座標",
+  "summary": "相傳早逝女子葬於新厝，顯靈解厄而獲地方奉祀。",
+  "body": "據內政部寺廟調查資料，清代塭水港五間厝有一名女子，舊表稱陳慈娘，現行登記稱陳蕊娘。她十八歲去世，葬於布袋新厝。相傳其亡靈因墓地靈秀而顯化，為居民解除病厄，鄉人遂在墓地搭建草屋奉祀。草屋曾因祭祀失火，地方人士募資改建磚廟，後又重建，由龍天壇媽祖賜名清華祠。其由凡人成神的經過，屬地方宗教信仰傳說。",
+  "sources": [
+    {
+      "name": "內政部全國寺院宮廟基本資料調查表・嘉義縣第231頁",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/14.%E5%98%89%E7%BE%A9%E7%B8%A3.pdf#page=231"
+    },
+    {
+      "name": "台灣宗教場所資料站・清華祠登記名稱與座標",
+      "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E7%B8%A3/9441a93b-92d2-4fd3-8424-245157c041cb/index.html"
+    }
+  ]
 }
 ];
