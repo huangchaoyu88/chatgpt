@@ -12826,5 +12826,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E7%B8%A3/9441a93b-92d2-4fd3-8424-245157c041cb/index.html"
     }
   ]
+},
+{
+  "id": "chiayi-taibao-golden-grass",
+  "title": "太保金牛埤・地理師求購金牛草",
+  "category": "folklore",
+  "date": null,
+  "year": null,
+  "city": "嘉義縣",
+  "place": "太保市・慧明牛將軍廟",
+  "lat": 23.4962,
+  "lng": 120.38783,
+  "precision": "沿用牛將軍廟公開景點座標，代表金牛埤傳說區域，非私人土地位置",
+  "summary": "地理師欲取得神牛奇草，地主無意除草，使交易告吹。",
+  "body": "據林央敏訪談，水牛厝相傳有一名懂風水的地理師，發現金牛埤附近生長著神牛喜食的奇草，便想買下那塊土地。他向地主表示荒地無用，願意出高價收購。地主答應後，因覺得雜草太多，有愧於買主，竟在交割之前主動清除草木。地理師再來時，發現所求的奇草已消失，遂放棄交易。地方遂以此故事解釋村落風水未遭破壞的緣由。",
+  "sources": [
+    {
+      "name": "林央敏訪談・蓮花再生的台灣精神",
+      "url": "https://www.thenewslens.com/article/173900"
+    },
+    {
+      "name": "嘉義縣文化觀光局・觀光多媒體開放資料",
+      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376500000a_000025"
+    }
+  ]
 }
 ];
