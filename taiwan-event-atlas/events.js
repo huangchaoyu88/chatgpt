@@ -12874,5 +12874,33 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/%E7%84%A1%E6%A5%B5%E5%A4%A9%E6%85%88%E8%81%96%E5%AE%AE-%E5%BD%B0%E5%8C%96%E7%B8%A3%E4%BA%8C%E6%9E%97%E9%8E%AE"
     }
   ]
+},
+{
+  "id": "miaoli-zhuolan-xinding-dream",
+  "title": "卓蘭新丁公祠・託夢塑金身",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "卓蘭鎮・老庄里新丁公祠",
+  "lat": 24.31429,
+  "lng": 120.82385,
+  "precision": "卓蘭市區公車站公開座標，僅作市區傳說區域定位，非廟址；鎮志記載廟在中山路與成功路口",
+  "summary": "庄民分香建祠，相傳新丁公入夢示現形貌，指示塑像。",
+  "body": "據《卓蘭鎮志》記載，相傳清光緒十八年，老庄居民在豐原見到鄭新丁公廟香火興盛，便分取香火帶回故鄉，在茅屋中安奉令旗。居民祭拜後認為神明十分靈驗，於是有人希望雕刻神像，卻不知神明應有何種面貌。據說新丁公後來入夢示現形貌，並允許庄民塑造金身。居民遂依夢中指示奉祀神像，小祠至今仍有信眾於農曆初一、十五前往祈福。",
+  "sources": [
+    {
+      "name": "卓蘭鎮志・宗教篇",
+      "url": "https://gozhuolan.com.tw/wp-content/uploads/2023/09/12%E5%AE%97%E6%95%99%E7%AF%87.pdf#page=42"
+    },
+    {
+      "name": "卓蘭鎮志・歷史篇",
+      "url": "https://gozhuolan.com.tw/wp-content/uploads/2023/09/03%E6%AD%B7%E5%8F%B2%E7%AF%87.pdf#page=128"
+    },
+    {
+      "name": "Mapcarta・卓蘭市區公車站區域定位",
+      "url": "https://mapcarta.com/zt/N4612404827"
+    }
+  ]
 }
 ];
