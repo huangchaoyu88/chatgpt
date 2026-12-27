@@ -12475,5 +12475,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=313536&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "taitung-fuan-five-luminous-cocoons",
+  "title": "臺東福安宮・五福臨門發光蠶繭",
+  "category": "religion",
+  "date": null,
+  "year": 2001,
+  "city": "臺東縣",
+  "place": "臺東市・福安宮",
+  "lat": 22.7547493,
+  "lng": 121.1576637,
+  "precision": "臺東縣政府文化處田野調查公開廟址座標",
+  "summary": "相傳廟後桑樹出現五枚夜間發光的蠶繭，廟方稱為五福臨門。",
+  "body": "據臺東福安宮沿革記事，相傳二〇〇一年，廟後花園栽種的桑樹上出現五枚蠶繭，每枚約有橄欖大小。這些蠶繭之所以被廟方視為異象，是因記事稱它們入夜後竟能發出光亮。廟方將五枚發光的蠶繭合稱為五福臨門，列入宮內神蹟紀錄。福安宮主祀福德正神，地方信眾向來在此祈福，這段記載也成為土地公信仰中的祥瑞故事，並非經科學驗證的發光現象。",
+  "sources": [
+    {
+      "name": "Tode土地公・轉載臺東福安宮歷史沿革記事",
+      "url": "https://tode.tw/taitung-city/1038/"
+    },
+    {
+      "name": "臺東縣政府文化處・臺東福安宮（座標）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=313536&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
