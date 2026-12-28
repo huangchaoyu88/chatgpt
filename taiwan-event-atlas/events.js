@@ -12926,5 +12926,33 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/9636f8ac-148d-43b2-9233-c65648bb0310/index.html"
     }
   ]
+},
+{
+  "id": "changhua-pinghe-xinding-irrigation",
+  "title": "平和新丁公・夜間灌田神蹟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "彰化市・平和里鄭府新丁公廟",
+  "lat": 24.069843,
+  "lng": 120.519577,
+  "precision": "以同社區平和厝福德廟公開座標作區域定位，非新丁公廟址",
+  "summary": "相傳新丁公夜間顯靈，替地方農田灌水。",
+  "body": "彰化平和里的鄭府新丁公廟奉祀鄭心丁，地方相傳其墓地位於蝦穴，神明因此具有靈驗的力量。民俗專欄記載，約在一九〇六年，新丁公曾於夜間顯現神蹟，替當地農田灌水。這則故事與農村居民仰賴灌溉維持生計的背景相呼應，也反映信眾對神明護佑耕作的期待。後來庄民於一九五二年建廟奉祀，並於一九八二年完成重建。",
+  "sources": [
+    {
+      "name": "聚傳媒・樂風民俗專欄",
+      "url": "https://j-media.tw/Article/Detail/32360"
+    },
+    {
+      "name": "台灣宗教場所資料站・平和厝福德廟區域定位",
+      "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/9636f8ac-148d-43b2-9233-c65648bb0310/index.html"
+    },
+    {
+      "name": "保庇網・義勇新丁公信仰沿革",
+      "url": "https://www.nownews.com/amp/news/5623281"
+    }
+  ]
 }
 ];
