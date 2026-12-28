@@ -13047,5 +13047,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=615469&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "hsinchu-luliaokeng-stone-god-bleeds",
+  "title": "芎林鹿寮坑・石爺刻字流血",
+  "category": "folklore",
+  "date": null,
+  "year": null,
+  "city": "新竹縣",
+  "place": "芎林鄉・鹿寮坑石爺石娘廟",
+  "lat": 24.745251,
+  "lng": 121.138406,
+  "precision": "維基百科公開現今廟址座標，非原溪中巨石位置",
+  "summary": "相傳謝姓覡公欲刻字破除龍脈，巨石竟流血，後受村民奉祀。",
+  "body": "教育部客語資料記載，芎林鹿寮坑相傳有一塊夜間發光的巨石，名為石爺，雨夜會出遊，天亮又回到石娘身旁。傳說皇帝聽聞當地仍有霸王出世的風水徵兆，便派謝姓覡公在巨石上刻字，企圖破除龍脈。不料刻到龍字尚未完成，石縫竟流出鮮血，覡公驚逃後吐血身亡。地方居民長久奉祀石爺與石娘，視兩石為守護神靈。",
+  "sources": [
+    {
+      "name": "教育部客語資料・芎林鹿寮坑石爺石哀信仰",
+      "url": "https://hakkadict.moe.edu.tw/static/resource/%E4%BF%A1%E4%BB%B0/110_%E8%A9%9E%E5%88%86_004_%E8%8A%8E%E6%9E%97%E9%B9%BF%E5%AF%AE%E5%9D%91%E7%9F%B3%E7%88%BA%E7%9F%B3%E5%93%80%E4%BF%A1%E4%BB%B0.pdf"
+    },
+    {
+      "name": "鹿寮坑石爺石娘廟・公開座標",
+      "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E5%AF%AE%E5%9D%91%E7%9F%B3%E7%88%BA%E7%9F%B3%E5%A8%98%E5%BB%9F"
+    }
+  ]
 }
 ];
