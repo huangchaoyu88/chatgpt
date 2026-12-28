@@ -13103,5 +13103,33 @@ window.ATLAS_EVENTS = [
       "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E5%AF%AE%E5%9D%91%E7%9F%B3%E7%88%BA%E7%9F%B3%E5%A8%98%E5%BB%9F"
     }
   ]
+},
+{
+  "id": "hsinchu-zhudong-fulong-three-kings",
+  "title": "竹東柯湖福龍宮・三山國王顯聖",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹縣",
+  "place": "竹東鎮・柯湖福龍宮",
+  "lat": 24.7598781,
+  "lng": 121.0373919,
+  "precision": "萬神錄公開廟址座標，非傳說事件確切位置",
+  "summary": "相傳拓墾期間三位神將自天而降，移民因而建廟奉祀三山國王。",
+  "body": "據人間通訊社記載，清代客家移民來到竹東柯湖一帶拓墾，與原有居民發生土地爭端。地方宗教傳說稱，雙方對峙之際，有人夜間望見三位神將率領兵眾自天空降臨，原有居民因而退去。移民將這場異象解釋為三山國王顯聖，遂在當地建造王爺廟奉祀，後來發展為今日的福龍宮。這是地方信仰中的建廟傳說，不代表經證實的歷史經過。",
+  "sources": [
+    {
+      "name": "人間福報・竹東福龍宮",
+      "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=425131"
+    },
+    {
+      "name": "國立清華大學網站・福龍宮的歷史與傳說",
+      "url": "https://my.nthu.edu.tw/~ecr/files/upload/Zr8TqLoHmH.pdf"
+    },
+    {
+      "name": "萬神錄・福龍宮公開座標",
+      "url": "https://god.novice.tw/temple/竹東福龍宮-新竹縣竹東鎮"
+    }
+  ]
 }
 ];
