@@ -13071,5 +13071,37 @@ window.ATLAS_EVENTS = [
       "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E5%AF%AE%E5%9D%91%E7%9F%B3%E7%88%BA%E7%9F%B3%E5%A8%98%E5%BB%9F"
     }
   ]
+},
+{
+  "id": "hsinchu-luliaokeng-stone-couple-wedding",
+  "title": "芎林鹿寮坑・石爺石娘結親",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹縣",
+  "place": "芎林鄉・鹿寮坑石爺石娘廟",
+  "lat": 24.745251,
+  "lng": 121.138406,
+  "precision": "維基百科公開現今廟址座標，非原溪中巨石位置",
+  "summary": "地方居民擲筊請示石神團聚，並請城隍爺證婚，形成姻緣信仰。",
+  "body": "新竹芎林鹿寮坑的石爺與石娘，相傳是守護村民的一對石神。兩石原本在溪畔相依，地方居民也視祂們為孩子的義父母。後來溪水將兩石分隔，村民相信應讓這對神靈團聚，便擲筊請示遷居之事，合力將祂們安置於伯公廟旁。二〇〇三年，居民依客家婚俗為兩石辦理婚禮，請新竹城隍爺證婚，自此成為地方姻緣信仰的佳話。",
+  "sources": [
+    {
+      "name": "客家委員會・鹿寮坑圓石伯公",
+      "url": "https://romantichakka.hakka.gov.tw/fapi/AttFile?id=85#page=17"
+    },
+    {
+      "name": "客新聞・鹿寮坑石牯爺摎石牯娘个傳說",
+      "url": "https://hakkanews.tw/2022/09/26/35169/"
+    },
+    {
+      "name": "客家委員會・感動時刻",
+      "url": "https://www.youtube.com/watch?v=HTpbzmn2-yI"
+    },
+    {
+      "name": "鹿寮坑石爺石娘廟・公開座標",
+      "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E5%AF%AE%E5%9D%91%E7%9F%B3%E7%88%BA%E7%9F%B3%E5%A8%98%E5%BB%9F"
+    }
+  ]
 }
 ];
