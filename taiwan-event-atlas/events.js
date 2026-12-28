@@ -13027,5 +13027,25 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/96df1d16-855b-4d13-a699-fc7301c6844a/index.html"
     }
   ]
+},
+{
+  "id": "hsinchu-nanpu-stone-god-refuses-house",
+  "title": "北埔南埔石爺・擲筊拒住屋",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹縣",
+  "place": "北埔鄉・南埔石爺公",
+  "lat": 24.69623,
+  "lng": 121.04228,
+  "precision": "國家文化記憶庫公開祭祀地點座標",
+  "summary": "相傳南埔石爺透過擲筊表明不願住屋，居民遂保留露天奉祀形式。",
+  "body": "據國家文化記憶庫記載，新竹北埔南埔庄早在清代拓墾前便已奉祀石爺公，居民視石頭為守護地方的神靈。後來村民有意興建廟宇，便以擲筊請示石爺，相傳神明表示自己本是石頭，不願住在屋內。居民於是保留露天奉祀的形式，僅設廟亭及祭拜桌。地方父母也帶孩子前來祈求平安，認石爺為契父，逐漸形成守護兒童的民間信仰。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・南埔土地公（國立彰化師範大學）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=615469&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
