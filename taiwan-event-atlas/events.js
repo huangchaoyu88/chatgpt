@@ -13236,5 +13236,37 @@ window.ATLAS_EVENTS = [
       "url": "https://yingtingshih.com/2019-05-29-1454/"
     }
   ]
+},
+{
+  "id": "keelung-jian-he-xiangu",
+  "title": "基隆濟安宮・何仙姑降駕濟世",
+  "category": "religion",
+  "date": null,
+  "year": 1962,
+  "city": "基隆市",
+  "place": "信義區・濟安宮",
+  "lat": 25.131712,
+  "lng": 121.753746,
+  "precision": "宗教場所資料站登記廟址座標，非早期濟安堂原址",
+  "summary": "相傳何仙姑選定蘇林月雲為代言人，信眾因而聚集，後來建宮奉祀。",
+  "body": "據濟安宮簡介所載的信仰傳說，一九六二年，八仙之一的何仙姑相傳選中蘇林月雲作為代言人，藉她在基隆濟安堂扶乩濟世。信眾因相信仙姑顯靈而相互傳告，前來祈求神明指點的人逐漸增加。蘇亞財與林月雲夫妻遂與信徒共同出資建廟，一九七五年選定中正公園附近現址，後來成立濟安宮，後殿奉祀何仙姑與其他仙人。",
+  "sources": [
+    {
+      "name": "Local Taiwan・濟安宮簡介（信仰傳說）",
+      "url": "https://localtaiwan.net/category/temples-churches/keelung?page=2"
+    },
+    {
+      "name": "內政部寺院宮廟調查・濟安宮沿革",
+      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/01.%E5%9F%BA%E9%9A%86%E5%B8%82-99%E5%B9%B4%E8%AA%BF%E6%9F%A5%E5%AF%BA%E9%99%A2%E5%AE%AE%E5%BB%9F%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99.pdf#page=77"
+    },
+    {
+      "name": "基隆濟安宮・沿革補充",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%BF%9F%E5%AE%89%E5%AE%AE"
+    },
+    {
+      "name": "台灣宗教場所資料站・座標",
+      "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/f1c1b8a2-5765-45bf-95b2-59ed3efee7a1/index.html"
+    }
+  ]
 }
 ];
