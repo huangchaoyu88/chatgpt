@@ -13131,5 +13131,33 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/竹東福龍宮-新竹縣竹東鎮"
     }
   ]
+},
+{
+  "id": "hualien-fuli-zhutian-yimin-dream-statue",
+  "title": "富里竹田義民亭・義民爺夢授神像",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "花蓮縣",
+  "place": "富里鄉・竹田義民亭",
+  "lat": 23.2154953,
+  "lng": 121.2803139,
+  "precision": "國家文化記憶庫公開廟址座標，非夢境發生位置",
+  "summary": "相傳工匠因無神像可參照，義民爺入夢示現容貌，遂完成金身。",
+  "body": "花蓮富里竹田義民亭早年由客家移民迎奉義民爺令旗，並未塑造神像。據立法院網站刊載的地方文史資料，一九八八年村民提議雕塑義民爺金身，然而工匠因無既定神像可供參照，一時難以決定如何刻畫。相傳正式動工前一夜，義民爺竟在工匠夢中現身，讓他看見自己的容貌。工匠醒來後依夢中所見完成神像，留下義民爺託夢授像的宗教傳說。",
+  "sources": [
+    {
+      "name": "立法院網站・花蓮義民信仰文史資料",
+      "url": "https://www.ly.gov.tw/EngPages/Detail.aspx?nodeid=38514&pid=212217"
+    },
+    {
+      "name": "富里鄉公所・竹田義民亭",
+      "url": "https://www.fuli.gov.tw/News_Photo_Content.aspx?n=1428&s=77141"
+    },
+    {
+      "name": "國家文化記憶庫・竹田義民亭公開座標",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=273271"
+    }
+  ]
 }
 ];
