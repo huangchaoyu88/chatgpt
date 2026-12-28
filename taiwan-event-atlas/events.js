@@ -12979,5 +12979,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/16b07238-0e7b-4af6-8bce-ef051d1b3b40/index.html"
     }
   ]
+},
+{
+  "id": "changhua-yonghetang-five-color-smoke",
+  "title": "彰化永和堂・五色煙護神像",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "彰化市・下廍里永和堂",
+  "lat": 24.090071,
+  "lng": 120.5439,
+  "precision": "公開宗教場所座標，代表現今廟址，非洞穴精確位置",
+  "summary": "相傳賭徒欲將土地公神像投入溪中，因五色煙異象而作罷。",
+  "body": "據臺灣宗教與民俗文化平臺記載，彰化永和堂供奉福德正神，原是農民在田間祭拜的土地公。相傳從前有一名賭徒，因賭博失利而遷怒神明，打算把土地公神像投入溪中。不料神像竟冒出五色煙，賭徒見到這番異象，受到驚嚇，終於放棄原先的念頭。這則神像免遭丟棄的故事，屬於廟方沿革所保存的神異傳說，確切發生年代並無記載。",
+  "sources": [
+    {
+      "name": "臺灣宗教與民俗文化平臺・永和堂",
+      "url": "https://trfc.tw/temple/TWN007594"
+    },
+    {
+      "name": "台灣宗教場所資料站・永和堂",
+      "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/16b07238-0e7b-4af6-8bce-ef051d1b3b40/index.html"
+    }
+  ]
 }
 ];
