@@ -13212,5 +13212,29 @@ window.ATLAS_EVENTS = [
       "url": "https://god.novice.tw/temple/%E7%9F%B3%E5%B2%A1%E6%85%88%E9%9B%B2%E5%AE%AE-%E4%B8%89%E5%B1%B1%E5%9C%8B%E7%8E%8B%E5%BB%9F-%E8%87%BA%E4%B8%AD%E5%B8%82%E7%9F%B3%E5%B2%A1%E5%8D%80"
     }
   ]
+},
+{
+  "id": "keelung-xiansheng-shrine-healer",
+  "title": "基隆先生祠・無名醫者受奉祀",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "基隆市",
+  "place": "安樂區・先生祠",
+  "lat": 25.1251875,
+  "lng": 121.7318125,
+  "precision": "公開隧道入口 Plus Code 4PGJ+3P 換算近似位置，非祠體精測",
+  "summary": "地方口述稱骨甕亡者生前曾替人治病，居民建祠奉為先生公。",
+  "body": "據基隆市文化局陰廟調查所載的地方口述，獅球嶺隧道北口附近原有兩個骨甕，居民為了讓亡者得到香火供養，合力籌措經費興建祠宇。後來廟宇擴建時，地方長者提起其中一位亡者生前曾替人治病的往事，於是居民以閩南語對醫者的敬稱奉其為先生公。如今祠內仍有香火與燈盞，碑上刻有祈願文字，延續地方敬祀無主亡者的民間信仰。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・基隆市安樂區先生祠（引基隆市文化局陰廟調查）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=613694&indexCode=Culture_Place"
+    },
+    {
+      "name": "施旅行・隧道入口與先生祠公開定位",
+      "url": "https://yingtingshih.com/2019-05-29-1454/"
+    }
+  ]
 }
 ];
