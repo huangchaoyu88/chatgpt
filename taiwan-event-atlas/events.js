@@ -13188,5 +13188,29 @@ window.ATLAS_EVENTS = [
       "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2582&MenuID=11&SubID=29&pageNums=6"
     }
   ]
+},
+{
+  "id": "taichung-shigang-ciyun-three-kings",
+  "title": "石岡慈雲宮・牧童雕刻三山國王",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺中市",
+  "place": "石岡區・慈雲宮",
+  "lat": 24.2652658,
+  "lng": 120.8067934,
+  "precision": "萬神錄公開廟宇定位，非原樹下奉祀位置",
+  "summary": "牧童雕刻神像，居民祈願相傳靈驗，逐漸形成三山國王信仰。",
+  "body": "據臺中市政府民俗調查所載的廟方傳說，土牛居民劉霧幼年在山上放牛，利用空閒時間刻出三山國王神像，置於樹下朝夕祭拜。鄰近居民得知後也來祈願，相傳屢有靈驗，信徒便在山腳興建小廟奉祀。往昔商人入山前亦來上香，據說能平安歸來、化解險阻。隨著信眾增加，劉霧後來將三山國王奉入慈雲宮，與媽祖並列主神。",
+  "sources": [
+    {
+      "name": "臺中市政府・石岡慈雲宮民俗調查",
+      "url": "https://www.taichung.gov.tw/media/271318/81181438471.pdf#page=67"
+    },
+    {
+      "name": "萬神錄・石岡慈雲宮公開座標",
+      "url": "https://god.novice.tw/temple/%E7%9F%B3%E5%B2%A1%E6%85%88%E9%9B%B2%E5%AE%AE-%E4%B8%89%E5%B1%B1%E5%9C%8B%E7%8E%8B%E5%BB%9F-%E8%87%BA%E4%B8%AD%E5%B8%82%E7%9F%B3%E5%B2%A1%E5%8D%80"
+    }
+  ]
 }
 ];
