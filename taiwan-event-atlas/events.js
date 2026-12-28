@@ -12902,5 +12902,29 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/zt/N4612404827"
     }
   ]
+},
+{
+  "id": "changhua-pinghe-xinding-red-taboo",
+  "title": "平和新丁公・蝦穴禁紅傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "彰化市・平和里鄭府新丁公廟",
+  "lat": 24.069843,
+  "lng": 120.519577,
+  "precision": "以同社區平和厝福德廟公開座標作區域定位，非新丁公廟址",
+  "summary": "相傳蝦穴忌紅，信眾紅布包供品竟自行燃燒。",
+  "body": "彰化平和里的鄭府新丁公廟，相傳坐落於形似蝦穴的風水寶地，因而衍生祭祀禁忌。地方民俗記載，信眾祭拜新丁公時應避免使用紅色物品，連祭典常見的鞭炮也在禁忌之列。據說曾有一名不知此俗的信眾，以紅布包裹供品前往祭拜，紅布竟突然燃燒。這段神異故事在地方流傳，成為解釋廟中忌用紅色祭品的傳說之一。",
+  "sources": [
+    {
+      "name": "聚傳媒・樂風民俗專欄",
+      "url": "https://j-media.tw/Article/Detail/32360"
+    },
+    {
+      "name": "台灣宗教場所資料站・平和厝福德廟區域定位",
+      "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/9636f8ac-148d-43b2-9233-c65648bb0310/index.html"
+    }
+  ]
 }
 ];
