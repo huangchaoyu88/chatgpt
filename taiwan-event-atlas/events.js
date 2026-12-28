@@ -13160,4 +13160,33 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "hualien-city-youming-bogong-dream",
+  "title": "花蓮有明庄福德宮・伯公託夢建廟",
+  "category": "religion",
+  "date": null,
+  "year": 1995,
+  "city": "花蓮縣",
+  "place": "花蓮市・有明庄福德宮",
+  "lat": 23.967834,
+  "lng": 121.599349,
+  "precision": "國家文化記憶庫主農里福德宮公開座標，非夢境位置",
+  "summary": "相傳伯公託夢促成建廟倡議，歷經延宕後由地方人士完成安座。",
+  "body": "據客家委員會田野調查，花蓮有明庄的伯公信仰原與客家移民奉祀石頭的習俗相連。相傳一九九五年，張姓信徒受到伯公託夢，因而有意推動建廟，卻因土地及建照問題未能立即實現。直到二〇〇四年，地方人士利用閒置活動中心，募資雕塑神像並完成安座。二〇一四年廟宇再經修繕，成為居民祭拜伯公及延續客家信仰的場所。",
+  "sources": [
+    {
+      "name": "客家委員會・有明庄福德宮田野調查",
+      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2582&MenuID=1&Rank=&SubID=29&pageNums=1"
+    },
+    {
+      "name": "國家文化記憶庫・主農里福德宮",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=264834&indexCode=Culture_Place"
+    },
+    {
+      "name": "客家委員會・登龕安座紀念慶典",
+      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2582&MenuID=11&SubID=29&pageNums=6"
+    }
+  ]
+}
 ];
