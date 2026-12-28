@@ -13003,5 +13003,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/16b07238-0e7b-4af6-8bce-ef051d1b3b40/index.html"
     }
   ]
+},
+{
+  "id": "changhua-caifengan-generals-night-patrol",
+  "title": "彰化彩鳳庵・謝范將軍夜巡",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "彰化縣",
+  "place": "彰化市・過溝仔彩鳳庵",
+  "lat": 24.088739,
+  "lng": 120.538696,
+  "precision": "台灣宗教場所資料站公開廟址座標，非傳說巡視路線",
+  "summary": "相傳謝范將軍夜間化身巡庄，地方士紳因此塑像奉祀。",
+  "body": "據南華大學論文引述彩鳳庵沿革，相傳清代彰化城北有座奉祀謝、范將軍的小祠，因年代久遠而失修。過溝仔居民夜裡見到五彩光芒映照天空，又傳有人在深夜目睹兩位將軍化身巡察村落，守護居民。地方士紳因此倡議雕刻兩尊神像，移奉於原有的尼姑庵中，並定名彩鳳庵。後來廟中增奉其他神將，逐漸形成六將尊神信仰。",
+  "sources": [
+    {
+      "name": "南華大學學位論文引述彩鳳庵沿革",
+      "url": "https://nhuir.nhu.edu.tw/retrieve/23286/098NHU05183007-001.pdf#page=211"
+    },
+    {
+      "name": "台灣宗教場所資料站・彩鳳庵",
+      "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/96df1d16-855b-4d13-a699-fc7301c6844a/index.html"
+    }
+  ]
 }
 ];
