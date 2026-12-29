@@ -13366,5 +13366,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=156354&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "nangan-xiwei-tianmu-hidden-timber",
+  "title": "南竿西尾天母宮・神隱建廟竹木",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "南竿鄉四維村西尾境天母宮",
+  "lat": 26.17,
+  "lng": 119.92,
+  "precision": "馬祖記憶庫公開概略廟址，公里級",
+  "summary": "相傳軍方搜尋漂來的建廟竹木未果，離去後建材重現，村民視為天母顯靈。",
+  "body": "據南竿鄉公所記載，約民國五十年，四維村居民準備整地興建天母宮，恰有竹木自對岸漂來，可供建廟使用。軍方聞訊前往查扣，卻在村中遍尋不獲，搜尋兩三日仍無結果。相傳軍人離去後，原先找不到的建材竟再度出現，村民相信是天上皇母娘娘暗中藏起竹木，使建廟材料免遭沒收。這段神異故事成為地方信仰中天母顯靈的事蹟之一。",
+  "sources": [
+    {
+      "name": "連江縣南竿鄉公所・廟宇介紹",
+      "url": "https://www.nankan.gov.tw/chhtml/Detail/2421?mcid=32892"
+    },
+    {
+      "name": "馬祖記憶庫・南竿西尾境天母宮",
+      "url": "https://matsumemory.tw/articles/20417"
+    }
+  ]
 }
 ];
