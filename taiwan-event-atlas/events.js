@@ -13390,5 +13390,29 @@ window.ATLAS_EVENTS = [
       "url": "https://matsumemory.tw/articles/20417"
     }
   ]
+},
+{
+  "id": "dongyin-white-horse-cloud-rescue",
+  "title": "東引白馬尊王・白衣老翁駕雲救漁民",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "東引鄉・白馬尊王廟",
+  "lat": 26.366018,
+  "lng": 120.494802,
+  "precision": "連江縣政府文化處於國家文化記憶庫登錄廟址，非海上事件位置",
+  "summary": "相傳白衣長鬚老人駕雲救助漁民，夜間入夢表明尊王身分。",
+  "body": "據東引鄉公所引述白馬尊王廟重建碑誌，清初一個甲午年的春天，五名漁民出海捕魚，忽遇強風巨浪，眼看船隻就要翻覆。相傳危急之際，一位白衣長鬚老人乘雲而至，施展法術，使眾人平安歸來。當夜又有夢中神示，老人自稱尊王。地方居民將這段奇遇視為白馬尊王護佑漁民的事蹟，廟中碑文保存了這則海島信仰傳說。",
+  "sources": [
+    {
+      "name": "東引鄉公所・廟宇簡介（重建碑誌）",
+      "url": "https://www.dongyin.gov.tw/chhtml/Detail/2541?mcid=61589"
+    },
+    {
+      "name": "國家文化記憶庫・東引白馬尊王廟",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=156358&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
