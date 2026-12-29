@@ -13414,5 +13414,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=156358&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "guishan-beiling-five-dragon-spring",
+  "title": "青龍嶺北靈宮・五龍聖水",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "龜山區青龍嶺北靈宮",
+  "lat": 24.99896,
+  "lng": 121.3995,
+  "precision": "OpenStreetMap 廟區中心概略位置",
+  "summary": "相傳正殿整地時五方湧泉，廟方視為玄天上帝選定吉穴的神示。",
+  "body": "據桃園市政府文化局民俗調查，龜山青龍嶺北靈宮興建正殿時，相傳施工人員在地基深處發現五方湧泉，泉水流經不同色澤的砂石與泥土。廟方相信這是玄天上帝選定福地的徵兆，並稱神明指示泉水將用於庇佑眾生，因此命名為五龍聖水。後來廟內設置金龍出水裝置，信眾依照參拜動線取水，使這段建廟傳說融入今日的宗教儀式。",
+  "sources": [
+    {
+      "name": "桃園市政府文化局・玄天上帝信仰調查報告，第60、108頁",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMjA0MDEvMTU4NzcwNi84OGRiNjc1My1kZjBmLTQ5ODctYTQwMC1hMzNkMjJhMDdhY2MucGRm#page=122"
+    },
+    {
+      "name": "OpenStreetMap 廟區位置（Mapcarta）",
+      "url": "https://mapcarta.com/W398165190"
+    }
+  ]
 }
 ];
