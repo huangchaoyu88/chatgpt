@@ -13342,5 +13342,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E6%96%B0%E5%8C%97%E5%B8%82/9d57bdbe-03a5-43fe-b15d-99fbeb60c363/index.html"
     }
   ]
+},
+{
+  "id": "matsu-xiju-xiao-night-diviner",
+  "title": "西莒蕭隍爺・夜巡卜聲傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "莒光鄉・田澳境蕭隍爺廟",
+  "lat": 25.971849,
+  "lng": 119.935024,
+  "precision": "連江縣政府文化處於國家文化記憶庫登錄廟址座標",
+  "summary": "相傳命理師蕭光死後護佑漁舟，村民夜聞卜具聲，遂立廟奉祀。",
+  "body": "據連江縣政府文化處建檔的民俗資料，清代福建命理師蕭光返鄉途中遇難，漂至西莒下田澳，居民將他安葬。相傳墓地形如螃蟹，是一處風水寶穴，蕭光死後仍庇佑出海漁民。地方長者還傳說，夜深時曾聽見算命先生敲擊卜具、巡行村落的聲音。居民因相信這些靈驗事蹟而建廟奉祀，稱他為蕭大哥，後來信仰逐漸發展為蕭隍爺崇拜。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・2005年蕭大哥升格蕭隍爺",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=566282&indexCode=Culture_Event"
+    },
+    {
+      "name": "連江縣政府文化處・莒光田澳境蕭隍爺廟（座標）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=156354&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
