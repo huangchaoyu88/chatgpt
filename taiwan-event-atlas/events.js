@@ -13466,5 +13466,29 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/W398165190"
     }
   ]
+},
+{
+  "id": "guishan-beiling-spirit-snake",
+  "title": "青龍嶺北靈宮・靈蛇將軍",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "龜山區青龍嶺北靈宮",
+  "lat": 24.99896,
+  "lng": 121.3995,
+  "precision": "OpenStreetMap 廟區中心概略位置",
+  "summary": "相傳建廟整地挖出蛇岩，廟方奉為守護廟地與招財的靈蛇將軍。",
+  "body": "據桃園市政府文化局民俗調查，相傳龜山青龍嶺北靈宮籌建廟宇時，信眾選定龜岩附近的土地，整地過程又挖出蛇岩。廟方將兩塊岩石與玄天上帝的龜蛇意象相連，奉蛇岩為靈蛇將軍，相信祂能守護廟地並招來財富。後來信眾以十二枚生雞蛋、熟豬腿肉及紙錢祈求財運，還願時則改用熟紅蛋，逐漸形成當地獨特的求財信仰。",
+  "sources": [
+    {
+      "name": "桃園市政府文化局・玄天上帝信仰調查報告，第110頁",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMjA0MDEvMTU4NzcwNi84OGRiNjc1My1kZjBmLTQ5ODctYTQwMC1hMzNkMjJhMDdhY2MucGRm#page=124"
+    },
+    {
+      "name": "OpenStreetMap 廟區位置（Mapcarta）",
+      "url": "https://mapcarta.com/W398165190"
+    }
+  ]
 }
 ];
