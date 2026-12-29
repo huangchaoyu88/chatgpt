@@ -13286,5 +13286,33 @@ window.ATLAS_EVENTS = [
       "url": "https://www.xinzhuang.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=1f265398e5b91053302a92955550d50c&id=8f263f32fe30c349"
     }
   ]
+},
+{
+  "id": "newtaipei-sanchong-wanshantong",
+  "title": "三重萬善同・廟仔公靈驗信仰",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新北市",
+  "place": "三重區・萬善同",
+  "lat": 25.0625089,
+  "lng": 121.4774511,
+  "precision": "國家文化記憶庫萬善同照片登錄拍攝地點",
+  "summary": "二重居民合葬無主遺骨，建祠奉祀，後因民間相信孤魂靈驗而成為求願場所。",
+  "body": "據新北市政府文化局建檔的民俗資料，早年二重後埔散有無主遺骨，一九一三年地方居民集資收葬，建起俗稱廟仔公的祠堂。後來祠地屢遭水淹，居民重新整理遺骨，分裝七十二袋再行安葬。民間相信受祀孤魂十分靈驗，大家樂盛行時更有人前來求取明牌。這是地方信仰中的靈驗說法，並非得財的實證，祠堂後來由公所整建周邊環境。",
+  "sources": [
+    {
+      "name": "三重區公所・萬善同",
+      "url": "https://www.sanchong.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=4cc0926d557f6ceaf019e7f1f9bdb754&id=bbf2545829bcdcbb"
+    },
+    {
+      "name": "國家文化記憶庫・萬善同碑",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=195341&indexCode=Culture_Object"
+    },
+    {
+      "name": "國家文化記憶庫・萬善同（座標）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=196607&indexCode=Culture_Object"
+    }
+  ]
 }
 ];
