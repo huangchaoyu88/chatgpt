@@ -13262,5 +13262,29 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/f1c1b8a2-5765-45bf-95b2-59ed3efee7a1/index.html"
       }
     ]
-  }
+  },
+{
+  "id": "newtaipei-xinzhuang-haishan-tudigong",
+  "title": "新莊海山里福德宮・土地公漂流回娘家",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新北市",
+  "place": "新莊區・海山里福德宮",
+  "lat": 25.032786,
+  "lng": 121.445299,
+  "precision": "國家文化記憶庫登錄廟址座標",
+  "summary": "相傳土地公神像漂至廣福宮附近，另建福德祠供奉，後形成返宮祭儀。",
+  "body": "據新莊市誌記錄的地方傳說，昔日海山頭居民奉祀土地公，一場水患卻將祠內神像沖走，漂至廣福宮一帶。附近居民拾得神像後，另立新莊福德祠供奉。海山里福德宮則繼續維繫原有的地方信仰，每逢農曆八月初八慶典，新莊福德祠的土地公也會回到海山里參與祭儀。這段神像漂流的往事並無直接史證，現存早期文物為咸豐三年的香爐。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・新莊海山里福德宮（新莊市誌及座標）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=222355&indexCode=Culture_Place"
+    },
+    {
+      "name": "新莊區公所・海山福德宮",
+      "url": "https://www.xinzhuang.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=1f265398e5b91053302a92955550d50c&id=8f263f32fe30c349"
+    }
+  ]
+}
 ];
