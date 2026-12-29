@@ -13491,4 +13491,33 @@ window.ATLAS_EVENTS = [
     }
   ]
 }
+,
+{
+  "id": "guishan-beitian-incense-sign",
+  "title": "舊路坑北天宮・香爐神示建廟",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "龜山區舊路坑桃園北天宮",
+  "lat": 25.01945,
+  "lng": 121.362,
+  "precision": "寺廟資料庫座標，廟區概略位置",
+  "summary": "相傳天公爐發爐，信眾擲筊得知玄天上帝有意建廟。",
+  "body": "據桃園市政府文化局民俗調查，林石岸因親友引介，從臺中太平迎請玄天上帝神像到桃園供奉。相傳有一天信眾聚會時，天公爐突然發爐，眾人反覆擲筊仍不明白神意，直到詢問是否應興建廟宇，才得到肯定的筊象。廟方委員於是籌備建廟，尋得五處候選地點，再請神明擇定廟址，獲地方人士捐地及信眾協力，終於完成舊路坑北天宮的入火安座。",
+  "sources": [
+    {
+      "name": "桃園市政府文化局・玄天上帝信仰調查報告，第31頁",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTM2Nzg2NS83ZmNjYjU5My0yNGEzLTQyN2QtOWQ2OS02MDhjYjkwZGViOTAucGRm#page=45"
+    },
+    {
+      "name": "桃園市政府民政局・桃園北天宮",
+      "url": "https://cab.tycg.gov.tw/News_Content.aspx?n=18319&s=1315345"
+    },
+    {
+      "name": "寺廟探索・桃園北天宮座標",
+      "url": "https://temple-map.chuimouplus.com/temple/%E6%A1%83%E5%9C%92%E5%8C%97%E5%A4%A9%E5%AE%AE%E6%A1%83%E5%9C%92%E5%B8%82%E5%AF%BA%E5%BB%9F%E6%8E%A2%E7%B4%A2/"
+    }
+  ]
+}
 ];
