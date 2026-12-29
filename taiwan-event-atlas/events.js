@@ -13314,5 +13314,33 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=196607&indexCode=Culture_Object"
     }
   ]
+},
+{
+  "id": "newtaipei-ruifang-baomintang",
+  "title": "金瓜石保民堂・神農大帝鸞示擴建",
+  "category": "religion",
+  "date": null,
+  "year": 1989,
+  "city": "新北市",
+  "place": "瑞芳區・保民堂",
+  "lat": 25.10623,
+  "lng": 121.853897,
+  "precision": "台灣宗教場所資料站登記廟址座標",
+  "summary": "家奉神農土偶相傳顯靈，信眾建廟，後依神諭擴建堂宇。",
+  "body": "據黃金博物館的地方導覽與《瑞芳鎮誌》所述，賴石貴早年在家奉祀神農大帝土偶，民間相信神明顯靈庇佑，信眾遂為其重塑神像，建立仙公廟。後因原有堂宇狹小，居民募款於一九六五年遷建保民堂。一九八九年，香客增加，廟方又據稱得到神農大帝指示，經管理委員會議決展開五年擴建計畫，陸續增設偏室、花園及其他設施。",
+  "sources": [
+    {
+      "name": "新北市立黃金博物館・漫遊瓜山",
+      "url": "https://www.gep.ntpc.gov.tw/xmdoc/cont?sid=0K266588108925882531&xsmsid=0K259558327114014178"
+    },
+    {
+      "name": "瑞芳鎮誌・宗教禮俗篇",
+      "url": "https://www.ruifang.ntpc.gov.tw/uploaddowndoc?file=govdata%2F202012301423440.pdf&filedisplay=%E5%AE%97%E6%95%99%E7%A6%AE%E4%BF%97%E7%AF%87.pdf&flag=doc#page=38"
+    },
+    {
+      "name": "台灣宗教場所資料站・保民堂",
+      "url": "https://religion.olc.tw/%E6%96%B0%E5%8C%97%E5%B8%82/9d57bdbe-03a5-43fe-b15d-99fbeb60c363/index.html"
+    }
+  ]
 }
 ];
