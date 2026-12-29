@@ -13551,5 +13551,29 @@ window.ATLAS_EVENTS = [
       "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTM2Nzg2NS83ZmNjYjU5My0yNGEzLTQyN2QtOWQ2OS02MDhjYjkwZGViOTAucGRm#page=70"
     }
   ]
+},
+{
+  "id": "chiayi-renwu-medicine-oracle",
+  "title": "嘉義仁武宮・大道公藥籤靈驗傳說",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義市",
+  "place": "東區・仁武宮",
+  "lat": 23.4809,
+  "lng": 120.44902,
+  "precision": "內政部臺灣宗教文化地圖廟址座標",
+  "summary": "民間流傳保生大帝藥籤靈驗，信眾於神誕攜草藥還願。",
+  "body": "據內政部臺灣宗教文化地圖記載，嘉義仁武宮早年流傳保生大帝藥籤靈驗的說法。當時地方醫療資源不足，患病的信眾便到廟中求取藥籤，依眼科、內科、外科、小兒科及後來增設的婦科分別求問。相信蒙受神明賜藥恩惠的人，會在農曆三月十五日神誕時攜草藥回廟還願。隨著現代醫療普及，求籤者漸少，留下的籤筒則見證昔日信仰。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・嘉義仁武宮（藥籤信仰及座標）",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=149"
+    },
+    {
+      "name": "文化部國家文化資產網・嘉義仁武宮",
+      "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19980430000001"
+    }
+  ]
 }
 ];
