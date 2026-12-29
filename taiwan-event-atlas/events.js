@@ -13523,4 +13523,33 @@ window.ATLAS_EVENTS = [
       }
     ]
   }
+,
+{
+  "id": "guishan-shengling-snake-foundation",
+  "title": "楓樹坑聖靈宮・地基現蛇",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "龜山區楓樹坑聖靈宮",
+  "lat": 25.01,
+  "lng": 121.35,
+  "precision": "文化局報告圖4-59概略位置，約公里級",
+  "summary": "相傳建廟挖掘地基時發現蛇，與玄武信仰相連。",
+  "body": "據桃園市政府文化局民俗調查，劉家祖輩從嘉義民雄迎奉玄天上帝香火北上，在三重開壇。因信徒漸多，原有場所不足，劉家遂另覓廟地，於二〇〇八年在龜山楓樹坑建立聖靈宮。相傳施工挖掘地基時發現蛇，廟方信仰傳說將此與玄天上帝的龜蛇部將相聯繫，視為廟地具有靈力的象徵。這段傳說也成為當地玄武信仰與建廟地景相結合的例子。",
+  "sources": [
+    {
+      "name": "桃園市政府文化局・玄天上帝信仰調查報告第32頁",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTM2Nzg2NS83ZmNjYjU5My0yNGEzLTQyN2QtOWQ2OS02MDhjYjkwZGViOTAucGRm#page=46"
+    },
+    {
+      "name": "同報告第54頁，龜蛇傳說",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTM2Nzg2NS83ZmNjYjU5My0yNGEzLTQyN2QtOWQ2OS02MDhjYjkwZGViOTAucGRm#page=68"
+    },
+    {
+      "name": "同報告圖4-59，廟宇概略位置",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTM2Nzg2NS83ZmNjYjU5My0yNGEzLTQyN2QtOWQ2OS02MDhjYjkwZGViOTAucGRm#page=70"
+    }
+  ]
+}
 ];
