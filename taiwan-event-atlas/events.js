@@ -13438,5 +13438,33 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/W398165190"
     }
   ]
+},
+{
+  "id": "guishan-beiling-divine-site",
+  "title": "青龍嶺北靈宮・玄帝神示選址",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "桃園市",
+  "place": "龜山區青龍嶺北靈宮",
+  "lat": 24.99896,
+  "lng": 121.3995,
+  "precision": "OpenStreetMap 廟區中心概略位置",
+  "summary": "相傳玄天上帝降駕指示靈龜岩為建廟之地。",
+  "body": "據桃園市政府文化局民俗調查，北靈宮原在土城設壇，由玄靈師尊主持濟世，因信眾日增，原有空間不敷使用。相傳眾人赴松柏嶺受天宮謁祖刈火後，玄天上帝降示興建大廟。信徒遂四處尋地，迎請神像前往龜山青龍嶺靈龜岩，於當地土地公廟察看地勢，當晚又獲神明降駕指示，確定建廟所在。後來眾人依此興建北靈宮，形成今日的靈山聖地。",
+  "sources": [
+    {
+      "name": "桃園市政府文化局・玄天上帝信仰調查報告，第30、56頁",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMjA0MDEvMTU4NzcwNi84OGRiNjc1My1kZjBmLTQ5ODctYTQwMC1hMzNkMjJhMDdhY2MucGRm#page=70"
+    },
+    {
+      "name": "台灣好廟網・靈山聖地北靈宮沿革",
+      "url": "https://temples.tw/t/d0bf2f3"
+    },
+    {
+      "name": "OpenStreetMap 廟區位置（Mapcarta）",
+      "url": "https://mapcarta.com/W398165190"
+    }
+  ]
 }
 ];
