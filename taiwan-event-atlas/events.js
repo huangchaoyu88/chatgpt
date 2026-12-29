@@ -13263,261 +13263,264 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "newtaipei-xinzhuang-haishan-tudigong",
-  "title": "新莊海山里福德宮・土地公漂流回娘家",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "新北市",
-  "place": "新莊區・海山里福德宮",
-  "lat": 25.032786,
-  "lng": 121.445299,
-  "precision": "國家文化記憶庫登錄廟址座標",
-  "summary": "相傳土地公神像漂至廣福宮附近，另建福德祠供奉，後形成返宮祭儀。",
-  "body": "據新莊市誌記錄的地方傳說，昔日海山頭居民奉祀土地公，一場水患卻將祠內神像沖走，漂至廣福宮一帶。附近居民拾得神像後，另立新莊福德祠供奉。海山里福德宮則繼續維繫原有的地方信仰，每逢農曆八月初八慶典，新莊福德祠的土地公也會回到海山里參與祭儀。這段神像漂流的往事並無直接史證，現存早期文物為咸豐三年的香爐。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・新莊海山里福德宮（新莊市誌及座標）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=222355&indexCode=Culture_Place"
-    },
-    {
-      "name": "新莊區公所・海山福德宮",
-      "url": "https://www.xinzhuang.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=1f265398e5b91053302a92955550d50c&id=8f263f32fe30c349"
-    }
-  ]
-},
-{
-  "id": "newtaipei-sanchong-wanshantong",
-  "title": "三重萬善同・廟仔公靈驗信仰",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "新北市",
-  "place": "三重區・萬善同",
-  "lat": 25.0625089,
-  "lng": 121.4774511,
-  "precision": "國家文化記憶庫萬善同照片登錄拍攝地點",
-  "summary": "二重居民合葬無主遺骨，建祠奉祀，後因民間相信孤魂靈驗而成為求願場所。",
-  "body": "據新北市政府文化局建檔的民俗資料，早年二重後埔散有無主遺骨，一九一三年地方居民集資收葬，建起俗稱廟仔公的祠堂。後來祠地屢遭水淹，居民重新整理遺骨，分裝七十二袋再行安葬。民間相信受祀孤魂十分靈驗，大家樂盛行時更有人前來求取明牌。這是地方信仰中的靈驗說法，並非得財的實證，祠堂後來由公所整建周邊環境。",
-  "sources": [
-    {
-      "name": "三重區公所・萬善同",
-      "url": "https://www.sanchong.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=4cc0926d557f6ceaf019e7f1f9bdb754&id=bbf2545829bcdcbb"
-    },
-    {
-      "name": "國家文化記憶庫・萬善同碑",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=195341&indexCode=Culture_Object"
-    },
-    {
-      "name": "國家文化記憶庫・萬善同（座標）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=196607&indexCode=Culture_Object"
-    }
-  ]
-},
-{
-  "id": "newtaipei-ruifang-baomintang",
-  "title": "金瓜石保民堂・神農大帝鸞示擴建",
-  "category": "religion",
-  "date": null,
-  "year": 1989,
-  "city": "新北市",
-  "place": "瑞芳區・保民堂",
-  "lat": 25.10623,
-  "lng": 121.853897,
-  "precision": "台灣宗教場所資料站登記廟址座標",
-  "summary": "家奉神農土偶相傳顯靈，信眾建廟，後依神諭擴建堂宇。",
-  "body": "據黃金博物館的地方導覽與《瑞芳鎮誌》所述，賴石貴早年在家奉祀神農大帝土偶，民間相信神明顯靈庇佑，信眾遂為其重塑神像，建立仙公廟。後因原有堂宇狹小，居民募款於一九六五年遷建保民堂。一九八九年，香客增加，廟方又據稱得到神農大帝指示，經管理委員會議決展開五年擴建計畫，陸續增設偏室、花園及其他設施。",
-  "sources": [
-    {
-      "name": "新北市立黃金博物館・漫遊瓜山",
-      "url": "https://www.gep.ntpc.gov.tw/xmdoc/cont?sid=0K266588108925882531&xsmsid=0K259558327114014178"
-    },
-    {
-      "name": "瑞芳鎮誌・宗教禮俗篇",
-      "url": "https://www.ruifang.ntpc.gov.tw/uploaddowndoc?file=govdata%2F202012301423440.pdf&filedisplay=%E5%AE%97%E6%95%99%E7%A6%AE%E4%BF%97%E7%AF%87.pdf&flag=doc#page=38"
-    },
-    {
-      "name": "台灣宗教場所資料站・保民堂",
-      "url": "https://religion.olc.tw/%E6%96%B0%E5%8C%97%E5%B8%82/9d57bdbe-03a5-43fe-b15d-99fbeb60c363/index.html"
-    }
-  ]
-},
-{
-  "id": "matsu-xiju-xiao-night-diviner",
-  "title": "西莒蕭隍爺・夜巡卜聲傳說",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "連江縣",
-  "place": "莒光鄉・田澳境蕭隍爺廟",
-  "lat": 25.971849,
-  "lng": 119.935024,
-  "precision": "連江縣政府文化處於國家文化記憶庫登錄廟址座標",
-  "summary": "相傳命理師蕭光死後護佑漁舟，村民夜聞卜具聲，遂立廟奉祀。",
-  "body": "據連江縣政府文化處建檔的民俗資料，清代福建命理師蕭光返鄉途中遇難，漂至西莒下田澳，居民將他安葬。相傳墓地形如螃蟹，是一處風水寶穴，蕭光死後仍庇佑出海漁民。地方長者還傳說，夜深時曾聽見算命先生敲擊卜具、巡行村落的聲音。居民因相信這些靈驗事蹟而建廟奉祀，稱他為蕭大哥，後來信仰逐漸發展為蕭隍爺崇拜。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・2005年蕭大哥升格蕭隍爺",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=566282&indexCode=Culture_Event"
-    },
-    {
-      "name": "連江縣政府文化處・莒光田澳境蕭隍爺廟（座標）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=156354&indexCode=Culture_Place"
-    }
-  ]
-},
-{
-  "id": "nangan-xiwei-tianmu-hidden-timber",
-  "title": "南竿西尾天母宮・神隱建廟竹木",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "連江縣",
-  "place": "南竿鄉四維村西尾境天母宮",
-  "lat": 26.17,
-  "lng": 119.92,
-  "precision": "馬祖記憶庫公開概略廟址，公里級",
-  "summary": "相傳軍方搜尋漂來的建廟竹木未果，離去後建材重現，村民視為天母顯靈。",
-  "body": "據南竿鄉公所記載，約民國五十年，四維村居民準備整地興建天母宮，恰有竹木自對岸漂來，可供建廟使用。軍方聞訊前往查扣，卻在村中遍尋不獲，搜尋兩三日仍無結果。相傳軍人離去後，原先找不到的建材竟再度出現，村民相信是天上皇母娘娘暗中藏起竹木，使建廟材料免遭沒收。這段神異故事成為地方信仰中天母顯靈的事蹟之一。",
-  "sources": [
-    {
-      "name": "連江縣南竿鄉公所・廟宇介紹",
-      "url": "https://www.nankan.gov.tw/chhtml/Detail/2421?mcid=32892"
-    },
-    {
-      "name": "馬祖記憶庫・南竿西尾境天母宮",
-      "url": "https://matsumemory.tw/articles/20417"
-    }
-  ]
-},
-{
-  "id": "dongyin-white-horse-cloud-rescue",
-  "title": "東引白馬尊王・白衣老翁駕雲救漁民",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "連江縣",
-  "place": "東引鄉・白馬尊王廟",
-  "lat": 26.366018,
-  "lng": 120.494802,
-  "precision": "連江縣政府文化處於國家文化記憶庫登錄廟址，非海上事件位置",
-  "summary": "相傳白衣長鬚老人駕雲救助漁民，夜間入夢表明尊王身分。",
-  "body": "據東引鄉公所引述白馬尊王廟重建碑誌，清初一個甲午年的春天，五名漁民出海捕魚，忽遇強風巨浪，眼看船隻就要翻覆。相傳危急之際，一位白衣長鬚老人乘雲而至，施展法術，使眾人平安歸來。當夜又有夢中神示，老人自稱尊王。地方居民將這段奇遇視為白馬尊王護佑漁民的事蹟，廟中碑文保存了這則海島信仰傳說。",
-  "sources": [
-    {
-      "name": "東引鄉公所・廟宇簡介（重建碑誌）",
-      "url": "https://www.dongyin.gov.tw/chhtml/Detail/2541?mcid=61589"
-    },
-    {
-      "name": "國家文化記憶庫・東引白馬尊王廟",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=156358&indexCode=Culture_Place"
-    }
-  ]
-},
-{
-  "id": "guishan-beiling-five-dragon-spring",
-  "title": "青龍嶺北靈宮・五龍聖水",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "桃園市",
-  "place": "龜山區青龍嶺北靈宮",
-  "lat": 24.99896,
-  "lng": 121.3995,
-  "precision": "OpenStreetMap 廟區中心概略位置",
-  "summary": "相傳正殿整地時五方湧泉，廟方視為玄天上帝選定吉穴的神示。",
-  "body": "據桃園市政府文化局民俗調查，龜山青龍嶺北靈宮興建正殿時，相傳施工人員在地基深處發現五方湧泉，泉水流經不同色澤的砂石與泥土。廟方相信這是玄天上帝選定福地的徵兆，並稱神明指示泉水將用於庇佑眾生，因此命名為五龍聖水。後來廟內設置金龍出水裝置，信眾依照參拜動線取水，使這段建廟傳說融入今日的宗教儀式。",
-  "sources": [
-    {
-      "name": "桃園市政府文化局・玄天上帝信仰調查報告，第60、108頁",
-      "url": "https://ws.tycg.gov.tw/Download.ashx?n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMjA0MDEvMTU4NzcwNi84OGRiNjc1My1kZjBmLTQ5ODctYTQwMC1hMzNkMjJhMDdhY2MucGRm#page=122"
-    },
-    {
-      "name": "OpenStreetMap 廟區位置（Mapcarta）",
-      "url": "https://mapcarta.com/W398165190"
-    }
-  ]
-},
-{
-  "id": "guishan-beiling-divine-site",
-  "title": "青龍嶺北靈宮・玄帝神示選址",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "桃園市",
-  "place": "龜山區青龍嶺北靈宮",
-  "lat": 24.99896,
-  "lng": 121.3995,
-  "precision": "OpenStreetMap 廟區中心概略位置",
-  "summary": "相傳玄天上帝降駕指示靈龜岩為建廟之地。",
-  "body": "據桃園市政府文化局民俗調查，北靈宮原在土城設壇，由玄靈師尊主持濟世，因信眾日增，原有空間不敷使用。相傳眾人赴松柏嶺受天宮謁祖刈火後，玄天上帝降示興建大廟。信徒遂四處尋地，迎請神像前往龜山青龍嶺靈龜岩，於當地土地公廟察看地勢，當晚又獲神明降駕指示，確定建廟所在。後來眾人依此興建北靈宮，形成今日的靈山聖地。",
-  "sources": [
-    {
-      "name": "桃園市政府文化局・玄天上帝信仰調查報告，第30、56頁",
-      "url": "https://ws.tycg.gov.tw/Download.ashx?n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMjA0MDEvMTU4NzcwNi84OGRiNjc1My1kZjBmLTQ5ODctYTQwMC1hMzNkMjJhMDdhY2MucGRm#page=70"
-    },
-    {
-      "name": "台灣好廟網・靈山聖地北靈宮沿革",
-      "url": "https://temples.tw/t/d0bf2f3"
-    },
-    {
-      "name": "OpenStreetMap 廟區位置（Mapcarta）",
-      "url": "https://mapcarta.com/W398165190"
-    }
-  ]
-},
-{
-  "id": "guishan-beiling-spirit-snake",
-  "title": "青龍嶺北靈宮・靈蛇將軍",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "桃園市",
-  "place": "龜山區青龍嶺北靈宮",
-  "lat": 24.99896,
-  "lng": 121.3995,
-  "precision": "OpenStreetMap 廟區中心概略位置",
-  "summary": "相傳建廟整地挖出蛇岩，廟方奉為守護廟地與招財的靈蛇將軍。",
-  "body": "據桃園市政府文化局民俗調查，相傳龜山青龍嶺北靈宮籌建廟宇時，信眾選定龜岩附近的土地，整地過程又挖出蛇岩。廟方將兩塊岩石與玄天上帝的龜蛇意象相連，奉蛇岩為靈蛇將軍，相信祂能守護廟地並招來財富。後來信眾以十二枚生雞蛋、熟豬腿肉及紙錢祈求財運，還願時則改用熟紅蛋，逐漸形成當地獨特的求財信仰。",
-  "sources": [
-    {
-      "name": "桃園市政府文化局・玄天上帝信仰調查報告，第110頁",
-      "url": "https://ws.tycg.gov.tw/Download.ashx?n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMjA0MDEvMTU4NzcwNi84OGRiNjc1My1kZjBmLTQ5ODctYTQwMC1hMzNkMjJhMDdhY2MucGRm#page=124"
-    },
-    {
-      "name": "OpenStreetMap 廟區位置（Mapcarta）",
-      "url": "https://mapcarta.com/W398165190"
-    }
-  ]
-}
-,
-{
-  "id": "guishan-beitian-incense-sign",
-  "title": "舊路坑北天宮・香爐神示建廟",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "桃園市",
-  "place": "龜山區舊路坑桃園北天宮",
-  "lat": 25.01945,
-  "lng": 121.362,
-  "precision": "寺廟資料庫座標，廟區概略位置",
-  "summary": "相傳天公爐發爐，信眾擲筊得知玄天上帝有意建廟。",
-  "body": "據桃園市政府文化局民俗調查，林石岸因親友引介，從臺中太平迎請玄天上帝神像到桃園供奉。相傳有一天信眾聚會時，天公爐突然發爐，眾人反覆擲筊仍不明白神意，直到詢問是否應興建廟宇，才得到肯定的筊象。廟方委員於是籌備建廟，尋得五處候選地點，再請神明擇定廟址，獲地方人士捐地及信眾協力，終於完成舊路坑北天宮的入火安座。",
-  "sources": [
-    {
-      "name": "桃園市政府文化局・玄天上帝信仰調查報告，第31頁",
-      "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTM2Nzg2NS83ZmNjYjU5My0yNGEzLTQyN2QtOWQ2OS02MDhjYjkwZGViOTAucGRm#page=45"
-    },
-    {
-      "name": "桃園市政府民政局・桃園北天宮",
-      "url": "https://cab.tycg.gov.tw/News_Content.aspx?n=18319&s=1315345"
-    },
-    {
-      "name": "寺廟探索・桃園北天宮座標",
-      "url": "https://temple-map.chuimouplus.com/temple/%E6%A1%83%E5%9C%92%E5%8C%97%E5%A4%A9%E5%AE%AE%E6%A1%83%E5%9C%92%E5%B8%82%E5%AF%BA%E5%BB%9F%E6%8E%A2%E7%B4%A2/"
-    }
-  ]
-}
+  {
+    "id": "newtaipei-xinzhuang-haishan-tudigong",
+    "title": "新莊海山里福德宮・土地公漂流回娘家",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新北市",
+    "place": "新莊區・海山里福德宮",
+    "lat": 25.032786,
+    "lng": 121.445299,
+    "precision": "國家文化記憶庫登錄廟址座標",
+    "summary": "相傳土地公神像漂至廣福宮附近，另建福德祠供奉，後形成返宮祭儀。",
+    "body": "據新莊市誌記錄的地方傳說，昔日海山頭居民奉祀土地公，一場水患卻將祠內神像沖走，漂至廣福宮一帶。附近居民拾得神像後，另立新莊福德祠供奉。海山里福德宮則繼續維繫原有的地方信仰，每逢農曆八月初八慶典，新莊福德祠的土地公也會回到海山里參與祭儀。這段神像漂流的往事並無直接史證，現存早期文物為咸豐三年的香爐。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・新莊海山里福德宮（新莊市誌及座標）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=222355&indexCode=Culture_Place"
+      },
+      {
+        "name": "新莊區公所・海山福德宮",
+        "url": "https://www.xinzhuang.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=1f265398e5b91053302a92955550d50c&id=8f263f32fe30c349"
+      }
+    ]
+  },
+  {
+    "id": "newtaipei-sanchong-wanshantong",
+    "title": "三重萬善同・廟仔公靈驗信仰",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新北市",
+    "place": "三重區・萬善同",
+    "lat": 25.0625089,
+    "lng": 121.4774511,
+    "precision": "國家文化記憶庫萬善同照片登錄拍攝地點",
+    "summary": "二重居民合葬無主遺骨，建祠奉祀，後因民間相信孤魂靈驗而成為求願場所。",
+    "body": "據新北市政府文化局建檔的民俗資料，早年二重後埔散有無主遺骨，一九一三年地方居民集資收葬，建起俗稱廟仔公的祠堂。後來祠地屢遭水淹，居民重新整理遺骨，分裝七十二袋再行安葬。民間相信受祀孤魂十分靈驗，大家樂盛行時更有人前來求取明牌。這是地方信仰中的靈驗說法，並非得財的實證，祠堂後來由公所整建周邊環境。",
+    "sources": [
+      {
+        "name": "三重區公所・萬善同",
+        "url": "https://www.sanchong.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=4cc0926d557f6ceaf019e7f1f9bdb754&id=bbf2545829bcdcbb"
+      },
+      {
+        "name": "國家文化記憶庫・萬善同碑",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=195341&indexCode=Culture_Object"
+      },
+      {
+        "name": "國家文化記憶庫・萬善同（座標）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=196607&indexCode=Culture_Object"
+      }
+    ]
+  },
+  {
+    "id": "newtaipei-ruifang-baomintang",
+    "title": "金瓜石保民堂・神農大帝鸞示擴建",
+    "category": "religion",
+    "date": null,
+    "year": 1989,
+    "city": "新北市",
+    "place": "瑞芳區・保民堂",
+    "lat": 25.10623,
+    "lng": 121.853897,
+    "precision": "台灣宗教場所資料站登記廟址座標",
+    "summary": "家奉神農土偶相傳顯靈，信眾建廟，後依神諭擴建堂宇。",
+    "body": "據黃金博物館的地方導覽與《瑞芳鎮誌》所述，賴石貴早年在家奉祀神農大帝土偶，民間相信神明顯靈庇佑，信眾遂為其重塑神像，建立仙公廟。後因原有堂宇狹小，居民募款於一九六五年遷建保民堂。一九八九年，香客增加，廟方又據稱得到神農大帝指示，經管理委員會議決展開五年擴建計畫，陸續增設偏室、花園及其他設施。",
+    "sources": [
+      {
+        "name": "新北市立黃金博物館・漫遊瓜山",
+        "url": "https://www.gep.ntpc.gov.tw/xmdoc/cont?sid=0K266588108925882531&xsmsid=0K259558327114014178"
+      },
+      {
+        "name": "瑞芳鎮誌・宗教禮俗篇",
+        "url": "https://www.ruifang.ntpc.gov.tw/uploaddowndoc?file=govdata%2F202012301423440.pdf&filedisplay=%E5%AE%97%E6%95%99%E7%A6%AE%E4%BF%97%E7%AF%87.pdf&flag=doc#page=38"
+      },
+      {
+        "name": "台灣宗教場所資料站・保民堂",
+        "url": "https://religion.olc.tw/%E6%96%B0%E5%8C%97%E5%B8%82/9d57bdbe-03a5-43fe-b15d-99fbeb60c363/index.html"
+      }
+    ]
+  },
+  {
+    "id": "matsu-xiju-xiao-night-diviner",
+    "title": "西莒蕭隍爺・夜巡卜聲傳說",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "連江縣",
+    "place": "莒光鄉・田澳境蕭隍爺廟",
+    "lat": 25.971849,
+    "lng": 119.935024,
+    "precision": "連江縣政府文化處於國家文化記憶庫登錄廟址座標",
+    "summary": "相傳命理師蕭光死後護佑漁舟，村民夜聞卜具聲，遂立廟奉祀。",
+    "body": "據連江縣政府文化處建檔的民俗資料，清代福建命理師蕭光返鄉途中遇難，漂至西莒下田澳，居民將他安葬。相傳墓地形如螃蟹，是一處風水寶穴，蕭光死後仍庇佑出海漁民。地方長者還傳說，夜深時曾聽見算命先生敲擊卜具、巡行村落的聲音。居民因相信這些靈驗事蹟而建廟奉祀，稱他為蕭大哥，後來信仰逐漸發展為蕭隍爺崇拜。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・2005年蕭大哥升格蕭隍爺",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=566282&indexCode=Culture_Event"
+      },
+      {
+        "name": "連江縣政府文化處・莒光田澳境蕭隍爺廟（座標）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=156354&indexCode=Culture_Place"
+      }
+    ]
+  },
+  {
+    "id": "nangan-xiwei-tianmu-hidden-timber",
+    "title": "南竿西尾天母宮・神隱建廟竹木",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "連江縣",
+    "place": "南竿鄉四維村西尾境天母宮",
+    "lat": 26.17,
+    "lng": 119.92,
+    "precision": "馬祖記憶庫公開概略廟址，公里級",
+    "summary": "相傳軍方搜尋漂來的建廟竹木未果，離去後建材重現，村民視為天母顯靈。",
+    "body": "據南竿鄉公所記載，約民國五十年，四維村居民準備整地興建天母宮，恰有竹木自對岸漂來，可供建廟使用。軍方聞訊前往查扣，卻在村中遍尋不獲，搜尋兩三日仍無結果。相傳軍人離去後，原先找不到的建材竟再度出現，村民相信是天上皇母娘娘暗中藏起竹木，使建廟材料免遭沒收。這段神異故事成為地方信仰中天母顯靈的事蹟之一。",
+    "sources": [
+      {
+        "name": "連江縣南竿鄉公所・廟宇介紹",
+        "url": "https://www.nankan.gov.tw/chhtml/Detail/2421?mcid=32892"
+      },
+      {
+        "name": "馬祖記憶庫・南竿西尾境天母宮",
+        "url": "https://matsumemory.tw/articles/20417"
+      }
+    ]
+  },
+  {
+    "id": "dongyin-white-horse-cloud-rescue",
+    "title": "東引白馬尊王・白衣老翁駕雲救漁民",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "連江縣",
+    "place": "東引鄉・白馬尊王廟",
+    "lat": 26.366018,
+    "lng": 120.494802,
+    "precision": "連江縣政府文化處於國家文化記憶庫登錄廟址，非海上事件位置",
+    "summary": "相傳白衣長鬚老人駕雲救助漁民，夜間入夢表明尊王身分。",
+    "body": "據東引鄉公所引述白馬尊王廟重建碑誌，清初一個甲午年的春天，五名漁民出海捕魚，忽遇強風巨浪，眼看船隻就要翻覆。相傳危急之際，一位白衣長鬚老人乘雲而至，施展法術，使眾人平安歸來。當夜又有夢中神示，老人自稱尊王。地方居民將這段奇遇視為白馬尊王護佑漁民的事蹟，廟中碑文保存了這則海島信仰傳說。",
+    "sources": [
+      {
+        "name": "東引鄉公所・廟宇簡介（重建碑誌）",
+        "url": "https://www.dongyin.gov.tw/chhtml/Detail/2541?mcid=61589"
+      },
+      {
+        "name": "國家文化記憶庫・東引白馬尊王廟",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=156358&indexCode=Culture_Place"
+      }
+    ]
+  },
+  {
+    "id": "guishan-beiling-five-dragon-spring",
+    "title": "青龍嶺北靈宮・五龍聖水",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "桃園市",
+    "place": "龜山區青龍嶺北靈宮",
+    "lat": 24.99896,
+    "lng": 121.3995,
+    "precision": "OpenStreetMap 廟區中心概略位置",
+    "summary": "相傳正殿整地時五方湧泉，廟方視為玄天上帝選定吉穴的神示。",
+    "body": "據桃園市政府文化局民俗調查，龜山青龍嶺北靈宮興建正殿時，相傳施工人員在地基深處發現五方湧泉，泉水流經不同色澤的砂石與泥土。廟方相信這是玄天上帝選定福地的徵兆，並稱神明指示泉水將用於庇佑眾生，因此命名為五龍聖水。後來廟內設置金龍出水裝置，信眾依照參拜動線取水，使這段建廟傳說融入今日的宗教儀式。",
+    "sources": [
+      {
+        "name": "桃園市政府文化局・玄天上帝信仰調查報告，第60、108頁",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMjA0MDEvMTU4NzcwNi84OGRiNjc1My1kZjBmLTQ5ODctYTQwMC1hMzNkMjJhMDdhY2MucGRm#page=122"
+      },
+      {
+        "name": "OpenStreetMap 廟區位置（Mapcarta）",
+        "url": "https://mapcarta.com/W398165190"
+      }
+    ]
+  },
+  {
+    "id": "guishan-beiling-divine-site",
+    "title": "青龍嶺北靈宮・玄帝神示選址",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "桃園市",
+    "place": "龜山區青龍嶺北靈宮",
+    "lat": 24.99896,
+    "lng": 121.3995,
+    "precision": "OpenStreetMap 廟區中心概略位置",
+    "summary": "相傳玄天上帝降駕指示靈龜岩為建廟之地。",
+    "body": "據桃園市政府文化局民俗調查，北靈宮原在土城設壇，由玄靈師尊主持濟世，因信眾日增，原有空間不敷使用。相傳眾人赴松柏嶺受天宮謁祖刈火後，玄天上帝降示興建大廟。信徒遂四處尋地，迎請神像前往龜山青龍嶺靈龜岩，於當地土地公廟察看地勢，當晚又獲神明降駕指示，確定建廟所在。後來眾人依此興建北靈宮，形成今日的靈山聖地。",
+    "sources": [
+      {
+        "name": "桃園市政府文化局・玄天上帝信仰調查報告，第30、56頁",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMjA0MDEvMTU4NzcwNi84OGRiNjc1My1kZjBmLTQ5ODctYTQwMC1hMzNkMjJhMDdhY2MucGRm#page=70"
+      },
+      {
+        "name": "台灣好廟網・靈山聖地北靈宮沿革",
+        "url": "https://temples.tw/t/d0bf2f3"
+      },
+      {
+        "name": "OpenStreetMap 廟區位置（Mapcarta）",
+        "url": "https://mapcarta.com/W398165190"
+      }
+    ]
+  },
+  {
+    "id": "guishan-beiling-spirit-snake",
+    "title": "青龍嶺北靈宮・靈蛇將軍",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "桃園市",
+    "place": "龜山區青龍嶺北靈宮",
+    "lat": 24.99896,
+    "lng": 121.3995,
+    "precision": "OpenStreetMap 廟區中心概略位置",
+    "summary": "相傳建廟整地挖出蛇岩，廟方奉為守護廟地與招財的靈蛇將軍。",
+    "body": "據桃園市政府文化局民俗調查，相傳龜山青龍嶺北靈宮籌建廟宇時，信眾選定龜岩附近的土地，整地過程又挖出蛇岩。廟方將兩塊岩石與玄天上帝的龜蛇意象相連，奉蛇岩為靈蛇將軍，相信祂能守護廟地並招來財富。後來信眾以十二枚生雞蛋、熟豬腿肉及紙錢祈求財運，還願時則改用熟紅蛋，逐漸形成當地獨特的求財信仰。",
+    "sources": [
+      {
+        "name": "桃園市政府文化局・玄天上帝信仰調查報告，第110頁",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMjA0MDEvMTU4NzcwNi84OGRiNjc1My1kZjBmLTQ5ODctYTQwMC1hMzNkMjJhMDdhY2MucGRm#page=124"
+      },
+      {
+        "name": "OpenStreetMap 廟區位置（Mapcarta）",
+        "url": "https://mapcarta.com/W398165190"
+      }
+    ]
+  },
+  {
+    "id": "guishan-beitian-incense-sign",
+    "title": "舊路坑北天宮・香爐神示建廟",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "桃園市",
+    "place": "龜山區舊路坑桃園北天宮",
+    "lat": 25.01945,
+    "lng": 121.362,
+    "precision": "寺廟資料庫座標，廟區概略位置",
+    "summary": "相傳天公爐發爐，信眾擲筊得知玄天上帝有意建廟。",
+    "body": "據桃園市政府文化局民俗調查，林石岸經親友引介迎請玄天上帝；廟方沿革另稱他曾獲神明託夢，於一九七八年從臺中太平迎神北上。相傳信眾聚會時天公爐突然發爐，眾人擲筊詢問，得知神明有意建廟。委員尋得五處候選地點，再請神明選址，獲地方人士捐地與信眾捐款，歷經多年籌建，終於在一九九八年入火安座。",
+    "sources": [
+      {
+        "name": "桃園市政府文化局・玄天上帝信仰調查報告，第31頁",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTM2Nzg2NS83ZmNjYjU5My0yNGEzLTQyN2QtOWQ2OS02MDhjYjkwZGViOTAucGRm#page=45"
+      },
+      {
+        "name": "桃園市政府民政局・桃園北天宮",
+        "url": "https://cab.tycg.gov.tw/News_Content.aspx?n=18319&s=1315345"
+      },
+      {
+        "name": "寺廟探索・桃園北天宮座標",
+        "url": "https://temple-map.chuimouplus.com/temple/%E6%A1%83%E5%9C%92%E5%8C%97%E5%A4%A9%E5%AE%AE%E6%A1%83%E5%9C%92%E5%B8%82%E5%AF%BA%E5%BB%9F%E6%8E%A2%E7%B4%A2/"
+      },
+      {
+        "name": "台灣好廟網・桃園北天宮沿革（託夢及安座年份）",
+        "url": "https://temples.tw/t/a913bfc"
+      }
+    ]
+  }
 ];
