@@ -5439,11 +5439,15 @@ window.ATLAS_EVENTS = [
     "lng": 121.2949851876274,
     "precision": "國家文化記憶庫公開廟址座標，非託夢地點",
     "summary": "馬祖移民曹亦蓮據傳夢見媽祖，迎請分靈後與鄉親募款建廟。",
-    "body": "一九七〇年代，馬祖南竿馬港居民陸續移居臺灣。相傳一九七五年，信徒曹亦蓮夢中得到媽祖指示，便從故鄉天后宮迎請分靈，在臺灣家中奉祀。後來信眾又據神示發起募款，集合旅臺鄉親的力量，在八德大湳公園旁築起小廟，翌年成立閩臺宮。廟宇後經整修，保留馬祖特色的封火山牆，延續移民的信仰與故鄉連結。此為地方建廟傳說。",
+    "body": "據連江縣政府文化處記錄，一九七五年，移居臺灣的馬港天后宮信徒曹亦蓮，相傳夢見媽祖顯靈，遂迎請故鄉媽祖分靈來臺，先在家中奉祀。後來據說神明指示建廟，信徒便與馬祖鄉親共同募資，於翌年在桃園八德大湳公園旁建起磚造小廟，成為閩臺宮。二〇一八年廟宇整修完成，至今仍延續馬祖移民的媽祖信仰與元宵擺暝習俗。",
     "sources": [
       {
         "name": "連江縣政府文化處・國家文化記憶庫：桃園八德閩臺宮",
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=570102&indexCode=Culture_Place"
+      },
+      {
+        "name": "桃園市政府・馬祖信仰中心整修工程揭牌典禮（整修沿革補充）",
+        "url": "https://opc.tycg.gov.tw/News_Content.aspx?n=9330&s=989585"
       }
     ]
   },
@@ -11955,200 +11959,198 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "pingtung-gaoshanyan-elderly-couple",
-  "title": "高山巖福德宮・老夫婦引路",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "屏東縣",
-  "place": "恆春鎮・高山巖福德宮",
-  "lat": 21.96367,
-  "lng": 120.71961,
-  "precision": "Mapcarta轉載OpenStreetMap公開廟址座標，非傳說事件確址",
-  "summary": "拓墾者屢見老夫婦上山，尋得岩洞並奉祀土地公。",
-  "body": "據恆春高山巖福德宮沿革記載，相傳明末拓墾者陳文成每逢傍晚離開田園，屢見一對持杖老人走向高山。當時山上並無人家，他心生疑惑，便上山探查，發現三處岩洞，洞外景色宛如仙境。他認為先前遇見的老夫婦是土地公顯靈，遂選擇中央較大的洞穴安奉福德正神，讓附近居民參拜。廟方將這段奇遇視為高山巖信仰的起源。",
-  "sources": [
-    {
-      "name": "高山巖福德宮・歷史沿革",
-      "url": "https://www.kosanen.org.tw/?act=menuinfo&ml_id=20240701001"
-    },
-    {
-      "name": "Mapcarta・高山巖福德宮",
-      "url": "https://mapcarta.com/25547196"
-    }
-  ]
-}
-,
-{
-  "id": "pingtung-gaoshanyan-cattle-guidance",
-  "title": "高山巖福德宮・牧民祈神尋牛",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "屏東縣",
-  "place": "恆春鎮・高山巖福德宮",
-  "lat": 21.96367,
-  "lng": 120.71961,
-  "precision": "Mapcarta轉載OpenStreetMap公開廟址座標，非傳說事件確址",
-  "summary": "牧民在茂密山林遺失牛隻，相傳循土地公指示尋回。",
-  "body": "據高山巖福德宮沿革記載，相傳恆春樹林莊開墾初期，附近山林草木茂密，居民常將牛隻放到山間吃草。每到傍晚準備返家，牧民卻往往找不到藏在林中的牛。情急之下，他們便登上高山巖，來到供奉土地公的岩洞小祠，有人以樹枝代替香，有人合掌祈求神明指示尋牛方向。據說牧民循著指示總能找回牛隻，這段故事反映當地早期農牧生活與土地公信仰的關係。",
-  "sources": [
-    {
-      "name": "高山巖福德宮・歷史沿革",
-      "url": "https://www.kosanen.org.tw/?act=menuinfo&ml_id=20240701001"
-    },
-    {
-      "name": "Mapcarta・高山巖福德宮",
-      "url": "https://mapcarta.com/25547196"
-    }
-  ]
-},
-{
-  "id": "pingtung-gaoshanyan-you-vow",
-  "title": "高山巖福德宮・尤炳文求嗣還願",
-  "category": "religion",
-  "date": null,
-  "year": 1891,
-  "city": "屏東縣",
-  "place": "恆春鎮・高山巖福德宮",
-  "lat": 21.96367,
-  "lng": 120.71961,
-  "precision": "Mapcarta轉載OpenStreetMap公開廟址座標，非傳說事件確址",
-  "summary": "尤炳文向土地公求子，相傳如願後募資重修廟祠。",
-  "body": "據高山巖福德宮沿革記載，清光緒十七年，恆春地方人士尤炳文因成婚多年仍未得子，便前往高山巖向土地公祈求子嗣。他在神前許願，若能如願，便號召信眾共同出資整修廟祠。相傳後來尤炳文果然得子，於是履行先前的承諾，推動廟宇重修。地方民俗資料亦記錄尤氏在光緒年間重修此廟，至於求子靈驗的經過，則屬廟方流傳的信仰故事。",
-  "sources": [
-    {
-      "name": "高山巖福德宮・歷史沿革",
-      "url": "https://www.kosanen.org.tw/?act=menuinfo&ml_id=20240701001"
-    },
-    {
-      "name": "Mapcarta・高山巖福德宮",
-      "url": "https://mapcarta.com/25547196"
-    },
-    {
-      "name": "臺灣宗教與民俗文化平臺・高山巖福德宮",
-      "url": "https://trfc.tw/temple/TWN004535"
-    }
-  ]
-},
-{
-  "id": "kinmen-mumahou-lin-spirit-marriage",
-  "title": "豐蓮山牧馬侯祠・林女結縭恩主公",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "金門縣",
-  "place": "金城鎮・豐蓮山牧馬侯祠",
-  "lat": 24.42061,
-  "lng": 118.32238,
-  "precision": "沿用既有文化部文化資產局公布古蹟座標，非傳說事件確址",
-  "summary": "林姓女子傾慕牧馬侯，相傳死後與神明並祀。",
-  "body": "據金門縣政府介紹，相傳昔日有一名林姓女子，家中以採桑養蠶為業。她前往奉祀牧馬侯陳淵的廟宇參拜，向神明表達傾慕之情，離開廟宇後不久便去世。鄉人遂為她塑造神像，與陳淵一同奉祀，尊稱她為恩主娘。地方傳說又稱元順帝曾敕封林氏為助靈夫人，與恩主公的封號相配。這段人神結縭的故事流傳於金門，屬地方宗教信仰傳說。",
-  "sources": [
-    {
-      "name": "金門縣政府・牧馬侯信仰介紹",
-      "url": "https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=3DAB165AFE494D0E&sms=BF7D6D478B935644"
-    }
-  ]
-},
-{
-  "id": "keelung-detian-divine-banquet",
-  "title": "基隆德天宮・帝爺公宴請仙友",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "基隆市",
-  "place": "安樂區・德天宮",
-  "lat": 25.128563,
-  "lng": 121.730232,
-  "precision": "宗教場所資料站公開廟址座標",
-  "summary": "春秋祭典中，相傳帝爺公邀仙家赴宴，信眾為無形賓客奉茶布菜。",
-  "body": "據基隆市政府刊物記載，德天宮每逢春秋祭典，相傳主神玄天上帝會邀請仙家好友赴宴。廟方為迎接這些肉眼看不見的賓客，在主殿擺設長桌，備妥雞鴨魚肉等菜餚。席間雖不見客人入座，信眾仍依照宴客禮節，由護法逐一布菜，主委與信眾也為席上的仙家奉茶斟酒。這場宴席以有形的供品款待無形的神明，成為地方宗教信仰中獨特的祭典傳說。",
-  "sources": [
-    {
-      "name": "基隆市政府《魅力基隆》雞籠廟宇傳統",
-      "url": "https://www.klcg.gov.tw/wSite/public/Attachment/01709/f1748227249908.pdf#page=6"
-    },
-    {
-      "name": "台灣宗教場所資料站・德天宮",
-      "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/9b58e4ec-fc26-4717-86b0-c4f753f4af2b/index.html"
-    }
-  ]
-}
-,
-{
-  "id": "kinmen-lieyu-liwang-salt-house",
-  "title": "烈嶼上林厲王爺・鹽長獻館建廟",
-  "category": "religion",
-  "date": null,
-  "year": 1936,
-  "city": "金門縣",
-  "place": "烈嶼鄉・上林厲王爺廟",
-  "lat": 24.425934,
-  "lng": 118.259148,
-  "precision": "台灣宗教場所資料站公開廟址座標，非傳說事件確址",
-  "summary": "相傳鹽長感念厲王爺庇佑，捐出鹽館興建廟宇。",
-  "body": "據《金門日報》記載，烈嶼上林耆老相傳，昔日海邊盛產鹽，官府派鹽長管理運鹽事務。民國二十五年，地方疫病流行，鹽長與稅吏也染病，鄉老遂向厲王爺祈求庇佑。傳說眾人飲用向神明求得的爐丹後，病況逐漸好轉。鹽長感念神恩，便捐出原本居住的鹽館，供鄉民興建厲王爺宮。這則建廟傳說反映當地居民對神明護佑的信仰。",
-  "sources": [
-    {
-      "name": "金門日報・地方厲王爺信仰記述",
-      "url": "https://www.kmdn.gov.tw/1117/1271/1274/33801/h"
-    },
-    {
-      "name": "台灣宗教場所資料站・列嶼鄉上林厲王爺廟",
-      "url": "https://religion.olc.tw/%E9%87%91%E9%96%80%E7%B8%A3/3333d51d-6f58-4efe-9805-297c5b61b023/index.html"
-    }
-  ]
-},
-{
-  "id": "kinmen-lieyu-liwang-kite",
-  "title": "烈嶼厲王爺・繫風箏寄望",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "金門縣",
-  "place": "烈嶼鄉・上林厲王爺廟",
-  "lat": 24.425934,
-  "lng": 118.259148,
-  "precision": "台灣宗教場所資料站公開廟址座標，非傳說事件確址",
-  "summary": "相傳張巡曾以風箏求援，後人設旗杆夾寄託希望。",
-  "body": "據《金門日報》記述，金門民間相傳，唐代張巡與許遠困守睢陽時，曾利用風箏向城外傳遞求援的訊息，卻始終等不到援軍。後人奉祀張巡為厲王爺，因這段往事而流傳神明喜愛觀看風箏的說法。地方居民興建廟宇時，特意留下可供繫綁風箏的旗杆夾，象徵不讓求援的希望再度落空。這項傳說將昔日守城的遭遇與金門廟宇信仰相連。",
-  "sources": [
-    {
-      "name": "金門日報・地方厲王爺信仰記述",
-      "url": "https://www.kmdn.gov.tw/1117/1271/1274/33801/h"
-    },
-    {
-      "name": "台灣宗教場所資料站・列嶼鄉上林厲王爺廟",
-      "url": "https://religion.olc.tw/%E9%87%91%E9%96%80%E7%B8%A3/3333d51d-6f58-4efe-9805-297c5b61b023/index.html"
-    }
-  ]
-},
-{
-  "id": "kinmen-old-city-liwang-bundle-stone",
-  "title": "金門城厲王爺・包袱化石",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "金門縣",
-  "place": "金城鎮・金門城南門外大橫坪",
-  "lat": 24.4,
-  "lng": 118.3,
-  "precision": "沿用既有金門城聚落概略定位，非包袱石確址",
-  "summary": "相傳厲王爺採買建廟材料歸來，遺落的包袱化為圓石。",
-  "body": "據金門日報及金門縣文化局的地方記述，相傳厲王爺為了在金門城興建廟宇，曾化身前往大陸採買木材、磚瓦與石料，並親自選定建廟地點。祂採買歸來，途中在石坪歇息，起身離去時卻忘了帶走隨身包袱。傳說遺留的包袱後來化為一塊圓石，地方遂稱它為包袱石。文化資產調查亦記錄金門城南門外石坪上的這項傳說，將地景與王爺信仰相連。",
-  "sources": [
-    {
-      "name": "金門日報・金門城地方傳說",
-      "url": "https://www.kmdn.gov.tw/1117/1271/1272/139873/h"
-    },
-    {
-      "name": "金門縣文化局・金門城舊址區域文化資產價值評估計畫",
-      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202004/af6454a2-1596-4584-aad7-6b4a3b89abf5.pdf#page=60"
-    }
-  ]
-},
+  {
+    "id": "pingtung-gaoshanyan-elderly-couple",
+    "title": "高山巖福德宮・老夫婦引路",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "屏東縣",
+    "place": "恆春鎮・高山巖福德宮",
+    "lat": 21.96367,
+    "lng": 120.71961,
+    "precision": "Mapcarta轉載OpenStreetMap公開廟址座標，非傳說事件確址",
+    "summary": "拓墾者屢見老夫婦上山，尋得岩洞並奉祀土地公。",
+    "body": "據恆春高山巖福德宮沿革記載，相傳明末拓墾者陳文成每逢傍晚離開田園，屢見一對持杖老人走向高山。當時山上並無人家，他心生疑惑，便上山探查，發現三處岩洞，洞外景色宛如仙境。他認為先前遇見的老夫婦是土地公顯靈，遂選擇中央較大的洞穴安奉福德正神，讓附近居民參拜。廟方將這段奇遇視為高山巖信仰的起源。",
+    "sources": [
+      {
+        "name": "高山巖福德宮・歷史沿革",
+        "url": "https://www.kosanen.org.tw/?act=menuinfo&ml_id=20240701001"
+      },
+      {
+        "name": "Mapcarta・高山巖福德宮",
+        "url": "https://mapcarta.com/25547196"
+      }
+    ]
+  },
+  {
+    "id": "pingtung-gaoshanyan-cattle-guidance",
+    "title": "高山巖福德宮・牧民祈神尋牛",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "屏東縣",
+    "place": "恆春鎮・高山巖福德宮",
+    "lat": 21.96367,
+    "lng": 120.71961,
+    "precision": "Mapcarta轉載OpenStreetMap公開廟址座標，非傳說事件確址",
+    "summary": "牧民在茂密山林遺失牛隻，相傳循土地公指示尋回。",
+    "body": "據高山巖福德宮沿革記載，相傳恆春樹林莊開墾初期，附近山林草木茂密，居民常將牛隻放到山間吃草。每到傍晚準備返家，牧民卻往往找不到藏在林中的牛。情急之下，他們便登上高山巖，來到供奉土地公的岩洞小祠，有人以樹枝代替香，有人合掌祈求神明指示尋牛方向。據說牧民循著指示總能找回牛隻，這段故事反映當地早期農牧生活與土地公信仰的關係。",
+    "sources": [
+      {
+        "name": "高山巖福德宮・歷史沿革",
+        "url": "https://www.kosanen.org.tw/?act=menuinfo&ml_id=20240701001"
+      },
+      {
+        "name": "Mapcarta・高山巖福德宮",
+        "url": "https://mapcarta.com/25547196"
+      }
+    ]
+  },
+  {
+    "id": "pingtung-gaoshanyan-you-vow",
+    "title": "高山巖福德宮・尤炳文求嗣還願",
+    "category": "religion",
+    "date": null,
+    "year": 1891,
+    "city": "屏東縣",
+    "place": "恆春鎮・高山巖福德宮",
+    "lat": 21.96367,
+    "lng": 120.71961,
+    "precision": "Mapcarta轉載OpenStreetMap公開廟址座標，非傳說事件確址",
+    "summary": "尤炳文向土地公求子，相傳如願後募資重修廟祠。",
+    "body": "據高山巖福德宮沿革記載，清光緒十七年，恆春地方人士尤炳文因成婚多年仍未得子，便前往高山巖向土地公祈求子嗣。他在神前許願，若能如願，便號召信眾共同出資整修廟祠。相傳後來尤炳文果然得子，於是履行先前的承諾，推動廟宇重修。地方民俗資料亦記錄尤氏在光緒年間重修此廟，至於求子靈驗的經過，則屬廟方流傳的信仰故事。",
+    "sources": [
+      {
+        "name": "高山巖福德宮・歷史沿革",
+        "url": "https://www.kosanen.org.tw/?act=menuinfo&ml_id=20240701001"
+      },
+      {
+        "name": "Mapcarta・高山巖福德宮",
+        "url": "https://mapcarta.com/25547196"
+      },
+      {
+        "name": "臺灣宗教與民俗文化平臺・高山巖福德宮",
+        "url": "https://trfc.tw/temple/TWN004535"
+      }
+    ]
+  },
+  {
+    "id": "kinmen-mumahou-lin-spirit-marriage",
+    "title": "豐蓮山牧馬侯祠・林女結縭恩主公",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "金門縣",
+    "place": "金城鎮・豐蓮山牧馬侯祠",
+    "lat": 24.42061,
+    "lng": 118.32238,
+    "precision": "沿用既有文化部文化資產局公布古蹟座標，非傳說事件確址",
+    "summary": "林姓女子傾慕牧馬侯，相傳死後與神明並祀。",
+    "body": "據金門縣政府介紹，相傳昔日有一名林姓女子，家中以採桑養蠶為業。她前往奉祀牧馬侯陳淵的廟宇參拜，向神明表達傾慕之情，離開廟宇後不久便去世。鄉人遂為她塑造神像，與陳淵一同奉祀，尊稱她為恩主娘。地方傳說又稱元順帝曾敕封林氏為助靈夫人，與恩主公的封號相配。這段人神結縭的故事流傳於金門，屬地方宗教信仰傳說。",
+    "sources": [
+      {
+        "name": "金門縣政府・牧馬侯信仰介紹",
+        "url": "https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=3DAB165AFE494D0E&sms=BF7D6D478B935644"
+      }
+    ]
+  },
+  {
+    "id": "keelung-detian-divine-banquet",
+    "title": "基隆德天宮・帝爺公宴請仙友",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "安樂區・德天宮",
+    "lat": 25.128563,
+    "lng": 121.730232,
+    "precision": "宗教場所資料站公開廟址座標",
+    "summary": "春秋祭典中，相傳帝爺公邀仙家赴宴，信眾為無形賓客奉茶布菜。",
+    "body": "據基隆市政府刊物記載，德天宮每逢春秋祭典，相傳主神玄天上帝會邀請仙家好友赴宴。廟方為迎接這些肉眼看不見的賓客，在主殿擺設長桌，備妥雞鴨魚肉等菜餚。席間雖不見客人入座，信眾仍依照宴客禮節，由護法逐一布菜，主委與信眾也為席上的仙家奉茶斟酒。這場宴席以有形的供品款待無形的神明，成為地方宗教信仰中獨特的祭典傳說。",
+    "sources": [
+      {
+        "name": "基隆市政府《魅力基隆》雞籠廟宇傳統",
+        "url": "https://www.klcg.gov.tw/wSite/public/Attachment/01709/f1748227249908.pdf#page=6"
+      },
+      {
+        "name": "台灣宗教場所資料站・德天宮",
+        "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/9b58e4ec-fc26-4717-86b0-c4f753f4af2b/index.html"
+      }
+    ]
+  },
+  {
+    "id": "kinmen-lieyu-liwang-salt-house",
+    "title": "烈嶼上林厲王爺・鹽長獻館建廟",
+    "category": "religion",
+    "date": null,
+    "year": 1936,
+    "city": "金門縣",
+    "place": "烈嶼鄉・上林厲王爺廟",
+    "lat": 24.425934,
+    "lng": 118.259148,
+    "precision": "台灣宗教場所資料站公開廟址座標，非傳說事件確址",
+    "summary": "相傳鹽長感念厲王爺庇佑，捐出鹽館興建廟宇。",
+    "body": "據《金門日報》記載，烈嶼上林耆老相傳，昔日海邊盛產鹽，官府派鹽長管理運鹽事務。民國二十五年，地方疫病流行，鹽長與稅吏也染病，鄉老遂向厲王爺祈求庇佑。傳說眾人飲用向神明求得的爐丹後，病況逐漸好轉。鹽長感念神恩，便捐出原本居住的鹽館，供鄉民興建厲王爺宮。這則建廟傳說反映當地居民對神明護佑的信仰。",
+    "sources": [
+      {
+        "name": "金門日報・地方厲王爺信仰記述",
+        "url": "https://www.kmdn.gov.tw/1117/1271/1274/33801/h"
+      },
+      {
+        "name": "台灣宗教場所資料站・列嶼鄉上林厲王爺廟",
+        "url": "https://religion.olc.tw/%E9%87%91%E9%96%80%E7%B8%A3/3333d51d-6f58-4efe-9805-297c5b61b023/index.html"
+      }
+    ]
+  },
+  {
+    "id": "kinmen-lieyu-liwang-kite",
+    "title": "烈嶼厲王爺・繫風箏寄望",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "金門縣",
+    "place": "烈嶼鄉・上林厲王爺廟",
+    "lat": 24.425934,
+    "lng": 118.259148,
+    "precision": "台灣宗教場所資料站公開廟址座標，非傳說事件確址",
+    "summary": "相傳張巡曾以風箏求援，後人設旗杆夾寄託希望。",
+    "body": "據《金門日報》記述，金門民間相傳，唐代張巡與許遠困守睢陽時，曾利用風箏向城外傳遞求援的訊息，卻始終等不到援軍。後人奉祀張巡為厲王爺，因這段往事而流傳神明喜愛觀看風箏的說法。地方居民興建廟宇時，特意留下可供繫綁風箏的旗杆夾，象徵不讓求援的希望再度落空。這項傳說將昔日守城的遭遇與金門廟宇信仰相連。",
+    "sources": [
+      {
+        "name": "金門日報・地方厲王爺信仰記述",
+        "url": "https://www.kmdn.gov.tw/1117/1271/1274/33801/h"
+      },
+      {
+        "name": "台灣宗教場所資料站・列嶼鄉上林厲王爺廟",
+        "url": "https://religion.olc.tw/%E9%87%91%E9%96%80%E7%B8%A3/3333d51d-6f58-4efe-9805-297c5b61b023/index.html"
+      }
+    ]
+  },
+  {
+    "id": "kinmen-old-city-liwang-bundle-stone",
+    "title": "金門城厲王爺・包袱化石",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "金門縣",
+    "place": "金城鎮・金門城南門外大橫坪",
+    "lat": 24.4,
+    "lng": 118.3,
+    "precision": "沿用既有金門城聚落概略定位，非包袱石確址",
+    "summary": "相傳厲王爺採買建廟材料歸來，遺落的包袱化為圓石。",
+    "body": "據金門日報及金門縣文化局的地方記述，相傳厲王爺為了在金門城興建廟宇，曾化身前往大陸採買木材、磚瓦與石料，並親自選定建廟地點。祂採買歸來，途中在石坪歇息，起身離去時卻忘了帶走隨身包袱。傳說遺留的包袱後來化為一塊圓石，地方遂稱它為包袱石。文化資產調查亦記錄金門城南門外石坪上的這項傳說，將地景與王爺信仰相連。",
+    "sources": [
+      {
+        "name": "金門日報・金門城地方傳說",
+        "url": "https://www.kmdn.gov.tw/1117/1271/1272/139873/h"
+      },
+      {
+        "name": "金門縣文化局・金門城舊址區域文化資產價值評估計畫",
+        "url": "https://cabkc.kinmen.gov.tw/uploads/files/202004/af6454a2-1596-4584-aad7-6b4a3b89abf5.pdf#page=60"
+      }
+    ]
+  },
   {
     "id": "chiayi-dongshi-blackskin-lady",
     "title": "東石豬娘娘・黑皮夫人",
@@ -12172,72 +12174,71 @@ window.ATLAS_EVENTS = [
         "url": "https://yokaiwalk.blogspot.com/2023/06/blog-post_983.html"
       }
     ]
-  }
-,
-{
-  "id": "yilan-dafu-nuwa-seaside-statue",
-  "title": "大福補天宮・村童拾女媧神像",
-  "category": "religion",
-  "date": null,
-  "year": 1828,
-  "city": "宜蘭縣",
-  "place": "壯圍鄉・大福補天宮",
-  "lat": 24.802779,
-  "lng": 121.816327,
-  "precision": "國家文化記憶庫公開廟址座標，非拾獲地點",
-  "summary": "相傳村童在海邊拾得女媧神像，村民奉祀並集資建廟。",
-  "body": "據宜蘭縣政府文化局記錄，相傳清道光八年，大福村一名孩童在海邊拾得女媧娘娘神像。村民商議後，先搭草寮供奉神像，後於咸豐元年合力籌資建廟，逐漸形成地方信仰中心。民間視女媧為補天之神，又因補天與補添諧音，信眾前來祈求姻緣與子嗣。造傘及紡織業者也因補天神話而敬奉女媧，每逢農曆五月初九聖誕，地方舉行祭祀酬神。",
-  "sources": [
-    {
-      "name": "宜蘭縣政府文化局・國家文化記憶庫大福補天宮",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=602940&indexCode=Culture_Place"
-    }
-  ]
-},
-{
-  "id": "yilan-lize-guanghui-fox-bride",
-  "title": "利澤簡廣惠宮・妖狐新娘與淨尪",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "宜蘭縣",
-  "place": "五結鄉・利澤簡廣惠宮",
-  "lat": 24.66736,
-  "lng": 121.82389,
-  "precision": "內政部宗教文化資產公開廟址，非原鄉傳說發生地",
-  "summary": "原鄉相傳王公巡庄識破妖狐新娘，淨尪習俗隨移民傳入利澤簡。",
-  "body": "內政部宗教文化資產資料記載，福建漳浦烏石林相傳曾有妖狐變成女子，嫁給村中男子。某年元宵，廣惠尊王巡庄時忽然闖入一戶人家捉妖，村民這才得知新娘竟是狐狸化身。此後地方形成元宵巡訪新婚家戶的淨尪習俗。清領時期林姓先民渡海定居宜蘭利澤簡，也將守護神及這項習俗帶來臺灣，使原鄉志怪傳說成為當地信仰文化的一部分。",
-  "sources": [
-    {
-      "name": "內政部・臺灣宗教文化資產利澤簡廣惠宮",
-      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=249"
-    }
-  ]
-},
-{
-  "id": "yilan-lize-guanghui-tiger-skin",
-  "title": "利澤簡廣惠宮・王公化身訂虎皮",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "宜蘭縣",
-  "place": "五結鄉・利澤簡廣惠宮",
-  "lat": 24.66736,
-  "lng": 121.82389,
-  "precision": "沿用同廟官方公開廟址座標",
-  "summary": "相傳王公化身訂購虎皮，商人認出神像後獻皮，形成求虎皮保平安的習俗。",
-  "body": "宜蘭縣政府文化局記錄，清代利澤簡相傳曾有疫病，廣惠尊王為替居民消災，化身向唐山商人訂購虎皮。商人渡海送貨，四處尋訪卻找不到買主，入廟休息時才驚覺神像正是訂貨之人，於是將虎皮獻給廟方。地方居民後來向王公求取小片虎皮，為孩童收驚或替服役者祈求平安。日治時期寺廟臺帳亦曾登錄虎皮一件，如今則以虎紋毛皮延續民俗。",
-  "sources": [
-    {
-      "name": "宜蘭縣政府文化局・國家文化記憶庫利澤簡廣惠宮畫虎皮",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=602910&indexCode=Culture_Event"
-    },
-    {
-      "name": "內政部・臺灣宗教文化資產利澤簡廣惠宮",
-      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=249"
-    }
-  ]
-},
+  },
+  {
+    "id": "yilan-dafu-nuwa-seaside-statue",
+    "title": "大福補天宮・村童拾女媧神像",
+    "category": "religion",
+    "date": null,
+    "year": 1828,
+    "city": "宜蘭縣",
+    "place": "壯圍鄉・大福補天宮",
+    "lat": 24.802779,
+    "lng": 121.816327,
+    "precision": "國家文化記憶庫公開廟址座標，非拾獲地點",
+    "summary": "相傳村童在海邊拾得女媧神像，村民奉祀並集資建廟。",
+    "body": "據宜蘭縣政府文化局記錄，相傳清道光八年，大福村一名孩童在海邊拾得女媧娘娘神像。村民商議後，先搭草寮供奉神像，後於咸豐元年合力籌資建廟，逐漸形成地方信仰中心。民間視女媧為補天之神，又因補天與補添諧音，信眾前來祈求姻緣與子嗣。造傘及紡織業者也因補天神話而敬奉女媧，每逢農曆五月初九聖誕，地方舉行祭祀酬神。",
+    "sources": [
+      {
+        "name": "宜蘭縣政府文化局・國家文化記憶庫大福補天宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=602940&indexCode=Culture_Place"
+      }
+    ]
+  },
+  {
+    "id": "yilan-lize-guanghui-fox-bride",
+    "title": "利澤簡廣惠宮・妖狐新娘與淨尪",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "宜蘭縣",
+    "place": "五結鄉・利澤簡廣惠宮",
+    "lat": 24.66736,
+    "lng": 121.82389,
+    "precision": "內政部宗教文化資產公開廟址，非原鄉傳說發生地",
+    "summary": "原鄉相傳王公巡庄識破妖狐新娘，淨尪習俗隨移民傳入利澤簡。",
+    "body": "內政部宗教文化資產資料記載，福建漳浦烏石林相傳曾有妖狐變成女子，嫁給村中男子。某年元宵，廣惠尊王巡庄時忽然闖入一戶人家捉妖，村民這才得知新娘竟是狐狸化身。此後地方形成元宵巡訪新婚家戶的淨尪習俗。清領時期林姓先民渡海定居宜蘭利澤簡，也將守護神及這項習俗帶來臺灣，使原鄉志怪傳說成為當地信仰文化的一部分。",
+    "sources": [
+      {
+        "name": "內政部・臺灣宗教文化資產利澤簡廣惠宮",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=249"
+      }
+    ]
+  },
+  {
+    "id": "yilan-lize-guanghui-tiger-skin",
+    "title": "利澤簡廣惠宮・王公化身訂虎皮",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "宜蘭縣",
+    "place": "五結鄉・利澤簡廣惠宮",
+    "lat": 24.66736,
+    "lng": 121.82389,
+    "precision": "沿用同廟官方公開廟址座標",
+    "summary": "相傳王公化身訂購虎皮，商人認出神像後獻皮，形成求虎皮保平安的習俗。",
+    "body": "宜蘭縣政府文化局記錄，清代利澤簡相傳曾有疫病，廣惠尊王為替居民消災，化身向唐山商人訂購虎皮。商人渡海送貨，四處尋訪卻找不到買主，入廟休息時才驚覺神像正是訂貨之人，於是將虎皮獻給廟方。地方居民後來向王公求取小片虎皮，為孩童收驚或替服役者祈求平安。日治時期寺廟臺帳亦曾登錄虎皮一件，如今則以虎紋毛皮延續民俗。",
+    "sources": [
+      {
+        "name": "宜蘭縣政府文化局・國家文化記憶庫利澤簡廣惠宮畫虎皮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=602910&indexCode=Culture_Event"
+      },
+      {
+        "name": "內政部・臺灣宗教文化資產利澤簡廣惠宮",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=249"
+      }
+    ]
+  },
   {
     "id": "yilan-lize-guanghui-river-crabs",
     "title": "利澤簡廣惠宮・王公神轎入河取蟹",
@@ -12257,28 +12258,27 @@ window.ATLAS_EVENTS = [
         "url": "https://www.lym.gov.tw/ch/collection/epaper/epaper-detail/32899533-4984-11eb-b345-2760f1289ae7/"
       }
     ]
-  }
-,
-{
-  "id": "nantou-toushe-sansheng-spirit-soldiers",
-  "title": "頭社三聖宮・三山國王顯靈操兵",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "南投縣",
-  "place": "魚池鄉・頭社三聖宮",
-  "lat": 23.822349,
-  "lng": 120.907309,
-  "precision": "日月潭國家風景區管理處景點地圖廟址",
-  "summary": "相傳頭社墾民迎請三山國王守護聚落，神明顯現操兵景象，後成地方信仰中心。",
-  "body": "日月潭國家風景區管理處記載，早期頭社一帶的漢人墾民因與原住民族發生衝突，迎請三山國王作為守護神。地方傳說，每當附近山頭出現原住民身影，三山國王便會顯現率領神兵演練的景象，使對方退去。三尊神明起初分別供奉於民宅，居民因相信祂們能護庄及求雨，遂倡議建廟共同祭祀。頭社居民又稱祂們為三仙國王，形成地方信仰特色。",
-  "sources": [
-    {
-      "name": "交通部觀光署日月潭國家風景區管理處・三聖宮",
-      "url": "https://www.sunmoonlake.gov.tw/Attractions/Attractions?a=20&id=71"
-    }
-  ]
-},
+  },
+  {
+    "id": "nantou-toushe-sansheng-spirit-soldiers",
+    "title": "頭社三聖宮・三山國王顯靈操兵",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "魚池鄉・頭社三聖宮",
+    "lat": 23.822349,
+    "lng": 120.907309,
+    "precision": "日月潭國家風景區管理處景點地圖廟址",
+    "summary": "相傳頭社墾民迎請三山國王守護聚落，神明顯現操兵景象，後成地方信仰中心。",
+    "body": "日月潭國家風景區管理處記載，早期頭社一帶的漢人墾民因與原住民族發生衝突，迎請三山國王作為守護神。地方傳說，每當附近山頭出現原住民身影，三山國王便會顯現率領神兵演練的景象，使對方退去。三尊神明起初分別供奉於民宅，居民因相信祂們能護庄及求雨，遂倡議建廟共同祭祀。頭社居民又稱祂們為三仙國王，形成地方信仰特色。",
+    "sources": [
+      {
+        "name": "交通部觀光署日月潭國家風景區管理處・三聖宮",
+        "url": "https://www.sunmoonlake.gov.tw/Attractions/Attractions?a=20&id=71"
+      }
+    ]
+  },
   {
     "id": "nantou-xitou-longshan-red-rice",
     "title": "溪頭龍山廟・祖師紅飯示警",
@@ -12302,56 +12302,55 @@ window.ATLAS_EVENTS = [
         "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
       }
     ]
-  }
-,
-{
-  "id": "nantou-xitou-longshan-incense-burner",
-  "title": "溪頭龍山廟・祖師化解香爐異象",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "南投縣",
-  "place": "鹿谷鄉・溪頭龍山廟",
-  "lat": 23.6795339,
-  "lng": 120.7934269,
-  "precision": "沿用公開廟址定位，非私人住宅位置",
-  "summary": "相傳慚愧祖師降駕指出祖先香爐異象，化解家宅不安。",
-  "body": "民俗研究資料記載，鹿谷溪尾相傳有戶人家買下住宅後，因屋內出現被認為是神靈不安的異象，遲遲無法入住。屋主於是前往溪頭龍山廟請求慚愧祖師指點。據說祖師到宅降駕，指出祖先香爐遭人施法而歪斜，才引起神靈不安。經祖師出面處理，屋主一家終於恢復平安。這則神蹟傳說呈現地方信眾對祖先祭祀與家宅安寧的重視。",
-  "sources": [
-    {
-      "name": "民俗研究資料・溪頭龍山廟神蹟（三）",
-      "url": "https://acad.mitust.edu.tw/var/file/4/1004/img/318871511.pdf#page=9"
-    },
-    {
-      "name": "萬神錄・溪頭龍山廟定位",
-      "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
-    }
-  ]
-},
-{
-  "id": "nantou-xitou-longshan-mountain-ban",
-  "title": "溪頭龍山廟・祖師禁山令",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "南投縣",
-  "place": "鹿谷鄉・溪頭龍山廟",
-  "lat": 23.6795339,
-  "lng": 120.7934269,
-  "precision": "沿用公開廟址定位，非禁山範圍",
-  "summary": "相傳慚愧祖師提前三日發出禁山令，提醒村民暫停入山。",
-  "body": "民俗研究記載，早年鹿谷山區居民仰賴入山工作維生，出發前往往向溪頭龍山廟慚愧祖師稟告行程，祈求平安。相傳祖師若預知山中有危險，便會提前三日發出禁山令，告誡村民暫停入山。居民接到神明警示後，須留在山下等候，直到祖師收回禁令，才重新進山工作。這項傳說反映昔日山林生活的不確定性，以及地方居民對守護神的信賴。",
-  "sources": [
-    {
-      "name": "民俗研究資料・溪頭龍山廟神蹟（五）",
-      "url": "https://acad.mitust.edu.tw/var/file/4/1004/img/318871511.pdf#page=9"
-    },
-    {
-      "name": "萬神錄・溪頭龍山廟定位",
-      "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
-    }
-  ]
-},
+  },
+  {
+    "id": "nantou-xitou-longshan-incense-burner",
+    "title": "溪頭龍山廟・祖師化解香爐異象",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "鹿谷鄉・溪頭龍山廟",
+    "lat": 23.6795339,
+    "lng": 120.7934269,
+    "precision": "沿用公開廟址定位，非私人住宅位置",
+    "summary": "相傳慚愧祖師降駕指出祖先香爐異象，化解家宅不安。",
+    "body": "民俗研究資料記載，鹿谷溪尾相傳有戶人家買下住宅後，因屋內出現被認為是神靈不安的異象，遲遲無法入住。屋主於是前往溪頭龍山廟請求慚愧祖師指點。據說祖師到宅降駕，指出祖先香爐遭人施法而歪斜，才引起神靈不安。經祖師出面處理，屋主一家終於恢復平安。這則神蹟傳說呈現地方信眾對祖先祭祀與家宅安寧的重視。",
+    "sources": [
+      {
+        "name": "民俗研究資料・溪頭龍山廟神蹟（三）",
+        "url": "https://acad.mitust.edu.tw/var/file/4/1004/img/318871511.pdf#page=9"
+      },
+      {
+        "name": "萬神錄・溪頭龍山廟定位",
+        "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
+      }
+    ]
+  },
+  {
+    "id": "nantou-xitou-longshan-mountain-ban",
+    "title": "溪頭龍山廟・祖師禁山令",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "鹿谷鄉・溪頭龍山廟",
+    "lat": 23.6795339,
+    "lng": 120.7934269,
+    "precision": "沿用公開廟址定位，非禁山範圍",
+    "summary": "相傳慚愧祖師提前三日發出禁山令，提醒村民暫停入山。",
+    "body": "民俗研究記載，早年鹿谷山區居民仰賴入山工作維生，出發前往往向溪頭龍山廟慚愧祖師稟告行程，祈求平安。相傳祖師若預知山中有危險，便會提前三日發出禁山令，告誡村民暫停入山。居民接到神明警示後，須留在山下等候，直到祖師收回禁令，才重新進山工作。這項傳說反映昔日山林生活的不確定性，以及地方居民對守護神的信賴。",
+    "sources": [
+      {
+        "name": "民俗研究資料・溪頭龍山廟神蹟（五）",
+        "url": "https://acad.mitust.edu.tw/var/file/4/1004/img/318871511.pdf#page=9"
+      },
+      {
+        "name": "萬神錄・溪頭龍山廟定位",
+        "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
+      }
+    ]
+  },
   {
     "id": "nantou-xitou-longshan-settler-protection",
     "title": "溪頭龍山廟・祖師護佑墾民",
@@ -12376,897 +12375,892 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "nantou-xitou-longshan-wufeng-family",
-  "title": "溪頭龍山廟・霧峰信眾三訪祖師",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "南投縣",
-  "place": "鹿谷鄉・溪頭龍山廟",
-  "lat": 23.6795339,
-  "lng": 120.7934269,
-  "precision": "沿用公開廟址定位，非私人住宅位置",
-  "summary": "相傳霧峰信眾三次尋訪龍山廟，迎請慚愧祖師回家供奉。",
-  "body": "民俗研究記載，臺中霧峰相傳有戶人家為獨子治病，幾乎耗盡家產，後到草屯向玄天上帝求助，得到前往溪頭龍山廟的指示。家人兩次尋廟未果，第三次才找到慚愧祖師，請求降駕指點。據說祖師以民間因果觀解釋病情，家人遂迎請神像回家供奉，傳說孩子後來康復。這是信眾流傳的神蹟敘事，並非經醫學證實的療效。",
-  "sources": [
-    {
-      "name": "民俗研究資料・溪頭龍山廟神蹟（二）",
-      "url": "https://acad.mitust.edu.tw/var/file/4/1004/img/318871511.pdf#page=9"
-    },
-    {
-      "name": "萬神錄・溪頭龍山廟定位",
-      "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
-    }
-  ]
-},
-{
-  "id": "taitung-fugang-ruyi-floating-wood",
-  "title": "富岡海神廟・如意娘娘浮木成神",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "臺東縣",
-  "place": "臺東市・富岡海神廟",
-  "lat": 22.79276,
-  "lng": 121.19198,
-  "precision": "公開地圖廟址約略定位，非傳說發生海域",
-  "summary": "相傳漁山島少女尋親失蹤後浮木化為神像，信仰隨移民傳至富岡。",
-  "body": "據臺東縣政府文化處記錄，相傳浙江漁山島有位漁家少女，得知父兄出海遇難，便入海尋親，從此失去蹤影。村民後來在她消失的海域發現浮木，將木頭雕成神像，建廟奉為如意娘娘，祈求出海平安。一九五五年漁山島居民遷臺，也將神像帶到臺東，後於富岡新村建廟供奉。當地漁民相信娘娘能護佑航海，這段成神故事遂隨移民信仰流傳至今。",
-  "sources": [
-    {
-      "name": "臺東縣政府文化處・如意娘娘",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=563053&indexCode=Culture_Object"
-    },
-    {
-      "name": "國立臺東生活美學館・海神廟",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=263350&indexCode=Culture_Object"
-    },
-    {
-      "name": "Around Us・公開廟址座標",
-      "url": "https://zh.aroundus.com/p/9689388-fu-gang-hai-shen-miao"
-    }
-  ]
-},
-{
-  "id": "taitung-chenggong-swordfish-dream",
-  "title": "成功萬善廟・旗魚神託夢",
-  "category": "religion",
-  "date": null,
-  "year": 2000,
-  "city": "臺東縣",
-  "place": "成功鎮・成功萬善廟",
-  "lat": 23.0982114,
-  "lng": 121.3819475,
-  "precision": "東部海岸國家風景區官方景點地圖座標，非捕魚海域",
-  "summary": "相傳萬善爺託夢指引漁民捕魚，促成旗魚神信仰。",
-  "body": "據東部海岸國家風景區管理處記載，二〇〇〇年成功漁港漁獲減少，漁民向萬善爺祈求協助。相傳廟婆夢見萬善爺指示捕魚海域，並要求雕刻旗魚神像。漁民依照夢中指引出海，據說果然捕得大量漁獲。廟婆隨即委託木雕師傅製作神像，安置於萬善廟供奉。此後漁民前來祈求豐收，旗魚神也參與地方節慶遶境，成為成功鎮獨特的海洋信仰傳說。",
-  "sources": [
-    {
-      "name": "東部海岸國家風景區管理處・成功旗魚廟及地圖",
-      "url": "https://www.eastcoast-nsa.gov.tw/zh-tw/attractions/detail/281/"
-    },
-    {
-      "name": "臺東縣政府文化處・旗魚神",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=563211&indexCode=Culture_Object"
-    }
-  ]
-},
-{
-  "id": "taitung-fuan-tiger-roar",
-  "title": "臺東福安宮・虎爺怒吼",
-  "category": "religion",
-  "date": null,
-  "year": 1999,
-  "city": "臺東縣",
-  "place": "臺東市・福安宮",
-  "lat": 22.7547493,
-  "lng": 121.1576637,
-  "precision": "臺東縣政府文化處田野調查公開廟址座標",
-  "summary": "相傳法會籌備時未請示便搬動虎爺神座，眾人聽見怒吼。",
-  "body": "據臺東福安宮歷史沿革記事，相傳一九九九年某日傍晚，廟內鑾生與信徒正忙著準備一場小型法會。籌備期間需要移動虎爺的神座，眾人卻未先向神明請示。據說此時廟內突然傳出響亮的吼聲，在場籌辦法會的人都聽見了。廟方將這聲巨響解釋為福德正神座下虎爺因神座被擅自搬動而發怒，並將此事記入廟宇沿革，成為提醒信眾敬重神明的地方信仰故事。",
-  "sources": [
-    {
-      "name": "Tode土地公・轉載臺東福安宮歷史沿革記事",
-      "url": "https://tode.tw/taitung-city/1038/"
-    },
-    {
-      "name": "臺東縣政府文化處・臺東福安宮（座標）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=313536&indexCode=Culture_Place"
-    }
-  ]
-},
-{
-  "id": "taitung-fuan-five-luminous-cocoons",
-  "title": "臺東福安宮・五福臨門發光蠶繭",
-  "category": "religion",
-  "date": null,
-  "year": 2001,
-  "city": "臺東縣",
-  "place": "臺東市・福安宮",
-  "lat": 22.7547493,
-  "lng": 121.1576637,
-  "precision": "臺東縣政府文化處田野調查公開廟址座標",
-  "summary": "相傳廟後桑樹出現五枚夜間發光的蠶繭，廟方稱為五福臨門。",
-  "body": "據臺東福安宮沿革記事，相傳二〇〇一年，廟後花園栽種的桑樹上出現五枚蠶繭，每枚約有橄欖大小。這些蠶繭之所以被廟方視為異象，是因記事稱它們入夜後竟能發出光亮。廟方將五枚發光的蠶繭合稱為五福臨門，列入宮內神蹟紀錄。福安宮主祀福德正神，地方信眾向來在此祈福，這段記載也成為土地公信仰中的祥瑞故事，並非經科學驗證的發光現象。",
-  "sources": [
-    {
-      "name": "Tode土地公・轉載臺東福安宮歷史沿革記事",
-      "url": "https://tode.tw/taitung-city/1038/"
-    },
-    {
-      "name": "臺東縣政府文化處・臺東福安宮（座標）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=313536&indexCode=Culture_Place"
-    }
-  ]
-}
-,
-{
-  "id": "taitung-fuan-growing-nails",
-  "title": "臺東福安宮・二伯公神像長指甲",
-  "category": "religion",
-  "date": null,
-  "year": 1965,
-  "city": "臺東縣",
-  "place": "臺東市・福安宮",
-  "lat": 22.7547493,
-  "lng": 121.1576637,
-  "precision": "臺東縣政府文化處田野調查公開廟址座標",
-  "summary": "廟方相傳二伯公神像指甲持續生長，信徒請示後定期修剪。",
-  "body": "據臺東福安宮歷史沿革記事，相傳一九六五年，廟中供奉的二伯公神像出現異象，原本雕塑而成的指甲竟在數月之間持續增長。鑾生與信徒因這件異事向神明請示，據廟方記載，神明降旨交代信眾定期修剪指甲，於是修剪神像指甲成為這段神蹟故事的結局。福安宮奉祀三尊土地公，其中二伯公姓張名福德，此事屬廟方信仰記述，並非經科學證實的現象。",
-  "sources": [
-    {
-      "name": "Tode土地公・轉載臺東福安宮歷史沿革記事",
-      "url": "https://tode.tw/taitung-city/1038/"
-    },
-    {
-      "name": "臺東縣政府文化處・臺東福安宮（座標）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=313536&indexCode=Culture_Place"
-    }
-  ]
-}
-,
-{
-  "id": "taipei-xiahai-city-god-weiling",
-  "title": "霞海城隍廟・威靈公護城傳說",
-  "category": "religion",
-  "date": null,
-  "year": 1884,
-  "city": "臺北市",
-  "place": "大同區・霞海城隍廟",
-  "lat": 25.05562,
-  "lng": 121.51014,
-  "precision": "內政部宗教文化地圖公開廟址座標",
-  "summary": "相傳清法戰爭期間居民祈求城隍護佑，戰後尊稱神明為威靈公。",
-  "body": "據臺北市政府觀光資料記載，相傳一八八四年清法戰爭期間，法軍進攻臺灣，臺北居民擔心城池受到威脅，便到大稻埕霞海城隍廟虔誠祈求神明護佑。後來法軍未能攻占臺北，民間將此結果歸於城隍爺顯靈庇護，因而尊稱祂為威靈公。這段故事流傳於地方信仰之中，反映居民在戰亂時寄望神明守護家園的心情，並非神力左右戰事的歷史實證。",
-  "sources": [
-    {
-      "name": "臺北市政府・臺北旅遊網",
-      "url": "https://travel.taipei/zh-tw/media/audio-guide/details/15"
-    },
-    {
-      "name": "內政部宗教文化地圖・霞海城隍廟",
-      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Landscape/1_0011.aspx?i=13"
-    }
-  ]
-},
-{
-  "id": "kaohsiung-eighteen-lords-tunnel",
-  "title": "西子灣十八王公・焚香護佑山洞工程",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "高雄市",
-  "place": "鼓山區・西子灣隧道",
-  "lat": 22.624389,
-  "lng": 120.269472,
-  "precision": "西子灣隧道公開座標，定位傳說工程地點",
-  "summary": "相傳日治時期山洞工程受阻，日本官府依居民建議祭拜十八王公後順利完工。",
-  "body": "據高雄市政府觀光資料，相傳日治時期日本官府為開闢高雄港而開鑿西子灣山洞，工程屢遇困難。地方居民建議官府向十八王公焚香祈求庇佑，據說祭拜後工程終於順利完成。地方人士其後募款建廟，原廟位於今日中山大學運動場一帶，後因建校遷至港口旁山岬。這段傳說反映地方居民對十八王公護佑的信仰，並非神力影響工程的實證。",
-  "sources": [
-    {
-      "name": "高雄市政府・高雄旅遊網",
-      "url": "https://khh.travel/zh-tw/attractions/detail/103/"
-    },
-    {
-      "name": "國家自然公園管理處・壽山景點",
-      "url": "https://www.nnp.gov.tw/ch/titlelist/shoushan/249"
-    },
-    {
-      "name": "西子灣隧道公開座標",
-      "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AD%90%E7%81%A3%E9%9A%A7%E9%81%93"
-    }
-  ]
-},
-{
-  "id": "kaohsiung-neimen-zizhu-flying-censer",
-  "title": "內門紫竹寺・觀音飛爐選址",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "高雄市",
-  "place": "內門區・觀亭紫竹寺",
-  "lat": 22.9172,
-  "lng": 120.455,
-  "precision": "高速公路資訊網公開景點座標，定位現今寺址",
-  "summary": "相傳郭氏家中香爐屢次飛往番石榴樹上，居民視為觀音選址神示，遂共同建寺。",
-  "body": "據高雄市政府觀光資料，相傳清康熙年間，郭姓移民在內門番子路開墾，家中奉祀觀音菩薩。原本安放於廳堂的香爐，據說多次自行飛往林間，停在番石榴樹枝上。居民認為觀音有意選擇這處被視為蓮花穴的地方接受奉祀，遂共同出資建寺，逐漸形成地方信仰中心。寺方至今仍保存傳說中的香爐與樹枝，供信眾追念建寺因緣。",
-  "sources": [
-    {
-      "name": "高雄市政府觀光局",
-      "url": "https://khh.travel/zh-tw/attractions/detail/151/"
-    },
-    {
-      "name": "內門紫竹寺・歷史文物",
-      "url": "https://www.nmzizhusi.org.tw/?act=menuinfo&ml_id=20221129002"
-    },
-    {
-      "name": "高速公路資訊網",
-      "url": "https://www.1968services.tw/travel/C1_397000000A_000217"
-    }
-  ]
-},
-{
-  "id": "kaohsiung-neimen-zizhu-seven-wells",
-  "title": "內門紫竹寺・觀音神示七星井",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "高雄市",
-  "place": "內門區・觀亭紫竹寺",
-  "lat": 22.9172,
-  "lng": 120.455,
-  "precision": "沿用寺址公開景點座標，非各井精確位置",
-  "summary": "相傳村民依觀音神示開鑿七口水井，留下七星井信仰傳說。",
-  "body": "據內門紫竹寺沿革，相傳清康熙年間，地方久旱缺水，村民為求平安，聚集向觀音佛祖祈禱。據說觀音指示在寺廟周圍開鑿七口井，村民便以擲筊選定位置，挖掘後果然湧出泉水。信眾相傳飲水後病情好轉，為感念神恩而保存水井。後來寺院擴建，六口井被封存，留下七星井的信仰記憶。此為廟方神蹟傳說，並非井水具有治病功效的醫學證據。",
-  "sources": [
-    {
-      "name": "內門紫竹寺・歷史文物",
-      "url": "https://www.nmzizhusi.org.tw/?act=menuinfo&ml_id=20221129002"
-    },
-    {
-      "name": "高速公路資訊網",
-      "url": "https://www.1968services.tw/travel/C1_397000000A_000217"
-    }
-  ]
-},
-{
-  "id": "taipei-xiahai-city-god-happiness-shoes",
-  "title": "霞海城隍廟・城隍夫人幸福鞋",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "臺北市",
-  "place": "大同區・霞海城隍廟",
-  "lat": 25.05562,
-  "lng": 121.51014,
-  "precision": "內政部臺灣宗教文化地圖公開廟址座標",
-  "summary": "相傳城隍夫婦年齡相差約七十歲，民間相信夫人能護佑婚姻，衍生幸福鞋信仰。",
-  "body": "據臺北市政府觀光資料，相傳大稻埕霞海城隍爺與城隍夫人的年齡相差約七十歲，城隍爺十分疼愛年輕的妻子。地方信眾因而相信這對神明能庇佑夫妻感情，使家庭和睦，逐漸形成向城隍夫人祈求婚姻幸福的習俗。廟中供信眾祈求的鞋形御守，又稱馭夫鞋或幸福鞋，成為地方知名的信仰象徵。這是民間對神明夫妻關係的傳說。",
-  "sources": [
-    {
-      "name": "交通部觀光署觀光多媒體開放資料・臺北市政府",
-      "url": "https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_379000000a_000069"
-    },
-    {
-      "name": "內政部臺灣宗教文化地圖",
-      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Landscape/1_0011.aspx?i=13"
-    }
-  ]
-},
-{
-  "id": "taipei-guangzhao-jiaru-insect-procession",
-  "title": "加蚋廣照宮・雙神遶境驅蟲",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "臺北市",
-  "place": "萬華區・廣照宮",
-  "lat": 25.0235595703125,
-  "lng": 121.500396728516,
-  "precision": "公開寺廟資料之廣照宮座標，非昔日田地位置",
-  "summary": "相傳加蚋庄迎請保儀大夫與飛天大聖遶境，害蟲消失，形成年度祈福祭典。",
-  "body": "據廣照宮官方沿革，相傳昔日臺北加蚋庄以農業維生，一年田間害蟲肆虐，農民眼見作物受損，便向地方耆老求助。耆老建議迎請木柵的保儀大夫，與庄內奉祀的飛天大聖共同巡行田園所在的聚落，為農家祈福。據說遶境之後害蟲不再出現，庄民感念神明庇佑，後來形成每年農曆三月十二日的祈福遶境習俗。此為地方宗教傳說。",
-  "sources": [
-    {
-      "name": "廣照宮官方沿革",
-      "url": "https://www.gjgtp.org.tw/About.aspx"
-    },
-    {
-      "name": "台灣寺廟與教會地圖・廣照宮座標",
-      "url": "https://temple-map.chuimouplus.com/temple/%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%87%BA%E5%8C%97%E5%B8%82%E5%BB%A3%E7%85%A7%E5%AE%AE%E8%87%BA%E5%8C%97%E5%B8%82%E5%AF%BA%E5%BB%9F%E6%8E%A2%E7%B4%A2/"
-    }
-  ]
-},
-{
-  "id": "keelung-city-god-wartime-protection",
-  "title": "基隆護國城隍廟・歷戰火神威護廟",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "基隆市",
-  "place": "仁愛區・基隆護國城隍廟",
-  "lat": 25.130819,
-  "lng": 121.740601,
-  "precision": "公開宗教場所資料座標，代表祭祀地",
-  "summary": "地方居民將城隍廟歷經戰火而保存完好視為神威顯赫的象徵。",
-  "body": "據基隆市政府觀光資料，基隆護國城隍廟奉祀守護地方的城隍爺。港市曾經歷戰火，然而這座廟宇卻未遭戰火摧毀，建築得以保存，地方居民因而將此事視為城隍神威顯赫的象徵。廟內供奉泥塑粉面城隍及木雕黑面城隍，並有文武判官等神祇，至今仍是居民祈求平安的信仰場所。此為地方對廟宇歷劫保存的宗教傳說，並非神力經歷史驗證的證據。",
-  "sources": [
-    {
-      "name": "基隆市政府文化觀光局",
-      "url": "https://travel.klcg.gov.tw/TourContent.aspx?n=8103&s=445"
-    },
-    {
-      "name": "台灣宗教場所資料站・基隆護國城隍廟",
-      "url": "https://religion.olc.tw/基隆市/dfa1135c-eb3e-4209-b64e-245c2a7174cd/index.html"
-    }
-  ]
-}
-,
-{
-  "id": "changhua-xihu-fuan-swaying-lamp",
-  "title": "溪湖福安宮・媽祖喜事搖燈",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "彰化縣",
-  "place": "溪湖鎮・福安宮",
-  "lat": 23.9639701843262,
-  "lng": 120.479400634766,
-  "precision": "沿用既有溪湖福安宮公開廟址座標",
-  "summary": "相傳遇到喜事時，媽祖神像上方的日光燈會自行搖動。",
-  "body": "據國家文化記憶庫收錄的溪湖福安宮資料，地方信眾奉祀自鹿港分香而來的媽祖，廟宇歷經數次遷建與重建。相傳宮中媽祖神像上方懸掛的日光燈，在遇到喜事時，即使沒有焚香產生的熱氣，也會自行搖動不止。這種異象被視為媽祖顯靈的祥瑞，成為福安宮流傳的神蹟故事。廟方香火分靈遍及臺灣各地，而燈具搖動的說法屬地方信仰記載。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・彰化福安宮",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=652776&indexCode=Culture_Place"
-    },
-    {
-      "name": "神酷・福安宮寺廟登記座標",
-      "url": "https://folk.tw/temples/moi_2592_%E7%A6%8F%E5%AE%89%E5%AE%AE/"
-    }
-  ]
-},
-{
-  "id": "chiayi-liujiao-sugar-mazu-black-dog",
-  "title": "蒜頭糖廠配天宮・媽祖降伏黑狗精",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "嘉義縣",
-  "place": "六腳鄉・糖廠配天宮",
-  "lat": 23.481529,
-  "lng": 120.300697,
-  "precision": "公開宗教場所資料座標，代表現今廟址",
-  "summary": "相傳糖廠員工迎請朴子媽祖降伏黑狗精，並建廟謝恩。",
-  "body": "據嘉義縣志宗教志及台糖通訊記載，相傳日治時期蒜頭糖廠機械屢有故障，員工認為是黑狗精作祟，便向日籍主管請求迎奉朴子配天宮媽祖。傳說媽祖顯靈降妖，工人挖出狗精遺骨，以油鍋處置，此後廠內恢復平靜。員工與居民為答謝神恩，經廠方同意搭建草廟，稱為副配天宮，後來形成糖廠媽祖信仰，這是地方流傳的降妖故事。",
-  "sources": [
-    {
-      "name": "臺灣宗教與民俗文化平臺・嘉義縣志宗教志",
-      "url": "https://trfc.tw/temple/TWN009916"
-    },
-    {
-      "name": "台糖通訊",
-      "url": "https://www.taisugar.com.tw/monthly/CPN.aspx?ms=1465&p=13388193&s=13388211"
-    },
-    {
-      "name": "台灣宗教場所資料站",
-      "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E7%B8%A3/b039c79b-e6d8-4c6c-a04e-482fecbeca2b/index.html"
-    }
-  ]
-},
-{
-  "id": "chiayi-city-dizang-silver-dream",
-  "title": "九華山地藏庵・拾銀還主夢中顯靈",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "嘉義市",
-  "place": "東區・九華山地藏庵",
-  "lat": 23.483376,
-  "lng": 120.456627,
-  "precision": "公開觀光資料廟址座標，非昔日攤位位置",
-  "summary": "相傳冷飲攤販拾銀不昧，夜夢地藏菩薩顯靈。",
-  "body": "據臺大數位典藏收錄的佛寺資料，相傳日治初期，一名腿腳不便的冷飲攤販在嘉義地藏庵附近拾得一包銀圓。他為等候失主而錯過返家時間，歸還錢財後也婉拒酬謝，只得在攤位過夜。夢中一位老人稱讚他的善行，並替他治療雙腿。據說他醒來竟能行走，翌日入廟參拜，認出夢中老人正是地藏菩薩。此事遂成為當地勸善與神明顯靈的傳說。",
-  "sources": [
-    {
-      "name": "臺大數位典藏・嘉義市地藏庵佛寺資料",
-      "url": "https://dlbs.liberal.ntu.edu.tw/museum/formosa/temple/b/04yungjuanan02.htm"
-    },
-    {
-      "name": "嘉義旅遊觀光介紹・九華山地藏庵座標",
-      "url": "https://chiayitravel.kptw.org/index.php?doc=23"
-    }
-  ]
-},
-{
-  "id": "chiayi-taibao-golden-ox",
-  "title": "太保水牛厝・金牛顯靈受封",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "嘉義縣",
-  "place": "太保市・慧明牛將軍廟",
-  "lat": 23.4962,
-  "lng": 120.38783,
-  "precision": "交通部觀光署公開景點座標，非水牛埋葬位置",
-  "summary": "相傳拓荒水牛死後化為金牛顯靈，獲恩主公封為牛將軍。",
-  "body": "相傳明鄭時期，八頭水牛被帶到嘉義水牛厝協助居民開墾，後因勞累相繼死亡。居民感念牠們的功勞，將牛隻厚葬，其中一頭葬在池塘東岸。地方傳說這頭牛死後仍在夜間以金牛形象出現。後來五聖恩主公準備在當地建廟，牛靈據說向神明請求立廟，因生前有功而獲封牛將軍。居民以牧草與清水祭祀，延續感念拓荒水牛的信仰。",
-  "sources": [
-    {
-      "name": "人間福報・牛將軍廟與五聖恩主公廟",
-      "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=873888"
-    },
-    {
-      "name": "嘉義縣文化觀光局・觀光多媒體開放資料",
-      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376500000a_000025"
-    }
-  ]
-},
-{
-  "id": "chiayi-budai-qinghua-spirit",
-  "title": "布袋清華祠・陳蕊娘顯化成神",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "嘉義縣",
-  "place": "布袋鎮・清華祠",
-  "lat": 23.382811,
-  "lng": 120.172302,
-  "precision": "公開宗教場所廟址座標",
-  "summary": "相傳早逝女子葬於新厝，顯靈解厄而獲地方奉祀。",
-  "body": "據內政部寺廟調查資料，清代塭水港五間厝有一名女子，舊表稱陳慈娘，現行登記稱陳蕊娘。她十八歲去世，葬於布袋新厝。相傳其亡靈因墓地靈秀而顯化，為居民解除病厄，鄉人遂在墓地搭建草屋奉祀。草屋曾因祭祀失火，地方人士募資改建磚廟，後又重建，由龍天壇媽祖賜名清華祠。其由凡人成神的經過，屬地方宗教信仰傳說。",
-  "sources": [
-    {
-      "name": "內政部全國寺院宮廟基本資料調查表・嘉義縣第231頁",
-      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/14.%E5%98%89%E7%BE%A9%E7%B8%A3.pdf#page=231"
-    },
-    {
-      "name": "台灣宗教場所資料站・清華祠登記名稱與座標",
-      "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E7%B8%A3/9441a93b-92d2-4fd3-8424-245157c041cb/index.html"
-    }
-  ]
-},
-{
-  "id": "chiayi-taibao-golden-grass",
-  "title": "太保金牛埤・地理師求購金牛草",
-  "category": "folklore",
-  "date": null,
-  "year": null,
-  "city": "嘉義縣",
-  "place": "太保市・慧明牛將軍廟",
-  "lat": 23.4962,
-  "lng": 120.38783,
-  "precision": "沿用牛將軍廟公開景點座標，代表金牛埤傳說區域，非私人土地位置",
-  "summary": "地理師欲取得神牛奇草，地主無意除草，使交易告吹。",
-  "body": "據林央敏訪談，水牛厝相傳有一名懂風水的地理師，發現金牛埤附近生長著神牛喜食的奇草，便想買下那塊土地。他向地主表示荒地無用，願意出高價收購。地主答應後，因覺得雜草太多，有愧於買主，竟在交割之前主動清除草木。地理師再來時，發現所求的奇草已消失，遂放棄交易。地方遂以此故事解釋村落風水未遭破壞的緣由。",
-  "sources": [
-    {
-      "name": "林央敏訪談・蓮花再生的台灣精神",
-      "url": "https://www.thenewslens.com/article/173900"
-    },
-    {
-      "name": "嘉義縣文化觀光局・觀光多媒體開放資料",
-      "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376500000a_000025"
-    }
-  ]
-},
-{
-  "id": "changhua-erlin-tianchi-zhu-guidance",
-  "title": "二林天慈聖宮・朱府千歲指地安居",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "彰化縣",
-  "place": "二林鎮・無極天慈聖宮",
-  "lat": 23.8847283,
-  "lng": 120.4299684,
-  "precision": "公開宮廟地圖定位，代表現今信仰場所，非清代開墾地精確位置",
-  "summary": "曾氏先祖攜神像渡海，相傳獲朱府千歲指示定居大突。",
-  "body": "據二林鎮廟宇檔案所載，相傳乾隆年間，曾氏先祖靜宜為求生計，向福建漳州的朱府千歲祈求渡海平安，隨後背負神像，與五名族親同行來臺。眾人四處尋覓適合落腳的地方，據說朱府千歲顯靈，指示彰化大突一帶土地適宜安居。曾氏感念神明庇佑，便在族人開墾的土地上以土角和木樑建屋奉祀，香火延續，成為今日無極天慈聖宮的信仰淵源。",
-  "sources": [
-    {
-      "name": "彰化縣政府・二林鎮廟宇檔案47",
-      "url": "https://files.chcg.gov.tw/files/64_20220809155749205_47_%E7%84%A1%E6%A5%B5%E5%A4%A9%E6%85%88%E8%81%96%E5%AE%AE.pdf"
-    },
-    {
-      "name": "萬神錄・無極天慈聖宮公開地圖座標",
-      "url": "https://god.novice.tw/temple/%E7%84%A1%E6%A5%B5%E5%A4%A9%E6%85%88%E8%81%96%E5%AE%AE-%E5%BD%B0%E5%8C%96%E7%B8%A3%E4%BA%8C%E6%9E%97%E9%8E%AE"
-    }
-  ]
-},
-{
-  "id": "miaoli-zhuolan-xinding-dream",
-  "title": "卓蘭新丁公祠・託夢塑金身",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "苗栗縣",
-  "place": "卓蘭鎮・老庄里新丁公祠",
-  "lat": 24.31429,
-  "lng": 120.82385,
-  "precision": "卓蘭市區公車站公開座標，僅作市區傳說區域定位，非廟址；鎮志記載廟在中山路與成功路口",
-  "summary": "庄民分香建祠，相傳新丁公入夢示現形貌，指示塑像。",
-  "body": "據《卓蘭鎮志》記載，相傳清光緒十八年，老庄居民在豐原見到鄭新丁公廟香火興盛，便分取香火帶回故鄉，在茅屋中安奉令旗。居民祭拜後認為神明十分靈驗，於是有人希望雕刻神像，卻不知神明應有何種面貌。據說新丁公後來入夢示現形貌，並允許庄民塑造金身。居民遂依夢中指示奉祀神像，小祠至今仍有信眾於農曆初一、十五前往祈福。",
-  "sources": [
-    {
-      "name": "卓蘭鎮志・宗教篇",
-      "url": "https://gozhuolan.com.tw/wp-content/uploads/2023/09/12%E5%AE%97%E6%95%99%E7%AF%87.pdf#page=42"
-    },
-    {
-      "name": "卓蘭鎮志・歷史篇",
-      "url": "https://gozhuolan.com.tw/wp-content/uploads/2023/09/03%E6%AD%B7%E5%8F%B2%E7%AF%87.pdf#page=128"
-    },
-    {
-      "name": "Mapcarta・卓蘭市區公車站區域定位",
-      "url": "https://mapcarta.com/zt/N4612404827"
-    }
-  ]
-},
-{
-  "id": "changhua-pinghe-xinding-red-taboo",
-  "title": "平和新丁公・蝦穴禁紅傳說",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "彰化縣",
-  "place": "彰化市・平和里鄭府新丁公廟",
-  "lat": 24.069843,
-  "lng": 120.519577,
-  "precision": "以同社區平和厝福德廟公開座標作區域定位，非新丁公廟址",
-  "summary": "相傳蝦穴忌紅，信眾紅布包供品竟自行燃燒。",
-  "body": "彰化平和里的鄭府新丁公廟，相傳坐落於形似蝦穴的風水寶地，因而衍生祭祀禁忌。地方民俗記載，信眾祭拜新丁公時應避免使用紅色物品，連祭典常見的鞭炮也在禁忌之列。據說曾有一名不知此俗的信眾，以紅布包裹供品前往祭拜，紅布竟突然燃燒。這段神異故事在地方流傳，成為解釋廟中忌用紅色祭品的傳說之一。",
-  "sources": [
-    {
-      "name": "聚傳媒・樂風民俗專欄",
-      "url": "https://j-media.tw/Article/Detail/32360"
-    },
-    {
-      "name": "台灣宗教場所資料站・平和厝福德廟區域定位",
-      "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/9636f8ac-148d-43b2-9233-c65648bb0310/index.html"
-    }
-  ]
-},
-{
-  "id": "changhua-pinghe-xinding-irrigation",
-  "title": "平和新丁公・夜間灌田神蹟",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "彰化縣",
-  "place": "彰化市・平和里鄭府新丁公廟",
-  "lat": 24.069843,
-  "lng": 120.519577,
-  "precision": "以同社區平和厝福德廟公開座標作區域定位，非新丁公廟址",
-  "summary": "相傳新丁公夜間顯靈，替地方農田灌水。",
-  "body": "彰化平和里的鄭府新丁公廟奉祀鄭心丁，地方相傳其墓地位於蝦穴，神明因此具有靈驗的力量。民俗專欄記載，約在一九〇六年，新丁公曾於夜間顯現神蹟，替當地農田灌水。這則故事與農村居民仰賴灌溉維持生計的背景相呼應，也反映信眾對神明護佑耕作的期待。後來庄民於一九五二年建廟奉祀，並於一九八二年完成重建。",
-  "sources": [
-    {
-      "name": "聚傳媒・樂風民俗專欄",
-      "url": "https://j-media.tw/Article/Detail/32360"
-    },
-    {
-      "name": "台灣宗教場所資料站・平和厝福德廟區域定位",
-      "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/9636f8ac-148d-43b2-9233-c65648bb0310/index.html"
-    },
-    {
-      "name": "保庇網・義勇新丁公信仰沿革",
-      "url": "https://www.nownews.com/amp/news/5623281"
-    }
-  ]
-}
-,
-{
-  "id": "changhua-yonghetang-five-snakes",
-  "title": "彰化永和堂・五彩蛇引路建祠",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "彰化縣",
-  "place": "彰化市・下廍里永和堂",
-  "lat": 24.090071,
-  "lng": 120.5439,
-  "precision": "公開宗教場所座標，代表現今廟址，非洞穴精確位置",
-  "summary": "相傳廟方管理人追隨五彩蛇發現洞穴，於前方建祠奉祀土地公。",
-  "body": "據臺灣宗教與民俗文化平臺所錄廟方說法，彰化永和堂的土地公原是農民在田間奉祀的神明。相傳管理人林火林有一回在附近看見五條色彩斑斕的蛇，於清晨出來飲露，便循著蛇的去向追尋，發現牠們通往如今廟後的洞穴。他於洞穴前搭建土埆小祠供奉土地公，後因信眾認為神明靈驗，逐漸發展成今日的永和堂。此為地方建廟傳說。",
-  "sources": [
-    {
-      "name": "臺灣宗教與民俗文化平臺・永和堂",
-      "url": "https://trfc.tw/temple/TWN007594"
-    },
-    {
-      "name": "台灣宗教場所資料站・永和堂",
-      "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/16b07238-0e7b-4af6-8bce-ef051d1b3b40/index.html"
-    }
-  ]
-},
-{
-  "id": "changhua-yonghetang-five-color-smoke",
-  "title": "彰化永和堂・五色煙護神像",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "彰化縣",
-  "place": "彰化市・下廍里永和堂",
-  "lat": 24.090071,
-  "lng": 120.5439,
-  "precision": "公開宗教場所座標，代表現今廟址，非洞穴精確位置",
-  "summary": "相傳賭徒欲將土地公神像投入溪中，因五色煙異象而作罷。",
-  "body": "據臺灣宗教與民俗文化平臺記載，彰化永和堂供奉福德正神，原是農民在田間祭拜的土地公。相傳從前有一名賭徒，因賭博失利而遷怒神明，打算把土地公神像投入溪中。不料神像竟冒出五色煙，賭徒見到這番異象，受到驚嚇，終於放棄原先的念頭。這則神像免遭丟棄的故事，屬於廟方沿革所保存的神異傳說，確切發生年代並無記載。",
-  "sources": [
-    {
-      "name": "臺灣宗教與民俗文化平臺・永和堂",
-      "url": "https://trfc.tw/temple/TWN007594"
-    },
-    {
-      "name": "台灣宗教場所資料站・永和堂",
-      "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/16b07238-0e7b-4af6-8bce-ef051d1b3b40/index.html"
-    }
-  ]
-},
-{
-  "id": "changhua-caifengan-generals-night-patrol",
-  "title": "彰化彩鳳庵・謝范將軍夜巡",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "彰化縣",
-  "place": "彰化市・過溝仔彩鳳庵",
-  "lat": 24.088739,
-  "lng": 120.538696,
-  "precision": "台灣宗教場所資料站公開廟址座標，非傳說巡視路線",
-  "summary": "相傳謝范將軍夜間化身巡庄，地方士紳因此塑像奉祀。",
-  "body": "據南華大學論文引述彩鳳庵沿革，相傳清代彰化城北有座奉祀謝、范將軍的小祠，因年代久遠而失修。過溝仔居民夜裡見到五彩光芒映照天空，又傳有人在深夜目睹兩位將軍化身巡察村落，守護居民。地方士紳因此倡議雕刻兩尊神像，移奉於原有的尼姑庵中，並定名彩鳳庵。後來廟中增奉其他神將，逐漸形成六將尊神信仰。",
-  "sources": [
-    {
-      "name": "南華大學學位論文引述彩鳳庵沿革",
-      "url": "https://nhuir.nhu.edu.tw/retrieve/23286/098NHU05183007-001.pdf#page=211"
-    },
-    {
-      "name": "台灣宗教場所資料站・彩鳳庵",
-      "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/96df1d16-855b-4d13-a699-fc7301c6844a/index.html"
-    }
-  ]
-},
-{
-  "id": "hsinchu-nanpu-stone-god-refuses-house",
-  "title": "北埔南埔石爺・擲筊拒住屋",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "新竹縣",
-  "place": "北埔鄉・南埔石爺公",
-  "lat": 24.69623,
-  "lng": 121.04228,
-  "precision": "國家文化記憶庫公開祭祀地點座標",
-  "summary": "相傳南埔石爺透過擲筊表明不願住屋，居民遂保留露天奉祀形式。",
-  "body": "據國家文化記憶庫記載，新竹北埔南埔庄早在清代拓墾前便已奉祀石爺公，居民視石頭為守護地方的神靈。後來村民有意興建廟宇，便以擲筊請示石爺，相傳神明表示自己本是石頭，不願住在屋內。居民於是保留露天奉祀的形式，僅設廟亭及祭拜桌。地方父母也帶孩子前來祈求平安，認石爺為契父，逐漸形成守護兒童的民間信仰。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・南埔土地公（國立彰化師範大學）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=615469&indexCode=Culture_Place"
-    }
-  ]
-},
-{
-  "id": "hsinchu-luliaokeng-stone-god-bleeds",
-  "title": "芎林鹿寮坑・石爺刻字流血",
-  "category": "folklore",
-  "date": null,
-  "year": null,
-  "city": "新竹縣",
-  "place": "芎林鄉・鹿寮坑石爺石娘廟",
-  "lat": 24.745251,
-  "lng": 121.138406,
-  "precision": "維基百科公開現今廟址座標，非原溪中巨石位置",
-  "summary": "相傳謝姓覡公欲刻字破除龍脈，巨石竟流血，後受村民奉祀。",
-  "body": "教育部客語資料記載，芎林鹿寮坑相傳有一塊夜間發光的巨石，名為石爺，雨夜會出遊，天亮又回到石娘身旁。傳說皇帝聽聞當地仍有霸王出世的風水徵兆，便派謝姓覡公在巨石上刻字，企圖破除龍脈。不料刻到龍字尚未完成，石縫竟流出鮮血，覡公驚逃後吐血身亡。地方居民長久奉祀石爺與石娘，視兩石為守護神靈。",
-  "sources": [
-    {
-      "name": "教育部客語資料・芎林鹿寮坑石爺石哀信仰",
-      "url": "https://hakkadict.moe.edu.tw/static/resource/%E4%BF%A1%E4%BB%B0/110_%E8%A9%9E%E5%88%86_004_%E8%8A%8E%E6%9E%97%E9%B9%BF%E5%AF%AE%E5%9D%91%E7%9F%B3%E7%88%BA%E7%9F%B3%E5%93%80%E4%BF%A1%E4%BB%B0.pdf"
-    },
-    {
-      "name": "鹿寮坑石爺石娘廟・公開座標",
-      "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E5%AF%AE%E5%9D%91%E7%9F%B3%E7%88%BA%E7%9F%B3%E5%A8%98%E5%BB%9F"
-    }
-  ]
-},
-{
-  "id": "hsinchu-luliaokeng-stone-couple-wedding",
-  "title": "芎林鹿寮坑・石爺石娘結親",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "新竹縣",
-  "place": "芎林鄉・鹿寮坑石爺石娘廟",
-  "lat": 24.745251,
-  "lng": 121.138406,
-  "precision": "維基百科公開現今廟址座標，非原溪中巨石位置",
-  "summary": "地方居民擲筊請示石神團聚，並請城隍爺證婚，形成姻緣信仰。",
-  "body": "新竹芎林鹿寮坑的石爺與石娘，相傳是守護村民的一對石神。兩石原本在溪畔相依，地方居民也視祂們為孩子的義父母。後來溪水將兩石分隔，村民相信應讓這對神靈團聚，便擲筊請示遷居之事，合力將祂們安置於伯公廟旁。二〇〇三年，居民依客家婚俗為兩石辦理婚禮，請新竹城隍爺證婚，自此成為地方姻緣信仰的佳話。",
-  "sources": [
-    {
-      "name": "客家委員會・鹿寮坑圓石伯公",
-      "url": "https://romantichakka.hakka.gov.tw/fapi/AttFile?id=85#page=17"
-    },
-    {
-      "name": "客新聞・鹿寮坑石牯爺摎石牯娘个傳說",
-      "url": "https://hakkanews.tw/2022/09/26/35169/"
-    },
-    {
-      "name": "客家委員會・感動時刻",
-      "url": "https://www.youtube.com/watch?v=HTpbzmn2-yI"
-    },
-    {
-      "name": "鹿寮坑石爺石娘廟・公開座標",
-      "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E5%AF%AE%E5%9D%91%E7%9F%B3%E7%88%BA%E7%9F%B3%E5%A8%98%E5%BB%9F"
-    }
-  ]
-},
-{
-  "id": "hsinchu-zhudong-fulong-three-kings",
-  "title": "竹東柯湖福龍宮・三山國王顯聖",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "新竹縣",
-  "place": "竹東鎮・柯湖福龍宮",
-  "lat": 24.7598781,
-  "lng": 121.0373919,
-  "precision": "萬神錄公開廟址座標，非傳說事件確切位置",
-  "summary": "相傳拓墾期間三位神將自天而降，移民因而建廟奉祀三山國王。",
-  "body": "據人間通訊社記載，清代客家移民來到竹東柯湖一帶拓墾，與原有居民發生土地爭端。地方宗教傳說稱，雙方對峙之際，有人夜間望見三位神將率領兵眾自天空降臨，原有居民因而退去。移民將這場異象解釋為三山國王顯聖，遂在當地建造王爺廟奉祀，後來發展為今日的福龍宮。這是地方信仰中的建廟傳說，不代表經證實的歷史經過。",
-  "sources": [
-    {
-      "name": "人間福報・竹東福龍宮",
-      "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=425131"
-    },
-    {
-      "name": "國立清華大學網站・福龍宮的歷史與傳說",
-      "url": "https://my.nthu.edu.tw/~ecr/files/upload/Zr8TqLoHmH.pdf"
-    },
-    {
-      "name": "萬神錄・福龍宮公開座標",
-      "url": "https://god.novice.tw/temple/竹東福龍宮-新竹縣竹東鎮"
-    }
-  ]
-},
-{
-  "id": "hualien-fuli-zhutian-yimin-dream-statue",
-  "title": "富里竹田義民亭・義民爺夢授神像",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "花蓮縣",
-  "place": "富里鄉・竹田義民亭",
-  "lat": 23.2154953,
-  "lng": 121.2803139,
-  "precision": "國家文化記憶庫公開廟址座標，非夢境發生位置",
-  "summary": "相傳工匠因無神像可參照，義民爺入夢示現容貌，遂完成金身。",
-  "body": "花蓮富里竹田義民亭早年由客家移民迎奉義民爺令旗，並未塑造神像。據立法院網站刊載的地方文史資料，一九八八年村民提議雕塑義民爺金身，然而工匠因無既定神像可供參照，一時難以決定如何刻畫。相傳正式動工前一夜，義民爺竟在工匠夢中現身，讓他看見自己的容貌。工匠醒來後依夢中所見完成神像，留下義民爺託夢授像的宗教傳說。",
-  "sources": [
-    {
-      "name": "立法院網站・花蓮義民信仰文史資料",
-      "url": "https://www.ly.gov.tw/EngPages/Detail.aspx?nodeid=38514&pid=212217"
-    },
-    {
-      "name": "富里鄉公所・竹田義民亭",
-      "url": "https://www.fuli.gov.tw/News_Photo_Content.aspx?n=1428&s=77141"
-    },
-    {
-      "name": "國家文化記憶庫・竹田義民亭公開座標",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=273271"
-    }
-  ]
-}
-,
-{
-  "id": "hualien-city-youming-bogong-dream",
-  "title": "花蓮有明庄福德宮・伯公託夢建廟",
-  "category": "religion",
-  "date": null,
-  "year": 1995,
-  "city": "花蓮縣",
-  "place": "花蓮市・有明庄福德宮",
-  "lat": 23.967834,
-  "lng": 121.599349,
-  "precision": "國家文化記憶庫主農里福德宮公開座標，非夢境位置",
-  "summary": "相傳伯公託夢促成建廟倡議，歷經延宕後由地方人士完成安座。",
-  "body": "據客家委員會田野調查，花蓮有明庄的伯公信仰原與客家移民奉祀石頭的習俗相連。相傳一九九五年，張姓信徒受到伯公託夢，因而有意推動建廟，卻因土地及建照問題未能立即實現。直到二〇〇四年，地方人士利用閒置活動中心，募資雕塑神像並完成安座。二〇一四年廟宇再經修繕，成為居民祭拜伯公及延續客家信仰的場所。",
-  "sources": [
-    {
-      "name": "客家委員會・有明庄福德宮田野調查",
-      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2582&MenuID=1&Rank=&SubID=29&pageNums=1"
-    },
-    {
-      "name": "國家文化記憶庫・主農里福德宮",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=264834&indexCode=Culture_Place"
-    },
-    {
-      "name": "客家委員會・登龕安座紀念慶典",
-      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2582&MenuID=11&SubID=29&pageNums=6"
-    }
-  ]
-},
-{
-  "id": "taichung-shigang-ciyun-three-kings",
-  "title": "石岡慈雲宮・牧童雕刻三山國王",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "臺中市",
-  "place": "石岡區・慈雲宮",
-  "lat": 24.2652658,
-  "lng": 120.8067934,
-  "precision": "萬神錄公開廟宇定位，非原樹下奉祀位置",
-  "summary": "牧童雕刻神像，居民祈願相傳靈驗，逐漸形成三山國王信仰。",
-  "body": "據臺中市政府民俗調查所載的廟方傳說，土牛居民劉霧幼年在山上放牛，利用空閒時間刻出三山國王神像，置於樹下朝夕祭拜。鄰近居民得知後也來祈願，相傳屢有靈驗，信徒便在山腳興建小廟奉祀。往昔商人入山前亦來上香，據說能平安歸來、化解險阻。隨著信眾增加，劉霧後來將三山國王奉入慈雲宮，與媽祖並列主神。",
-  "sources": [
-    {
-      "name": "臺中市政府・石岡慈雲宮民俗調查",
-      "url": "https://www.taichung.gov.tw/media/271318/81181438471.pdf#page=67"
-    },
-    {
-      "name": "萬神錄・石岡慈雲宮公開座標",
-      "url": "https://god.novice.tw/temple/%E7%9F%B3%E5%B2%A1%E6%85%88%E9%9B%B2%E5%AE%AE-%E4%B8%89%E5%B1%B1%E5%9C%8B%E7%8E%8B%E5%BB%9F-%E8%87%BA%E4%B8%AD%E5%B8%82%E7%9F%B3%E5%B2%A1%E5%8D%80"
-    }
-  ]
-},
-{
-  "id": "keelung-xiansheng-shrine-healer",
-  "title": "基隆先生祠・無名醫者受奉祀",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "基隆市",
-  "place": "安樂區・先生祠",
-  "lat": 25.1251875,
-  "lng": 121.7318125,
-  "precision": "公開隧道入口 Plus Code 4PGJ+3P 換算近似位置，非祠體精測",
-  "summary": "地方口述稱骨甕亡者生前曾替人治病，居民建祠奉為先生公。",
-  "body": "據基隆市文化局陰廟調查所載的地方口述，獅球嶺隧道北口附近原有兩個骨甕，居民為了讓亡者得到香火供養，合力籌措經費興建祠宇。後來廟宇擴建時，地方長者提起其中一位亡者生前曾替人治病的往事，於是居民以閩南語對醫者的敬稱奉其為先生公。如今祠內仍有香火與燈盞，碑上刻有祈願文字，延續地方敬祀無主亡者的民間信仰。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・基隆市安樂區先生祠（引基隆市文化局陰廟調查）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=613694&indexCode=Culture_Place"
-    },
-    {
-      "name": "施旅行・隧道入口與先生祠公開定位",
-      "url": "https://yingtingshih.com/2019-05-29-1454/"
-    }
-  ]
-},
-{
-  "id": "keelung-jian-he-xiangu",
-  "title": "基隆濟安宮・何仙姑降駕濟世",
-  "category": "religion",
-  "date": null,
-  "year": 1962,
-  "city": "基隆市",
-  "place": "信義區・濟安宮",
-  "lat": 25.131712,
-  "lng": 121.753746,
-  "precision": "宗教場所資料站登記廟址座標，非早期濟安堂原址",
-  "summary": "相傳何仙姑選定蘇林月雲為代言人，信眾因而聚集，後來建宮奉祀。",
-  "body": "據濟安宮簡介所載的信仰傳說，一九六二年，八仙之一的何仙姑相傳選中蘇林月雲作為代言人，藉她在基隆濟安堂扶乩濟世。信眾因相信仙姑顯靈而相互傳告，前來祈求神明指點的人逐漸增加。蘇亞財與林月雲夫妻遂與信徒共同出資建廟，一九七五年選定中正公園附近現址，後來成立濟安宮，後殿奉祀何仙姑與其他仙人。",
-  "sources": [
-    {
-      "name": "Local Taiwan・濟安宮簡介（信仰傳說）",
-      "url": "https://localtaiwan.net/category/temples-churches/keelung?page=2"
-    },
-    {
-      "name": "內政部寺院宮廟調查・濟安宮沿革",
-      "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/01.%E5%9F%BA%E9%9A%86%E5%B8%82-99%E5%B9%B4%E8%AA%BF%E6%9F%A5%E5%AF%BA%E9%99%A2%E5%AE%AE%E5%BB%9F%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99.pdf#page=77"
-    },
-    {
-      "name": "基隆濟安宮・沿革補充",
-      "url": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%BF%9F%E5%AE%89%E5%AE%AE"
-    },
-    {
-      "name": "台灣宗教場所資料站・座標",
-      "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/f1c1b8a2-5765-45bf-95b2-59ed3efee7a1/index.html"
-    }
-  ]
-}
+  {
+    "id": "nantou-xitou-longshan-wufeng-family",
+    "title": "溪頭龍山廟・霧峰信眾三訪祖師",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "南投縣",
+    "place": "鹿谷鄉・溪頭龍山廟",
+    "lat": 23.6795339,
+    "lng": 120.7934269,
+    "precision": "沿用公開廟址定位，非私人住宅位置",
+    "summary": "相傳霧峰信眾三次尋訪龍山廟，迎請慚愧祖師回家供奉。",
+    "body": "民俗研究記載，臺中霧峰相傳有戶人家為獨子治病，幾乎耗盡家產，後到草屯向玄天上帝求助，得到前往溪頭龍山廟的指示。家人兩次尋廟未果，第三次才找到慚愧祖師，請求降駕指點。據說祖師以民間因果觀解釋病情，家人遂迎請神像回家供奉，傳說孩子後來康復。這是信眾流傳的神蹟敘事，並非經醫學證實的療效。",
+    "sources": [
+      {
+        "name": "民俗研究資料・溪頭龍山廟神蹟（二）",
+        "url": "https://acad.mitust.edu.tw/var/file/4/1004/img/318871511.pdf#page=9"
+      },
+      {
+        "name": "萬神錄・溪頭龍山廟定位",
+        "url": "https://god.novice.tw/temple/%E9%B9%B9%E8%B0%B7%E6%BA%AA%E9%A0%AD%E9%BE%8D%E5%B1%B1%E5%BB%9F%E6%85%9A%E6%84%A7%E7%A5%96%E5%B8%AB-%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%B9%E8%B0%B7%E9%84%89"
+      }
+    ]
+  },
+  {
+    "id": "taitung-fugang-ruyi-floating-wood",
+    "title": "富岡海神廟・如意娘娘浮木成神",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺東縣",
+    "place": "臺東市・富岡海神廟",
+    "lat": 22.79276,
+    "lng": 121.19198,
+    "precision": "公開地圖廟址約略定位，非傳說發生海域",
+    "summary": "相傳漁山島少女尋親失蹤後浮木化為神像，信仰隨移民傳至富岡。",
+    "body": "據臺東縣政府文化處記錄，相傳浙江漁山島有位漁家少女，得知父兄出海遇難，便入海尋親，從此失去蹤影。村民後來在她消失的海域發現浮木，將木頭雕成神像，建廟奉為如意娘娘，祈求出海平安。一九五五年漁山島居民遷臺，也將神像帶到臺東，後於富岡新村建廟供奉。當地漁民相信娘娘能護佑航海，這段成神故事遂隨移民信仰流傳至今。",
+    "sources": [
+      {
+        "name": "臺東縣政府文化處・如意娘娘",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=563053&indexCode=Culture_Object"
+      },
+      {
+        "name": "國立臺東生活美學館・海神廟",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=263350&indexCode=Culture_Object"
+      },
+      {
+        "name": "Around Us・公開廟址座標",
+        "url": "https://zh.aroundus.com/p/9689388-fu-gang-hai-shen-miao"
+      }
+    ]
+  },
+  {
+    "id": "taitung-chenggong-swordfish-dream",
+    "title": "成功萬善廟・旗魚神託夢",
+    "category": "religion",
+    "date": null,
+    "year": 2000,
+    "city": "臺東縣",
+    "place": "成功鎮・成功萬善廟",
+    "lat": 23.0982114,
+    "lng": 121.3819475,
+    "precision": "東部海岸國家風景區官方景點地圖座標，非捕魚海域",
+    "summary": "相傳萬善爺託夢指引漁民捕魚，促成旗魚神信仰。",
+    "body": "據東部海岸國家風景區管理處記載，二〇〇〇年成功漁港漁獲減少，漁民向萬善爺祈求協助。相傳廟婆夢見萬善爺指示捕魚海域，並要求雕刻旗魚神像。漁民依照夢中指引出海，據說果然捕得大量漁獲。廟婆隨即委託木雕師傅製作神像，安置於萬善廟供奉。此後漁民前來祈求豐收，旗魚神也參與地方節慶遶境，成為成功鎮獨特的海洋信仰傳說。",
+    "sources": [
+      {
+        "name": "東部海岸國家風景區管理處・成功旗魚廟及地圖",
+        "url": "https://www.eastcoast-nsa.gov.tw/zh-tw/attractions/detail/281/"
+      },
+      {
+        "name": "臺東縣政府文化處・旗魚神",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=563211&indexCode=Culture_Object"
+      }
+    ]
+  },
+  {
+    "id": "taitung-fuan-tiger-roar",
+    "title": "臺東福安宮・虎爺怒吼",
+    "category": "religion",
+    "date": null,
+    "year": 1999,
+    "city": "臺東縣",
+    "place": "臺東市・福安宮",
+    "lat": 22.7547493,
+    "lng": 121.1576637,
+    "precision": "臺東縣政府文化處田野調查公開廟址座標",
+    "summary": "相傳法會籌備時未請示便搬動虎爺神座，眾人聽見怒吼。",
+    "body": "據臺東福安宮歷史沿革記事，相傳一九九九年某日傍晚，廟內鑾生與信徒正忙著準備一場小型法會。籌備期間需要移動虎爺的神座，眾人卻未先向神明請示。據說此時廟內突然傳出響亮的吼聲，在場籌辦法會的人都聽見了。廟方將這聲巨響解釋為福德正神座下虎爺因神座被擅自搬動而發怒，並將此事記入廟宇沿革，成為提醒信眾敬重神明的地方信仰故事。",
+    "sources": [
+      {
+        "name": "Tode土地公・轉載臺東福安宮歷史沿革記事",
+        "url": "https://tode.tw/taitung-city/1038/"
+      },
+      {
+        "name": "臺東縣政府文化處・臺東福安宮（座標）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=313536&indexCode=Culture_Place"
+      }
+    ]
+  },
+  {
+    "id": "taitung-fuan-five-luminous-cocoons",
+    "title": "臺東福安宮・五福臨門發光蠶繭",
+    "category": "religion",
+    "date": null,
+    "year": 2001,
+    "city": "臺東縣",
+    "place": "臺東市・福安宮",
+    "lat": 22.7547493,
+    "lng": 121.1576637,
+    "precision": "臺東縣政府文化處田野調查公開廟址座標",
+    "summary": "相傳廟後桑樹出現五枚夜間發光的蠶繭，廟方稱為五福臨門。",
+    "body": "據臺東福安宮沿革記事，相傳二〇〇一年，廟後花園栽種的桑樹上出現五枚蠶繭，每枚約有橄欖大小。這些蠶繭之所以被廟方視為異象，是因記事稱它們入夜後竟能發出光亮。廟方將五枚發光的蠶繭合稱為五福臨門，列入宮內神蹟紀錄。福安宮主祀福德正神，地方信眾向來在此祈福，這段記載也成為土地公信仰中的祥瑞故事，並非經科學驗證的發光現象。",
+    "sources": [
+      {
+        "name": "Tode土地公・轉載臺東福安宮歷史沿革記事",
+        "url": "https://tode.tw/taitung-city/1038/"
+      },
+      {
+        "name": "臺東縣政府文化處・臺東福安宮（座標）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=313536&indexCode=Culture_Place"
+      }
+    ]
+  },
+  {
+    "id": "taitung-fuan-growing-nails",
+    "title": "臺東福安宮・二伯公神像長指甲",
+    "category": "religion",
+    "date": null,
+    "year": 1965,
+    "city": "臺東縣",
+    "place": "臺東市・福安宮",
+    "lat": 22.7547493,
+    "lng": 121.1576637,
+    "precision": "臺東縣政府文化處田野調查公開廟址座標",
+    "summary": "廟方相傳二伯公神像指甲持續生長，信徒請示後定期修剪。",
+    "body": "據臺東福安宮歷史沿革記事，相傳一九六五年，廟中供奉的二伯公神像出現異象，原本雕塑而成的指甲竟在數月之間持續增長。鑾生與信徒因這件異事向神明請示，據廟方記載，神明降旨交代信眾定期修剪指甲，於是修剪神像指甲成為這段神蹟故事的結局。福安宮奉祀三尊土地公，其中二伯公姓張名福德，此事屬廟方信仰記述，並非經科學證實的現象。",
+    "sources": [
+      {
+        "name": "Tode土地公・轉載臺東福安宮歷史沿革記事",
+        "url": "https://tode.tw/taitung-city/1038/"
+      },
+      {
+        "name": "臺東縣政府文化處・臺東福安宮（座標）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=313536&indexCode=Culture_Place"
+      }
+    ]
+  },
+  {
+    "id": "taipei-xiahai-city-god-weiling",
+    "title": "霞海城隍廟・威靈公護城傳說",
+    "category": "religion",
+    "date": null,
+    "year": 1884,
+    "city": "臺北市",
+    "place": "大同區・霞海城隍廟",
+    "lat": 25.05562,
+    "lng": 121.51014,
+    "precision": "內政部宗教文化地圖公開廟址座標",
+    "summary": "相傳清法戰爭期間居民祈求城隍護佑，戰後尊稱神明為威靈公。",
+    "body": "據臺北市政府觀光資料記載，相傳一八八四年清法戰爭期間，法軍進攻臺灣，臺北居民擔心城池受到威脅，便到大稻埕霞海城隍廟虔誠祈求神明護佑。後來法軍未能攻占臺北，民間將此結果歸於城隍爺顯靈庇護，因而尊稱祂為威靈公。這段故事流傳於地方信仰之中，反映居民在戰亂時寄望神明守護家園的心情，並非神力左右戰事的歷史實證。",
+    "sources": [
+      {
+        "name": "臺北市政府・臺北旅遊網",
+        "url": "https://travel.taipei/zh-tw/media/audio-guide/details/15"
+      },
+      {
+        "name": "內政部宗教文化地圖・霞海城隍廟",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Landscape/1_0011.aspx?i=13"
+      }
+    ]
+  },
+  {
+    "id": "kaohsiung-eighteen-lords-tunnel",
+    "title": "西子灣十八王公・焚香護佑山洞工程",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "鼓山區・西子灣隧道",
+    "lat": 22.624389,
+    "lng": 120.269472,
+    "precision": "西子灣隧道公開座標，定位傳說工程地點",
+    "summary": "相傳日治時期山洞工程受阻，日本官府依居民建議祭拜十八王公後順利完工。",
+    "body": "據高雄市政府觀光資料，相傳日治時期日本官府為開闢高雄港而開鑿西子灣山洞，工程屢遇困難。地方居民建議官府向十八王公焚香祈求庇佑，據說祭拜後工程終於順利完成。地方人士其後募款建廟，原廟位於今日中山大學運動場一帶，後因建校遷至港口旁山岬。這段傳說反映地方居民對十八王公護佑的信仰，並非神力影響工程的實證。",
+    "sources": [
+      {
+        "name": "高雄市政府・高雄旅遊網",
+        "url": "https://khh.travel/zh-tw/attractions/detail/103/"
+      },
+      {
+        "name": "國家自然公園管理處・壽山景點",
+        "url": "https://www.nnp.gov.tw/ch/titlelist/shoushan/249"
+      },
+      {
+        "name": "西子灣隧道公開座標",
+        "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AD%90%E7%81%A3%E9%9A%A7%E9%81%93"
+      }
+    ]
+  },
+  {
+    "id": "kaohsiung-neimen-zizhu-flying-censer",
+    "title": "內門紫竹寺・觀音飛爐選址",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "內門區・觀亭紫竹寺",
+    "lat": 22.9172,
+    "lng": 120.455,
+    "precision": "高速公路資訊網公開景點座標，定位現今寺址",
+    "summary": "相傳郭氏家中香爐屢次飛往番石榴樹上，居民視為觀音選址神示，遂共同建寺。",
+    "body": "據高雄市政府觀光資料，相傳清康熙年間，郭姓移民在內門番子路開墾，家中奉祀觀音菩薩。原本安放於廳堂的香爐，據說多次自行飛往林間，停在番石榴樹枝上。居民認為觀音有意選擇這處被視為蓮花穴的地方接受奉祀，遂共同出資建寺，逐漸形成地方信仰中心。寺方至今仍保存傳說中的香爐與樹枝，供信眾追念建寺因緣。",
+    "sources": [
+      {
+        "name": "高雄市政府觀光局",
+        "url": "https://khh.travel/zh-tw/attractions/detail/151/"
+      },
+      {
+        "name": "內門紫竹寺・歷史文物",
+        "url": "https://www.nmzizhusi.org.tw/?act=menuinfo&ml_id=20221129002"
+      },
+      {
+        "name": "高速公路資訊網",
+        "url": "https://www.1968services.tw/travel/C1_397000000A_000217"
+      }
+    ]
+  },
+  {
+    "id": "kaohsiung-neimen-zizhu-seven-wells",
+    "title": "內門紫竹寺・觀音神示七星井",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "內門區・觀亭紫竹寺",
+    "lat": 22.9172,
+    "lng": 120.455,
+    "precision": "沿用寺址公開景點座標，非各井精確位置",
+    "summary": "相傳村民依觀音神示開鑿七口水井，留下七星井信仰傳說。",
+    "body": "據內門紫竹寺沿革，相傳清康熙年間，地方久旱缺水，村民為求平安，聚集向觀音佛祖祈禱。據說觀音指示在寺廟周圍開鑿七口井，村民便以擲筊選定位置，挖掘後果然湧出泉水。信眾相傳飲水後病情好轉，為感念神恩而保存水井。後來寺院擴建，六口井被封存，留下七星井的信仰記憶。此為廟方神蹟傳說，並非井水具有治病功效的醫學證據。",
+    "sources": [
+      {
+        "name": "內門紫竹寺・歷史文物",
+        "url": "https://www.nmzizhusi.org.tw/?act=menuinfo&ml_id=20221129002"
+      },
+      {
+        "name": "高速公路資訊網",
+        "url": "https://www.1968services.tw/travel/C1_397000000A_000217"
+      }
+    ]
+  },
+  {
+    "id": "taipei-xiahai-city-god-happiness-shoes",
+    "title": "霞海城隍廟・城隍夫人幸福鞋",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺北市",
+    "place": "大同區・霞海城隍廟",
+    "lat": 25.05562,
+    "lng": 121.51014,
+    "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+    "summary": "相傳城隍夫婦年齡相差約七十歲，民間相信夫人能護佑婚姻，衍生幸福鞋信仰。",
+    "body": "據臺北市政府觀光資料，相傳大稻埕霞海城隍爺與城隍夫人的年齡相差約七十歲，城隍爺十分疼愛年輕的妻子。地方信眾因而相信這對神明能庇佑夫妻感情，使家庭和睦，逐漸形成向城隍夫人祈求婚姻幸福的習俗。廟中供信眾祈求的鞋形御守，又稱馭夫鞋或幸福鞋，成為地方知名的信仰象徵。這是民間對神明夫妻關係的傳說。",
+    "sources": [
+      {
+        "name": "交通部觀光署觀光多媒體開放資料・臺北市政府",
+        "url": "https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_379000000a_000069"
+      },
+      {
+        "name": "內政部臺灣宗教文化地圖",
+        "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Landscape/1_0011.aspx?i=13"
+      }
+    ]
+  },
+  {
+    "id": "taipei-guangzhao-jiaru-insect-procession",
+    "title": "加蚋廣照宮・雙神遶境驅蟲",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺北市",
+    "place": "萬華區・廣照宮",
+    "lat": 25.0235595703125,
+    "lng": 121.500396728516,
+    "precision": "公開寺廟資料之廣照宮座標，非昔日田地位置",
+    "summary": "相傳加蚋庄迎請保儀大夫與飛天大聖遶境，害蟲消失，形成年度祈福祭典。",
+    "body": "據廣照宮官方沿革，相傳昔日臺北加蚋庄以農業維生，一年田間害蟲肆虐，農民眼見作物受損，便向地方耆老求助。耆老建議迎請木柵的保儀大夫，與庄內奉祀的飛天大聖共同巡行田園所在的聚落，為農家祈福。據說遶境之後害蟲不再出現，庄民感念神明庇佑，後來形成每年農曆三月十二日的祈福遶境習俗。此為地方宗教傳說。",
+    "sources": [
+      {
+        "name": "廣照宮官方沿革",
+        "url": "https://www.gjgtp.org.tw/About.aspx"
+      },
+      {
+        "name": "台灣寺廟與教會地圖・廣照宮座標",
+        "url": "https://temple-map.chuimouplus.com/temple/%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%87%BA%E5%8C%97%E5%B8%82%E5%BB%A3%E7%85%A7%E5%AE%AE%E8%87%BA%E5%8C%97%E5%B8%82%E5%AF%BA%E5%BB%9F%E6%8E%A2%E7%B4%A2/"
+      }
+    ]
+  },
+  {
+    "id": "keelung-city-god-wartime-protection",
+    "title": "基隆護國城隍廟・歷戰火神威護廟",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "仁愛區・基隆護國城隍廟",
+    "lat": 25.130819,
+    "lng": 121.740601,
+    "precision": "公開宗教場所資料座標，代表祭祀地",
+    "summary": "地方居民將城隍廟歷經戰火而保存完好視為神威顯赫的象徵。",
+    "body": "據基隆市政府觀光資料，基隆護國城隍廟奉祀守護地方的城隍爺。港市曾經歷戰火，然而這座廟宇卻未遭戰火摧毀，建築得以保存，地方居民因而將此事視為城隍神威顯赫的象徵。廟內供奉泥塑粉面城隍及木雕黑面城隍，並有文武判官等神祇，至今仍是居民祈求平安的信仰場所。此為地方對廟宇歷劫保存的宗教傳說，並非神力經歷史驗證的證據。",
+    "sources": [
+      {
+        "name": "基隆市政府文化觀光局",
+        "url": "https://travel.klcg.gov.tw/TourContent.aspx?n=8103&s=445"
+      },
+      {
+        "name": "台灣宗教場所資料站・基隆護國城隍廟",
+        "url": "https://religion.olc.tw/基隆市/dfa1135c-eb3e-4209-b64e-245c2a7174cd/index.html"
+      }
+    ]
+  },
+  {
+    "id": "changhua-xihu-fuan-swaying-lamp",
+    "title": "溪湖福安宮・媽祖喜事搖燈",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "溪湖鎮・福安宮",
+    "lat": 23.9639701843262,
+    "lng": 120.479400634766,
+    "precision": "沿用既有溪湖福安宮公開廟址座標",
+    "summary": "相傳遇到喜事時，媽祖神像上方的日光燈會自行搖動。",
+    "body": "據國家文化記憶庫收錄的溪湖福安宮資料，地方信眾奉祀自鹿港分香而來的媽祖，廟宇歷經數次遷建與重建。相傳宮中媽祖神像上方懸掛的日光燈，在遇到喜事時，即使沒有焚香產生的熱氣，也會自行搖動不止。這種異象被視為媽祖顯靈的祥瑞，成為福安宮流傳的神蹟故事。廟方香火分靈遍及臺灣各地，而燈具搖動的說法屬地方信仰記載。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・彰化福安宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=652776&indexCode=Culture_Place"
+      },
+      {
+        "name": "神酷・福安宮寺廟登記座標",
+        "url": "https://folk.tw/temples/moi_2592_%E7%A6%8F%E5%AE%89%E5%AE%AE/"
+      }
+    ]
+  },
+  {
+    "id": "chiayi-liujiao-sugar-mazu-black-dog",
+    "title": "蒜頭糖廠配天宮・媽祖降伏黑狗精",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "六腳鄉・糖廠配天宮",
+    "lat": 23.481529,
+    "lng": 120.300697,
+    "precision": "公開宗教場所資料座標，代表現今廟址",
+    "summary": "相傳糖廠員工迎請朴子媽祖降伏黑狗精，並建廟謝恩。",
+    "body": "據嘉義縣志宗教志及台糖通訊記載，相傳日治時期蒜頭糖廠機械屢有故障，員工認為是黑狗精作祟，便向日籍主管請求迎奉朴子配天宮媽祖。傳說媽祖顯靈降妖，工人挖出狗精遺骨，以油鍋處置，此後廠內恢復平靜。員工與居民為答謝神恩，經廠方同意搭建草廟，稱為副配天宮，後來形成糖廠媽祖信仰，這是地方流傳的降妖故事。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・嘉義縣志宗教志",
+        "url": "https://trfc.tw/temple/TWN009916"
+      },
+      {
+        "name": "台糖通訊",
+        "url": "https://www.taisugar.com.tw/monthly/CPN.aspx?ms=1465&p=13388193&s=13388211"
+      },
+      {
+        "name": "台灣宗教場所資料站",
+        "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E7%B8%A3/b039c79b-e6d8-4c6c-a04e-482fecbeca2b/index.html"
+      }
+    ]
+  },
+  {
+    "id": "chiayi-city-dizang-silver-dream",
+    "title": "九華山地藏庵・拾銀還主夢中顯靈",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義市",
+    "place": "東區・九華山地藏庵",
+    "lat": 23.483376,
+    "lng": 120.456627,
+    "precision": "公開觀光資料廟址座標，非昔日攤位位置",
+    "summary": "相傳冷飲攤販拾銀不昧，夜夢地藏菩薩顯靈。",
+    "body": "據臺大數位典藏收錄的佛寺資料，相傳日治初期，一名腿腳不便的冷飲攤販在嘉義地藏庵附近拾得一包銀圓。他為等候失主而錯過返家時間，歸還錢財後也婉拒酬謝，只得在攤位過夜。夢中一位老人稱讚他的善行，並替他治療雙腿。據說他醒來竟能行走，翌日入廟參拜，認出夢中老人正是地藏菩薩。此事遂成為當地勸善與神明顯靈的傳說。",
+    "sources": [
+      {
+        "name": "臺大數位典藏・嘉義市地藏庵佛寺資料",
+        "url": "https://dlbs.liberal.ntu.edu.tw/museum/formosa/temple/b/04yungjuanan02.htm"
+      },
+      {
+        "name": "嘉義旅遊觀光介紹・九華山地藏庵座標",
+        "url": "https://chiayitravel.kptw.org/index.php?doc=23"
+      }
+    ]
+  },
+  {
+    "id": "chiayi-taibao-golden-ox",
+    "title": "太保水牛厝・金牛顯靈受封",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "太保市・慧明牛將軍廟",
+    "lat": 23.4962,
+    "lng": 120.38783,
+    "precision": "交通部觀光署公開景點座標，非水牛埋葬位置",
+    "summary": "相傳拓荒水牛死後化為金牛顯靈，獲恩主公封為牛將軍。",
+    "body": "相傳明鄭時期，八頭水牛被帶到嘉義水牛厝協助居民開墾，後因勞累相繼死亡。居民感念牠們的功勞，將牛隻厚葬，其中一頭葬在池塘東岸。地方傳說這頭牛死後仍在夜間以金牛形象出現。後來五聖恩主公準備在當地建廟，牛靈據說向神明請求立廟，因生前有功而獲封牛將軍。居民以牧草與清水祭祀，延續感念拓荒水牛的信仰。",
+    "sources": [
+      {
+        "name": "人間福報・牛將軍廟與五聖恩主公廟",
+        "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=873888"
+      },
+      {
+        "name": "嘉義縣文化觀光局・觀光多媒體開放資料",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376500000a_000025"
+      }
+    ]
+  },
+  {
+    "id": "chiayi-budai-qinghua-spirit",
+    "title": "布袋清華祠・陳蕊娘顯化成神",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "布袋鎮・清華祠",
+    "lat": 23.382811,
+    "lng": 120.172302,
+    "precision": "公開宗教場所廟址座標",
+    "summary": "相傳早逝女子葬於新厝，顯靈解厄而獲地方奉祀。",
+    "body": "據內政部寺廟調查資料，清代塭水港五間厝有一名女子，舊表稱陳慈娘，現行登記稱陳蕊娘。她十八歲去世，葬於布袋新厝。相傳其亡靈因墓地靈秀而顯化，為居民解除病厄，鄉人遂在墓地搭建草屋奉祀。草屋曾因祭祀失火，地方人士募資改建磚廟，後又重建，由龍天壇媽祖賜名清華祠。其由凡人成神的經過，屬地方宗教信仰傳說。",
+    "sources": [
+      {
+        "name": "內政部全國寺院宮廟基本資料調查表・嘉義縣第231頁",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/14.%E5%98%89%E7%BE%A9%E7%B8%A3.pdf#page=231"
+      },
+      {
+        "name": "台灣宗教場所資料站・清華祠登記名稱與座標",
+        "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E7%B8%A3/9441a93b-92d2-4fd3-8424-245157c041cb/index.html"
+      }
+    ]
+  },
+  {
+    "id": "chiayi-taibao-golden-grass",
+    "title": "太保金牛埤・地理師求購金牛草",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "嘉義縣",
+    "place": "太保市・慧明牛將軍廟",
+    "lat": 23.4962,
+    "lng": 120.38783,
+    "precision": "沿用牛將軍廟公開景點座標，代表金牛埤傳說區域，非私人土地位置",
+    "summary": "地理師欲取得神牛奇草，地主無意除草，使交易告吹。",
+    "body": "據林央敏訪談，水牛厝相傳有一名懂風水的地理師，發現金牛埤附近生長著神牛喜食的奇草，便想買下那塊土地。他向地主表示荒地無用，願意出高價收購。地主答應後，因覺得雜草太多，有愧於買主，竟在交割之前主動清除草木。地理師再來時，發現所求的奇草已消失，遂放棄交易。地方遂以此故事解釋村落風水未遭破壞的緣由。",
+    "sources": [
+      {
+        "name": "林央敏訪談・蓮花再生的台灣精神",
+        "url": "https://www.thenewslens.com/article/173900"
+      },
+      {
+        "name": "嘉義縣文化觀光局・觀光多媒體開放資料",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376500000a_000025"
+      }
+    ]
+  },
+  {
+    "id": "changhua-erlin-tianchi-zhu-guidance",
+    "title": "二林天慈聖宮・朱府千歲指地安居",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "二林鎮・無極天慈聖宮",
+    "lat": 23.8847283,
+    "lng": 120.4299684,
+    "precision": "公開宮廟地圖定位，代表現今信仰場所，非清代開墾地精確位置",
+    "summary": "曾氏先祖攜神像渡海，相傳獲朱府千歲指示定居大突。",
+    "body": "據二林鎮廟宇檔案所載，相傳乾隆年間，曾氏先祖靜宜為求生計，向福建漳州的朱府千歲祈求渡海平安，隨後背負神像，與五名族親同行來臺。眾人四處尋覓適合落腳的地方，據說朱府千歲顯靈，指示彰化大突一帶土地適宜安居。曾氏感念神明庇佑，便在族人開墾的土地上以土角和木樑建屋奉祀，香火延續，成為今日無極天慈聖宮的信仰淵源。",
+    "sources": [
+      {
+        "name": "彰化縣政府・二林鎮廟宇檔案47",
+        "url": "https://files.chcg.gov.tw/files/64_20220809155749205_47_%E7%84%A1%E6%A5%B5%E5%A4%A9%E6%85%88%E8%81%96%E5%AE%AE.pdf"
+      },
+      {
+        "name": "萬神錄・無極天慈聖宮公開地圖座標",
+        "url": "https://god.novice.tw/temple/%E7%84%A1%E6%A5%B5%E5%A4%A9%E6%85%88%E8%81%96%E5%AE%AE-%E5%BD%B0%E5%8C%96%E7%B8%A3%E4%BA%8C%E6%9E%97%E9%8E%AE"
+      }
+    ]
+  },
+  {
+    "id": "miaoli-zhuolan-xinding-dream",
+    "title": "卓蘭新丁公祠・託夢塑金身",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "卓蘭鎮・老庄里新丁公祠",
+    "lat": 24.31429,
+    "lng": 120.82385,
+    "precision": "卓蘭市區公車站公開座標，僅作市區傳說區域定位，非廟址；鎮志記載廟在中山路與成功路口",
+    "summary": "庄民分香建祠，相傳新丁公入夢示現形貌，指示塑像。",
+    "body": "據《卓蘭鎮志》記載，相傳清光緒十八年，老庄居民在豐原見到鄭新丁公廟香火興盛，便分取香火帶回故鄉，在茅屋中安奉令旗。居民祭拜後認為神明十分靈驗，於是有人希望雕刻神像，卻不知神明應有何種面貌。據說新丁公後來入夢示現形貌，並允許庄民塑造金身。居民遂依夢中指示奉祀神像，小祠至今仍有信眾於農曆初一、十五前往祈福。",
+    "sources": [
+      {
+        "name": "卓蘭鎮志・宗教篇",
+        "url": "https://gozhuolan.com.tw/wp-content/uploads/2023/09/12%E5%AE%97%E6%95%99%E7%AF%87.pdf#page=42"
+      },
+      {
+        "name": "卓蘭鎮志・歷史篇",
+        "url": "https://gozhuolan.com.tw/wp-content/uploads/2023/09/03%E6%AD%B7%E5%8F%B2%E7%AF%87.pdf#page=128"
+      },
+      {
+        "name": "Mapcarta・卓蘭市區公車站區域定位",
+        "url": "https://mapcarta.com/zt/N4612404827"
+      }
+    ]
+  },
+  {
+    "id": "changhua-pinghe-xinding-red-taboo",
+    "title": "平和新丁公・蝦穴禁紅傳說",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "彰化市・平和里鄭府新丁公廟",
+    "lat": 24.069843,
+    "lng": 120.519577,
+    "precision": "以同社區平和厝福德廟公開座標作區域定位，非新丁公廟址",
+    "summary": "相傳蝦穴忌紅，信眾紅布包供品竟自行燃燒。",
+    "body": "彰化平和里的鄭府新丁公廟，相傳坐落於形似蝦穴的風水寶地，因而衍生祭祀禁忌。地方民俗記載，信眾祭拜新丁公時應避免使用紅色物品，連祭典常見的鞭炮也在禁忌之列。據說曾有一名不知此俗的信眾，以紅布包裹供品前往祭拜，紅布竟突然燃燒。這段神異故事在地方流傳，成為解釋廟中忌用紅色祭品的傳說之一。",
+    "sources": [
+      {
+        "name": "聚傳媒・樂風民俗專欄",
+        "url": "https://j-media.tw/Article/Detail/32360"
+      },
+      {
+        "name": "台灣宗教場所資料站・平和厝福德廟區域定位",
+        "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/9636f8ac-148d-43b2-9233-c65648bb0310/index.html"
+      }
+    ]
+  },
+  {
+    "id": "changhua-pinghe-xinding-irrigation",
+    "title": "平和新丁公・夜間灌田神蹟",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "彰化市・平和里鄭府新丁公廟",
+    "lat": 24.069843,
+    "lng": 120.519577,
+    "precision": "以同社區平和厝福德廟公開座標作區域定位，非新丁公廟址",
+    "summary": "相傳新丁公夜間顯靈，替地方農田灌水。",
+    "body": "彰化平和里的鄭府新丁公廟奉祀鄭心丁，地方相傳其墓地位於蝦穴，神明因此具有靈驗的力量。民俗專欄記載，約在一九〇六年，新丁公曾於夜間顯現神蹟，替當地農田灌水。這則故事與農村居民仰賴灌溉維持生計的背景相呼應，也反映信眾對神明護佑耕作的期待。後來庄民於一九五二年建廟奉祀，並於一九八二年完成重建。",
+    "sources": [
+      {
+        "name": "聚傳媒・樂風民俗專欄",
+        "url": "https://j-media.tw/Article/Detail/32360"
+      },
+      {
+        "name": "台灣宗教場所資料站・平和厝福德廟區域定位",
+        "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/9636f8ac-148d-43b2-9233-c65648bb0310/index.html"
+      },
+      {
+        "name": "保庇網・義勇新丁公信仰沿革",
+        "url": "https://www.nownews.com/amp/news/5623281"
+      }
+    ]
+  },
+  {
+    "id": "changhua-yonghetang-five-snakes",
+    "title": "彰化永和堂・五彩蛇引路建祠",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "彰化市・下廍里永和堂",
+    "lat": 24.090071,
+    "lng": 120.5439,
+    "precision": "公開宗教場所座標，代表現今廟址，非洞穴精確位置",
+    "summary": "相傳廟方管理人追隨五彩蛇發現洞穴，於前方建祠奉祀土地公。",
+    "body": "據臺灣宗教與民俗文化平臺所錄廟方說法，彰化永和堂的土地公原是農民在田間奉祀的神明。相傳管理人林火林有一回在附近看見五條色彩斑斕的蛇，於清晨出來飲露，便循著蛇的去向追尋，發現牠們通往如今廟後的洞穴。他於洞穴前搭建土埆小祠供奉土地公，後因信眾認為神明靈驗，逐漸發展成今日的永和堂。此為地方建廟傳說。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・永和堂",
+        "url": "https://trfc.tw/temple/TWN007594"
+      },
+      {
+        "name": "台灣宗教場所資料站・永和堂",
+        "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/16b07238-0e7b-4af6-8bce-ef051d1b3b40/index.html"
+      }
+    ]
+  },
+  {
+    "id": "changhua-yonghetang-five-color-smoke",
+    "title": "彰化永和堂・五色煙護神像",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "彰化市・下廍里永和堂",
+    "lat": 24.090071,
+    "lng": 120.5439,
+    "precision": "公開宗教場所座標，代表現今廟址，非洞穴精確位置",
+    "summary": "相傳賭徒欲將土地公神像投入溪中，因五色煙異象而作罷。",
+    "body": "據臺灣宗教與民俗文化平臺記載，彰化永和堂供奉福德正神，原是農民在田間祭拜的土地公。相傳從前有一名賭徒，因賭博失利而遷怒神明，打算把土地公神像投入溪中。不料神像竟冒出五色煙，賭徒見到這番異象，受到驚嚇，終於放棄原先的念頭。這則神像免遭丟棄的故事，屬於廟方沿革所保存的神異傳說，確切發生年代並無記載。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・永和堂",
+        "url": "https://trfc.tw/temple/TWN007594"
+      },
+      {
+        "name": "台灣宗教場所資料站・永和堂",
+        "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/16b07238-0e7b-4af6-8bce-ef051d1b3b40/index.html"
+      }
+    ]
+  },
+  {
+    "id": "changhua-caifengan-generals-night-patrol",
+    "title": "彰化彩鳳庵・謝范將軍夜巡",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "彰化縣",
+    "place": "彰化市・過溝仔彩鳳庵",
+    "lat": 24.088739,
+    "lng": 120.538696,
+    "precision": "台灣宗教場所資料站公開廟址座標，非傳說巡視路線",
+    "summary": "相傳謝范將軍夜間化身巡庄，地方士紳因此塑像奉祀。",
+    "body": "據南華大學論文引述彩鳳庵沿革，相傳清代彰化城北有座奉祀謝、范將軍的小祠，因年代久遠而失修。過溝仔居民夜裡見到五彩光芒映照天空，又傳有人在深夜目睹兩位將軍化身巡察村落，守護居民。地方士紳因此倡議雕刻兩尊神像，移奉於原有的尼姑庵中，並定名彩鳳庵。後來廟中增奉其他神將，逐漸形成六將尊神信仰。",
+    "sources": [
+      {
+        "name": "南華大學學位論文引述彩鳳庵沿革",
+        "url": "https://nhuir.nhu.edu.tw/retrieve/23286/098NHU05183007-001.pdf#page=211"
+      },
+      {
+        "name": "台灣宗教場所資料站・彩鳳庵",
+        "url": "https://religion.olc.tw/%E5%BD%B0%E5%8C%96%E7%B8%A3/96df1d16-855b-4d13-a699-fc7301c6844a/index.html"
+      }
+    ]
+  },
+  {
+    "id": "hsinchu-nanpu-stone-god-refuses-house",
+    "title": "北埔南埔石爺・擲筊拒住屋",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹縣",
+    "place": "北埔鄉・南埔石爺公",
+    "lat": 24.69623,
+    "lng": 121.04228,
+    "precision": "國家文化記憶庫公開祭祀地點座標",
+    "summary": "相傳南埔石爺透過擲筊表明不願住屋，居民遂保留露天奉祀形式。",
+    "body": "據國家文化記憶庫記載，新竹北埔南埔庄早在清代拓墾前便已奉祀石爺公，居民視石頭為守護地方的神靈。後來村民有意興建廟宇，便以擲筊請示石爺，相傳神明表示自己本是石頭，不願住在屋內。居民於是保留露天奉祀的形式，僅設廟亭及祭拜桌。地方父母也帶孩子前來祈求平安，認石爺為契父，逐漸形成守護兒童的民間信仰。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・南埔土地公（國立彰化師範大學）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=615469&indexCode=Culture_Place"
+      }
+    ]
+  },
+  {
+    "id": "hsinchu-luliaokeng-stone-god-bleeds",
+    "title": "芎林鹿寮坑・石爺刻字流血",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "新竹縣",
+    "place": "芎林鄉・鹿寮坑石爺石娘廟",
+    "lat": 24.745251,
+    "lng": 121.138406,
+    "precision": "維基百科公開現今廟址座標，非原溪中巨石位置",
+    "summary": "相傳謝姓覡公欲刻字破除龍脈，巨石竟流血，後受村民奉祀。",
+    "body": "教育部客語資料記載，芎林鹿寮坑相傳有一塊夜間發光的巨石，名為石爺，雨夜會出遊，天亮又回到石娘身旁。傳說皇帝聽聞當地仍有霸王出世的風水徵兆，便派謝姓覡公在巨石上刻字，企圖破除龍脈。不料刻到龍字尚未完成，石縫竟流出鮮血，覡公驚逃後吐血身亡。地方居民長久奉祀石爺與石娘，視兩石為守護神靈。",
+    "sources": [
+      {
+        "name": "教育部客語資料・芎林鹿寮坑石爺石哀信仰",
+        "url": "https://hakkadict.moe.edu.tw/static/resource/%E4%BF%A1%E4%BB%B0/110_%E8%A9%9E%E5%88%86_004_%E8%8A%8E%E6%9E%97%E9%B9%BF%E5%AF%AE%E5%9D%91%E7%9F%B3%E7%88%BA%E7%9F%B3%E5%93%80%E4%BF%A1%E4%BB%B0.pdf"
+      },
+      {
+        "name": "鹿寮坑石爺石娘廟・公開座標",
+        "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E5%AF%AE%E5%9D%91%E7%9F%B3%E7%88%BA%E7%9F%B3%E5%A8%98%E5%BB%9F"
+      }
+    ]
+  },
+  {
+    "id": "hsinchu-luliaokeng-stone-couple-wedding",
+    "title": "芎林鹿寮坑・石爺石娘結親",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹縣",
+    "place": "芎林鄉・鹿寮坑石爺石娘廟",
+    "lat": 24.745251,
+    "lng": 121.138406,
+    "precision": "維基百科公開現今廟址座標，非原溪中巨石位置",
+    "summary": "地方居民擲筊請示石神團聚，並請城隍爺證婚，形成姻緣信仰。",
+    "body": "新竹芎林鹿寮坑的石爺與石娘，相傳是守護村民的一對石神。兩石原本在溪畔相依，地方居民也視祂們為孩子的義父母。後來溪水將兩石分隔，村民相信應讓這對神靈團聚，便擲筊請示遷居之事，合力將祂們安置於伯公廟旁。二〇〇三年，居民依客家婚俗為兩石辦理婚禮，請新竹城隍爺證婚，自此成為地方姻緣信仰的佳話。",
+    "sources": [
+      {
+        "name": "客家委員會・鹿寮坑圓石伯公",
+        "url": "https://romantichakka.hakka.gov.tw/fapi/AttFile?id=85#page=17"
+      },
+      {
+        "name": "客新聞・鹿寮坑石牯爺摎石牯娘个傳說",
+        "url": "https://hakkanews.tw/2022/09/26/35169/"
+      },
+      {
+        "name": "客家委員會・感動時刻",
+        "url": "https://www.youtube.com/watch?v=HTpbzmn2-yI"
+      },
+      {
+        "name": "鹿寮坑石爺石娘廟・公開座標",
+        "url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E5%AF%AE%E5%9D%91%E7%9F%B3%E7%88%BA%E7%9F%B3%E5%A8%98%E5%BB%9F"
+      }
+    ]
+  },
+  {
+    "id": "hsinchu-zhudong-fulong-three-kings",
+    "title": "竹東柯湖福龍宮・三山國王顯聖",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "新竹縣",
+    "place": "竹東鎮・柯湖福龍宮",
+    "lat": 24.7598781,
+    "lng": 121.0373919,
+    "precision": "萬神錄公開廟址座標，非傳說事件確切位置",
+    "summary": "相傳拓墾期間三位神將自天而降，移民因而建廟奉祀三山國王。",
+    "body": "據人間通訊社記載，清代客家移民來到竹東柯湖一帶拓墾，與原有居民發生土地爭端。地方宗教傳說稱，雙方對峙之際，有人夜間望見三位神將率領兵眾自天空降臨，原有居民因而退去。移民將這場異象解釋為三山國王顯聖，遂在當地建造王爺廟奉祀，後來發展為今日的福龍宮。這是地方信仰中的建廟傳說，不代表經證實的歷史經過。",
+    "sources": [
+      {
+        "name": "人間福報・竹東福龍宮",
+        "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=425131"
+      },
+      {
+        "name": "國立清華大學網站・福龍宮的歷史與傳說",
+        "url": "https://my.nthu.edu.tw/~ecr/files/upload/Zr8TqLoHmH.pdf"
+      },
+      {
+        "name": "萬神錄・福龍宮公開座標",
+        "url": "https://god.novice.tw/temple/竹東福龍宮-新竹縣竹東鎮"
+      }
+    ]
+  },
+  {
+    "id": "hualien-fuli-zhutian-yimin-dream-statue",
+    "title": "富里竹田義民亭・義民爺夢授神像",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "花蓮縣",
+    "place": "富里鄉・竹田義民亭",
+    "lat": 23.2154953,
+    "lng": 121.2803139,
+    "precision": "國家文化記憶庫公開廟址座標，非夢境發生位置",
+    "summary": "相傳工匠因無神像可參照，義民爺入夢示現容貌，遂完成金身。",
+    "body": "花蓮富里竹田義民亭早年由客家移民迎奉義民爺令旗，並未塑造神像。據立法院網站刊載的地方文史資料，一九八八年村民提議雕塑義民爺金身，然而工匠因無既定神像可供參照，一時難以決定如何刻畫。相傳正式動工前一夜，義民爺竟在工匠夢中現身，讓他看見自己的容貌。工匠醒來後依夢中所見完成神像，留下義民爺託夢授像的宗教傳說。",
+    "sources": [
+      {
+        "name": "立法院網站・花蓮義民信仰文史資料",
+        "url": "https://www.ly.gov.tw/EngPages/Detail.aspx?nodeid=38514&pid=212217"
+      },
+      {
+        "name": "富里鄉公所・竹田義民亭",
+        "url": "https://www.fuli.gov.tw/News_Photo_Content.aspx?n=1428&s=77141"
+      },
+      {
+        "name": "國家文化記憶庫・竹田義民亭公開座標",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=273271"
+      }
+    ]
+  },
+  {
+    "id": "hualien-city-youming-bogong-dream",
+    "title": "花蓮有明庄福德宮・伯公託夢建廟",
+    "category": "religion",
+    "date": null,
+    "year": 1995,
+    "city": "花蓮縣",
+    "place": "花蓮市・有明庄福德宮",
+    "lat": 23.967834,
+    "lng": 121.599349,
+    "precision": "國家文化記憶庫主農里福德宮公開座標，非夢境位置",
+    "summary": "相傳伯公託夢促成建廟倡議，歷經延宕後由地方人士完成安座。",
+    "body": "據客家委員會田野調查，花蓮有明庄的伯公信仰原與客家移民奉祀石頭的習俗相連。相傳一九九五年，張姓信徒受到伯公託夢，因而有意推動建廟，卻因土地及建照問題未能立即實現。直到二〇〇四年，地方人士利用閒置活動中心，募資雕塑神像並完成安座。二〇一四年廟宇再經修繕，成為居民祭拜伯公及延續客家信仰的場所。",
+    "sources": [
+      {
+        "name": "客家委員會・有明庄福德宮田野調查",
+        "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2582&MenuID=1&Rank=&SubID=29&pageNums=1"
+      },
+      {
+        "name": "國家文化記憶庫・主農里福德宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=264834&indexCode=Culture_Place"
+      },
+      {
+        "name": "客家委員會・登龕安座紀念慶典",
+        "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2582&MenuID=11&SubID=29&pageNums=6"
+      }
+    ]
+  },
+  {
+    "id": "taichung-shigang-ciyun-three-kings",
+    "title": "石岡慈雲宮・牧童雕刻三山國王",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺中市",
+    "place": "石岡區・慈雲宮",
+    "lat": 24.2652658,
+    "lng": 120.8067934,
+    "precision": "萬神錄公開廟宇定位，非原樹下奉祀位置",
+    "summary": "牧童雕刻神像，居民祈願相傳靈驗，逐漸形成三山國王信仰。",
+    "body": "據臺中市政府民俗調查所載的廟方傳說，土牛居民劉霧幼年在山上放牛，利用空閒時間刻出三山國王神像，置於樹下朝夕祭拜。鄰近居民得知後也來祈願，相傳屢有靈驗，信徒便在山腳興建小廟奉祀。往昔商人入山前亦來上香，據說能平安歸來、化解險阻。隨著信眾增加，劉霧後來將三山國王奉入慈雲宮，與媽祖並列主神。",
+    "sources": [
+      {
+        "name": "臺中市政府・石岡慈雲宮民俗調查",
+        "url": "https://www.taichung.gov.tw/media/271318/81181438471.pdf#page=67"
+      },
+      {
+        "name": "萬神錄・石岡慈雲宮公開座標",
+        "url": "https://god.novice.tw/temple/%E7%9F%B3%E5%B2%A1%E6%85%88%E9%9B%B2%E5%AE%AE-%E4%B8%89%E5%B1%B1%E5%9C%8B%E7%8E%8B%E5%BB%9F-%E8%87%BA%E4%B8%AD%E5%B8%82%E7%9F%B3%E5%B2%A1%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "keelung-xiansheng-shrine-healer",
+    "title": "基隆先生祠・無名醫者受奉祀",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "基隆市",
+    "place": "安樂區・先生祠",
+    "lat": 25.1251875,
+    "lng": 121.7318125,
+    "precision": "公開隧道入口 Plus Code 4PGJ+3P 換算近似位置，非祠體精測",
+    "summary": "地方口述稱骨甕亡者生前曾替人治病，居民建祠奉為先生公。",
+    "body": "據基隆市文化局陰廟調查所載的地方口述，獅球嶺隧道北口附近原有兩個骨甕，居民為了讓亡者得到香火供養，合力籌措經費興建祠宇。後來廟宇擴建時，地方長者提起其中一位亡者生前曾替人治病的往事，於是居民以閩南語對醫者的敬稱奉其為先生公。如今祠內仍有香火與燈盞，碑上刻有祈願文字，延續地方敬祀無主亡者的民間信仰。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・基隆市安樂區先生祠（引基隆市文化局陰廟調查）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=613694&indexCode=Culture_Place"
+      },
+      {
+        "name": "施旅行・隧道入口與先生祠公開定位",
+        "url": "https://yingtingshih.com/2019-05-29-1454/"
+      }
+    ]
+  },
+  {
+    "id": "keelung-jian-he-xiangu",
+    "title": "基隆濟安宮・何仙姑降駕濟世",
+    "category": "religion",
+    "date": null,
+    "year": 1962,
+    "city": "基隆市",
+    "place": "信義區・濟安宮",
+    "lat": 25.131712,
+    "lng": 121.753746,
+    "precision": "宗教場所資料站登記廟址座標，非早期濟安堂原址",
+    "summary": "相傳何仙姑選定蘇林月雲為代言人，信眾因而聚集，後來建宮奉祀。",
+    "body": "據濟安宮簡介所載的信仰傳說，一九六二年，八仙之一的何仙姑相傳選中蘇林月雲作為代言人，藉她在基隆濟安堂扶乩濟世。信眾因相信仙姑顯靈而相互傳告，前來祈求神明指點的人逐漸增加。蘇亞財與林月雲夫妻遂與信徒共同出資建廟，一九七五年選定中正公園附近現址，後來成立濟安宮，後殿奉祀何仙姑與其他仙人。",
+    "sources": [
+      {
+        "name": "Local Taiwan・濟安宮簡介（信仰傳說）",
+        "url": "https://localtaiwan.net/category/temples-churches/keelung?page=2"
+      },
+      {
+        "name": "內政部寺院宮廟調查・濟安宮沿革",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/01.%E5%9F%BA%E9%9A%86%E5%B8%82-99%E5%B9%B4%E8%AA%BF%E6%9F%A5%E5%AF%BA%E9%99%A2%E5%AE%AE%E5%BB%9F%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99.pdf#page=77"
+      },
+      {
+        "name": "基隆濟安宮・沿革補充",
+        "url": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%BF%9F%E5%AE%89%E5%AE%AE"
+      },
+      {
+        "name": "台灣宗教場所資料站・座標",
+        "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/f1c1b8a2-5765-45bf-95b2-59ed3efee7a1/index.html"
+      }
+    ]
+  }
 ];
