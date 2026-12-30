@@ -13678,5 +13678,29 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=150992&indexCode=Culture_Event"
       }
     ]
+  },
+  {
+    "id": "taipei-yaxiang-lima-warning",
+    "title": "雅祥宮・厘媽夜哭示警",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺北市",
+    "place": "信義區雅祥里雅祥宮",
+    "lat": 25.04801,
+    "lng": 121.57038,
+    "precision": "OpenStreetMap公開宮廟圖點，非傳說發生位置",
+    "summary": "相傳地基主嬤以夜間哭聲提醒居民防颱，後受奉祀為地方守護神。",
+    "body": "據臺北市立文獻館訪查資料，昔日興雅庄有一塊被稱為地基主嬤的石頭，起初無人祭拜。相傳日治時期，居民夜裡聽見女子哭聲，往往預示颱風將至。地方人士向地基主嬤請示，得知這是提醒大家預先防備，於是擲筊徵得同意，以石板搭建小祠奉祀。後來神明又藉乩童傳達厘嬤之名，寓意守護雅祥里，逐漸成為當地居民的信仰寄託。",
+    "sources": [
+      {
+        "name": "臺北市立文獻館信義區文史地圖・雅祥宮厘媽",
+        "url": "https://chr-xytour.utaipei.edu.tw/p/405-1079-99269,c8459.php?Lang=zh-tw"
+      },
+      {
+        "name": "Mapcarta・OpenStreetMap雅祥宮圖點",
+        "url": "https://mapcarta.com/N5110348569"
+      }
+    ]
   }
 ];
