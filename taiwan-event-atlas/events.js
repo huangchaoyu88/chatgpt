@@ -13582,5 +13582,25 @@ window.ATLAS_EVENTS = [
         "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19980430000001"
       }
     ]
-  }
+  },
+{
+  "id": "dongju-baoan-three-cat-spirits",
+  "title": "東莒保安宮・三貓與三仙姐",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "莒光鄉東莒大坪村至大埔小路",
+  "lat": 25.96,
+  "lng": 119.97,
+  "precision": "莒光鄉公所記載大坪至大埔小路，沿用既有大坪村區域概略座標，非廟址定位",
+  "summary": "洞穴三貓與自燃燭火的傳聞，形成三仙姐祭祀傳說。",
+  "body": "據莒光鄉公所記載，東莒大坪通往大埔的小路旁，昔有洞穴，夜間三隻貓的眼睛發亮，令路人畏懼。相傳地方富人鄭蒙蒙屢遭作弄，遂建小廟祭祀。後來老村長經過此處，返家備祭品求平安，原先忘了點燃的蠟燭竟自行亮起，夫妻皆感驚奇。其後信眾因求願而募資擴建，神靈又藉神媒報出三仙姐的名號，成為保安宮奉祀三位女神的地方傳說。",
+  "sources": [
+    {
+      "name": "連江縣莒光鄉公所・廟宇簡介（保安宮）",
+      "url": "https://www.chukuang.gov.tw/chhtml/Detail/2577?mcid=52374"
+    }
+  ]
+}
 ];
