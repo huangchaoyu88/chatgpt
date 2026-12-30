@@ -13626,5 +13626,29 @@ window.ATLAS_EVENTS = [
         "url": "https://yingtingshih.com/2020-09-11-2966/"
       }
     ]
-  }
+  },
+{
+  "id": "xiju-hu-general-answered-prayer",
+  "title": "西莒胡將軍・斷香復祀",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "連江縣",
+  "place": "莒光鄉青帆村胡將軍廟",
+  "lat": 25.971849,
+  "lng": 119.935024,
+  "precision": "國家文化記憶庫公開廟宇座標",
+  "summary": "王家遷居後香火中斷，相傳村民祈願解厄，促成集資建廟。",
+  "body": "據連江縣政府文化處的民俗調查，西莒王氏先祖曾迎來胡將軍香火，在家奉祀，後代遷居臺灣後祭祀一度中斷。相傳一名村民經過王家，見到神像，因家中正有難以解決的事情，便試著向胡將軍祈求。後來困難果然解除，消息逐漸傳遍村落，信眾於一九八九年集資建廟，請軍方協助施工。此後青帆村每逢農曆正月十七日舉行擺暝祭典。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・莒光青蕃境胡將軍廟",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=156021&indexCode=Culture_Place"
+    },
+    {
+      "name": "莒光鄉公所・廟宇簡介",
+      "url": "https://www.chukuang.gov.tw/chhtml/Detail/2577?mcid=52374"
+    }
+  ]
+}
 ];
