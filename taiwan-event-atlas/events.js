@@ -13602,5 +13602,29 @@ window.ATLAS_EVENTS = [
       "url": "https://www.chukuang.gov.tw/chhtml/Detail/2577?mcid=52374"
     }
   ]
-}
+},
+  {
+    "id": "xiju-qingfan-spring-strange-creature",
+    "title": "西莒青蕃神泉・蛇鰻異獸",
+    "category": "folklore",
+    "date": null,
+    "year": null,
+    "city": "連江縣",
+    "place": "莒光鄉青帆村青蕃神泉",
+    "lat": 25.9719,
+    "lng": 119.9323,
+    "precision": "青帆村景點導覽座標換算，聚落概略定位，非泉眼精確座標",
+    "summary": "相傳泉眼常有似蛇似鰻的動物出沒，因而得名神泉。",
+    "body": "據連江縣文化處走讀資料，西莒青帆村昔日近五百戶居民仰賴一口山泉供水，泉水終年湧流。民間相傳，早年泉眼附近常有一種奇異動物出沒，形貌介於蛇與鰻魚之間，這口水井因此有了神泉之名。後來農復會整建水井與洗滌平台，地方又加設圍籬以防風沙。神秘動物的傳說隨著居民取水的生活記憶流傳，成為青蕃神泉名稱的由來之一。",
+    "sources": [
+      {
+        "name": "連江縣文化處・110年西肯繁花盛開走讀點位簡介",
+        "url": "https://www.matsucc.gov.tw/wp-content/uploads/2022/12/110%E5%B9%B4%E8%A5%BF%E8%82%AF%E7%B9%81%E8%8A%B1%E7%9B%9B%E9%96%8B%E8%B5%B0%E8%AE%80%E9%BB%9E%E4%BD%8D%E7%B0%A1%E4%BB%8B.pdf#page=10"
+      },
+      {
+        "name": "施旅行・青帆村景點導覽（聚落座標）",
+        "url": "https://yingtingshih.com/2020-09-11-2966/"
+      }
+    ]
+  }
 ];
