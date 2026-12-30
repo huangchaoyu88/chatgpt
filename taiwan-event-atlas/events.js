@@ -13654,5 +13654,29 @@ window.ATLAS_EVENTS = [
         "url": "https://www.chukuang.gov.tw/chhtml/Detail/2577?mcid=52374"
       }
     ]
+  },
+  {
+    "id": "xiju-wen-king-white-dog-quarry",
+    "title": "西莒彣大王・白犬採石禁忌",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "連江縣",
+    "place": "莒光鄉西坵村彣大王廟",
+    "lat": 25.973366,
+    "lng": 119.932323,
+    "precision": "國家文化記憶庫祭典調查廟宇座標，非採石事件地點",
+    "summary": "相傳彣大王部將藉乩童傳達禁令，阻止民眾開挖白犬地形。",
+    "body": "據莒光鄉公所記載，西莒島形似白犬，菜埔澳第一座景觀台附近被視為犬臀所在。相傳有人在當地採挖石材，觸犯了白犬地形的禁忌。西坵村彣大王麾下的部將，於是透過北竿乩童傳達神意，告誡民眾不可繼續開挖該處。這段故事將島嶼地貌與神明護境的信仰連結起來，採石之事遂成為鄉公所記錄的地方傳說，反映居民對山石與土地的敬畏。",
+    "sources": [
+      {
+        "name": "莒光鄉公所・廟宇簡介",
+        "url": "https://www.chukuang.gov.tw/chhtml/Detail/2577?mcid=52374"
+      },
+      {
+        "name": "國家文化記憶庫・西莒西坵彣大王廟擺暝祭典（座標）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=150992&indexCode=Culture_Event"
+      }
+    ]
   }
 ];
