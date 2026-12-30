@@ -13751,5 +13751,29 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=225"
     }
   ]
+},
+{
+  "id": "kaohsiung-dapingding-shennong-medium",
+  "title": "大坪頂神農殿・神威召回乩童",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "小港區・大坪頂神農殿",
+  "lat": 22.564018,
+  "lng": 120.390472,
+  "precision": "台灣宗教場所資料站公開廟址座標，非傳說發生位置",
+  "summary": "相傳信眾急求神農大帝協助，未在殿中的乩童匆忙返回神殿。",
+  "body": "據高雄市小港區公所記錄的梁姓委員口述，大坪頂神農殿相傳曾有一名嗜賭的乩童。某次有人遇到急難，前往殿中求助，卻遍尋不著乩童，只好跪在神農大帝面前祈求協助。據說乩童不久便匆忙返回，鑽進神桌下不停發抖，在場者認為是大帝顯威召他回來。這則地方信仰故事與神農殿其他顯靈事蹟一同被區公所收錄，反映信眾對神明威儀的理解。",
+  "sources": [
+    {
+      "name": "高雄市小港區公所・神農殿",
+      "url": "https://hdao.kcg.gov.tw/News_Content.aspx?n=EA01A381F204F203&s=86966EAADCBCA080&sms=005904369CB1C439"
+    },
+    {
+      "name": "台灣宗教場所資料站・神農殿",
+      "url": "https://religion.olc.tw/%E9%AB%98%E9%9B%84%E5%B8%82/42be7d71-6574-4621-909d-37628fb61215/index.html"
+    }
+  ]
 }
 ];
