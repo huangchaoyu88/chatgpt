@@ -12763,7 +12763,7 @@ window.ATLAS_EVENTS = [
     "lng": 120.456627,
     "precision": "公開觀光資料廟址座標，非昔日攤位位置",
     "summary": "相傳冷飲攤販拾銀不昧，夜夢地藏菩薩顯靈。",
-    "body": "據臺大數位典藏收錄的佛寺資料，相傳日治初期，一名腿腳不便的冷飲攤販在嘉義地藏庵附近拾得一包銀圓。他為等候失主而錯過返家時間，歸還錢財後也婉拒酬謝，只得在攤位過夜。夢中一位老人稱讚他的善行，並替他治療雙腿。據說他醒來竟能行走，翌日入廟參拜，認出夢中老人正是地藏菩薩。此事遂成為當地勸善與神明顯靈的傳說。",
+    "body": "據臺大數位典藏收錄的佛寺資料，相傳日治初期，嘉義一名患小兒麻痺的冷飲攤販拾得銀圓，為等候失主而錯過返家時間。他歸還錢財並拒絕酬謝，只得留在攤位過夜。夢中老人嘉許他的善行，替他治療雙腿。據說醒後腿疾竟癒，翌日入廟認出老人正是地藏菩薩。曾住地藏庵的乘寧法師後來向信徒講述此事，使這段勸善傳說得以流傳。",
     "sources": [
       {
         "name": "臺大數位典藏・嘉義市地藏庵佛寺資料",
@@ -12772,6 +12772,10 @@ window.ATLAS_EVENTS = [
       {
         "name": "嘉義旅遊觀光介紹・九華山地藏庵座標",
         "url": "https://chiayitravel.kptw.org/index.php?doc=23"
+      },
+      {
+        "name": "PeoPo公民新聞・諸羅古廟 九華山地藏庵",
+        "url": "https://www.peopo.org/news/52622"
       }
     ]
   },
@@ -13522,58 +13526,57 @@ window.ATLAS_EVENTS = [
         "url": "https://temples.tw/t/a913bfc"
       }
     ]
+  },
+  {
+    "id": "guishan-shengling-snake-foundation",
+    "title": "楓樹坑聖靈宮・地基現蛇",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "桃園市",
+    "place": "龜山區楓樹坑聖靈宮",
+    "lat": 25.01,
+    "lng": 121.35,
+    "precision": "文化局報告圖4-59概略位置，約公里級",
+    "summary": "相傳建廟挖掘地基時發現蛇，與玄武信仰相連。",
+    "body": "據桃園市政府文化局民俗調查，劉家祖輩從嘉義民雄迎奉玄天上帝香火北上，在三重開壇。因信徒漸多，原有場所不足，劉家遂另覓廟地，於二〇〇八年在龜山楓樹坑建立聖靈宮。相傳施工挖掘地基時發現蛇，廟方信仰傳說將此與玄天上帝的龜蛇部將相聯繫，視為廟地具有靈力的象徵。這段傳說也成為當地玄武信仰與建廟地景相結合的例子。",
+    "sources": [
+      {
+        "name": "桃園市政府文化局・玄天上帝信仰調查報告第32頁",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTM2Nzg2NS83ZmNjYjU5My0yNGEzLTQyN2QtOWQ2OS02MDhjYjkwZGViOTAucGRm#page=46"
+      },
+      {
+        "name": "同報告第54頁，龜蛇傳說",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTM2Nzg2NS83ZmNjYjU5My0yNGEzLTQyN2QtOWQ2OS02MDhjYjkwZGViOTAucGRm#page=68"
+      },
+      {
+        "name": "同報告圖4-59，廟宇概略位置",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTM2Nzg2NS83ZmNjYjU5My0yNGEzLTQyN2QtOWQ2OS02MDhjYjkwZGViOTAucGRm#page=70"
+      }
+    ]
+  },
+  {
+    "id": "chiayi-renwu-medicine-oracle",
+    "title": "嘉義仁武宮・大道公藥籤靈驗傳說",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "嘉義市",
+    "place": "東區・仁武宮",
+    "lat": 23.4809,
+    "lng": 120.44902,
+    "precision": "內政部臺灣宗教文化地圖廟址座標",
+    "summary": "民間流傳保生大帝藥籤靈驗，信眾於神誕攜草藥還願。",
+    "body": "據內政部臺灣宗教文化地圖記載，嘉義仁武宮早年流傳保生大帝藥籤靈驗的說法。當時地方醫療資源不足，患病的信眾便到廟中求取藥籤，依眼科、內科、外科、小兒科及後來增設的婦科分別求問。相信蒙受神明賜藥恩惠的人，會在農曆三月十五日神誕時攜草藥回廟還願。隨著現代醫療普及，求籤者漸少，留下的籤筒則見證昔日信仰。",
+    "sources": [
+      {
+        "name": "內政部臺灣宗教文化地圖・嘉義仁武宮（藥籤信仰及座標）",
+        "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=149"
+      },
+      {
+        "name": "文化部國家文化資產網・嘉義仁武宮",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19980430000001"
+      }
+    ]
   }
-,
-{
-  "id": "guishan-shengling-snake-foundation",
-  "title": "楓樹坑聖靈宮・地基現蛇",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "桃園市",
-  "place": "龜山區楓樹坑聖靈宮",
-  "lat": 25.01,
-  "lng": 121.35,
-  "precision": "文化局報告圖4-59概略位置，約公里級",
-  "summary": "相傳建廟挖掘地基時發現蛇，與玄武信仰相連。",
-  "body": "據桃園市政府文化局民俗調查，劉家祖輩從嘉義民雄迎奉玄天上帝香火北上，在三重開壇。因信徒漸多，原有場所不足，劉家遂另覓廟地，於二〇〇八年在龜山楓樹坑建立聖靈宮。相傳施工挖掘地基時發現蛇，廟方信仰傳說將此與玄天上帝的龜蛇部將相聯繫，視為廟地具有靈力的象徵。這段傳說也成為當地玄武信仰與建廟地景相結合的例子。",
-  "sources": [
-    {
-      "name": "桃園市政府文化局・玄天上帝信仰調查報告第32頁",
-      "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTM2Nzg2NS83ZmNjYjU5My0yNGEzLTQyN2QtOWQ2OS02MDhjYjkwZGViOTAucGRm#page=46"
-    },
-    {
-      "name": "同報告第54頁，龜蛇傳說",
-      "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTM2Nzg2NS83ZmNjYjU5My0yNGEzLTQyN2QtOWQ2OS02MDhjYjkwZGViOTAucGRm#page=68"
-    },
-    {
-      "name": "同報告圖4-59，廟宇概略位置",
-      "url": "https://ws.tycg.gov.tw/Download.ashx?icon=.pdf&n=MTEw5bm05qGD5ZyS6Zap5Y2X5rCR5L%2BX5L%2Bh5Luw6Kq%2F5p%2Bl6KiI55WrLeahg%2BWckuW4gueOhOWkqeS4iuW4neS%2FoeS7sOevh%2BaIkOaenOWgseWRiuabuC5wZGY%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjcvMTM2Nzg2NS83ZmNjYjU5My0yNGEzLTQyN2QtOWQ2OS02MDhjYjkwZGViOTAucGRm#page=70"
-    }
-  ]
-},
-{
-  "id": "chiayi-renwu-medicine-oracle",
-  "title": "嘉義仁武宮・大道公藥籤靈驗傳說",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "嘉義市",
-  "place": "東區・仁武宮",
-  "lat": 23.4809,
-  "lng": 120.44902,
-  "precision": "內政部臺灣宗教文化地圖廟址座標",
-  "summary": "民間流傳保生大帝藥籤靈驗，信眾於神誕攜草藥還願。",
-  "body": "據內政部臺灣宗教文化地圖記載，嘉義仁武宮早年流傳保生大帝藥籤靈驗的說法。當時地方醫療資源不足，患病的信眾便到廟中求取藥籤，依眼科、內科、外科、小兒科及後來增設的婦科分別求問。相信蒙受神明賜藥恩惠的人，會在農曆三月十五日神誕時攜草藥回廟還願。隨著現代醫療普及，求籤者漸少，留下的籤筒則見證昔日信仰。",
-  "sources": [
-    {
-      "name": "內政部臺灣宗教文化地圖・嘉義仁武宮（藥籤信仰及座標）",
-      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=149"
-    },
-    {
-      "name": "文化部國家文化資產網・嘉義仁武宮",
-      "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19980430000001"
-    }
-  ]
-}
 ];
