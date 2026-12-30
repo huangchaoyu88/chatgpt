@@ -13775,5 +13775,29 @@ window.ATLAS_EVENTS = [
       "url": "https://religion.olc.tw/%E9%AB%98%E9%9B%84%E5%B8%82/42be7d71-6574-4621-909d-37628fb61215/index.html"
     }
   ]
+},
+{
+  "id": "kaohsiung-neiwei-huangzheng-rescue",
+  "title": "內惟黃正公祠・頭骨神救道士",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "高雄市",
+  "place": "鼓山區・內惟龍聖宮",
+  "lat": 22.65244444444444,
+  "lng": 120.27645277777778,
+  "precision": "民俗田調報告廟址座標，經度方向依臺灣地理修正為東經",
+  "summary": "相傳李姓道士昏厥時蒙黃正公解救，醒後尋得頭骨並建塔奉祀。",
+  "body": "據國立中山大學民俗采風資料，相傳清代壽山山麓龍園頭一帶邪祟出沒，居民心生畏懼。李姓道士行經雙頭塭堵時，忽見竹子倒下，驚嚇昏厥，恍惚間聽見黃正公喝止邪祟。醒來後他尋得一具頭骨，認為是神靈救命，便在附近建塔奉祀。居民起初稱其為頭骨神，後經擲筊確認神名，逐漸形成黃正公信仰，今日仍在龍聖宮奉祀。",
+  "sources": [
+    {
+      "name": "國立中山大學・城市下的陰聲暗影",
+      "url": "https://westbay-la.nsysu.edu.tw/p/406-1303-222196%2Cr4275.php?Lang=zh-tw"
+    },
+    {
+      "name": "國藝會補助・高雄地區平埔族信仰遺跡田調報告",
+      "url": "https://archive.ncafroc.org.tw/upload/result/14662-A1001/14662-A1001_%E5%85%A7%E5%AE%B9%E6%91%98%E9%8C%84_%E9%AB%98%E9%9B%84%E5%9C%B0%E5%8D%80%E5%B9%B3%E5%9F%94%E6%97%8F%E4%BF%A1%E4%BB%B0%E9%81%BA%E8%B7%A1%E7%94%B0%E8%AA%BF%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8_%E6%88%90%E5%86%8A.pdf#page=175"
+    }
+  ]
 }
 ];
