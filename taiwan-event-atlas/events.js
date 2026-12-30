@@ -13703,4 +13703,29 @@ window.ATLAS_EVENTS = [
       }
     ]
   }
+,
+{
+  "id": "taipei-sanzhangli-xiantong",
+  "title": "三張犁仙童廟・亡童顯靈",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺北市",
+  "place": "信義區中興里仙童廟",
+  "lat": 25.03068,
+  "lng": 121.558,
+  "precision": "OpenStreetMap公開廟宇圖點，非傳說發生位置",
+  "summary": "相傳楊姓男童亡故後顯靈，居民立碑祭拜，逐漸形成仙童信仰。",
+  "body": "據臺北市立文獻館訪查資料，昔日三張犁有一名楊姓男童，因犯錯遭人責罰而亡。相傳此後居民屢次目睹他的魂魄在舊宅附近遊蕩，眾人商議後便在當地立碑祭祀，祈求平安。據說祭拜後屢有靈驗，香火日盛。一九七一年因道路拓寬，小廟遷至嘉興街重建。如今信眾仍以糖果與玩具供奉仙童，延續這段地方信仰傳說。",
+  "sources": [
+    {
+      "name": "臺北市立文獻館信義區文史地圖・仙童廟",
+      "url": "https://chr-xytour.utaipei.edu.tw/p/405-1079-99273%2Cc8459.php?Lang=zh-tw"
+    },
+    {
+      "name": "Mapcarta・OpenStreetMap仙童廟圖點",
+      "url": "https://mapcarta.com/W365099782"
+    }
+  ]
+}
 ];
