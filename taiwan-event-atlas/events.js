@@ -13583,26 +13583,30 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "dongju-baoan-three-cat-spirits",
-  "title": "東莒保安宮・三貓與三仙姐",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "連江縣",
-  "place": "莒光鄉東莒大坪村至大埔小路",
-  "lat": 25.96,
-  "lng": 119.97,
-  "precision": "莒光鄉公所記載大坪至大埔小路，沿用既有大坪村區域概略座標，非廟址定位",
-  "summary": "洞穴三貓與自燃燭火的傳聞，形成三仙姐祭祀傳說。",
-  "body": "據莒光鄉公所記載，東莒大坪通往大埔的小路旁，昔有洞穴，夜間三隻貓的眼睛發亮，令路人畏懼。相傳地方富人鄭蒙蒙屢遭作弄，遂建小廟祭祀。後來老村長經過此處，返家備祭品求平安，原先忘了點燃的蠟燭竟自行亮起，夫妻皆感驚奇。其後信眾因求願而募資擴建，神靈又藉神媒報出三仙姐的名號，成為保安宮奉祀三位女神的地方傳說。",
-  "sources": [
-    {
-      "name": "連江縣莒光鄉公所・廟宇簡介（保安宮）",
-      "url": "https://www.chukuang.gov.tw/chhtml/Detail/2577?mcid=52374"
-    }
-  ]
-},
+  {
+    "id": "dongju-baoan-three-cat-spirits",
+    "title": "東莒保安宮・三貓與三仙姐",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "連江縣",
+    "place": "莒光鄉東莒大坪村至大埔小路",
+    "lat": 25.96,
+    "lng": 119.97,
+    "precision": "莒光鄉公所記載大坪至大埔小路，沿用既有大坪村區域概略座標，非廟址定位",
+    "summary": "洞穴三貓與自燃燭火的傳聞，形成三仙姐祭祀傳說。",
+    "body": "據連江縣文化處採錄的民間傳說，東莒大坪通往大埔的小路旁曾有洞穴，三隻貓夜間眼睛發亮，居民畏懼而繞道。老村長陳全妹路過後返家備祭，相傳忘記點燃的蠟燭竟自行亮起。後來鄭寶金為生病的弟弟向小廟祈福，弟弟平安後，她於一九八六年發起募資擴建廟宇。神媒報出王、林、朱三位大姐的名號，形成當地三姐妹廟的信仰傳說。",
+    "sources": [
+      {
+        "name": "連江縣莒光鄉公所・廟宇簡介（保安宮）",
+        "url": "https://www.chukuang.gov.tw/chhtml/Detail/2577?mcid=52374"
+      },
+      {
+        "name": "國家文化記憶庫・東莒狐狸貓作祟（連江縣政府文化處）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=567108&indexCode=Culture_Event"
+      }
+    ]
+  },
   {
     "id": "xiju-qingfan-spring-strange-creature",
     "title": "西莒青蕃神泉・蛇鰻異獸",
@@ -13627,28 +13631,28 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "xiju-hu-general-answered-prayer",
-  "title": "西莒胡將軍・斷香復祀",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "連江縣",
-  "place": "莒光鄉青帆村胡將軍廟",
-  "lat": 25.971849,
-  "lng": 119.935024,
-  "precision": "國家文化記憶庫公開廟宇座標",
-  "summary": "王家遷居後香火中斷，相傳村民祈願解厄，促成集資建廟。",
-  "body": "據連江縣政府文化處的民俗調查，西莒王氏先祖曾迎來胡將軍香火，在家奉祀，後代遷居臺灣後祭祀一度中斷。相傳一名村民經過王家，見到神像，因家中正有難以解決的事情，便試著向胡將軍祈求。後來困難果然解除，消息逐漸傳遍村落，信眾於一九八九年集資建廟，請軍方協助施工。此後青帆村每逢農曆正月十七日舉行擺暝祭典。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・莒光青蕃境胡將軍廟",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=156021&indexCode=Culture_Place"
-    },
-    {
-      "name": "莒光鄉公所・廟宇簡介",
-      "url": "https://www.chukuang.gov.tw/chhtml/Detail/2577?mcid=52374"
-    }
-  ]
-}
+  {
+    "id": "xiju-hu-general-answered-prayer",
+    "title": "西莒胡將軍・斷香復祀",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "連江縣",
+    "place": "莒光鄉青帆村胡將軍廟",
+    "lat": 25.971849,
+    "lng": 119.935024,
+    "precision": "國家文化記憶庫公開廟宇座標",
+    "summary": "王家遷居後香火中斷，相傳村民祈願解厄，促成集資建廟。",
+    "body": "據連江縣政府文化處的民俗調查，西莒王氏先祖曾迎來胡將軍香火，在家奉祀，後代遷居臺灣後祭祀一度中斷。相傳一名村民經過王家，見到神像，因家中正有難以解決的事情，便試著向胡將軍祈求。後來困難果然解除，消息逐漸傳遍村落，信眾於一九八九年集資建廟，請軍方協助施工。此後青帆村每逢農曆正月十七日舉行擺暝祭典。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・莒光青蕃境胡將軍廟",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=156021&indexCode=Culture_Place"
+      },
+      {
+        "name": "莒光鄉公所・廟宇簡介",
+        "url": "https://www.chukuang.gov.tw/chhtml/Detail/2577?mcid=52374"
+      }
+    ]
+  }
 ];
