@@ -13799,5 +13799,29 @@ window.ATLAS_EVENTS = [
       "url": "https://archive.ncafroc.org.tw/upload/result/14662-A1001/14662-A1001_%E5%85%A7%E5%AE%B9%E6%91%98%E9%8C%84_%E9%AB%98%E9%9B%84%E5%9C%B0%E5%8D%80%E5%B9%B3%E5%9F%94%E6%97%8F%E4%BF%A1%E4%BB%B0%E9%81%BA%E8%B7%A1%E7%94%B0%E8%AA%BF%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8_%E6%88%90%E5%86%8A.pdf#page=175"
     }
   ]
+},
+{
+  "id": "pingtung-gaoshanyan-dream-stalactite",
+  "title": "高山巖福德宮・夢中老仙翁",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "屏東縣",
+  "place": "恆春鎮・高山巖福德宮",
+  "lat": 21.96367,
+  "lng": 120.71961,
+  "precision": "Mapcarta轉載OpenStreetMap公開廟址座標，非傳說事件確址",
+  "summary": "廟方人員夢見老仙翁，翌年洞內發現形似仙翁的鐘乳石。",
+  "body": "據高山巖福德宮主委受訪所述，二〇一六年有位廟方人員夢見地下珊瑚礁岩洞住著一位慈祥的老仙翁，當時眾人只當作夢境，並未特別留意。翌年有人陪同電視節目拍攝人員進入洞穴，竟在地下深處的岩壁發現形似老仙翁的鐘乳石。曾經夢見仙翁的人看到照片後，認為與夢中形象相符。廟方將這段巧合視為地方信仰中的神蹟故事。",
+  "sources": [
+    {
+      "name": "人間福報・高山巖福德宮老仙翁鐘乳石",
+      "url": "https://211-72-96-25.hinet-ip.hinet.net/NewsPage.aspx?unid=464688"
+    },
+    {
+      "name": "Mapcarta・高山巖福德宮",
+      "url": "https://mapcarta.com/25547196"
+    }
+  ]
 }
 ];
