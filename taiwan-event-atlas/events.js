@@ -13727,5 +13727,29 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/W365099782"
     }
   ]
+},
+{
+  "id": "taichung-lecheng-mazu-ancestral-trace",
+  "title": "旱溪樂成宮・神像底座尋祖",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺中市",
+  "place": "東區・樂成宮",
+  "lat": 24.14076,
+  "lng": 120.69802,
+  "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+  "summary": "相傳信眾赴漳州尋祖，發現神像底座與祖廟神桌凹痕吻合。",
+  "body": "據臺中市政府出版的媽祖文化資料，旱溪樂成宮奉祀的老二媽，相傳神像來自福建漳州的祖廟。信眾為了尋訪神像的來歷，於日治大正十三年返回漳州尋祖。據說眾人抵達祖廟後，發現神像底座的形狀竟與當地神桌留下的凹痕完全吻合，因而更加相信兩地神像與祖廟的淵源。這段尋祖故事後來成為樂成宮老二媽的地方信仰傳說。",
+  "sources": [
+    {
+      "name": "臺中市政府・媽祖文化資料",
+      "url": "https://www.taichung.gov.tw/media/270766/63216562571.pdf#page=23"
+    },
+    {
+      "name": "內政部臺灣宗教文化地圖・臺中樂成宮",
+      "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=225"
+    }
+  ]
 }
 ];
