@@ -8731,7 +8731,7 @@ window.ATLAS_EVENTS = [
     "lng": 121.772806,
     "precision": "公開遊記所載廟址GPS座標，非原始奉祀洞穴位置",
     "summary": "相傳兩名牧童塑造齊天大聖泥像，因顯靈傳聞而形成地方信仰。",
-    "body": "相傳宜蘭五間庄的林阿富與黃永昌敬仰齊天大聖，放牛之餘便以泥土塑成孫悟空神像，挖掘洞穴安置，朝夕祭拜。據蘭陽博物館刊載的社區故事，數月後村民相信大聖顯靈庇佑地方，消息逐漸傳開，前往膜拜的人日益增加，原本由牧童建立的小小信仰空間遂發展成紫雲寺。當地另有拾獲石像的起源異說，此處採牧童塑像的宗教傳說版本。",
+    "body": "相傳宜蘭五間庄的林阿富與黃永昌敬仰齊天大聖，放牛時以泥土塑成神像，挖洞安置並早晚祭拜。據蘭陽博物館及宜蘭縣政府文化局資料，數月後村民相信大聖顯靈護佑地方，祭拜者日增，於是搭建草寮奉祀。後來村民改建廟宇，一九〇二年將原泥像安奉於大聖金身內，並命名為紫雲寺。此為地方建廟傳說，另有拾獲石像的異說。",
     "sources": [
       {
         "name": "蘭陽博物館・美城社區介紹（2015）",
@@ -8748,6 +8748,10 @@ window.ATLAS_EVENTS = [
       {
         "name": "川川視野・公開廟址GPS",
         "url": "https://ctionkuni.pixnet.net/blog/posts/17337956149-宜蘭縣-壯圍鄉-新生-美城-五間『紫雲寺』‐‐-齊天大聖"
+      },
+      {
+        "name": "宜蘭縣政府文化局・國家文化記憶庫：五間紫雲寺",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=602925&indexCode=Culture_Place"
       }
     ]
   },
@@ -13702,146 +13706,145 @@ window.ATLAS_EVENTS = [
         "url": "https://mapcarta.com/N5110348569"
       }
     ]
+  },
+  {
+    "id": "taipei-sanzhangli-xiantong",
+    "title": "三張犁仙童廟・亡童顯靈",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺北市",
+    "place": "信義區中興里仙童廟",
+    "lat": 25.03068,
+    "lng": 121.558,
+    "precision": "OpenStreetMap公開廟宇圖點，非傳說發生位置",
+    "summary": "相傳楊姓男童亡故後顯靈，居民立碑祭拜，逐漸形成仙童信仰。",
+    "body": "據臺北市立文獻館訪查資料，昔日三張犁有一名楊姓男童，因犯錯遭人責罰而亡。相傳此後居民屢次目睹他的魂魄在舊宅附近遊蕩，眾人商議後便在當地立碑祭祀，祈求平安。據說祭拜後屢有靈驗，香火日盛。一九七一年因道路拓寬，小廟遷至嘉興街重建。如今信眾仍以糖果與玩具供奉仙童，延續這段地方信仰傳說。",
+    "sources": [
+      {
+        "name": "臺北市立文獻館信義區文史地圖・仙童廟",
+        "url": "https://chr-xytour.utaipei.edu.tw/p/405-1079-99273%2Cc8459.php?Lang=zh-tw"
+      },
+      {
+        "name": "Mapcarta・OpenStreetMap仙童廟圖點",
+        "url": "https://mapcarta.com/W365099782"
+      }
+    ]
+  },
+  {
+    "id": "taichung-lecheng-mazu-ancestral-trace",
+    "title": "旱溪樂成宮・神像底座尋祖",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺中市",
+    "place": "東區・樂成宮",
+    "lat": 24.14076,
+    "lng": 120.69802,
+    "precision": "內政部臺灣宗教文化地圖公開廟址座標",
+    "summary": "相傳信眾赴漳州尋祖，發現神像底座與祖廟神桌凹痕吻合。",
+    "body": "據臺中市政府出版的媽祖文化資料，旱溪樂成宮奉祀的老二媽，相傳神像來自福建漳州的祖廟。信眾為了尋訪神像的來歷，於日治大正十三年返回漳州尋祖。據說眾人抵達祖廟後，發現神像底座的形狀竟與當地神桌留下的凹痕完全吻合，因而更加相信兩地神像與祖廟的淵源。這段尋祖故事後來成為樂成宮老二媽的地方信仰傳說。",
+    "sources": [
+      {
+        "name": "臺中市政府・媽祖文化資料",
+        "url": "https://www.taichung.gov.tw/media/270766/63216562571.pdf#page=23"
+      },
+      {
+        "name": "內政部臺灣宗教文化地圖・臺中樂成宮",
+        "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=225"
+      }
+    ]
+  },
+  {
+    "id": "kaohsiung-dapingding-shennong-medium",
+    "title": "大坪頂神農殿・神威召回乩童",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "小港區・大坪頂神農殿",
+    "lat": 22.564018,
+    "lng": 120.390472,
+    "precision": "台灣宗教場所資料站公開廟址座標，非傳說發生位置",
+    "summary": "相傳信眾急求神農大帝協助，未在殿中的乩童匆忙返回神殿。",
+    "body": "據高雄市小港區公所記錄的梁姓委員口述，大坪頂神農殿相傳曾有一名嗜賭的乩童。某次有人遇到急難，前往殿中求助，卻遍尋不著乩童，只好跪在神農大帝面前祈求協助。據說乩童不久便匆忙返回，鑽進神桌下不停發抖，在場者認為是大帝顯威召他回來。這則地方信仰故事與神農殿其他顯靈事蹟一同被區公所收錄，反映信眾對神明威儀的理解。",
+    "sources": [
+      {
+        "name": "高雄市小港區公所・神農殿",
+        "url": "https://hdao.kcg.gov.tw/News_Content.aspx?n=EA01A381F204F203&s=86966EAADCBCA080&sms=005904369CB1C439"
+      },
+      {
+        "name": "台灣宗教場所資料站・神農殿",
+        "url": "https://religion.olc.tw/%E9%AB%98%E9%9B%84%E5%B8%82/42be7d71-6574-4621-909d-37628fb61215/index.html"
+      }
+    ]
+  },
+  {
+    "id": "kaohsiung-neiwei-huangzheng-rescue",
+    "title": "內惟黃正公祠・頭骨神救道士",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "高雄市",
+    "place": "鼓山區・內惟龍聖宮",
+    "lat": 22.65244444444444,
+    "lng": 120.27645277777778,
+    "precision": "民俗田調報告廟址座標，經度方向依臺灣地理修正為東經",
+    "summary": "相傳李姓道士昏厥時蒙黃正公解救，醒後尋得頭骨並建塔奉祀。",
+    "body": "據國立中山大學民俗采風資料，相傳清代壽山山麓龍園頭一帶邪祟出沒，居民心生畏懼。李姓道士行經雙頭塭堵時，忽見竹子倒下，驚嚇昏厥，恍惚間聽見黃正公喝止邪祟。醒來後他尋得一具頭骨，認為是神靈救命，便在附近建塔奉祀。居民起初稱其為頭骨神，後經擲筊確認神名，逐漸形成黃正公信仰，今日仍在龍聖宮奉祀。",
+    "sources": [
+      {
+        "name": "國立中山大學・城市下的陰聲暗影",
+        "url": "https://westbay-la.nsysu.edu.tw/p/406-1303-222196%2Cr4275.php?Lang=zh-tw"
+      },
+      {
+        "name": "國藝會補助・高雄地區平埔族信仰遺跡田調報告",
+        "url": "https://archive.ncafroc.org.tw/upload/result/14662-A1001/14662-A1001_%E5%85%A7%E5%AE%B9%E6%91%98%E9%8C%84_%E9%AB%98%E9%9B%84%E5%9C%B0%E5%8D%80%E5%B9%B3%E5%9F%94%E6%97%8F%E4%BF%A1%E4%BB%B0%E9%81%BA%E8%B7%A1%E7%94%B0%E8%AA%BF%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8_%E6%88%90%E5%86%8A.pdf#page=175"
+      }
+    ]
+  },
+  {
+    "id": "pingtung-gaoshanyan-dream-stalactite",
+    "title": "高山巖福德宮・夢中老仙翁",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "屏東縣",
+    "place": "恆春鎮・高山巖福德宮",
+    "lat": 21.96367,
+    "lng": 120.71961,
+    "precision": "Mapcarta轉載OpenStreetMap公開廟址座標，非傳說事件確址",
+    "summary": "廟方人員夢見老仙翁，翌年洞內發現形似仙翁的鐘乳石。",
+    "body": "據高山巖福德宮主委受訪所述，二〇一六年有位廟方人員夢見地下珊瑚礁岩洞住著一位慈祥的老仙翁，當時眾人只當作夢境，並未特別留意。翌年有人陪同電視節目拍攝人員進入洞穴，竟在地下深處的岩壁發現形似老仙翁的鐘乳石。曾經夢見仙翁的人看到照片後，認為與夢中形象相符。廟方將這段巧合視為地方信仰中的神蹟故事。",
+    "sources": [
+      {
+        "name": "人間福報・高山巖福德宮老仙翁鐘乳石",
+        "url": "https://211-72-96-25.hinet-ip.hinet.net/NewsPage.aspx?unid=464688"
+      },
+      {
+        "name": "Mapcarta・高山巖福德宮",
+        "url": "https://mapcarta.com/25547196"
+      }
+    ]
+  },
+  {
+    "id": "yilan-ziyun-monkeys-powerline",
+    "title": "五間紫雲寺・大聖止猴擾電",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "宜蘭縣",
+    "place": "壯圍鄉・五間紫雲寺",
+    "lat": 24.768472,
+    "lng": 121.772806,
+    "precision": "沿用既有五間紫雲寺公開廟址座標，非傳說事件確址",
+    "summary": "相傳水泥廠人員向齊天大聖祈求後，猴群不再攀爬高壓電纜。",
+    "body": "據自由時報採訪所載，宜蘭壯圍五間紫雲寺流傳一則齊天大聖顯靈的故事。相傳早年蘇澳水泥廠在山區架設高壓電纜，山猴經常攀上電纜嬉戲，造成供電中斷，令廠方人員十分困擾。後來廠方人員前往紫雲寺祭拜齊天大聖，祈求神明協助。據說隔天起猴群便不再前來，這件事遂成為當地信眾談論的大聖神蹟，屬地方宗教傳說。",
+    "sources": [
+      {
+        "name": "自由時報・宜蘭紫雲寺猴齊天廟傳百年",
+        "url": "https://features.ltn.com.tw/english/article/paper/957348"
+      }
+    ]
   }
-,
-{
-  "id": "taipei-sanzhangli-xiantong",
-  "title": "三張犁仙童廟・亡童顯靈",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "臺北市",
-  "place": "信義區中興里仙童廟",
-  "lat": 25.03068,
-  "lng": 121.558,
-  "precision": "OpenStreetMap公開廟宇圖點，非傳說發生位置",
-  "summary": "相傳楊姓男童亡故後顯靈，居民立碑祭拜，逐漸形成仙童信仰。",
-  "body": "據臺北市立文獻館訪查資料，昔日三張犁有一名楊姓男童，因犯錯遭人責罰而亡。相傳此後居民屢次目睹他的魂魄在舊宅附近遊蕩，眾人商議後便在當地立碑祭祀，祈求平安。據說祭拜後屢有靈驗，香火日盛。一九七一年因道路拓寬，小廟遷至嘉興街重建。如今信眾仍以糖果與玩具供奉仙童，延續這段地方信仰傳說。",
-  "sources": [
-    {
-      "name": "臺北市立文獻館信義區文史地圖・仙童廟",
-      "url": "https://chr-xytour.utaipei.edu.tw/p/405-1079-99273%2Cc8459.php?Lang=zh-tw"
-    },
-    {
-      "name": "Mapcarta・OpenStreetMap仙童廟圖點",
-      "url": "https://mapcarta.com/W365099782"
-    }
-  ]
-},
-{
-  "id": "taichung-lecheng-mazu-ancestral-trace",
-  "title": "旱溪樂成宮・神像底座尋祖",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "臺中市",
-  "place": "東區・樂成宮",
-  "lat": 24.14076,
-  "lng": 120.69802,
-  "precision": "內政部臺灣宗教文化地圖公開廟址座標",
-  "summary": "相傳信眾赴漳州尋祖，發現神像底座與祖廟神桌凹痕吻合。",
-  "body": "據臺中市政府出版的媽祖文化資料，旱溪樂成宮奉祀的老二媽，相傳神像來自福建漳州的祖廟。信眾為了尋訪神像的來歷，於日治大正十三年返回漳州尋祖。據說眾人抵達祖廟後，發現神像底座的形狀竟與當地神桌留下的凹痕完全吻合，因而更加相信兩地神像與祖廟的淵源。這段尋祖故事後來成為樂成宮老二媽的地方信仰傳說。",
-  "sources": [
-    {
-      "name": "臺中市政府・媽祖文化資料",
-      "url": "https://www.taichung.gov.tw/media/270766/63216562571.pdf#page=23"
-    },
-    {
-      "name": "內政部臺灣宗教文化地圖・臺中樂成宮",
-      "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=225"
-    }
-  ]
-},
-{
-  "id": "kaohsiung-dapingding-shennong-medium",
-  "title": "大坪頂神農殿・神威召回乩童",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "高雄市",
-  "place": "小港區・大坪頂神農殿",
-  "lat": 22.564018,
-  "lng": 120.390472,
-  "precision": "台灣宗教場所資料站公開廟址座標，非傳說發生位置",
-  "summary": "相傳信眾急求神農大帝協助，未在殿中的乩童匆忙返回神殿。",
-  "body": "據高雄市小港區公所記錄的梁姓委員口述，大坪頂神農殿相傳曾有一名嗜賭的乩童。某次有人遇到急難，前往殿中求助，卻遍尋不著乩童，只好跪在神農大帝面前祈求協助。據說乩童不久便匆忙返回，鑽進神桌下不停發抖，在場者認為是大帝顯威召他回來。這則地方信仰故事與神農殿其他顯靈事蹟一同被區公所收錄，反映信眾對神明威儀的理解。",
-  "sources": [
-    {
-      "name": "高雄市小港區公所・神農殿",
-      "url": "https://hdao.kcg.gov.tw/News_Content.aspx?n=EA01A381F204F203&s=86966EAADCBCA080&sms=005904369CB1C439"
-    },
-    {
-      "name": "台灣宗教場所資料站・神農殿",
-      "url": "https://religion.olc.tw/%E9%AB%98%E9%9B%84%E5%B8%82/42be7d71-6574-4621-909d-37628fb61215/index.html"
-    }
-  ]
-},
-{
-  "id": "kaohsiung-neiwei-huangzheng-rescue",
-  "title": "內惟黃正公祠・頭骨神救道士",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "高雄市",
-  "place": "鼓山區・內惟龍聖宮",
-  "lat": 22.65244444444444,
-  "lng": 120.27645277777778,
-  "precision": "民俗田調報告廟址座標，經度方向依臺灣地理修正為東經",
-  "summary": "相傳李姓道士昏厥時蒙黃正公解救，醒後尋得頭骨並建塔奉祀。",
-  "body": "據國立中山大學民俗采風資料，相傳清代壽山山麓龍園頭一帶邪祟出沒，居民心生畏懼。李姓道士行經雙頭塭堵時，忽見竹子倒下，驚嚇昏厥，恍惚間聽見黃正公喝止邪祟。醒來後他尋得一具頭骨，認為是神靈救命，便在附近建塔奉祀。居民起初稱其為頭骨神，後經擲筊確認神名，逐漸形成黃正公信仰，今日仍在龍聖宮奉祀。",
-  "sources": [
-    {
-      "name": "國立中山大學・城市下的陰聲暗影",
-      "url": "https://westbay-la.nsysu.edu.tw/p/406-1303-222196%2Cr4275.php?Lang=zh-tw"
-    },
-    {
-      "name": "國藝會補助・高雄地區平埔族信仰遺跡田調報告",
-      "url": "https://archive.ncafroc.org.tw/upload/result/14662-A1001/14662-A1001_%E5%85%A7%E5%AE%B9%E6%91%98%E9%8C%84_%E9%AB%98%E9%9B%84%E5%9C%B0%E5%8D%80%E5%B9%B3%E5%9F%94%E6%97%8F%E4%BF%A1%E4%BB%B0%E9%81%BA%E8%B7%A1%E7%94%B0%E8%AA%BF%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8_%E6%88%90%E5%86%8A.pdf#page=175"
-    }
-  ]
-},
-{
-  "id": "pingtung-gaoshanyan-dream-stalactite",
-  "title": "高山巖福德宮・夢中老仙翁",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "屏東縣",
-  "place": "恆春鎮・高山巖福德宮",
-  "lat": 21.96367,
-  "lng": 120.71961,
-  "precision": "Mapcarta轉載OpenStreetMap公開廟址座標，非傳說事件確址",
-  "summary": "廟方人員夢見老仙翁，翌年洞內發現形似仙翁的鐘乳石。",
-  "body": "據高山巖福德宮主委受訪所述，二〇一六年有位廟方人員夢見地下珊瑚礁岩洞住著一位慈祥的老仙翁，當時眾人只當作夢境，並未特別留意。翌年有人陪同電視節目拍攝人員進入洞穴，竟在地下深處的岩壁發現形似老仙翁的鐘乳石。曾經夢見仙翁的人看到照片後，認為與夢中形象相符。廟方將這段巧合視為地方信仰中的神蹟故事。",
-  "sources": [
-    {
-      "name": "人間福報・高山巖福德宮老仙翁鐘乳石",
-      "url": "https://211-72-96-25.hinet-ip.hinet.net/NewsPage.aspx?unid=464688"
-    },
-    {
-      "name": "Mapcarta・高山巖福德宮",
-      "url": "https://mapcarta.com/25547196"
-    }
-  ]
-},
-{
-  "id": "yilan-ziyun-monkeys-powerline",
-  "title": "五間紫雲寺・大聖止猴擾電",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "宜蘭縣",
-  "place": "壯圍鄉・五間紫雲寺",
-  "lat": 24.768472,
-  "lng": 121.772806,
-  "precision": "沿用既有五間紫雲寺公開廟址座標，非傳說事件確址",
-  "summary": "相傳水泥廠人員向齊天大聖祈求後，猴群不再攀爬高壓電纜。",
-  "body": "據自由時報採訪所載，宜蘭壯圍五間紫雲寺流傳一則齊天大聖顯靈的故事。相傳早年蘇澳水泥廠在山區架設高壓電纜，山猴經常攀上電纜嬉戲，造成供電中斷，令廠方人員十分困擾。後來廠方人員前往紫雲寺祭拜齊天大聖，祈求神明協助。據說隔天起猴群便不再前來，這件事遂成為當地信眾談論的大聖神蹟，屬地方宗教傳說。",
-  "sources": [
-    {
-      "name": "自由時報・宜蘭紫雲寺猴齊天廟傳百年",
-      "url": "https://features.ltn.com.tw/english/article/paper/957348"
-    }
-  ]
-}
 ];
