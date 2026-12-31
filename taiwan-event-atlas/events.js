@@ -13850,5 +13850,25 @@ window.ATLAS_EVENTS = [
         "url": "https://features.ltn.com.tw/english/article/paper/957348"
       }
     ]
-  }
+  },
+{
+  "id": "kinmen-zhushan-dadao-pirates",
+  "title": "珠山大道宮・保生大帝護村",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "金城鎮・珠山大道宮",
+  "lat": 24.40247,
+  "lng": 118.3213,
+  "precision": "內政部臺灣宗教文化地圖公開廟址座標，非傳說事件確址",
+  "summary": "相傳保生大帝顯靈指引珠山居民抵禦海盜，村民因而建廟奉祀。",
+  "body": "據內政部臺灣宗教文化地圖記載，相傳金門珠山尚未建立村廟時，來自外地的保生大帝便已有靈驗事蹟。某年紅毛海盜侵擾聚落，大帝據說顯靈庇護居民，並指引村民抵禦來犯者，終使珠山免於侵害。鄉民感念神恩，遂在村內興建大道宮奉祀。依薛氏族譜推估，廟宇約建於清乾隆三十七年，這段護村傳說至今仍是地方建廟信仰的一部分。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・珠山大道宮",
+      "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=51"
+    }
+  ]
+}
 ];
