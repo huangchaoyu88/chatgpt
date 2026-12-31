@@ -13974,5 +13974,29 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E8%87%BA%E4%B8%AD%E5%B8%82/e7428132-7810-4dda-9d04-8cdddd4d0c11/index.html"
       }
     ]
-  }
+  },
+{
+  "id": "chiayi-longan-jiaqing-name",
+  "title": "嘉義龍安宮・嘉慶君賜名",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "嘉義市",
+  "place": "西區・龍安宮",
+  "lat": 23.47438,
+  "lng": 120.434097,
+  "precision": "公開現址廟宇座標，非傳說原址（嘉雄陸橋下）",
+  "summary": "相傳嘉慶君入土地公廟避暑，感到舒暢，遂題贈龍安宮廟名。",
+  "body": "據臺灣宗教與民俗文化平臺田野調查，相傳嘉慶君遊歷臺灣，來到昔稱諸羅的嘉義，因天氣炎熱，走進一座土地公廟上香歇息。他忽覺暑熱消退，精神舒暢，歡喜，便親筆題寫龍安宮三字贈給廟宇，又在兩面黑色令旗蓋上隨身印章，以作紀念。據廟方沿革所述，當年的題字與令旗已因年代久遠而失傳。這是龍安宮名稱由來的民間傳說，並非經證實的帝王行蹤。",
+  "sources": [
+    {
+      "name": "臺灣宗教與民俗文化平臺・龍安宮田野調查",
+      "url": "https://trfc.tw/temple/TWN013738"
+    },
+    {
+      "name": "台灣宗教場所資料站・龍安宮現址座標",
+      "url": "https://religion.olc.tw/%E5%98%89%E7%BE%A9%E5%B8%82/75b0760b-383f-486f-a456-f70f9a2954c3/index.html"
+    }
+  ]
+}
 ];
