@@ -13946,5 +13946,33 @@ window.ATLAS_EVENTS = [
         "url": "https://spot.novice.tw/spot/%E7%83%88%E5%A5%B3%E5%BB%9F"
       }
     ]
+  },
+  {
+    "id": "taichung-fengshun-dragon-site",
+    "title": "西區奉順宮・九天玄女指示龍穴",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺中市",
+    "place": "西區・奉順宮",
+    "lat": 24.13159,
+    "lng": 120.666801,
+    "precision": "台灣宗教場所資料站公開廟址座標，非降示確址",
+    "summary": "相傳九天玄女指示建廟地點，信眾依神示建宮並陸續奉祀九尊玄女。",
+    "body": "一九七一年，一群從嘉義到臺中經商的人，經莊先助引介前往神壇參拜，因相信九天玄女靈驗，便商議雕像奉祀。相傳玄女降示，指三民西路一處土地適合建廟，信眾遂依神示成立奉順宮。其後又據神示陸續雕刻其他玄女神像，並曾到大肚山遙向祖庭舉行開光儀式，最終奉齊九尊玄女。這段建廟傳說見於內政部寺廟調查及臺中市政府紀錄。",
+    "sources": [
+      {
+        "name": "內政部全國寺院宮廟基本資料調查表・臺中市",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/08.%E5%8F%B0%E4%B8%AD%E5%B8%82-99%E5%B9%B4%E8%AA%BF%E6%9F%A5%E5%AF%BA%E9%99%A2%E5%AE%AE%E5%BB%9F%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99.pdf#page=43"
+      },
+      {
+        "name": "臺中市政府・西區奉順宮新廟安座大典",
+        "url": "https://www.taichung.gov.tw/8868/8872/9962/1937635"
+      },
+      {
+        "name": "台灣宗教場所資料站・奉順宮座標",
+        "url": "https://religion.olc.tw/%E8%87%BA%E4%B8%AD%E5%B8%82/e7428132-7810-4dda-9d04-8cdddd4d0c11/index.html"
+      }
+    ]
   }
 ];
