@@ -13870,5 +13870,25 @@ window.ATLAS_EVENTS = [
       "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Cultural/3_0011.aspx?i=51"
     }
   ]
+},
+{
+  "id": "kinmen-haiyin-magistrate-dream",
+  "title": "太武山海印寺・知縣夢得神明指引",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "金湖鎮・太武山海印寺",
+  "lat": 24.46429,
+  "lng": 118.41731,
+  "precision": "內政部海印寺石門關文化資產座標（非事件確址）",
+  "summary": "相傳同安知縣夢得神明指引，感念神恩而捐資修寺。",
+  "body": "據內政部宗教文化資料，相傳明代萬曆年間，同安知縣金枝為追查逃獄囚犯而苦惱，夜裡夢見自己登上金門太武山，獲得神明指點，得知囚犯藏身之處。醒來後他渡海到山中祠宇禱告，再依夢中指示尋訪，據說終於找到逃犯。金枝感念神恩，於萬曆八年捐資修寺，二十年後寺宇再次重修。這段神明託夢的宗教傳說見於海印寺沿革記載。",
+  "sources": [
+    {
+      "name": "內政部臺灣宗教文化地圖・海印寺石門關",
+      "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=126"
+    }
+  ]
 }
 ];
