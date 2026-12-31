@@ -13902,5 +13902,33 @@ window.ATLAS_EVENTS = [
         "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=126"
       }
     ]
-  }
+  },
+{
+  "id": "kinmen-lieyu-wang-fairy-dream",
+  "title": "烈嶼烈女廟・王仙姑託夢護鄉",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "金門縣",
+  "place": "烈嶼鄉・青岐烈女廟",
+  "lat": 24.418,
+  "lng": 118.22308,
+  "precision": "公開觀光景點資料廟址座標，非託夢或原墓確址",
+  "summary": "相傳王仙姑託夢守軍，並有墓上燈光異聞，軍民因而建廟奉祀。",
+  "body": "據烈嶼鄉公所與金門縣文化局記載，相傳一九五四年，王玉蘭的遺體漂至青岐海濱，守軍與居民將她安葬。此後她據說多次託夢守軍，表明身世並願庇佑地方，另有藉李府仙祖乩童傳達心願的異說。民間又傳墓上曾出現燈光，吸引信眾前來祭拜。一九五六年軍民建廟奉祀王仙姑，後稱烈女廟。這是地方神靈信仰的建廟傳說。",
+  "sources": [
+    {
+      "name": "烈嶼鄉公所・景點介紹",
+      "url": "https://lieyu.kinmen.gov.tw/cp.aspx?Create=1&n=A6FA73ACEAA04439"
+    },
+    {
+      "name": "金門縣文化局・金門夏季節慶（頁62）",
+      "url": "https://cabkc.kinmen.gov.tw/uploads/cabkc/files/201812/882f2606-5376-4011-a742-41570dc15277.pdf#page=62"
+    },
+    {
+      "name": "國旅初心者・公開景點座標",
+      "url": "https://spot.novice.tw/spot/%E7%83%88%E5%A5%B3%E5%BB%9F"
+    }
+  ]
+}
 ];
