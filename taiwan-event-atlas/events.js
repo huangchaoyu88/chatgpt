@@ -13823,5 +13823,25 @@ window.ATLAS_EVENTS = [
       "url": "https://mapcarta.com/25547196"
     }
   ]
+},
+{
+  "id": "yilan-ziyun-monkeys-powerline",
+  "title": "五間紫雲寺・大聖止猴擾電",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "宜蘭縣",
+  "place": "壯圍鄉・五間紫雲寺",
+  "lat": 24.768472,
+  "lng": 121.772806,
+  "precision": "沿用既有五間紫雲寺公開廟址座標，非傳說事件確址",
+  "summary": "相傳水泥廠人員向齊天大聖祈求後，猴群不再攀爬高壓電纜。",
+  "body": "據自由時報採訪所載，宜蘭壯圍五間紫雲寺流傳一則齊天大聖顯靈的故事。相傳早年蘇澳水泥廠在山區架設高壓電纜，山猴經常攀上電纜嬉戲，造成供電中斷，令廠方人員十分困擾。後來廠方人員前往紫雲寺祭拜齊天大聖，祈求神明協助。據說隔天起猴群便不再前來，這件事遂成為當地信眾談論的大聖神蹟，屬地方宗教傳說。",
+  "sources": [
+    {
+      "name": "自由時報・宜蘭紫雲寺猴齊天廟傳百年",
+      "url": "https://features.ltn.com.tw/english/article/paper/957348"
+    }
+  ]
 }
 ];
