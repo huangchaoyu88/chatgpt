@@ -14026,5 +14026,29 @@ window.ATLAS_EVENTS = [
         "url": "https://god.novice.tw/temple/%E7%90%89%E7%90%83%E9%84%89%E6%9C%9D%E6%85%88%E5%AE%AE-%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%90%89%E7%90%83%E9%84%89"
       }
     ]
+  },
+  {
+    "id": "fenglin-stone-god-adoptive-father",
+    "title": "鳳林石爺廟・認石為父",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "花蓮縣",
+    "place": "鳳林鎮・石爺廟",
+    "lat": 23.7487,
+    "lng": 121.447751,
+    "precision": "維基百科及維基共享資源公開廟址近似座標",
+    "summary": "客家婦人為體弱幼子認石為義父，相傳孩子好轉，成年後報恩改廟。",
+    "body": "據鳳林鎮公所記載，日治時期婦人劉帶妹的長子林富昌自幼體弱，母親求助算命先生，得知孩子命中欠水，宜認石爺為義父。她替兒子取小名阿泉，又在鐵路旁農路的榕樹下尋得一塊大石，備妥祭品敬拜。相傳孩子此後逐漸強健，消息傳開，其他家庭也帶孩子前往祈福。阿泉成年後經營製材業有成，為報答石爺而發起改建廟宇，留下地方信仰故事。",
+    "sources": [
+      {
+        "name": "鳳林鎮公所・人文風情：石爺廟",
+        "url": "https://www.fonglin.gov.tw/cp.aspx?n=1867"
+      },
+      {
+        "name": "維基百科・鳳林石爺廟公開座標",
+        "url": "https://zh.wikipedia.org/wiki/鳳林石爺廟"
+      }
+    ]
   }
 ];
