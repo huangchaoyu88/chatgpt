@@ -13312,6 +13312,10 @@ window.ATLAS_EVENTS = [
       {
         "name": "台灣宗教場所資料站・座標",
         "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/f1c1b8a2-5765-45bf-95b2-59ed3efee7a1/index.html"
+      },
+      {
+        "name": "人間福報・濟安宮壁畫（後殿何仙姑與八仙奉祀之旁證，非降駕事蹟證明）",
+        "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=138174"
       }
     ]
   },
