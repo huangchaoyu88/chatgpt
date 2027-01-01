@@ -14058,5 +14058,33 @@ window.ATLAS_EVENTS = [
         "url": "https://zh.wikipedia.org/wiki/鳳林石爺廟"
       }
     ]
+  },
+  {
+    "id": "ruisui-sanyuan-dream",
+    "title": "瑞北三元宮・託夢迎三官",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "花蓮縣",
+    "place": "瑞穗鄉・瑞穗三元宮",
+    "lat": 23.526621,
+    "lng": 121.376701,
+    "precision": "台灣宗教場所資料站公開廟址座標，非託夢確址",
+    "summary": "廟方調查記載魏姓居士屋前奉祀土地公，後因託夢迎奉三官大帝。",
+    "body": "據內政部寺廟調查所載，相傳日治時期瑞北地方魏姓居士屋前的大樹下原有土地公供人祭拜，後因託夢而迎奉三官大帝，在旁搭建小屋。村民相信神明靈驗，陸續前來祈求農事順利。其後地方信士遷廟，以石屋安奉神明，香火日盛。一九八四年地方人士捐地興建新廟，次年完工。另據國家文化記憶庫，當地也流傳清代軍士帶來三官香火的異說。",
+    "sources": [
+      {
+        "name": "內政部全國寺院宮廟基本資料調查表・花蓮縣第120頁",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/21.%E8%8A%B1%E8%93%AE%E7%B8%A3.pdf#page=120"
+      },
+      {
+        "name": "國家文化記憶庫・瑞穗三元宮",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=273290&indexCode=Culture_Object"
+      },
+      {
+        "name": "台灣宗教場所資料站・廟址座標",
+        "url": "https://religion.olc.tw/%E8%8A%B1%E8%93%AE%E7%B8%A3/839ae44e-4310-4349-8e7a-81538e277938/index.html"
+      }
+    ]
   }
 ];
