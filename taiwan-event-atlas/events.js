@@ -11520,6 +11520,10 @@ window.ATLAS_EVENTS = [
       {
         "name": "台灣宗教場所資料站",
         "url": "https://religion.olc.tw/%E8%8A%B1%E8%93%AE%E7%B8%A3/5ff9c9e9-bf3f-4b75-b6ba-f19164aee177/index.html"
+      },
+      {
+        "name": "花蓮縣政府客家事務處・協天宮",
+        "url": "https://hk.hl.gov.tw/News_Content.aspx?n=39528&s=175004&sms=28576"
       }
     ]
   },
