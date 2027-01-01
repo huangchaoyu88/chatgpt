@@ -14086,5 +14086,33 @@ window.ATLAS_EVENTS = [
         "url": "https://religion.olc.tw/%E8%8A%B1%E8%93%AE%E7%B8%A3/839ae44e-4310-4349-8e7a-81538e277938/index.html"
       }
     ]
+  },
+  {
+    "id": "hualien-huguo-three-kings-cloud",
+    "title": "花蓮護國宮・三山國王駕雲解厄",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "花蓮縣",
+    "place": "花蓮市・護國宮",
+    "lat": 23.986452,
+    "lng": 121.610199,
+    "precision": "國家文化記憶庫公開廟址座標，非顯靈確址",
+    "summary": "寺廟調查記載三山國王駕雲救苦，地方士紳感念神恩而建廟。",
+    "body": "據內政部寺廟調查記載，相傳三山國王曾駕雲來到花蓮，為地方百姓解厄，士紳感念神恩，遂共同捐資建廟。早期祭祀場所位於林間，香客往來不易，後因道路與橋梁改善而較便於參拜。另據花蓮縣政府客家事務處記載，三山國王香火由雲林傳入，早年由李水奉祀，信眾因相信神明靈驗而日夜參拜，後來集資興建護國宮，延續地方信仰。",
+    "sources": [
+      {
+        "name": "內政部全國寺院宮廟基本資料調查表・花蓮縣第15頁",
+        "url": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/21.%E8%8A%B1%E8%93%AE%E7%B8%A3.pdf#page=15"
+      },
+      {
+        "name": "花蓮縣政府客家事務處・三山國王廟",
+        "url": "https://hk.hl.gov.tw/News_Content.aspx?n=39522&s=174989&sms=28570"
+      },
+      {
+        "name": "國家文化記憶庫・花蓮護國宮三山國王廟",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=264832&indexCode=Culture_Place"
+      }
+    ]
   }
 ];
