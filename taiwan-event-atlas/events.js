@@ -14142,5 +14142,29 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=179825&indexCode=Culture_Place"
       }
     ]
-  }
+  },
+{
+  "id": "dongshi-shishui-nezha-lost-cattle",
+  "title": "食水坑正福宮・太子爺尋牛",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "臺中市",
+  "place": "東勢區・大茅埔食水坑",
+  "lat": 24.20242,
+  "lng": 120.84232,
+  "precision": "以國家文化記憶庫大茅埔泰興宮公開座標作聚落示意，非正福宮廟址或事件確址",
+  "summary": "相傳牧童請示自刻的太子爺神像，循轎示找回牛群。",
+  "body": "相傳東勢大茅埔有個牧童，放牛時仿照泰興宮的太子爺雕刻神像，完成後便安置於伯公廟，每日敬拜。某天幾名牧童放養的牛隻不見了，眾人向太子爺擲筊求助，據說神明指示他們以椅條充作輦轎，將神像固定其上，循轎示尋找，最後在山的另一側找回牛群。此後庄民開始合祀伯公與太子爺，這則傳說也解釋了食水坑正福宮的特殊供奉方式。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・食水坑伯公、三太子共祀（臺中市政府文化局）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=660324&indexCode=Culture_Object"
+    },
+    {
+      "name": "國家文化記憶庫・國王廟（聚落示意座標）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=163646&indexCode=Culture_Place"
+    }
+  ]
+}
 ];
