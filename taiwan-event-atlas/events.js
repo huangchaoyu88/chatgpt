@@ -14166,5 +14166,33 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=163646&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "tongxiao-fengshu-bogong-lost-child",
+  "title": "楓樹窩伯公・斗笠婆婆引童歸家",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "苗栗縣",
+  "place": "通霄鎮・楓樹里",
+  "lat": 24.485611,
+  "lng": 120.737668,
+  "precision": "Wikidata行政區楓樹里示意座標，非私人祠址或事件確址",
+  "summary": "相傳女孩走失後，家人祈求伯公，女孩在老婆婆指引下返家。",
+  "body": "據客家文化資產數位網的口述紀錄，相傳苗栗通霄楓樹窩有一名年約四歲的女孩，午睡後突然不見，家人四處尋找，甚至下池塘打撈，仍未找到。祖母於是到伯公祠擲筊，懷疑孩子遭茫神帶走，請求伯公協助。約一小時後，天空降下大雨，女孩自行跑回家，說曾有戴斗笠的老婆婆催她回去。家人將此事視為伯公護佑的靈驗故事。",
+  "sources": [
+    {
+      "name": "客家文化資產數位網・神感神應的伯公與伯公樹",
+      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2594&MenuID=6&SubID=24&pageNums=1"
+    },
+    {
+      "name": "通霄鎮公所・楓樹里",
+      "url": "https://www.tungshiau.gov.tw/cl.aspx?n=6183"
+    },
+    {
+      "name": "Wikidata・臺灣行政區座標報表",
+      "url": "https://www.wikidata.org/wiki/Wikidata%3AWikiProject_Taiwan/%E8%A1%8C%E6%94%BF%E5%8D%80/Reports"
+    }
+  ]
 }
 ];
