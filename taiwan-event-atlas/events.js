@@ -3140,6 +3140,10 @@ window.ATLAS_EVENTS = [
       {
         "name": "內政部臺灣宗教文化地圖・新竹都城隍廟（祈雨沿革及座標）",
         "url": "https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=9"
+      },
+      {
+        "name": "台灣廟宇・新竹都城隍廟金門保障匾額導覽",
+        "url": "https://twtemple.net/temple_view.php?go_type=&sel_title=&store_sn=1405&this_page=1"
       }
     ]
   },
