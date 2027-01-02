@@ -14214,5 +14214,29 @@ window.ATLAS_EVENTS = [
       "url": "https://tcmb.culture.tw/zh-tw/detail?id=2261574&indexCode=Culture_Place"
     }
   ]
+},
+{
+  "id": "dounan-wenyao-wangye-site",
+  "title": "將軍崙溫磘宮・王爺顯靈擇地",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "雲林縣",
+  "place": "斗南鎮・將軍崙溫磘宮",
+  "lat": 23.6679067,
+  "lng": 120.4950609,
+  "precision": "萬神錄公開廟址座標，其他資料座標有差異，非神示確址",
+  "summary": "相傳舊廟破損後，溫府千歲顯靈選定重建地點。",
+  "body": "據臺灣宗教與民俗文化平臺收錄的廟史，清代斗南將軍崙居民為維護地方風俗，在庄頭建廟奉祀溫府千歲。多年後舊廟逐漸破損，相傳王爺顯靈，為信眾選定重建廟宇的地方。適逢地方耆老陳禎輝七十歲生日，居民遂以此為紀念，籌組委員會推動改建，於一九二八年完成新廟。這則神明擇地的傳說，成為將軍崙溫磘宮沿革的一部分。",
+  "sources": [
+    {
+      "name": "臺灣宗教與民俗文化平臺・將軍崙温磘宮",
+      "url": "https://trfc.tw/temple/TWN006973"
+    },
+    {
+      "name": "萬神錄・將軍崙溫磘宮",
+      "url": "https://god.novice.tw/temple/%E6%96%97%E5%8D%97%E5%B0%87%E8%BB%8D%E5%B4%99%E6%BA%AB%E7%A3%98%E5%AE%AE-%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%8D%97%E9%8E%AE"
+    }
+  ]
 }
 ];
