@@ -4139,7 +4139,7 @@ window.ATLAS_EVENTS = [
     "lng": 121.732803,
     "precision": "台灣宗教場所資料站公開廟址座標（約略祭祀地，非王船漂流位置）",
     "summary": "相傳王船伴鑼鼓聲漂至外木山，王爺顯靈指示搭草寮供奉。",
-    "body": "相傳日治大正年間，基隆外木山居民聽見海上傳來鑼鼓聲，循聲發現一艘隨季風漂來的王船，便迎上岸供奉。當時漁村生活困苦，船身日漸腐朽。據廟史記載，王爺顯靈告知居民，若要留下王船，須先搭草寮奉祀，否則將前往澎佳嶼。庄民依照神示重造王船，後來於一九六六年正式建成協安宮。這是外木山王爺信仰的建廟傳說。",
+    "body": "據基隆市政府刊物及地方廟史，相傳日治大正年間，外木山漁民循海上鑼鼓聲尋得一艘漂流王船，船內沒有神像，卻有香爐及五府千歲旗幟。居民迎船奉祀，因生活困苦，船身逐漸受風雨侵蝕。王爺據稱顯靈，指示先搭草寮供奉，待地方發展再建廟。庄民依神示重造王船，至一九六六年建成協安宮，形成漁村守護神信仰。",
     "sources": [
       {
         "name": "基隆市政府文化局・國家文化記憶庫外木山協安宮",
@@ -4152,6 +4152,10 @@ window.ATLAS_EVENTS = [
       {
         "name": "台灣宗教場所資料站・協安宮座標",
         "url": "https://religion.olc.tw/%E5%9F%BA%E9%9A%86%E5%B8%82/1c692837-5fd4-4978-9399-07001e63f422/index.html"
+      },
+      {
+        "name": "基隆市政府刊物・王爺祭護漁民，頁32–33",
+        "url": "https://www.klcg.gov.tw/wSite/public/Attachment/01709/f1786067234402.pdf#page=18"
       }
     ]
   },
@@ -14143,100 +14147,100 @@ window.ATLAS_EVENTS = [
       }
     ]
   },
-{
-  "id": "dongshi-shishui-nezha-lost-cattle",
-  "title": "食水坑正福宮・太子爺尋牛",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "臺中市",
-  "place": "東勢區・大茅埔食水坑",
-  "lat": 24.20242,
-  "lng": 120.84232,
-  "precision": "以國家文化記憶庫大茅埔泰興宮公開座標作聚落示意，非正福宮廟址或事件確址",
-  "summary": "相傳牧童請示自刻的太子爺神像，循轎示找回牛群。",
-  "body": "相傳東勢大茅埔有個牧童，放牛時仿照泰興宮的太子爺雕刻神像，完成後便安置於伯公廟，每日敬拜。某天幾名牧童放養的牛隻不見了，眾人向太子爺擲筊求助，據說神明指示他們以椅條充作輦轎，將神像固定其上，循轎示尋找，最後在山的另一側找回牛群。此後庄民開始合祀伯公與太子爺，這則傳說也解釋了食水坑正福宮的特殊供奉方式。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・食水坑伯公、三太子共祀（臺中市政府文化局）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=660324&indexCode=Culture_Object"
-    },
-    {
-      "name": "國家文化記憶庫・國王廟（聚落示意座標）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=163646&indexCode=Culture_Place"
-    }
-  ]
-},
-{
-  "id": "tongxiao-fengshu-bogong-lost-child",
-  "title": "楓樹窩伯公・斗笠婆婆引童歸家",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "苗栗縣",
-  "place": "通霄鎮・楓樹里",
-  "lat": 24.485611,
-  "lng": 120.737668,
-  "precision": "Wikidata行政區楓樹里示意座標，非私人祠址或事件確址",
-  "summary": "相傳女孩走失後，家人祈求伯公，女孩在老婆婆指引下返家。",
-  "body": "據客家文化資產數位網的口述紀錄，相傳苗栗通霄楓樹窩有一名年約四歲的女孩，午睡後突然不見，家人四處尋找，甚至下池塘打撈，仍未找到。祖母於是到伯公祠擲筊，懷疑孩子遭茫神帶走，請求伯公協助。約一小時後，天空降下大雨，女孩自行跑回家，說曾有戴斗笠的老婆婆催她回去。家人將此事視為伯公護佑的靈驗故事。",
-  "sources": [
-    {
-      "name": "客家文化資產數位網・神感神應的伯公與伯公樹",
-      "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2594&MenuID=6&SubID=24&pageNums=1"
-    },
-    {
-      "name": "通霄鎮公所・楓樹里",
-      "url": "https://www.tungshiau.gov.tw/cl.aspx?n=6183"
-    },
-    {
-      "name": "Wikidata・臺灣行政區座標報表",
-      "url": "https://www.wikidata.org/wiki/Wikidata%3AWikiProject_Taiwan/%E8%A1%8C%E6%94%BF%E5%8D%80/Reports"
-    }
-  ]
-},
-{
-  "id": "penghu-jiangmei-third-princess-sea-rescue",
-  "title": "講美龍德宮・三公主海上救難",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "澎湖縣",
-  "place": "白沙鄉・講美龍德宮",
-  "lat": 23.632613,
-  "lng": 119.598743,
-  "precision": "國立臺灣歷史博物館公開廟址座標，非海上傳說事件確址",
-  "summary": "相傳商船遇風浪時獲玉皇三公主救助，返鄉後建廟奉祀。",
-  "body": "據國立臺灣歷史博物館收錄的地方傳說，澎湖講美舊稱港尾，早年村民乘帆船往返唐山經商。相傳有一艘載貨的船在航行途中遭遇猛烈風浪，船員身陷險境，此時玉皇三公主顯靈相救，使眾人得以平安歸航。船員返鄉後為感念神恩，建立廟宇奉祀三公主，後來成為講美村的守護神信仰。這段建廟傳說反映海島居民對航海平安的祈願。",
-  "sources": [
-    {
-      "name": "國家文化記憶庫・講美龍德宮（國立臺灣歷史博物館）",
-      "url": "https://tcmb.culture.tw/zh-tw/detail?id=2261574&indexCode=Culture_Place"
-    }
-  ]
-},
-{
-  "id": "dounan-wenyao-wangye-site",
-  "title": "將軍崙溫磘宮・王爺顯靈擇地",
-  "category": "religion",
-  "date": null,
-  "year": null,
-  "city": "雲林縣",
-  "place": "斗南鎮・將軍崙溫磘宮",
-  "lat": 23.6679067,
-  "lng": 120.4950609,
-  "precision": "萬神錄公開廟址座標，其他資料座標有差異，非神示確址",
-  "summary": "相傳舊廟破損後，溫府千歲顯靈選定重建地點。",
-  "body": "據臺灣宗教與民俗文化平臺收錄的廟史，清代斗南將軍崙居民為維護地方風俗，在庄頭建廟奉祀溫府千歲。多年後舊廟逐漸破損，相傳王爺顯靈，為信眾選定重建廟宇的地方。適逢地方耆老陳禎輝七十歲生日，居民遂以此為紀念，籌組委員會推動改建，於一九二八年完成新廟。這則神明擇地的傳說，成為將軍崙溫磘宮沿革的一部分。",
-  "sources": [
-    {
-      "name": "臺灣宗教與民俗文化平臺・將軍崙温磘宮",
-      "url": "https://trfc.tw/temple/TWN006973"
-    },
-    {
-      "name": "萬神錄・將軍崙溫磘宮",
-      "url": "https://god.novice.tw/temple/%E6%96%97%E5%8D%97%E5%B0%87%E8%BB%8D%E5%B4%99%E6%BA%AB%E7%A3%98%E5%AE%AE-%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%8D%97%E9%8E%AE"
-    }
-  ]
-}
+  {
+    "id": "dongshi-shishui-nezha-lost-cattle",
+    "title": "食水坑正福宮・太子爺尋牛",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "臺中市",
+    "place": "東勢區・大茅埔食水坑",
+    "lat": 24.20242,
+    "lng": 120.84232,
+    "precision": "以國家文化記憶庫大茅埔泰興宮公開座標作聚落示意，非正福宮廟址或事件確址",
+    "summary": "相傳牧童請示自刻的太子爺神像，循轎示找回牛群。",
+    "body": "相傳東勢大茅埔有個牧童，放牛時仿照泰興宮的太子爺雕刻神像，完成後便安置於伯公廟，每日敬拜。某天幾名牧童放養的牛隻不見了，眾人向太子爺擲筊求助，據說神明指示他們以椅條充作輦轎，將神像固定其上，循轎示尋找，最後在山的另一側找回牛群。此後庄民開始合祀伯公與太子爺，這則傳說也解釋了食水坑正福宮的特殊供奉方式。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・食水坑伯公、三太子共祀（臺中市政府文化局）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=660324&indexCode=Culture_Object"
+      },
+      {
+        "name": "國家文化記憶庫・國王廟（聚落示意座標）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=163646&indexCode=Culture_Place"
+      }
+    ]
+  },
+  {
+    "id": "tongxiao-fengshu-bogong-lost-child",
+    "title": "楓樹窩伯公・斗笠婆婆引童歸家",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "苗栗縣",
+    "place": "通霄鎮・楓樹里",
+    "lat": 24.485611,
+    "lng": 120.737668,
+    "precision": "Wikidata行政區楓樹里示意座標，非私人祠址或事件確址",
+    "summary": "相傳女孩走失後，家人祈求伯公，女孩在老婆婆指引下返家。",
+    "body": "據客家文化資產數位網的口述紀錄，相傳苗栗通霄楓樹窩有一名年約四歲的女孩，午睡後突然不見，家人四處尋找，甚至下池塘打撈，仍未找到。祖母於是到伯公祠擲筊，懷疑孩子遭茫神帶走，請求伯公協助。約一小時後，天空降下大雨，女孩自行跑回家，說曾有戴斗笠的老婆婆催她回去。家人將此事視為伯公護佑的靈驗故事。",
+    "sources": [
+      {
+        "name": "客家文化資產數位網・神感神應的伯公與伯公樹",
+        "url": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2594&MenuID=6&SubID=24&pageNums=1"
+      },
+      {
+        "name": "通霄鎮公所・楓樹里",
+        "url": "https://www.tungshiau.gov.tw/cl.aspx?n=6183"
+      },
+      {
+        "name": "Wikidata・臺灣行政區座標報表",
+        "url": "https://www.wikidata.org/wiki/Wikidata%3AWikiProject_Taiwan/%E8%A1%8C%E6%94%BF%E5%8D%80/Reports"
+      }
+    ]
+  },
+  {
+    "id": "penghu-jiangmei-third-princess-sea-rescue",
+    "title": "講美龍德宮・三公主海上救難",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "澎湖縣",
+    "place": "白沙鄉・講美龍德宮",
+    "lat": 23.632613,
+    "lng": 119.598743,
+    "precision": "國立臺灣歷史博物館公開廟址座標，非海上傳說事件確址",
+    "summary": "相傳商船遇風浪時獲玉皇三公主救助，返鄉後建廟奉祀。",
+    "body": "據國立臺灣歷史博物館收錄的地方傳說，澎湖講美舊稱港尾，早年村民乘帆船往返唐山經商。相傳有一艘載貨的船在航行途中遭遇猛烈風浪，船員身陷險境，此時玉皇三公主顯靈相救，使眾人得以平安歸航。船員返鄉後為感念神恩，建立廟宇奉祀三公主，後來成為講美村的守護神信仰。這段建廟傳說反映海島居民對航海平安的祈願。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・講美龍德宮（國立臺灣歷史博物館）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=2261574&indexCode=Culture_Place"
+      }
+    ]
+  },
+  {
+    "id": "dounan-wenyao-wangye-site",
+    "title": "將軍崙溫磘宮・王爺顯靈擇地",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "雲林縣",
+    "place": "斗南鎮・將軍崙溫磘宮",
+    "lat": 23.6679067,
+    "lng": 120.4950609,
+    "precision": "萬神錄公開廟址座標，其他資料座標有差異，非神示確址",
+    "summary": "相傳舊廟破損後，溫府千歲顯靈選定重建地點。",
+    "body": "據臺灣宗教與民俗文化平臺收錄的廟史，清代斗南將軍崙居民為維護地方風俗，在庄頭建廟奉祀溫府千歲。多年後舊廟逐漸破損，相傳王爺顯靈，為信眾選定重建廟宇的地方。適逢地方耆老陳禎輝七十歲生日，居民遂以此為紀念，籌組委員會推動改建，於一九二八年完成新廟。這則神明擇地的傳說，成為將軍崙溫磘宮沿革的一部分。",
+    "sources": [
+      {
+        "name": "臺灣宗教與民俗文化平臺・將軍崙温磘宮",
+        "url": "https://trfc.tw/temple/TWN006973"
+      },
+      {
+        "name": "萬神錄・將軍崙溫磘宮",
+        "url": "https://god.novice.tw/temple/%E6%96%97%E5%8D%97%E5%B0%87%E8%BB%8D%E5%B4%99%E6%BA%AB%E7%A3%98%E5%AE%AE-%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%8D%97%E9%8E%AE"
+      }
+    ]
+  }
 ];
