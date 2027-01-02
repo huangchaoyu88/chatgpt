@@ -14122,5 +14122,25 @@ window.ATLAS_EVENTS = [
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=264832&indexCode=Culture_Place"
       }
     ]
+  },
+  {
+    "id": "yangmei-shishui-fuyuan-guardian",
+    "title": "食水坑福源祠・城隍派任水頭伯公",
+    "category": "religion",
+    "date": null,
+    "year": null,
+    "city": "桃園市",
+    "place": "楊梅區・食水坑福源祠",
+    "lat": 24.906697,
+    "lng": 121.176078,
+    "precision": "國家文化記憶庫公開祠址座標，非傳說事件確址",
+    "summary": "相傳水頭伯公奉新竹城隍派任，守護頭重溪一帶。",
+    "body": "相傳桃園楊梅食水坑的水頭伯公，奉新竹城隍府威靈公之命，前往頭重溪一帶擔任地方守護神。清代先民開墾此地，依慣例立石奉祀伯公，又利用溪水匯聚的埤塘開圳灌田，將水分成七份，因此稱為七份陂。伯公祠設在埤塘岸上，地方居民也稱其為七份陂福德公。日治末期祭祀曾遭廢止，戰後居民協力重建，延續水頭伯公信仰。",
+    "sources": [
+      {
+        "name": "國家文化記憶庫・食水坑福源祠（桃園市政府建檔）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=179825&indexCode=Culture_Place"
+      }
+    ]
   }
 ];
