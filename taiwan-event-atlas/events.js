@@ -14250,5 +14250,29 @@ window.ATLAS_EVENTS = [
         "url": "https://god.novice.tw/temple/%E6%96%97%E5%8D%97%E5%B0%87%E8%BB%8D%E5%B4%99%E6%BA%AB%E7%A3%98%E5%AE%AE-%E9%9B%B2%E6%9E%97%E7%B8%A3%E6%96%97%E5%8D%97%E9%8E%AE"
       }
     ]
-  }
+  },
+{
+  "id": "hsinchu-chenghuang-night-guardian",
+  "title": "竹塹城隍・夜聞神兵護境",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "新竹市",
+  "place": "北區・新竹都城隍廟",
+  "lat": 24.80449,
+  "lng": 120.96588,
+  "precision": "內政部宗教文化地圖公布之廟宇座標",
+  "summary": "碑文相傳守夜居民聽見城隍廟金鼓與神兵聲，視為城隍護境。",
+  "body": "據國家圖書館收藏的重修新竹城隍廟碑拓片，清代道光、咸豐年間，臺灣中南部地方動盪，竹塹居民亦憂心受到波及，夜間有人守望警戒。碑文記述，相傳守夜者聽見城隍廟傳出金鼓聲，彷彿有許多披甲兵士疾行，遠處還傳來兵器相應的聲響。地方終未遭來犯者侵入，立碑者遂將此事歸於城隍神兵護境，留下竹塹居民敬奉城隍的信仰傳說。",
+  "sources": [
+    {
+      "name": "國家圖書館臺灣記憶・重修新竹城隍廟碑拓片",
+      "url": "https://tm.ncl.edu.tw/article?lang=eng&u=014_001_0000000290"
+    },
+    {
+      "name": "內政部臺灣宗教文化地圖・新竹都城隍廟（祈雨沿革及座標）",
+      "url": "https://taiwangods.moi.gov.tw/religious_culture/html/landscape/1_0011.aspx?i=9"
+    }
+  ]
+}
 ];
