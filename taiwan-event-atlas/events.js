@@ -14194,5 +14194,25 @@ window.ATLAS_EVENTS = [
       "url": "https://www.wikidata.org/wiki/Wikidata%3AWikiProject_Taiwan/%E8%A1%8C%E6%94%BF%E5%8D%80/Reports"
     }
   ]
+},
+{
+  "id": "penghu-jiangmei-third-princess-sea-rescue",
+  "title": "講美龍德宮・三公主海上救難",
+  "category": "religion",
+  "date": null,
+  "year": null,
+  "city": "澎湖縣",
+  "place": "白沙鄉・講美龍德宮",
+  "lat": 23.632613,
+  "lng": 119.598743,
+  "precision": "國立臺灣歷史博物館公開廟址座標，非海上傳說事件確址",
+  "summary": "相傳商船遇風浪時獲玉皇三公主救助，返鄉後建廟奉祀。",
+  "body": "據國立臺灣歷史博物館收錄的地方傳說，澎湖講美舊稱港尾，早年村民乘帆船往返唐山經商。相傳有一艘載貨的船在航行途中遭遇猛烈風浪，船員身陷險境，此時玉皇三公主顯靈相救，使眾人得以平安歸航。船員返鄉後為感念神恩，建立廟宇奉祀三公主，後來成為講美村的守護神信仰。這段建廟傳說反映海島居民對航海平安的祈願。",
+  "sources": [
+    {
+      "name": "國家文化記憶庫・講美龍德宮（國立臺灣歷史博物館）",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=2261574&indexCode=Culture_Place"
+    }
+  ]
 }
 ];
